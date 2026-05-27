@@ -1,0 +1,26 @@
+[
+  {
+    "ID": 1,
+    "CustomExportID": 1,
+    "FCObjectTypeID": 7,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "CustomExportID": 2,
+    "FCObjectTypeID": 26,
+    "IsDeleted": false
+  },
+  {
+    "ID": 3,
+    "CustomExportID": 3,
+    "FCObjectTypeID": 2,
+    "IsDeleted": false
+  },
+  {
+    "ID": 4,
+    "CustomExportID": 4,
+    "FCObjectTypeID": 39,
+    "IsDeleted": false
+  }
+]

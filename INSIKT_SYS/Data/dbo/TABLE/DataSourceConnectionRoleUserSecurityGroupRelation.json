@@ -1,0 +1,27 @@
+[
+  {
+    "ID": 13,
+    "DataSourceConnectionRoleID": 3,
+    "UserSecurityGroupID": 5
+  },
+  {
+    "ID": 17,
+    "DataSourceConnectionRoleID": 4,
+    "UserSecurityGroupID": 5
+  },
+  {
+    "ID": 18,
+    "DataSourceConnectionRoleID": 5,
+    "UserSecurityGroupID": 6
+  },
+  {
+    "ID": 19,
+    "DataSourceConnectionRoleID": 5,
+    "UserSecurityGroupID": 27
+  },
+  {
+    "ID": 20,
+    "DataSourceConnectionRoleID": 5,
+    "UserSecurityGroupID": 8
+  }
+]

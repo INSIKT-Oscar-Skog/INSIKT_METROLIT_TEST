@@ -1,0 +1,228 @@
+[
+  {
+    "ID": 1,
+    "DataSourceID": 1,
+    "DimensionName": "Resultatkonto",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 2,
+    "DataSourceID": 1,
+    "DimensionName": "Avdelning",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 3,
+    "DataSourceID": 1,
+    "DimensionName": "Projekt",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 4,
+    "DataSourceID": 1,
+    "DimensionName": "Transaktionstyp",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 5,
+    "DataSourceID": 1,
+    "DimensionName": "Datum",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 6,
+    "DataSourceID": 1,
+    "DimensionName": "Organisation",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 7,
+    "DataSourceID": 1,
+    "DimensionName": "Planeringsversion",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 8,
+    "DataSourceID": 1,
+    "DimensionName": "Balanskonto",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 9,
+    "DataSourceID": 1,
+    "DimensionName": "Security Member Access Users",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 10,
+    "DataSourceID": 2,
+    "DimensionName": "Projektplanering",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "FCTypeID": 2,
+    "IsProjectDimension": true
+  },
+  {
+    "ID": 11,
+    "DataSourceID": 2,
+    "DimensionName": "Projektplaneringsversion",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 12,
+    "DataSourceID": 2,
+    "DimensionName": "Resultatkonto",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 13,
+    "DataSourceID": 2,
+    "DimensionName": "Projekt",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 14,
+    "DataSourceID": 2,
+    "DimensionName": "Datum",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 15,
+    "DataSourceID": 2,
+    "DimensionName": "Konto",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 16,
+    "DataSourceID": 2,
+    "DimensionName": "Planeringsperiod",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 17,
+    "DataSourceID": 2,
+    "DimensionName": "Projektkonto",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 18,
+    "DataSourceID": 3,
+    "DimensionName": "INSIKTProjekt",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "FCTypeID": 2,
+    "IsProjectDimension": true
+  },
+  {
+    "ID": 19,
+    "DataSourceID": 3,
+    "DimensionName": "Kundfaktura",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 20,
+    "DataSourceID": 3,
+    "DimensionName": "Measures",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 21,
+    "DataSourceID": 3,
+    "DimensionName": "Datum",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 22,
+    "DataSourceID": 3,
+    "DimensionName": "Datum Calc",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 23,
+    "DataSourceID": 3,
+    "DimensionName": "Fakturastatus",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 24,
+    "DataSourceID": 3,
+    "DimensionName": "Leverantörfaktura",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 25,
+    "DataSourceID": 3,
+    "DimensionName": "Projektkonto",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 26,
+    "DataSourceID": 3,
+    "DimensionName": "Projektplaneringsversion",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 27,
+    "DataSourceID": 3,
+    "DimensionName": "Anställd",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  },
+  {
+    "ID": 28,
+    "DataSourceID": 3,
+    "DimensionName": "Resultatsammanställning",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "IsProjectDimension": false
+  }
+]

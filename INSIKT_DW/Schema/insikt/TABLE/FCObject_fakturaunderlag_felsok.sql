@@ -1,0 +1,1 @@
+﻿CREATE TABLE [insikt].[FCObject_fakturaunderlag_felsok](	 [Fakturaunderlag] INT NULL	,[FakturaunderlagTypID] INT NULL	,[underlag] INT NULL	,[FakturaunderlagTyp] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NULL)GO

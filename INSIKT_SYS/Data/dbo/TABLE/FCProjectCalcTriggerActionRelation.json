@@ -1,0 +1,212 @@
+[
+  {
+    "ID": 1,
+    "FCProjectCalcTriggerID": 1,
+    "FCProjectCalcTriggerActionID": 6,
+    "SortOrder": 1
+  },
+  {
+    "ID": 5,
+    "FCProjectCalcTriggerID": 1,
+    "FCProjectCalcTriggerActionID": 7,
+    "SortOrder": 2
+  },
+  {
+    "ID": 2,
+    "FCProjectCalcTriggerID": 2,
+    "FCProjectCalcTriggerActionID": 6,
+    "SortOrder": 1
+  },
+  {
+    "ID": 6,
+    "FCProjectCalcTriggerID": 2,
+    "FCProjectCalcTriggerActionID": 7,
+    "SortOrder": 2
+  },
+  {
+    "ID": 3,
+    "FCProjectCalcTriggerID": 3,
+    "FCProjectCalcTriggerActionID": 6,
+    "SortOrder": 1
+  },
+  {
+    "ID": 7,
+    "FCProjectCalcTriggerID": 3,
+    "FCProjectCalcTriggerActionID": 7,
+    "SortOrder": 2
+  },
+  {
+    "ID": 4,
+    "FCProjectCalcTriggerID": 4,
+    "FCProjectCalcTriggerActionID": 6,
+    "SortOrder": 1
+  },
+  {
+    "ID": 8,
+    "FCProjectCalcTriggerID": 4,
+    "FCProjectCalcTriggerActionID": 7,
+    "SortOrder": 2
+  },
+  {
+    "ID": 9,
+    "FCProjectCalcTriggerID": 5,
+    "FCProjectCalcTriggerActionID": 1,
+    "SortOrder": 1
+  },
+  {
+    "ID": 10,
+    "FCProjectCalcTriggerID": 6,
+    "FCProjectCalcTriggerActionID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 11,
+    "FCProjectCalcTriggerID": 7,
+    "FCProjectCalcTriggerActionID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 12,
+    "FCProjectCalcTriggerID": 8,
+    "FCProjectCalcTriggerActionID": 3,
+    "SortOrder": 1
+  },
+  {
+    "ID": 13,
+    "FCProjectCalcTriggerID": 9,
+    "FCProjectCalcTriggerActionID": 3,
+    "SortOrder": 1
+  },
+  {
+    "ID": 14,
+    "FCProjectCalcTriggerID": 10,
+    "FCProjectCalcTriggerActionID": 4,
+    "SortOrder": 1
+  },
+  {
+    "ID": 15,
+    "FCProjectCalcTriggerID": 11,
+    "FCProjectCalcTriggerActionID": 4,
+    "SortOrder": 1
+  },
+  {
+    "ID": 16,
+    "FCProjectCalcTriggerID": 12,
+    "FCProjectCalcTriggerActionID": 5,
+    "SortOrder": 1
+  },
+  {
+    "ID": 17,
+    "FCProjectCalcTriggerID": 13,
+    "FCProjectCalcTriggerActionID": 1,
+    "SortOrder": 1
+  },
+  {
+    "ID": 18,
+    "FCProjectCalcTriggerID": 14,
+    "FCProjectCalcTriggerActionID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 19,
+    "FCProjectCalcTriggerID": 15,
+    "FCProjectCalcTriggerActionID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 20,
+    "FCProjectCalcTriggerID": 16,
+    "FCProjectCalcTriggerActionID": 3,
+    "SortOrder": 1
+  },
+  {
+    "ID": 21,
+    "FCProjectCalcTriggerID": 17,
+    "FCProjectCalcTriggerActionID": 3,
+    "SortOrder": 1
+  },
+  {
+    "ID": 22,
+    "FCProjectCalcTriggerID": 18,
+    "FCProjectCalcTriggerActionID": 4,
+    "SortOrder": 1
+  },
+  {
+    "ID": 23,
+    "FCProjectCalcTriggerID": 19,
+    "FCProjectCalcTriggerActionID": 4,
+    "SortOrder": 1
+  },
+  {
+    "ID": 24,
+    "FCProjectCalcTriggerID": 20,
+    "FCProjectCalcTriggerActionID": 5,
+    "SortOrder": 1
+  },
+  {
+    "ID": 25,
+    "FCProjectCalcTriggerID": 21,
+    "FCProjectCalcTriggerActionID": 1,
+    "SortOrder": 1
+  },
+  {
+    "ID": 26,
+    "FCProjectCalcTriggerID": 22,
+    "FCProjectCalcTriggerActionID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 27,
+    "FCProjectCalcTriggerID": 23,
+    "FCProjectCalcTriggerActionID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 28,
+    "FCProjectCalcTriggerID": 24,
+    "FCProjectCalcTriggerActionID": 3,
+    "SortOrder": 1
+  },
+  {
+    "ID": 29,
+    "FCProjectCalcTriggerID": 25,
+    "FCProjectCalcTriggerActionID": 3,
+    "SortOrder": 1
+  },
+  {
+    "ID": 30,
+    "FCProjectCalcTriggerID": 26,
+    "FCProjectCalcTriggerActionID": 4,
+    "SortOrder": 1
+  },
+  {
+    "ID": 31,
+    "FCProjectCalcTriggerID": 27,
+    "FCProjectCalcTriggerActionID": 4,
+    "SortOrder": 1
+  },
+  {
+    "ID": 32,
+    "FCProjectCalcTriggerID": 28,
+    "FCProjectCalcTriggerActionID": 5,
+    "SortOrder": 1
+  },
+  {
+    "ID": 33,
+    "FCProjectCalcTriggerID": 30,
+    "FCProjectCalcTriggerActionID": 8,
+    "SortOrder": 1
+  },
+  {
+    "ID": 34,
+    "FCProjectCalcTriggerID": 31,
+    "FCProjectCalcTriggerActionID": 6,
+    "SortOrder": 1
+  },
+  {
+    "ID": 35,
+    "FCProjectCalcTriggerID": 32,
+    "FCProjectCalcTriggerActionID": 10,
+    "SortOrder": 1
+  }
+]

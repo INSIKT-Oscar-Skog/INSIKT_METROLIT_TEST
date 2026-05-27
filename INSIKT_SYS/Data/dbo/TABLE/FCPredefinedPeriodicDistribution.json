@@ -1,0 +1,15 @@
+[
+  {
+    "ID": 1,
+    "Name": "Enligt utfall fg år",
+    "isReadOnly": true,
+    "CompanyID": 1,
+    "CreatedBy": -1,
+    "CreatedDate": "2025-04-16T15:30:53.537",
+    "IsCommon": true,
+    "CopyMeasureUniqueName": "[Measures].[INSIKTPlanering Utfall (1-2 år sedan)]",
+    "CategoryID": 1,
+    "IsDeleted": false,
+    "CurrentRevisionID": 1
+  }
+]

@@ -1,0 +1,2150 @@
+[
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Resultatkonto",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektkonto",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektkonto",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Planeringsperiod",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "BetalplanRad",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektkonto",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "ViewDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Resultatsammanställning",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "On column",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "On column",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "On column",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "On column",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Planeringsperiod",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "On column",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "On column",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 8,
+    "Name": "FCProcessDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisation",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 8,
+    "Name": "FCProcessDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplanering",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 8,
+    "Name": "FCProcessDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplanering",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 8,
+    "Name": "FCProcessDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplanering",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 8,
+    "Name": "FCProcessDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplanering",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 8,
+    "Name": "FCProcessDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplanering",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 9,
+    "Name": "VersionDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Planeringsversion",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 9,
+    "Name": "VersionDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplaneringsversion",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 9,
+    "Name": "VersionDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplaneringsversion",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 9,
+    "Name": "VersionDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplaneringsversion",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 9,
+    "Name": "VersionDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplaneringsversion",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 9,
+    "Name": "VersionDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Projektplaneringsversion",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 10,
+    "Name": "DateDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Datum",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 10,
+    "Name": "DateDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Datum",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 10,
+    "Name": "DateDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Planeringsperiod",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 10,
+    "Name": "DateDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Planeringsperiod",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 10,
+    "Name": "DateDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Planeringsperiod",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 10,
+    "Name": "DateDimension",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Datum",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 2,
+    "ElementKey": "Inställningar",
+    "ValueString": "Resultatuppställning",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 3,
+    "ElementKey": "Inställningar",
+    "ValueString": "Hierarki",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 4,
+    "ElementKey": "Inställningar",
+    "ValueString": "Redovisningsår-Period",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 5,
+    "ElementKey": "Inställningar",
+    "ValueString": "Lista",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 6,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 8,
+    "ElementKey": "Inställningar",
+    "ValueString": "FCProjectID",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 8,
+    "ElementKey": "Inställningar",
+    "ValueString": "FCProjectID",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 8,
+    "ElementKey": "Inställningar",
+    "ValueString": "FCProjectID",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 8,
+    "ElementKey": "Inställningar",
+    "ValueString": "FCProjectID",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 8,
+    "ElementKey": "Inställningar",
+    "ValueString": "FCProjectID",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 9,
+    "ElementKey": "Inställningar",
+    "ValueString": "Redovisningsår-Period",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 9,
+    "ElementKey": "Inställningar",
+    "ValueString": "År - Månad",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 10,
+    "ElementKey": "Inställningar",
+    "ValueString": "Lista",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 10,
+    "ElementKey": "Inställningar",
+    "ValueString": "Lista",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 10,
+    "ElementKey": "Inställningar",
+    "ValueString": "Lista",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 10,
+    "ElementKey": "Inställningar",
+    "ValueString": "Lista",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 10,
+    "ElementKey": "Inställningar",
+    "ValueString": "Lista",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueString": "Measures",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 13,
+    "ElementKey": "Inställningar",
+    "ValueString": "År - Månad",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 13,
+    "ElementKey": "Inställningar",
+    "ValueString": "År - Månad",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 13,
+    "ElementKey": "Inställningar",
+    "ValueString": "År - Månad",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 15,
+    "ElementKey": "Inställningar",
+    "ValueString": "Betalplan Rad ID",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueString": "Hierarchy",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueString": "Hierarchy",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueString": "Hierarchy",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 12,
+    "Name": "Hierarchy",
+    "FCElementID": 18,
+    "ElementKey": "Inställningar",
+    "ValueString": "Hierarki",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 20,
+    "Name": "DefaultView",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 2.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 20,
+    "Name": "DefaultView",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 4.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 20,
+    "Name": "DefaultView",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 5.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 20,
+    "Name": "DefaultView",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 6.000000000000000e+000,
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 20,
+    "Name": "DefaultView",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 8.000000000000000e+000,
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 20,
+    "Name": "DefaultView",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+001,
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 3
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 4
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 5
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 6
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 7
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 8
+  },
+  {
+    "ID": 31,
+    "Name": "OrganisationCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Organisationen",
+    "FCTypeID": 9
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 3
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 4
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 5
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 6
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 7
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 8
+  },
+  {
+    "ID": 32,
+    "Name": "MyDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Mina k-ställen",
+    "FCTypeID": 9
+  },
+  {
+    "ID": 55,
+    "Name": "BookingDateString",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Redovisningsår].&[¤¤¤¤]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 55,
+    "Name": "BookingDateString",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Redovisningsår].&[¤¤¤¤]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 55,
+    "Name": "BookingDateString",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[År].&[¤¤¤¤]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 55,
+    "Name": "BookingDateString",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[År].&[¤¤¤¤]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 55,
+    "Name": "BookingDateString",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[År].&[¤¤¤¤]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 55,
+    "Name": "BookingDateString",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[År].&[¤¤¤¤]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 2,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 13,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 15,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 69,
+    "Name": "AllMembersAreWritable",
+    "FCElementID": 18,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 3
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 4
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 5
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 6
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 7
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 8
+  },
+  {
+    "ID": 85,
+    "Name": "FilterTimeDimensionOnQuery",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 9
+  },
+  {
+    "ID": 151,
+    "Name": "fc_DistPeriod1",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0101]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 151,
+    "Name": "fc_DistPeriod1",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0101]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 151,
+    "Name": "fc_DistPeriod1",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤01]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 151,
+    "Name": "fc_DistPeriod1",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤01]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 151,
+    "Name": "fc_DistPeriod1",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤01]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 151,
+    "Name": "fc_DistPeriod1",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0101]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 152,
+    "Name": "fc_DistPeriod2",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0201]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 152,
+    "Name": "fc_DistPeriod2",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0201]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 152,
+    "Name": "fc_DistPeriod2",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤02]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 152,
+    "Name": "fc_DistPeriod2",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤02]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 152,
+    "Name": "fc_DistPeriod2",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤02]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 152,
+    "Name": "fc_DistPeriod2",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0201]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 153,
+    "Name": "fc_DistPeriod3",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0301]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 153,
+    "Name": "fc_DistPeriod3",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0301]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 153,
+    "Name": "fc_DistPeriod3",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤03]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 153,
+    "Name": "fc_DistPeriod3",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤03]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 153,
+    "Name": "fc_DistPeriod3",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤03]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 153,
+    "Name": "fc_DistPeriod3",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0301]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 154,
+    "Name": "fc_DistPeriod4",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0401]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 154,
+    "Name": "fc_DistPeriod4",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0401]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 154,
+    "Name": "fc_DistPeriod4",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤04]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 154,
+    "Name": "fc_DistPeriod4",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤04]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 154,
+    "Name": "fc_DistPeriod4",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤04]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 154,
+    "Name": "fc_DistPeriod4",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0401]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 155,
+    "Name": "fc_DistPeriod5",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0501]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 155,
+    "Name": "fc_DistPeriod5",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0501]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 155,
+    "Name": "fc_DistPeriod5",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤05]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 155,
+    "Name": "fc_DistPeriod5",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤05]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 155,
+    "Name": "fc_DistPeriod5",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤05]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 155,
+    "Name": "fc_DistPeriod5",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0501]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 156,
+    "Name": "fc_DistPeriod6",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0601]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 156,
+    "Name": "fc_DistPeriod6",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0601]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 156,
+    "Name": "fc_DistPeriod6",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤06]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 156,
+    "Name": "fc_DistPeriod6",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤06]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 156,
+    "Name": "fc_DistPeriod6",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤06]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 156,
+    "Name": "fc_DistPeriod6",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0601]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 157,
+    "Name": "fc_DistPeriod7",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0701]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 157,
+    "Name": "fc_DistPeriod7",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0701]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 157,
+    "Name": "fc_DistPeriod7",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤07]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 157,
+    "Name": "fc_DistPeriod7",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤07]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 157,
+    "Name": "fc_DistPeriod7",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤07]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 157,
+    "Name": "fc_DistPeriod7",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0701]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 158,
+    "Name": "fc_DistPeriod8",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0801]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 158,
+    "Name": "fc_DistPeriod8",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0801]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 158,
+    "Name": "fc_DistPeriod8",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤08]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 158,
+    "Name": "fc_DistPeriod8",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤08]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 158,
+    "Name": "fc_DistPeriod8",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤08]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 158,
+    "Name": "fc_DistPeriod8",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0801]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 159,
+    "Name": "fc_DistPeriod9",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0901]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 159,
+    "Name": "fc_DistPeriod9",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0901]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 159,
+    "Name": "fc_DistPeriod9",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤09]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 159,
+    "Name": "fc_DistPeriod9",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤09]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 159,
+    "Name": "fc_DistPeriod9",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤09]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 159,
+    "Name": "fc_DistPeriod9",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0901]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 160,
+    "Name": "fc_DistPeriod10",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1001]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 160,
+    "Name": "fc_DistPeriod10",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1001]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 160,
+    "Name": "fc_DistPeriod10",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤10]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 160,
+    "Name": "fc_DistPeriod10",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤10]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 160,
+    "Name": "fc_DistPeriod10",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤10]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 160,
+    "Name": "fc_DistPeriod10",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤1001]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 161,
+    "Name": "fc_DistPeriod11",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1101]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 161,
+    "Name": "fc_DistPeriod11",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1101]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 161,
+    "Name": "fc_DistPeriod11",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤11]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 161,
+    "Name": "fc_DistPeriod11",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤11]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 161,
+    "Name": "fc_DistPeriod11",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤11]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 161,
+    "Name": "fc_DistPeriod11",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤1101]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 162,
+    "Name": "fc_DistPeriod12",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1201]",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 162,
+    "Name": "fc_DistPeriod12",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1201]",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 162,
+    "Name": "fc_DistPeriod12",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤12]",
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 162,
+    "Name": "fc_DistPeriod12",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤12]",
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 162,
+    "Name": "fc_DistPeriod12",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤12]",
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 162,
+    "Name": "fc_DistPeriod12",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤1201]",
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 4
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 5
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 6
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 7
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 8
+  },
+  {
+    "ID": 173,
+    "Name": "ShowMyOrgsStructure",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 9
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 3
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 4
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 5
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 6
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 7
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 8
+  },
+  {
+    "ID": 200,
+    "Name": "MyApproverDepartmentsCaption",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Att godkänna",
+    "FCTypeID": 9
+  },
+  {
+    "ID": 236,
+    "Name": "FCProjectProcessJobServer",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "INS-SQL01T",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 237,
+    "Name": "FCProjectProcessJobName",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "INSIKT_METROLIT - Processa projektdimension",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 244,
+    "Name": "RunJobOnEditProject",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 304,
+    "Name": "EnableBudgetCommentDetailAll",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 304,
+    "Name": "EnableBudgetCommentDetailAll",
+    "FCElementID": 18,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 306,
+    "Name": "EnableBudgetCommentDetailTabFirst",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 4
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 5
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 6
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 7
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 8
+  },
+  {
+    "ID": 318,
+    "Name": "UseBlockedMonthsForProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 9
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 4
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 5
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 6
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 7
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 8
+  },
+  {
+    "ID": 389,
+    "Name": "UseElementKeyForCommentDimensions",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 9
+  },
+  {
+    "ID": 402,
+    "Name": "StartDateProjectPropertyName",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Startdatum",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 403,
+    "Name": "StopDateProjectPropertyName",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueString": "Slutdatum",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 411,
+    "Name": "ProjectCalcVersionsAbleToStartSQL",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": "exec [INSIKT_METROLIT_DW].[insikt].[ProjectCalcVersionsAbleToStartSQL] @fcTypeID = @fcTypeId, @companyId = @companyID, @projectID = @projectID, @userID = @userID",
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 414,
+    "Name": "DisablePeriodicDistribution",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 414,
+    "Name": "DisablePeriodicDistribution",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 414,
+    "Name": "DisablePeriodicDistribution",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 414,
+    "Name": "DisablePeriodicDistribution",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 414,
+    "Name": "DisablePeriodicDistribution",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 518,
+    "Name": "EnableProjectProcess",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 521,
+    "Name": "EnableSubProjects",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 2,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 1,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 11,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 13,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 15,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 0.000000000000000e+000,
+    "FCTypeID": 4,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 17,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 5,
+    "CompanyID": 1
+  },
+  {
+    "ID": 538,
+    "Name": "AllLeavesAreWritable",
+    "FCElementID": 18,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 6,
+    "CompanyID": 1
+  },
+  {
+    "ID": 539,
+    "Name": "FCProjectCalcProcessListOrder",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 4.000000000000000e+000,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 539,
+    "Name": "FCProjectCalcProcessListOrder",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 3,
+    "CompanyID": 1
+  },
+  {
+    "ID": 539,
+    "Name": "FCProjectCalcProcessListOrder",
+    "FCElementID": 1,
+    "ElementKey": "Inställningar",
+    "ValueNumeric": 1.000000000000000e+000,
+    "FCTypeID": 5,
+    "CompanyID": 1
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "ID": -1,
+    "Name": "Importerade versioner"
+  },
+  {
+    "ID": 0,
+    "Name": "Förkalkyl"
+  },
+  {
+    "ID": 1,
+    "Name": "Projektbudget"
+  },
+  {
+    "ID": 2,
+    "Name": "Revidering"
+  },
+  {
+    "ID": 3,
+    "Name": "Månadsprognos"
+  },
+  {
+    "ID": 4,
+    "Name": "Kvartalsprognos"
+  },
+  {
+    "ID": 5,
+    "Name": "Projektprognos"
+  }
+]

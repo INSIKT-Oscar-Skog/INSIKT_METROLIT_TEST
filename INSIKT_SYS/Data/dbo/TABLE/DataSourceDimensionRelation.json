@@ -1,0 +1,27 @@
+[
+  {
+    "FirstDataSourceDimensionID": 1,
+    "SecondDataSourceDimensionID": 12,
+    "Identical": true
+  },
+  {
+    "FirstDataSourceDimensionID": 3,
+    "SecondDataSourceDimensionID": 13,
+    "Identical": true
+  },
+  {
+    "FirstDataSourceDimensionID": 5,
+    "SecondDataSourceDimensionID": 14,
+    "Identical": true
+  },
+  {
+    "FirstDataSourceDimensionID": 10,
+    "SecondDataSourceDimensionID": 18,
+    "Identical": true
+  },
+  {
+    "FirstDataSourceDimensionID": 11,
+    "SecondDataSourceDimensionID": 26,
+    "Identical": true
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "ID": 1,
+    "ConstraintID": 1,
+    "FCTypeID": 4,
+    "InputTypeID": 5,
+    "PersistInCube": false
+  },
+  {
+    "ID": 2,
+    "ConstraintID": 2,
+    "FCTypeID": 4,
+    "InputTypeID": 1,
+    "PersistInCube": true
+  },
+  {
+    "ID": 5,
+    "ConstraintID": 3,
+    "FCTypeID": 5,
+    "InputTypeID": 2,
+    "MultipleChoiceGroupID": 1,
+    "PersistInCube": true
+  },
+  {
+    "ID": 6,
+    "ConstraintID": 4,
+    "FCTypeID": 5,
+    "InputTypeID": 1,
+    "PersistInCube": true
+  },
+  {
+    "ID": 7,
+    "ConstraintID": 5,
+    "FCTypeID": 5,
+    "InputTypeID": 1,
+    "PersistInCube": true
+  },
+  {
+    "ID": 8,
+    "ConstraintID": 6,
+    "FCTypeID": 4,
+    "InputTypeID": 3,
+    "PersistInCube": true
+  },
+  {
+    "ID": 9,
+    "ConstraintID": 7,
+    "FCTypeID": 2,
+    "InputTypeID": 3,
+    "PersistInCube": true
+  },
+  {
+    "ID": 10,
+    "ConstraintID": 8,
+    "FCTypeID": 6,
+    "InputTypeID": 3,
+    "PersistInCube": true
+  }
+]

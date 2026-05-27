@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Utfall_FactCDC_BU_20260126](	 [CDC_ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[ProjektID] INT NOT NULL	,[MonthID] INT NOT NULL	,[KontoID] INT NOT NULL	,[Amount] NUMERIC NULL)GO

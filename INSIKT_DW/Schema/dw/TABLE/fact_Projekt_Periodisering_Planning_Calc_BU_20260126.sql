@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc_BU_20260126](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[MonthID] INT NOT NULL	,[KontoID] INT NOT NULL	,[BeräknatPeriodiseratBelopp] DECIMAL(28,8) NULL)GO

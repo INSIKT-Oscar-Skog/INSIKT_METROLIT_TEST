@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_ÄTA_BU_20260126](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[ÄTAStatusID] INT NOT NULL	,[ÄTABelopp] DECIMAL(18,0) NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditTime] DATETIME NULL	,[RowTypeID] INT NULL)GO

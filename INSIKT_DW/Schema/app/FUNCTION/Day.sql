@@ -1,0 +1,12 @@
+﻿CREATE function [app].[Day]
+(
+	@DateID int
+) returns int 
+with schemabinding
+as
+begin
+	return
+	(
+		@DateID % 100
+	)
+end

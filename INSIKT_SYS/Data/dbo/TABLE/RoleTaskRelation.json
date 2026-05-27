@@ -1,0 +1,771 @@
+[
+  {
+    "ID": 2,
+    "RoleID": 1,
+    "TaskID": 7
+  },
+  {
+    "ID": 6,
+    "RoleID": 1,
+    "TaskID": 28
+  },
+  {
+    "ID": 7,
+    "RoleID": 1,
+    "TaskID": 4014
+  },
+  {
+    "ID": 8,
+    "RoleID": 1,
+    "TaskID": 4015
+  },
+  {
+    "ID": 9,
+    "RoleID": 1,
+    "TaskID": 4106
+  },
+  {
+    "ID": 10,
+    "RoleID": 1,
+    "TaskID": 4107
+  },
+  {
+    "ID": 11,
+    "RoleID": 1,
+    "TaskID": 4108
+  },
+  {
+    "ID": 12,
+    "RoleID": 1,
+    "TaskID": 4114
+  },
+  {
+    "ID": 13,
+    "RoleID": 1,
+    "TaskID": 4119
+  },
+  {
+    "ID": 14,
+    "RoleID": 2,
+    "TaskID": 1
+  },
+  {
+    "ID": 15,
+    "RoleID": 2,
+    "TaskID": 2
+  },
+  {
+    "ID": 16,
+    "RoleID": 2,
+    "TaskID": 4
+  },
+  {
+    "ID": 17,
+    "RoleID": 2,
+    "TaskID": 6
+  },
+  {
+    "ID": 18,
+    "RoleID": 2,
+    "TaskID": 9
+  },
+  {
+    "ID": 19,
+    "RoleID": 2,
+    "TaskID": 10
+  },
+  {
+    "ID": 20,
+    "RoleID": 2,
+    "TaskID": 14
+  },
+  {
+    "ID": 21,
+    "RoleID": 2,
+    "TaskID": 15
+  },
+  {
+    "ID": 22,
+    "RoleID": 2,
+    "TaskID": 22
+  },
+  {
+    "ID": 23,
+    "RoleID": 2,
+    "TaskID": 24
+  },
+  {
+    "ID": 24,
+    "RoleID": 2,
+    "TaskID": 25
+  },
+  {
+    "ID": 25,
+    "RoleID": 2,
+    "TaskID": 28
+  },
+  {
+    "ID": 26,
+    "RoleID": 2,
+    "TaskID": 32
+  },
+  {
+    "ID": 27,
+    "RoleID": 2,
+    "TaskID": 33
+  },
+  {
+    "ID": 28,
+    "RoleID": 2,
+    "TaskID": 35
+  },
+  {
+    "ID": 29,
+    "RoleID": 2,
+    "TaskID": 4100
+  },
+  {
+    "ID": 30,
+    "RoleID": 2,
+    "TaskID": 4101
+  },
+  {
+    "ID": 31,
+    "RoleID": 2,
+    "TaskID": 4103
+  },
+  {
+    "ID": 32,
+    "RoleID": 2,
+    "TaskID": 4104
+  },
+  {
+    "ID": 33,
+    "RoleID": 2,
+    "TaskID": 4105
+  },
+  {
+    "ID": 34,
+    "RoleID": 2,
+    "TaskID": 4109
+  },
+  {
+    "ID": 35,
+    "RoleID": 2,
+    "TaskID": 4110
+  },
+  {
+    "ID": 36,
+    "RoleID": 2,
+    "TaskID": 4116
+  },
+  {
+    "ID": 37,
+    "RoleID": 2,
+    "TaskID": 4118
+  },
+  {
+    "ID": 38,
+    "RoleID": 2,
+    "TaskID": 4119
+  },
+  {
+    "ID": 39,
+    "RoleID": 3,
+    "TaskID": 1
+  },
+  {
+    "ID": 40,
+    "RoleID": 3,
+    "TaskID": 4
+  },
+  {
+    "ID": 41,
+    "RoleID": 3,
+    "TaskID": 6
+  },
+  {
+    "ID": 42,
+    "RoleID": 3,
+    "TaskID": 10
+  },
+  {
+    "ID": 43,
+    "RoleID": 3,
+    "TaskID": 11,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 44,
+    "RoleID": 3,
+    "TaskID": 28
+  },
+  {
+    "ID": 45,
+    "RoleID": 3,
+    "TaskID": 33,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 46,
+    "RoleID": 3,
+    "TaskID": 4119
+  },
+  {
+    "ID": 47,
+    "RoleID": 7,
+    "TaskID": 2001
+  },
+  {
+    "ID": 48,
+    "RoleID": 7,
+    "TaskID": 2047
+  },
+  {
+    "ID": 49,
+    "RoleID": 8,
+    "TaskID": 2002
+  },
+  {
+    "ID": 50,
+    "RoleID": 8,
+    "TaskID": 2003
+  },
+  {
+    "ID": 51,
+    "RoleID": 8,
+    "TaskID": 2004
+  },
+  {
+    "ID": 52,
+    "RoleID": 8,
+    "TaskID": 2005
+  },
+  {
+    "ID": 53,
+    "RoleID": 8,
+    "TaskID": 2013
+  },
+  {
+    "ID": 54,
+    "RoleID": 8,
+    "TaskID": 2014
+  },
+  {
+    "ID": 55,
+    "RoleID": 8,
+    "TaskID": 2016
+  },
+  {
+    "ID": 56,
+    "RoleID": 8,
+    "TaskID": 2017
+  },
+  {
+    "ID": 57,
+    "RoleID": 8,
+    "TaskID": 2020
+  },
+  {
+    "ID": 58,
+    "RoleID": 8,
+    "TaskID": 2021
+  },
+  {
+    "ID": 59,
+    "RoleID": 8,
+    "TaskID": 2022
+  },
+  {
+    "ID": 60,
+    "RoleID": 8,
+    "TaskID": 2023
+  },
+  {
+    "ID": 61,
+    "RoleID": 8,
+    "TaskID": 2024
+  },
+  {
+    "ID": 62,
+    "RoleID": 8,
+    "TaskID": 2025
+  },
+  {
+    "ID": 63,
+    "RoleID": 8,
+    "TaskID": 2026
+  },
+  {
+    "ID": 64,
+    "RoleID": 8,
+    "TaskID": 2027
+  },
+  {
+    "ID": 65,
+    "RoleID": 8,
+    "TaskID": 2028
+  },
+  {
+    "ID": 66,
+    "RoleID": 8,
+    "TaskID": 2029
+  },
+  {
+    "ID": 67,
+    "RoleID": 8,
+    "TaskID": 2030
+  },
+  {
+    "ID": 68,
+    "RoleID": 8,
+    "TaskID": 2031
+  },
+  {
+    "ID": 69,
+    "RoleID": 8,
+    "TaskID": 2034
+  },
+  {
+    "ID": 70,
+    "RoleID": 8,
+    "TaskID": 2048
+  },
+  {
+    "ID": 71,
+    "RoleID": 8,
+    "TaskID": 2049
+  },
+  {
+    "ID": 72,
+    "RoleID": 8,
+    "TaskID": 2050
+  },
+  {
+    "ID": 73,
+    "RoleID": 8,
+    "TaskID": 2052
+  },
+  {
+    "ID": 74,
+    "RoleID": 8,
+    "TaskID": 2053
+  },
+  {
+    "ID": 75,
+    "RoleID": 8,
+    "TaskID": 2054
+  },
+  {
+    "ID": 76,
+    "RoleID": 8,
+    "TaskID": 2055
+  },
+  {
+    "ID": 77,
+    "RoleID": 8,
+    "TaskID": 2056
+  },
+  {
+    "ID": 78,
+    "RoleID": 8,
+    "TaskID": 2057
+  },
+  {
+    "ID": 79,
+    "RoleID": 8,
+    "TaskID": 2059
+  },
+  {
+    "ID": 80,
+    "RoleID": 8,
+    "TaskID": 2061
+  },
+  {
+    "ID": 81,
+    "RoleID": 9,
+    "TaskID": 1001
+  },
+  {
+    "ID": 82,
+    "RoleID": 9,
+    "TaskID": 1002
+  },
+  {
+    "ID": 83,
+    "RoleID": 9,
+    "TaskID": 1003
+  },
+  {
+    "ID": 84,
+    "RoleID": 9,
+    "TaskID": 1004
+  },
+  {
+    "ID": 85,
+    "RoleID": 9,
+    "TaskID": 1005
+  },
+  {
+    "ID": 86,
+    "RoleID": 9,
+    "TaskID": 1006
+  },
+  {
+    "ID": 87,
+    "RoleID": 9,
+    "TaskID": 1007
+  },
+  {
+    "ID": 88,
+    "RoleID": 10,
+    "TaskID": 2018
+  },
+  {
+    "ID": 90,
+    "RoleID": 12,
+    "TaskID": 4014
+  },
+  {
+    "ID": 91,
+    "RoleID": 12,
+    "TaskID": 4015
+  },
+  {
+    "ID": 92,
+    "RoleID": 13,
+    "TaskID": 4001
+  },
+  {
+    "ID": 93,
+    "RoleID": 13,
+    "TaskID": 4003
+  },
+  {
+    "ID": 94,
+    "RoleID": 13,
+    "TaskID": 4004
+  },
+  {
+    "ID": 95,
+    "RoleID": 13,
+    "TaskID": 4005
+  },
+  {
+    "ID": 96,
+    "RoleID": 13,
+    "TaskID": 4007
+  },
+  {
+    "ID": 97,
+    "RoleID": 13,
+    "TaskID": 4008
+  },
+  {
+    "ID": 98,
+    "RoleID": 13,
+    "TaskID": 4009
+  },
+  {
+    "ID": 99,
+    "RoleID": 13,
+    "TaskID": 4012
+  },
+  {
+    "ID": 100,
+    "RoleID": 20,
+    "TaskID": 3007
+  },
+  {
+    "ID": 101,
+    "RoleID": 21,
+    "TaskID": 3001
+  },
+  {
+    "ID": 102,
+    "RoleID": 22,
+    "TaskID": 3002
+  },
+  {
+    "ID": 103,
+    "RoleID": 22,
+    "TaskID": 3004
+  },
+  {
+    "ID": 104,
+    "RoleID": 22,
+    "TaskID": 3005
+  },
+  {
+    "ID": 105,
+    "RoleID": 22,
+    "TaskID": 3006
+  },
+  {
+    "ID": 106,
+    "RoleID": 22,
+    "TaskID": 3008
+  },
+  {
+    "ID": 107,
+    "RoleID": 31,
+    "TaskID": 2057
+  },
+  {
+    "ID": 108,
+    "RoleID": 3,
+    "TaskID": 32,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 109,
+    "RoleID": 3,
+    "TaskID": 4100,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 110,
+    "RoleID": 3,
+    "TaskID": 4101,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 111,
+    "RoleID": 3,
+    "TaskID": 4103,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 112,
+    "RoleID": 3,
+    "TaskID": 4104,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 113,
+    "RoleID": 3,
+    "TaskID": 4105,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 114,
+    "RoleID": 2,
+    "TaskID": 36
+  },
+  {
+    "ID": 117,
+    "RoleID": 1,
+    "TaskID": 4016,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 118,
+    "RoleID": 2,
+    "TaskID": 16
+  },
+  {
+    "ID": 121,
+    "RoleID": 2,
+    "TaskID": 4120
+  },
+  {
+    "ID": 122,
+    "RoleID": 3,
+    "TaskID": 4120
+  },
+  {
+    "ID": 123,
+    "RoleID": 1,
+    "TaskID": 1001,
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 124,
+    "RoleID": 1,
+    "TaskID": 1002,
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 125,
+    "RoleID": 1,
+    "TaskID": 1004,
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 126,
+    "RoleID": 1,
+    "TaskID": 1005,
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 127,
+    "RoleID": 1,
+    "TaskID": 1007,
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 128,
+    "RoleID": 1,
+    "TaskID": 1001,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 129,
+    "RoleID": 1,
+    "TaskID": 1002,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 132,
+    "RoleID": 1,
+    "TaskID": 1007,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 133,
+    "RoleID": 1,
+    "TaskID": 1001,
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 134,
+    "RoleID": 1,
+    "TaskID": 1002,
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 135,
+    "RoleID": 1,
+    "TaskID": 1004,
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 136,
+    "RoleID": 1,
+    "TaskID": 1005,
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 137,
+    "RoleID": 1,
+    "TaskID": 1007,
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 138,
+    "RoleID": 1,
+    "TaskID": 1001,
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 139,
+    "RoleID": 1,
+    "TaskID": 1002,
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 140,
+    "RoleID": 1,
+    "TaskID": 1004,
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 141,
+    "RoleID": 1,
+    "TaskID": 1005,
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 142,
+    "RoleID": 1,
+    "TaskID": 1007,
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 143,
+    "RoleID": 1,
+    "TaskID": 1003,
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 144,
+    "RoleID": 1,
+    "TaskID": 1003,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 145,
+    "RoleID": 1,
+    "TaskID": 1003,
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 146,
+    "RoleID": 1,
+    "TaskID": 1003,
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 158,
+    "RoleID": 1,
+    "TaskID": 38
+  },
+  {
+    "ID": 159,
+    "RoleID": 12,
+    "TaskID": 4017
+  },
+  {
+    "ID": 160,
+    "RoleID": 1,
+    "TaskID": 4,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 161,
+    "RoleID": 1,
+    "TaskID": 11,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 162,
+    "RoleID": 1,
+    "TaskID": 16,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 163,
+    "RoleID": 1,
+    "TaskID": 21,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 164,
+    "RoleID": 1,
+    "TaskID": 22,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 165,
+    "RoleID": 1,
+    "TaskID": 27,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 166,
+    "RoleID": 1,
+    "TaskID": 33,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 167,
+    "RoleID": 1,
+    "TaskID": 35,
+    "FCRoleID": 5
+  },
+  {
+    "ID": 168,
+    "RoleID": 1,
+    "TaskID": 4016
+  }
+]

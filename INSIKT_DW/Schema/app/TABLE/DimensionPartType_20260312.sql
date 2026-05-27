@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[DimensionPartType_20260312](	 [DimensionPartTypeID] INT NOT NULL	,[Name] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Description] NVARCHAR(512) COLLATE Finnish_Swedish_CI_AS NULL	,[IDColumnName] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[AddNullMembers] BIT NOT NULL	,[TableName] NVARCHAR(263) COLLATE Finnish_Swedish_CI_AS NULL)GO

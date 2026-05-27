@@ -1,0 +1,17 @@
+[
+  {
+    "ID": 3,
+    "DataSourceConnectionID": 1,
+    "RoleName": "INSIKT Administrator"
+  },
+  {
+    "ID": 4,
+    "DataSourceConnectionID": 2,
+    "RoleName": "INSIKT Administrator"
+  },
+  {
+    "ID": 5,
+    "DataSourceConnectionID": 2,
+    "RoleName": "INSIKT User"
+  }
+]

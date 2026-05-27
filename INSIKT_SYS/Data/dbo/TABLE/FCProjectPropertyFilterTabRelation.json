@@ -1,0 +1,232 @@
+[
+  {
+    "ID": 1,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 11
+  },
+  {
+    "ID": 2,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 2
+  },
+  {
+    "ID": 4,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 5
+  },
+  {
+    "ID": 5,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 6
+  },
+  {
+    "ID": 6,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 9
+  },
+  {
+    "ID": 7,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 10
+  },
+  {
+    "ID": 8,
+    "FCProjectPropertyFilterID": 5,
+    "FCDashboardID": 12
+  },
+  {
+    "ID": 9,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 28
+  },
+  {
+    "ID": 10,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 28
+  },
+  {
+    "ID": 11,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 12,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 13,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 14,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 15,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 2
+  },
+  {
+    "ID": 16,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 2
+  },
+  {
+    "ID": 17,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 29
+  },
+  {
+    "ID": 18,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 29
+  },
+  {
+    "ID": 19,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 20,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 21,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 22,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 23,
+    "FCProjectPropertyFilterID": 5,
+    "FCTypeID": 4
+  },
+  {
+    "ID": 25,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 26,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 27,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 28,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 29,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 30,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 31,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 32,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 33,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 34,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 35,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 36,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 37,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 38,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 39,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 40,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 41,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 42,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 43,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 28
+  },
+  {
+    "ID": 44,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 28
+  },
+  {
+    "ID": 45,
+    "FCProjectPropertyFilterID": 5,
+    "FCTypeID": 6
+  },
+  {
+    "ID": 53,
+    "FCProjectPropertyFilterID": 6,
+    "FCDashboardID": 15
+  },
+  {
+    "ID": 54,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 55,
+    "FCProjectPropertyFilterID": 5,
+    "FCObjectTypeID": 6
+  }
+]

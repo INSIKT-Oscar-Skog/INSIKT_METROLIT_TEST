@@ -1,0 +1,29 @@
+[
+  {
+    "ID": 1,
+    "Name": "Uppföljning",
+    "Description": "Kommentarer som del av uppföljning av utfall, t ex månads- eller årsuppföljning per avdelning\/ansvar\/kostnadsställe",
+    "DataSourceID": 1,
+    "IsReadOnly": false,
+    "IsDeleted": false,
+    "AllowAnyoneToEditComment": false
+  },
+  {
+    "ID": 2,
+    "Name": "Budget",
+    "Description": "Kommentarer från budget",
+    "DataSourceID": 1,
+    "IsReadOnly": true,
+    "IsDeleted": false,
+    "AllowAnyoneToEditComment": false
+  },
+  {
+    "ID": 3,
+    "Name": "Prognos",
+    "Description": "Kommentarer från prognoser",
+    "DataSourceID": 1,
+    "IsReadOnly": true,
+    "IsDeleted": false,
+    "AllowAnyoneToEditComment": false
+  }
+]

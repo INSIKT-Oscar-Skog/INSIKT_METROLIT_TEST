@@ -1,0 +1,250 @@
+[
+  {
+    "ID": 1,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 1,
+    "UniqueName": "KEY([$Resultatkonto].[Konto ID], 0)",
+    "Caption": "Resultatkonto_KontoID",
+    "DataType": "int"
+  },
+  {
+    "ID": 3,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 1,
+    "UniqueName": "KEY([$Projekt].[Projekt ID], 0)",
+    "Caption": "Projekt_ProjektID",
+    "DataType": "int"
+  },
+  {
+    "ID": 4,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 1,
+    "UniqueName": "KEY([$Transaktionstyp].[GLTransactionType ID], 0)",
+    "Caption": "Transaktionstyp_GLTransactionTypeID",
+    "DataType": "int"
+  },
+  {
+    "ID": 5,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 1,
+    "UniqueName": "KEY([$Datum].[DateID], 0)",
+    "Caption": "Datum_DateID",
+    "DataType": "int"
+  },
+  {
+    "ID": 6,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 1,
+    "UniqueName": "KEY([$Organisation].[Organisation Leaf ID], 0)",
+    "Caption": "Organisation_Organisation_LeafID",
+    "DataType": "int"
+  },
+  {
+    "ID": 7,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 3,
+    "UniqueName": "KEY([$Resultatkonto].[Konto ID], 0)",
+    "Caption": "Resultatkonto_KontoID",
+    "DataType": "int"
+  },
+  {
+    "ID": 8,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 3,
+    "UniqueName": "KEY([$Planeringsversion].[PlanningVersionID], 0)",
+    "Caption": "Planeringsversion_PlanningVersionID",
+    "DataType": "int"
+  },
+  {
+    "ID": 10,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 3,
+    "UniqueName": "KEY([$Datum].[DateID], 0)",
+    "Caption": "Datum_DateID",
+    "DataType": "int"
+  },
+  {
+    "ID": 11,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 3,
+    "UniqueName": "KEY([$Organisation].[Organisation Leaf ID], 0)",
+    "Caption": "Organisation_Organisation_LeafID",
+    "DataType": "int"
+  },
+  {
+    "ID": 12,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 4,
+    "UniqueName": "KEY([$Balanskonto].[Konto ID], 0)",
+    "Caption": "Balanskonto_KontoID",
+    "DataType": "int"
+  },
+  {
+    "ID": 14,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 4,
+    "UniqueName": "KEY([$Projekt].[Projekt ID], 0)",
+    "Caption": "Projekt_ProjektID",
+    "DataType": "int"
+  },
+  {
+    "ID": 15,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 4,
+    "UniqueName": "KEY([$Transaktionstyp].[GLTransactionType ID], 0)",
+    "Caption": "Transaktionstyp_GLTransactionTypeID",
+    "DataType": "int"
+  },
+  {
+    "ID": 16,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 4,
+    "UniqueName": "KEY([$Datum].[DateID], 0)",
+    "Caption": "Datum_DateID",
+    "DataType": "int"
+  },
+  {
+    "ID": 17,
+    "DataSourceID": 1,
+    "DataSourcesMeasureGroupID": 4,
+    "UniqueName": "KEY([$Organisation].[Organisation Leaf ID], 0)",
+    "Caption": "Organisation_Organisation_LeafID",
+    "DataType": "int"
+  },
+  {
+    "ID": 18,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 8,
+    "UniqueName": "KEY([$Projektplanering].[FCProjectID], 0)",
+    "Caption": "Projektplanering_FCProjectID",
+    "DataType": "int"
+  },
+  {
+    "ID": 19,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 8,
+    "UniqueName": "KEY([$Projektplaneringsversion].[FCVersionID], 0)",
+    "Caption": "Projektplaneringsversion_FCVersionID",
+    "DataType": "int"
+  },
+  {
+    "ID": 20,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 8,
+    "UniqueName": "KEY([$Projektkonto].[Konto ID], 0)",
+    "Caption": "Projektkonto_KontoID",
+    "DataType": "int"
+  },
+  {
+    "ID": 21,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 9,
+    "UniqueName": "KEY([$Projektplanering].[FCProjectID], 0)",
+    "Caption": "Projektplanering_FCProjectID",
+    "DataType": "int"
+  },
+  {
+    "ID": 22,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 9,
+    "UniqueName": "KEY([$Projektkonto].[Konto ID], 0)",
+    "Caption": "Projektkonto_KontoID",
+    "DataType": "int"
+  },
+  {
+    "ID": 23,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 9,
+    "UniqueName": "KEY([$Planeringsperiod].[FiscalPeriodID], 0)",
+    "Caption": "Planeringsperiod_FiscalPeriodID",
+    "DataType": "int"
+  },
+  {
+    "ID": 24,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 10,
+    "UniqueName": "KEY([$Projektplanering].[FCProjectID], 0)",
+    "Caption": "Projektplanering_FCProjectID",
+    "DataType": "int"
+  },
+  {
+    "ID": 25,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 10,
+    "UniqueName": "KEY([$Projektplaneringsversion].[FCVersionID], 0)",
+    "Caption": "Projektplaneringsversion_FCVersionID",
+    "DataType": "int"
+  },
+  {
+    "ID": 26,
+    "DataSourceID": 2,
+    "DataSourcesMeasureGroupID": 10,
+    "UniqueName": "KEY([$Projektkonto].[Konto ID], 0)",
+    "Caption": "Projektkonto_KontoID",
+    "DataType": "int"
+  },
+  {
+    "ID": 27,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 11,
+    "UniqueName": "KEY([$INSIKTProjekt].[FCProjectID], 0)",
+    "Caption": "INSIKTProjekt_FCProjectID",
+    "DataType": "int"
+  },
+  {
+    "ID": 28,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 11,
+    "UniqueName": "KEY([$Datum].[DateID], 0)",
+    "Caption": "Datum_DateID",
+    "DataType": "int"
+  },
+  {
+    "ID": 29,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 11,
+    "UniqueName": "KEY([$Kundfaktura].[Kundfaktura ID], 0)",
+    "Caption": "Kundfaktura_KundfakturaID",
+    "DataType": "int"
+  },
+  {
+    "ID": 30,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 11,
+    "UniqueName": "KEY([$Fakturastatus].[Fakturastatus ID], 0)",
+    "Caption": "Fakturastatus_FakturastatusID",
+    "DataType": "int"
+  },
+  {
+    "ID": 31,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 12,
+    "UniqueName": "KEY([$INSIKTProjekt].[FCProjectID], 0)",
+    "Caption": "INSIKTProjekt_FCProjectID",
+    "DataType": "int"
+  },
+  {
+    "ID": 32,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 12,
+    "UniqueName": "KEY([$Datum].[DateID], 0)",
+    "Caption": "Datum_DateID",
+    "DataType": "int"
+  },
+  {
+    "ID": 33,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 12,
+    "UniqueName": "KEY([$Leverantörfaktura].[Leverantörfaktura ID], 0)",
+    "Caption": "Leverantörfaktura_LeverantörfakturaID",
+    "DataType": "int"
+  },
+  {
+    "ID": 34,
+    "DataSourceID": 3,
+    "DataSourcesMeasureGroupID": 12,
+    "UniqueName": "KEY([$Fakturastatus].[Fakturastatus ID], 0)",
+    "Caption": "Fakturastatus_FakturastatusID",
+    "DataType": "int"
+  }
+]

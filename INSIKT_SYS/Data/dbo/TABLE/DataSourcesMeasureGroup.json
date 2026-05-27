@@ -1,0 +1,79 @@
+[
+  {
+    "ID": 1,
+    "DataSourceID": 1,
+    "MeasureGroup": "Resultat",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Ekonomi_Resultat] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 2,
+    "DataSourceID": 1,
+    "MeasureGroup": "Resultat - Planering - INSIKT",
+    "DTDMethodID": 1
+  },
+  {
+    "ID": 3,
+    "DataSourceID": 1,
+    "MeasureGroup": "Resultat - Planering",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Ekonomi_Resultat - Planering] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 4,
+    "DataSourceID": 1,
+    "MeasureGroup": "Balans",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Ekonomi_Balans] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 5,
+    "DataSourceID": 1,
+    "MeasureGroup": "SecurityMemberAccess_Organisation",
+    "DTDMethodID": 1
+  },
+  {
+    "ID": 6,
+    "DataSourceID": 2,
+    "MeasureGroup": "Projektplanering",
+    "DTDMethodID": 1
+  },
+  {
+    "ID": 7,
+    "DataSourceID": 2,
+    "MeasureGroup": "Utfall",
+    "DTDMethodID": 1
+  },
+  {
+    "ID": 8,
+    "DataSourceID": 2,
+    "MeasureGroup": "Fact Projekt ÄTA",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 9,
+    "DataSourceID": 2,
+    "MeasureGroup": "Fact Projekt Utfall",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 10,
+    "DataSourceID": 2,
+    "MeasureGroup": "Projekt Budget",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 11,
+    "DataSourceID": 3,
+    "MeasureGroup": "Fact Projekt Kundfaktura Analysis",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Projektanalys_Fact_Projekt_Kundfaktura_Analysis] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 12,
+    "DataSourceID": 3,
+    "MeasureGroup": "Fact Projekt Leverantörfaktura Analysis",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Projektanalys_Fact_Projekt_Leverantörfaktura_Analysis] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
+  }
+]

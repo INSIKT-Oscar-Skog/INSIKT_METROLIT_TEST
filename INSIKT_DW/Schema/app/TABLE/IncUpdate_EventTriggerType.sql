@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[IncUpdate_EventTriggerType](	 [EventTriggerTypeID] VARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Name] NVARCHAR(1024) COLLATE Finnish_Swedish_CI_AS NULL	,[Description] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK_IncUpdate_EventTriggerType] PRIMARY KEY CLUSTERED([EventTriggerTypeID] ASC))GO

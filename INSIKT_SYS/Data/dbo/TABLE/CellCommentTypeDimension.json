@@ -1,0 +1,56 @@
+[
+  {
+    "ID": 1,
+    "CellCommentTypeID": 1,
+    "DimensionName": "Avdelning",
+    "HierarchyName": "Lista"
+  },
+  {
+    "ID": 2,
+    "CellCommentTypeID": 1,
+    "DimensionName": "Resultatkonto",
+    "HierarchyName": "Lista"
+  },
+  {
+    "ID": 3,
+    "CellCommentTypeID": 1,
+    "DimensionName": "Datum",
+    "HierarchyName": "År - Månad"
+  },
+  {
+    "ID": 4,
+    "CellCommentTypeID": 2,
+    "DimensionName": "Avdelning",
+    "HierarchyName": "Lista"
+  },
+  {
+    "ID": 5,
+    "CellCommentTypeID": 2,
+    "DimensionName": "Resultatkonto",
+    "HierarchyName": "Lista"
+  },
+  {
+    "ID": 6,
+    "CellCommentTypeID": 2,
+    "DimensionName": "Datum",
+    "HierarchyName": "År - Månad"
+  },
+  {
+    "ID": 7,
+    "CellCommentTypeID": 3,
+    "DimensionName": "Avdelning",
+    "HierarchyName": "Lista"
+  },
+  {
+    "ID": 8,
+    "CellCommentTypeID": 3,
+    "DimensionName": "Resultatkonto",
+    "HierarchyName": "Lista"
+  },
+  {
+    "ID": 9,
+    "CellCommentTypeID": 3,
+    "DimensionName": "Datum",
+    "HierarchyName": "År - Månad"
+  }
+]

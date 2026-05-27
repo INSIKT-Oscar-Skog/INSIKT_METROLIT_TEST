@@ -1,0 +1,51 @@
+[
+  {
+    "ID": 1,
+    "Name": "Ekonomi",
+    "SourceCube": "Ekonomi",
+    "DWServer": "INS-SQL01T",
+    "DWDatabase": "INSIKT_METROLIT_DW",
+    "AllowDynamicFilter": true,
+    "DynamicFilterDefault": true,
+    "DTDMethodID": 1,
+    "OrderDimensionsAlphabetically": true,
+    "IsDeleted": false,
+    "AvailableInAnalysis": true,
+    "DataSourceConnectionID": 1,
+    "IsDefault": true,
+    "EnableAIUse": false
+  },
+  {
+    "ID": 2,
+    "Name": "Projekt",
+    "SourceCube": "Projekt",
+    "DWServer": "INS-SQL01T",
+    "DWDatabase": "INSIKT_METROLIT_DW",
+    "AllowDynamicFilter": true,
+    "DynamicFilterDefault": true,
+    "DTDMethodID": 1,
+    "OrderDimensionsAlphabetically": true,
+    "IsDeleted": false,
+    "AvailableInAnalysis": true,
+    "DataSourceConnectionID": 2,
+    "IsDefault": false,
+    "EnableAIUse": false
+  },
+  {
+    "ID": 3,
+    "Name": "Projektanalys",
+    "SourceCube": "Projektanalys",
+    "DWServer": "INS-SQL01T",
+    "DWDatabase": "INSIKT_METROLIT_DW",
+    "AllowDynamicFilter": true,
+    "DynamicFilterDefault": true,
+    "ReverseYearsInTimeDims": false,
+    "DTDMethodID": 1,
+    "OrderDimensionsAlphabetically": true,
+    "IsDeleted": false,
+    "AvailableInAnalysis": true,
+    "DataSourceConnectionID": 2,
+    "IsDefault": false,
+    "EnableAIUse": false
+  }
+]

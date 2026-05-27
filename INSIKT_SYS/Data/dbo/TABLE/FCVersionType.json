@@ -1,0 +1,63 @@
+[
+  {
+    "ID": 1,
+    "Name": "Budget",
+    "SortOrder": 0,
+    "HideInVersionAdmin": false
+  },
+  {
+    "ID": 2,
+    "Name": "Prognos",
+    "SortOrder": 0,
+    "HideInVersionAdmin": false
+  },
+  {
+    "ID": 3,
+    "Name": "Förkalkyl",
+    "Description": "Förkalkyl projekt",
+    "SortOrder": 0,
+    "HideInVersionAdmin": true
+  },
+  {
+    "ID": 4,
+    "Name": "Investeringskalkyl",
+    "Description": "Investeringskalkyl Projekt",
+    "SortOrder": 0,
+    "HideInVersionAdmin": true
+  },
+  {
+    "ID": 5,
+    "Name": "Prognos 1",
+    "Description": "Prognos 1 Projekt",
+    "SortOrder": 0,
+    "HideInVersionAdmin": true
+  },
+  {
+    "ID": 6,
+    "Name": "Prognos 2",
+    "Description": "Prognos 2 Projekt",
+    "SortOrder": 0,
+    "HideInVersionAdmin": true
+  },
+  {
+    "ID": 7,
+    "Name": "Prognos 3",
+    "Description": "Prognos 3 Projekt",
+    "SortOrder": 0,
+    "HideInVersionAdmin": true
+  },
+  {
+    "ID": 8,
+    "Name": "Prognos (månad)",
+    "Description": "Kalkylversioner för projektplaneringen i INISKT Projekt (månad)",
+    "SortOrder": 0,
+    "HideInVersionAdmin": false
+  },
+  {
+    "ID": 9,
+    "Name": "Prognos (kvartal)",
+    "Description": "Kalkylversioner för projektplaneringen i INISKT Projekt (kvartal)",
+    "SortOrder": 0,
+    "HideInVersionAdmin": true
+  }
+]

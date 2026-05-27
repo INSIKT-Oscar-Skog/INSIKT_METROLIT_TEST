@@ -1,0 +1,242 @@
+[
+  {
+    "ID": 1,
+    "Color": "#FFFF00",
+    "Description": "Test av status ej påbörjad villkorsformatering i FCObject.",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "Color": "#c8dfda",
+    "Description": "Test av status påbörjad villkorsformatering i FCObject.",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 3,
+    "Color": "#7fd58d",
+    "Description": "Test av status godkänd villkorsformatering i FCObject.",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 4,
+    "Color": "#FF0000",
+    "Description": "Test av status ej godkänd villkorsformatering i FCObject.",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 5,
+    "Color": "#78cbd8",
+    "Description": "Fakturaunderlagstatus Öppen",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 6,
+    "Color": "#ceefd3",
+    "Description": "Fakturaunderlagstatus Klar",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 7,
+    "Color": "#fada92",
+    "Description": "Fakturaunderlagstatus Håller på att skickas",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 8,
+    "Color": "#7fd58d",
+    "Description": "Fakturaunderlagstatus skickad",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 9,
+    "Color": "#7030A0",
+    "Description": "Fakturaunderlagstatus fakturerad",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 10,
+    "Color": "#00B050",
+    "Description": "Fakturaunderlagstatus betald",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 11,
+    "Color": "#FF0000",
+    "Description": "Fakturaunderlagstatus Kräver åtgärd",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 12,
+    "Color": "#FF0000",
+    "Description": "Kontroll av ROT Fakturans belopp",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": true
+  },
+  {
+    "ID": 13,
+    "Color": "#00B050",
+    "Description": "Kontroll av faktura brutto belopp om det resulterar i 0 är det grönt",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 14,
+    "Color": "#ff0000",
+    "Description": "Kontroll av ROT faktura brutto belopp där resultatet inte blir 0",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 15,
+    "Color": "#FFFF00",
+    "Description": "Ekonomi status för äta \"Under prissättning\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 16,
+    "Color": "#ffc000",
+    "Description": "Ekonomi status för äta  \"Överlämnad för beslut\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 17,
+    "Color": "#78cbd8",
+    "Description": "Ekonomi status för äta \"Prissättning godkänd\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 18,
+    "Color": "#92D050",
+    "Description": "Ekonomi status för äta \"Godkänd att fakturera\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 19,
+    "Color": "#177866",
+    "Description": "Ekonomi status för äta \"Fakturerad\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 20,
+    "Color": "#ceefd3",
+    "Description": "Ekonomi status för äta \"Delfakturerad\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 21,
+    "Color": "#BFBFBF",
+    "Description": "Ekonomi status för äta \"Ej angivet\"",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 22,
+    "Color": "#ed4d50",
+    "Description": "Felaktig resursplanering",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 23,
+    "Color": "#b0e5b8",
+    "Description": "Uppdaterad",
+    "IsBold": false,
+    "IsRowColor": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 24,
+    "Color": "#FFFF00",
+    "Description": "Resurstyp matchar inte kontogruppen",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 25,
+    "Color": "#FFFF00",
+    "Description": "Från kostnader",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 26,
+    "Color": "#f7c34f",
+    "Description": "Från tider",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 27,
+    "Color": "#f2cbcc",
+    "Description": "Manuellt justerad Ápris, automatisk uppdatering avstängt",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 28,
+    "Color": "#7fd58d",
+    "Description": "Kontroll av ROT faktura brutto belopp där resultatet blir 0",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 29,
+    "Color": "#ff0000",
+    "Description": "Inköpvinst ej positiv",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  },
+  {
+    "ID": 30,
+    "Color": "#f7c34f",
+    "Description": "Kvar belopp ej förbrukat",
+    "IsBold": false,
+    "IsRowColor": false,
+    "IsDeleted": false
+  }
+]

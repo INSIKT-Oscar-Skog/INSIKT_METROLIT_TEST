@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 2,
+    "FCViewID": 6,
+    "UniqueName": "[Measures].[BetalplanRadFilter]",
+    "Obligatory": false,
+    "Level": 2
+  },
+  {
+    "ID": 4,
+    "FCViewID": 5,
+    "UniqueName": "[Measures].[PeriodiseringPlaneringsperiodFilter]",
+    "Obligatory": false,
+    "Level": 2
+  },
+  {
+    "ID": 5,
+    "FCViewID": 11,
+    "UniqueName": "[Measures].[FilterProjektKonto]",
+    "Obligatory": false,
+    "Level": 2
+  }
+]

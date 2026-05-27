@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Inköp_FactCDC](	 [CDC_ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[InköpsprisBelopp] DECIMAL(18,6) NULL	,[InköpsvinstBelopp] DECIMAL(18,6) NULL	, CONSTRAINT [PK__fact_Pro__A70CE9358D4363A3] PRIMARY KEY CLUSTERED([CDC_ID] ASC))GO

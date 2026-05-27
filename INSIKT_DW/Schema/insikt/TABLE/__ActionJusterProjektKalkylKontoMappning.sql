@@ -1,0 +1,1 @@
+﻿CREATE TABLE [insikt].[__ActionJusterProjektKalkylKontoMappning](	 [FCObjectID] INT NULL	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NULL	,[Property_Benämning] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Kategori] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Kontomappning] INT NULL)GO

@@ -1,0 +1,68 @@
+[
+  {
+    "ID": 1,
+    "DisplayName": "INSIKT_METROLIT - Processa planeringsversionsdimension",
+    "AgentJobName": "INSIKT_METROLIT - Processa planeringsversionsdimension",
+    "IsStartableByAdmin": true,
+    "IsLoopJob": false,
+    "IsSpecial": false,
+    "ShowAsDefault": true
+  },
+  {
+    "ID": 2,
+    "DisplayName": "INSIKT_METROLIT - Fullständig omladdning",
+    "AgentJobName": "INSIKT_METROLIT - Fullständig omladdning",
+    "IsStartableByAdmin": true,
+    "IsLoopJob": false,
+    "IsSpecial": false,
+    "ShowAsDefault": true
+  },
+  {
+    "ID": 3,
+    "DisplayName": "INSIKT_METROLIT - Töm rättighetscache",
+    "AgentJobName": "INSIKT_METROLIT - Töm rättighetscache",
+    "IsStartableByAdmin": true,
+    "IsLoopJob": false,
+    "IsSpecial": false,
+    "ShowAsDefault": true
+  },
+  {
+    "ID": 5,
+    "DisplayName": "INSIKT_METROLIT - Inkrementella bakgrundsjobb",
+    "AgentJobName": "INSIKT_METROLIT - Inkrementella bakgrundsjobb",
+    "IsStartableByAdmin": true,
+    "IsLoopJob": true,
+    "IsSpecial": false,
+    "ShowAsDefault": true
+  },
+  {
+    "ID": 6,
+    "DisplayName": "INSIKT_METROLIT - Skicka fakturaunderlag",
+    "Description": "No description available.",
+    "AgentJobName": "INSIKT_METROLIT - Skicka fakturaunderlag",
+    "IsStartableByAdmin": true,
+    "IsLoopJob": false,
+    "IsSpecial": false,
+    "CreatedDate": "2026-01-28T10:44:02.403",
+    "CreatedBy": 23,
+    "ModifiedDate": "2026-03-25T15:08:18.947",
+    "ModifiedBy": 25,
+    "ShowAsDefault": true,
+    "SystemDescription": ""
+  },
+  {
+    "ID": 7,
+    "DisplayName": "INSIKT_METROLIT - Skicka prognos",
+    "Description": "Skickar prognos till Unit4.",
+    "AgentJobName": "INSIKT_METROLIT - Skicka prognos",
+    "IsStartableByAdmin": true,
+    "IsLoopJob": false,
+    "IsSpecial": false,
+    "CreatedDate": "2026-03-18T10:31:45.403",
+    "CreatedBy": 25,
+    "ModifiedDate": "2026-04-29T11:47:10.847",
+    "ModifiedBy": 25,
+    "ShowAsDefault": true,
+    "SystemDescription": ""
+  }
+]

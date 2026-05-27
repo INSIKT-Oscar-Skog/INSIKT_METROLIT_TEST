@@ -1,0 +1,38 @@
+[
+  {
+    "ID": 1,
+    "FCObjectTypeID": 8,
+    "FCObjectTypeGroupID": 1,
+    "SortOrder": 1
+  },
+  {
+    "ID": 2,
+    "FCObjectTypeID": 9,
+    "FCObjectTypeGroupID": 1,
+    "SortOrder": 2
+  },
+  {
+    "ID": 3,
+    "FCObjectTypeID": 10,
+    "FCObjectTypeGroupID": 1,
+    "SortOrder": 3
+  },
+  {
+    "ID": 4,
+    "FCObjectTypeID": 11,
+    "FCObjectTypeGroupID": 1,
+    "SortOrder": 4
+  },
+  {
+    "ID": 5,
+    "FCObjectTypeID": 36,
+    "FCObjectTypeGroupID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 6,
+    "FCObjectTypeID": 37,
+    "FCObjectTypeGroupID": 2,
+    "SortOrder": 2
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "ID": 1,
+    "VisibleName": "Nybyggnation",
+    "FCProjectPropertyID": 6,
+    "SortOrder": 0,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "VisibleName": "Ombyggnation",
+    "FCProjectPropertyID": 6,
+    "SortOrder": 1,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 3,
+    "VisibleName": "Administration",
+    "FCProjectPropertyID": 6,
+    "SortOrder": 2,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 4,
+    "VisibleName": "Förstudie",
+    "FCProjectPropertyID": 5,
+    "SortOrder": 0,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 5,
+    "VisibleName": "Projektplanering",
+    "FCProjectPropertyID": 5,
+    "SortOrder": 1,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 6,
+    "VisibleName": "Genomförande",
+    "FCProjectPropertyID": 5,
+    "SortOrder": 2,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 7,
+    "VisibleName": "Effektuppföljning",
+    "FCProjectPropertyID": 5,
+    "SortOrder": 3,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 8,
+    "VisibleName": "Avslutat",
+    "FCProjectPropertyID": 5,
+    "SortOrder": 4,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 9,
+    "ValueNumeric": 1.000000000000000e+000,
+    "VisibleName": "Bostäder",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 0,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 10,
+    "ValueNumeric": 2.000000000000000e+000,
+    "VisibleName": "Samhällsfastigheter",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 1,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 11,
+    "ValueNumeric": 3.000000000000000e+000,
+    "VisibleName": "Specialprojekt",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 2,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 12,
+    "ValueNumeric": 4.000000000000000e+000,
+    "VisibleName": "City- och Kulturfastigheter",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 3,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 13,
+    "ValueNumeric": 5.000000000000000e+000,
+    "VisibleName": "Bostäder och Samhällsfastigheter",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 4,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 14,
+    "ValueNumeric": 9.700000000000000e+001,
+    "VisibleName": "Centrala kostnader",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 5,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 15,
+    "ValueNumeric": 9.800000000000000e+001,
+    "VisibleName": "Affärsnära centrala funktioner",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 6,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 16,
+    "ValueNumeric": 9.900000000000000e+001,
+    "VisibleName": "Centrala funktioner (COK)",
+    "FCProjectPropertyID": 17,
+    "SortOrder": 7,
+    "isDefault": false,
+    "AllowSelection": true,
+    "IsDeleted": false
+  }
+]

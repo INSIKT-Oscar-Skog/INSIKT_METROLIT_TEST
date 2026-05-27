@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_GeneralLedger_Unit4_UpdatedAt](	 [ID] INT NOT NULL IDENTITY(1,1)	,[Unit4LastUpdatedAt] DATETIME2(7) NOT NULL	,[DwUpdatedAt] DATETIME2(7) NOT NULL CONSTRAINT [DF_fact_GeneralLedger_Unit4_UpdatedAt_DwUpdatedAt] DEFAULT(getdate())	, CONSTRAINT [PK__fact_Gen__3214EC27AF178649] PRIMARY KEY CLUSTERED([ID] ASC))GO

@@ -1,0 +1,739 @@
+[
+  {
+    "ID": 104,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 2,
+    "Text": "",
+    "X": 0,
+    "Y": 1,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 105,
+    "FCProjectCardID": 1,
+    "Text": "Projektspecifikt",
+    "X": 0,
+    "Y": 0,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 121,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 22,
+    "Text": "",
+    "X": 0,
+    "Y": 22,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 122,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 37,
+    "Text": "",
+    "X": 0,
+    "Y": 20,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 123,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 27,
+    "Text": "",
+    "X": 0,
+    "Y": 19,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 124,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 26,
+    "Text": "",
+    "X": 0,
+    "Y": 18,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 125,
+    "FCProjectCardID": 1,
+    "Text": "Projektorganisation",
+    "X": 0,
+    "Y": 17,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 127,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 32,
+    "Text": "",
+    "X": 0,
+    "Y": 11,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 131,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 6,
+    "Text": "",
+    "X": 0,
+    "Y": 6,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 132,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 58,
+    "Text": "",
+    "X": 0,
+    "Y": 5,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 133,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 17,
+    "Text": "",
+    "X": 0,
+    "Y": 4,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 134,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 29,
+    "Text": "",
+    "X": 0,
+    "Y": 21,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 135,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 1,
+    "Text": "",
+    "X": 0,
+    "Y": 2,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 138,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 16,
+    "Text": "",
+    "X": 0,
+    "Y": 23,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 139,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 60,
+    "Text": "",
+    "X": 0,
+    "Y": 3,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 146,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 50,
+    "Text": "",
+    "X": 2,
+    "Y": 18,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 147,
+    "FCProjectCardID": 1,
+    "Text": "Tidrapportering",
+    "X": 2,
+    "Y": 17,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 148,
+    "FCProjectCardID": 1,
+    "Text": "Kundinformation",
+    "X": 0,
+    "Y": 9,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 149,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 49,
+    "Text": "",
+    "X": 2,
+    "Y": 12,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 150,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 48,
+    "Text": "",
+    "X": 2,
+    "Y": 11,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 151,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 47,
+    "Text": "",
+    "X": 2,
+    "Y": 10,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 152,
+    "FCProjectCardID": 1,
+    "Text": "Attestflöden",
+    "X": 2,
+    "Y": 8,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 153,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 35,
+    "Text": "",
+    "X": 2,
+    "Y": 4,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 154,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 34,
+    "Text": "",
+    "X": 2,
+    "Y": 3,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 155,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 19,
+    "Text": "",
+    "X": 2,
+    "Y": 2,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 156,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 45,
+    "Text": "",
+    "X": 2,
+    "Y": 1,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 157,
+    "FCProjectCardID": 1,
+    "Text": "Ekonomi",
+    "X": 2,
+    "Y": 0,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 158,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 38,
+    "Text": "",
+    "X": 0,
+    "Y": 28,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 159,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 36,
+    "Text": "",
+    "X": 0,
+    "Y": 27,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 160,
+    "FCProjectCardID": 1,
+    "Text": "Datum",
+    "X": 0,
+    "Y": 26,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 161,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 46,
+    "Text": "",
+    "X": 2,
+    "Y": 9,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 162,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 61,
+    "Text": "",
+    "X": 0,
+    "Y": 24,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 239,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 52,
+    "Text": "",
+    "X": 2,
+    "Y": 14,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 240,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 59,
+    "Text": "",
+    "X": 0,
+    "Y": 1,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 241,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 57,
+    "Text": "",
+    "X": 0,
+    "Y": 2,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 242,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 55,
+    "Text": "",
+    "X": 0,
+    "Y": 3,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 243,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 56,
+    "Text": "",
+    "X": 0,
+    "Y": 4,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 244,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 54,
+    "Text": "",
+    "X": 0,
+    "Y": 5,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 245,
+    "FCProjectCardID": 4,
+    "Text": "Platsinformation",
+    "X": 0,
+    "Y": 7,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 246,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 23,
+    "Text": "",
+    "X": 0,
+    "Y": 8,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 247,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 24,
+    "Text": "",
+    "X": 0,
+    "Y": 9,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 248,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 25,
+    "Text": "",
+    "X": 0,
+    "Y": 10,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 249,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 28,
+    "Text": "",
+    "X": 0,
+    "Y": 11,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 250,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 30,
+    "Text": "",
+    "X": 0,
+    "Y": 12,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 251,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 31,
+    "Text": "",
+    "X": 0,
+    "Y": 13,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 253,
+    "FCProjectCardID": 4,
+    "Text": "Byggtider och Besiktningar",
+    "X": 2,
+    "Y": 0,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 254,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 36,
+    "Text": "",
+    "X": 2,
+    "Y": 1,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 255,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 38,
+    "Text": "",
+    "X": 2,
+    "Y": 2,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 256,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 39,
+    "Text": "",
+    "X": 2,
+    "Y": 3,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 257,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 40,
+    "Text": "",
+    "X": 2,
+    "Y": 4,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 258,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 41,
+    "Text": "",
+    "X": 2,
+    "Y": 5,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 259,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 43,
+    "Text": "",
+    "X": 2,
+    "Y": 6,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 261,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 44,
+    "Text": "",
+    "X": 2,
+    "Y": 7,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 262,
+    "FCProjectCardID": 4,
+    "Text": "Myndighetsanmälningar",
+    "X": 2,
+    "Y": 13,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 263,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 53,
+    "Text": "",
+    "X": 2,
+    "Y": 15,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 264,
+    "FCProjectCardID": 4,
+    "Text": "Projektinformation",
+    "X": 0,
+    "Y": 0,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 265,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 63,
+    "Text": "",
+    "X": 2,
+    "Y": 5,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 266,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 64,
+    "Text": "",
+    "X": 2,
+    "Y": 6,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 279,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 5,
+    "Text": "",
+    "X": 0,
+    "Y": 7,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 280,
+    "FCProjectCardID": 4,
+    "Text": "Anbud",
+    "X": 2,
+    "Y": 9,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 281,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 14,
+    "Text": "",
+    "X": 2,
+    "Y": 10,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 282,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 15,
+    "Text": "",
+    "X": 2,
+    "Y": 11,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 283,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 33,
+    "Text": "",
+    "X": 0,
+    "Y": 10,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 284,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 77,
+    "Text": "",
+    "X": 2,
+    "Y": 19,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 285,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 80,
+    "Text": "",
+    "X": 0,
+    "Y": 14,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 286,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 79,
+    "Text": "",
+    "X": 0,
+    "Y": 13,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 287,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 81,
+    "Text": "",
+    "X": 0,
+    "Y": 15,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 288,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 78,
+    "Text": "",
+    "X": 0,
+    "Y": 12,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 290,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 83,
+    "Text": "",
+    "X": 2,
+    "Y": 23,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 291,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 84,
+    "Text": "",
+    "X": 2,
+    "Y": 24,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 292,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 85,
+    "Text": "",
+    "X": 2,
+    "Y": 25,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 293,
+    "FCProjectCardID": 1,
+    "Text": "Arvode Resurstyp",
+    "X": 2,
+    "Y": 22,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 294,
+    "FCProjectCardID": 1,
+    "FCProjectPropertyID": 86,
+    "Text": "",
+    "X": 2,
+    "Y": 26,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 319,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 62,
+    "Text": "",
+    "X": 0,
+    "Y": 16,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 320,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 115,
+    "Text": "",
+    "X": 0,
+    "Y": 17,
+    "Width": 2,
+    "Height": 1
+  }
+]

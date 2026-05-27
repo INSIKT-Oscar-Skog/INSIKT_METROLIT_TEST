@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[dim_Organisation_PlanningMap](	 [Organisation_LeafID] INT NOT NULL	,[ToBolagID] INT NOT NULL	, CONSTRAINT [PK_dim_Organisation_PlanningMap] PRIMARY KEY CLUSTERED([Organisation_LeafID] ASC))GO

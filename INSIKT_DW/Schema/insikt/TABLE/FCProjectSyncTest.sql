@@ -1,0 +1,1 @@
+﻿CREATE TABLE [insikt].[FCProjectSyncTest](	 [ID] INT NOT NULL IDENTITY(1,1)	,[PlanningVersionID] INT NULL	,[KontoID] INT NULL	,[Belopp] INT NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK__FCProjec__3214EC278E28969D] PRIMARY KEY CLUSTERED([ID] ASC))GO

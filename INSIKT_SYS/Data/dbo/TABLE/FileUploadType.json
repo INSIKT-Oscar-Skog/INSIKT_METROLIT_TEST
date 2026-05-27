@@ -1,0 +1,28 @@
+[
+  {
+    "ID": 1,
+    "Caption": "Wikells",
+    "Description": "Wikells",
+    "Extension": "xlsx",
+    "StagingDatabase": "INSIKT_METROLIT_SA",
+    "StagingSchema": "import",
+    "StagingTable": "Wikells_Worktable",
+    "FailOnError": true,
+    "ImportData": true,
+    "FCTypeID": 2,
+    "SortOrder": 1,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "Caption": "BSO",
+    "Description": "Migrering BSO",
+    "Extension": "xlsx",
+    "StagingDatabase": "INSIKT_METROLIT_SA",
+    "StagingSchema": "import",
+    "StagingTable": "migrering_bso",
+    "FailOnError": true,
+    "ImportData": true,
+    "IsDeleted": false
+  }
+]

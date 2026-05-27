@@ -1,0 +1,65 @@
+[
+  {
+    "ID": 2,
+    "Caption": "CapAdmin",
+    "Icon": "settings",
+    "SortOrder": 1,
+    "ModuleGroupID": 2,
+    "SystemModuleID": 2,
+    "OpenInNewFrame": false
+  },
+  {
+    "ID": 3,
+    "Caption": "CapAnalysis",
+    "Icon": "analysis",
+    "SortOrder": 1,
+    "ModuleGroupID": 3,
+    "SystemModuleID": 3,
+    "OpenInNewFrame": false
+  },
+  {
+    "ID": 5,
+    "Caption": "CapPlanning",
+    "Icon": "planning",
+    "SortOrder": 1,
+    "ModuleGroupID": 5,
+    "SystemModuleID": 4,
+    "OpenInNewFrame": false
+  },
+  {
+    "ID": 6,
+    "Caption": "CapProject",
+    "Icon": "project",
+    "SortOrder": 2,
+    "ModuleGroupID": 6,
+    "SystemModuleID": 4,
+    "OpenInNewFrame": false
+  },
+  {
+    "ID": 7,
+    "Caption": "CapPlugins",
+    "Icon": "plugins",
+    "SortOrder": 1,
+    "ModuleGroupID": 7,
+    "SystemModuleID": 11,
+    "OpenInNewFrame": false
+  },
+  {
+    "ID": 8,
+    "Caption": "CapHelp",
+    "Icon": "help",
+    "SortOrder": 1,
+    "ModuleGroupID": 8,
+    "SystemModuleID": 10,
+    "OpenInNewFrame": false
+  },
+  {
+    "ID": 9,
+    "Caption": "CapScorecard",
+    "Icon": "scorecard",
+    "SortOrder": 1,
+    "ModuleGroupID": 9,
+    "SystemModuleID": 5,
+    "OpenInNewFrame": false
+  }
+]

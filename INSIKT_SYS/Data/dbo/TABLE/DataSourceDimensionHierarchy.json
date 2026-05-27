@@ -1,0 +1,244 @@
+[
+  {
+    "ID": 1,
+    "DataSourceDimensionID": 5,
+    "Name": "År - Månad",
+    "SortOrder": 1,
+    "IsDefault": true
+  },
+  {
+    "ID": 2,
+    "DataSourceDimensionID": 14,
+    "Name": "År - Månad",
+    "SortOrder": 1,
+    "IsDefault": true
+  },
+  {
+    "ID": 3,
+    "DataSourceDimensionID": 15,
+    "Name": "Lista",
+    "IsDefault": true
+  },
+  {
+    "ID": 4,
+    "DataSourceDimensionID": 10,
+    "Name": "FCProjectID",
+    "IsDefault": true
+  },
+  {
+    "ID": 5,
+    "DataSourceDimensionID": 11,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 6,
+    "DataSourceDimensionID": 14,
+    "Name": "Redovisningsår-Period",
+    "IsDefault": false
+  },
+  {
+    "ID": 7,
+    "DataSourceDimensionID": 16,
+    "Name": "År - Månad",
+    "IsDefault": false
+  },
+  {
+    "ID": 8,
+    "DataSourceDimensionID": 17,
+    "Name": "Hierarchy",
+    "IsDefault": false
+  },
+  {
+    "ID": 9,
+    "DataSourceDimensionID": 3,
+    "Name": "Hierarki",
+    "IsDefault": true
+  },
+  {
+    "ID": 10,
+    "DataSourceDimensionID": 18,
+    "Name": "Projekt",
+    "IsDefault": true
+  },
+  {
+    "ID": 11,
+    "DataSourceDimensionID": 19,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 12,
+    "DataSourceDimensionID": 20,
+    "Name": "Measures",
+    "IsDefault": false
+  },
+  {
+    "ID": 13,
+    "DataSourceDimensionID": 21,
+    "Name": "År - Kvartal - Månad",
+    "IsDefault": false
+  },
+  {
+    "ID": 14,
+    "DataSourceDimensionID": 21,
+    "Name": "År - Månad",
+    "IsDefault": false
+  },
+  {
+    "ID": 15,
+    "DataSourceDimensionID": 21,
+    "Name": "År-Halvår-Kvartal-Månad",
+    "IsDefault": false
+  },
+  {
+    "ID": 16,
+    "DataSourceDimensionID": 21,
+    "Name": "År-Tertial-Månad",
+    "IsDefault": false
+  },
+  {
+    "ID": 17,
+    "DataSourceDimensionID": 21,
+    "Name": "År-Vecka",
+    "IsDefault": false
+  },
+  {
+    "ID": 18,
+    "DataSourceDimensionID": 21,
+    "Name": "Redovisningsår-Kvartal-Period",
+    "IsDefault": false
+  },
+  {
+    "ID": 19,
+    "DataSourceDimensionID": 21,
+    "Name": "Redovisningsår-Period",
+    "IsDefault": false
+  },
+  {
+    "ID": 20,
+    "DataSourceDimensionID": 21,
+    "Name": "Redovisningsår-Tertial-Period",
+    "IsDefault": false
+  },
+  {
+    "ID": 21,
+    "DataSourceDimensionID": 22,
+    "Name": "Date Calc",
+    "IsDefault": false
+  },
+  {
+    "ID": 22,
+    "DataSourceDimensionID": 23,
+    "Name": "Hierarki",
+    "IsDefault": false
+  },
+  {
+    "ID": 23,
+    "DataSourceDimensionID": 23,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 24,
+    "DataSourceDimensionID": 18,
+    "Name": "FCProjectID",
+    "IsDefault": false
+  },
+  {
+    "ID": 25,
+    "DataSourceDimensionID": 18,
+    "Name": "Projektledare",
+    "IsDefault": false
+  },
+  {
+    "ID": 26,
+    "DataSourceDimensionID": 18,
+    "Name": "Projektstatus",
+    "IsDefault": false
+  },
+  {
+    "ID": 27,
+    "DataSourceDimensionID": 19,
+    "Name": "Hierarki",
+    "IsDefault": false
+  },
+  {
+    "ID": 28,
+    "DataSourceDimensionID": 24,
+    "Name": "Hierarki",
+    "IsDefault": false
+  },
+  {
+    "ID": 29,
+    "DataSourceDimensionID": 24,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 30,
+    "DataSourceDimensionID": 25,
+    "Name": "Hierarchy",
+    "IsDefault": false
+  },
+  {
+    "ID": 31,
+    "DataSourceDimensionID": 25,
+    "Name": "Konto ID",
+    "IsDefault": false
+  },
+  {
+    "ID": 32,
+    "DataSourceDimensionID": 25,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 33,
+    "DataSourceDimensionID": 26,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 34,
+    "DataSourceDimensionID": 5,
+    "Name": "Redovisningsår-Period",
+    "IsDefault": false
+  },
+  {
+    "ID": 35,
+    "DataSourceDimensionID": 18,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 36,
+    "DataSourceDimensionID": 27,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 37,
+    "DataSourceDimensionID": 27,
+    "Name": "Hierarki",
+    "IsDefault": false
+  },
+  {
+    "ID": 38,
+    "DataSourceDimensionID": 28,
+    "Name": "Hierarki",
+    "IsDefault": false
+  },
+  {
+    "ID": 39,
+    "DataSourceDimensionID": 28,
+    "Name": "Lista",
+    "IsDefault": false
+  },
+  {
+    "ID": 40,
+    "DataSourceDimensionID": 28,
+    "Name": "ResultatsammanställningID",
+    "IsDefault": false
+  }
+]

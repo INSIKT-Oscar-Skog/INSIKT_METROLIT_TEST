@@ -1,0 +1,1 @@
+﻿CREATE TABLE [insikt].[FCProjectEvent](	 [FCProjectEventID] INT NOT NULL	,[Name] NVARCHAR(500) COLLATE Finnish_Swedish_CI_AS NULL	,[Description] NVARCHAR(500) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK_FCProjectEvent] PRIMARY KEY CLUSTERED([FCProjectEventID] ASC))GO

@@ -1,0 +1,307 @@
+[
+  {
+    "ID": 1,
+    "FCProjectCalcTriggerTypeID": 11,
+    "FCVersionID": 1001,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 2,
+    "FCProjectCalcTriggerTypeID": 11,
+    "FCVersionID": 1002,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 3,
+    "FCProjectCalcTriggerTypeID": 11,
+    "FCVersionID": 1003,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 4,
+    "FCProjectCalcTriggerTypeID": 11,
+    "FCVersionID": 1004,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 5,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 1,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 6,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 1,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 7,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 2,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 8,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 2,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 9,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 3,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 10,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 3,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 11,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 4,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 12,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 4,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 13,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 5,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 14,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 5,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 15,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 6,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 16,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 6,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 17,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 7,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 18,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 7,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 19,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 8,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 20,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 8,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 21,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 9,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 22,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 9,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 23,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 10,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 24,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 10,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 25,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 11,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 26,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 11,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 27,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 12,
+    "TriggerOnFinish": false,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 28,
+    "FCProjectCalcTriggerTypeID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "ProcessTemplateActivityRevisionID": 12,
+    "TriggerOnFinish": true,
+    "Enabled": true,
+    "IsGenerated": true
+  },
+  {
+    "ID": 30,
+    "FCProjectCalcTriggerTypeID": 3,
+    "UserInteractionCaption": "DEBUG: Testkörningar twoday",
+    "Description": "DEBUG: Testkörningar",
+    "ConfirmText": "Vill du skapa en kopia av detta projekt?",
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": false
+  },
+  {
+    "ID": 31,
+    "FCProjectCalcTriggerTypeID": 11,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": true,
+    "FCVersionCategoryID": 5
+  },
+  {
+    "ID": 32,
+    "FCProjectCalcTriggerTypeID": 12,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "Enabled": true,
+    "IsGenerated": true,
+    "FCVersionCategoryID": 5
+  }
+]

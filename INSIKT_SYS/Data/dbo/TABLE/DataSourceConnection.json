@@ -1,0 +1,14 @@
+[
+  {
+    "ID": 1,
+    "Server": "INS-AS01T\\INS01",
+    "Database": "INSIKT_METROLIT_Ekonomi",
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "Server": "ins-as01t\\ins01",
+    "Database": "INSIKT_METROLIT_Projekt",
+    "IsDeleted": false
+  }
+]

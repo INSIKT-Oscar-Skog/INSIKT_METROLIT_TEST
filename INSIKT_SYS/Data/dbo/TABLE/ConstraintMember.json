@@ -1,0 +1,66 @@
+[
+  {
+    "ID": 1,
+    "ConstraintID": 1,
+    "DimensionName": "Planeringsperiod",
+    "ElementKey": "209910",
+    "UniqueName": "[Planeringsperiod].[År - Månad].[Månad].&[209910]"
+  },
+  {
+    "ID": 2,
+    "ConstraintID": 1,
+    "DimensionName": "Measures",
+    "UniqueName": "[Measures].[Betalplan]"
+  },
+  {
+    "ID": 3,
+    "ConstraintID": 2,
+    "DimensionName": "Betalplanrad",
+    "ElementKey": "1",
+    "UniqueName": "[BetalplanRad].[Betalplan Rad ID].&[1]",
+    "Comment": "Fakturadatum"
+  },
+  {
+    "ID": 4,
+    "ConstraintID": 6,
+    "DimensionName": "Betalplanrad",
+    "ElementKey": "2",
+    "UniqueName": "[BetalplanRad].[Betalplan Rad ID].&[2]",
+    "Comment": "Klar"
+  },
+  {
+    "ID": 5,
+    "ConstraintID": 3,
+    "DimensionName": "Measures",
+    "UniqueName": "[Measures].[Periodiseringsmetod]",
+    "Comment": "Projekt Projektkalkyl Periodisering - Periodiseringsmetod"
+  },
+  {
+    "ID": 6,
+    "ConstraintID": 4,
+    "DimensionName": "Measures",
+    "UniqueName": "[Measures].[Startdatum]",
+    "Comment": "Projekt Projektkalkyl Periodisering  - Startdatum"
+  },
+  {
+    "ID": 7,
+    "ConstraintID": 5,
+    "DimensionName": "Measures",
+    "UniqueName": "[Measures].[Slutdatum]",
+    "Comment": "Projekt Projektkalkyl Periodisering  - Slutdatum"
+  },
+  {
+    "ID": 8,
+    "ConstraintID": 7,
+    "DimensionName": "Measures",
+    "UniqueName": "[Measures].[Klar]",
+    "Comment": "Checkbox"
+  },
+  {
+    "ID": 9,
+    "ConstraintID": 8,
+    "DimensionName": "Measures",
+    "UniqueName": "[Measures].[RSKlar]",
+    "Comment": "Checkbox"
+  }
+]

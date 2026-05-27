@@ -1,0 +1,17 @@
+[
+  {
+    "ID": 1,
+    "FCProjectPropertyFilterID": 1,
+    "ProcessTemplateID": 1
+  },
+  {
+    "ID": 2,
+    "FCProjectPropertyFilterID": 2,
+    "ProcessTemplateID": 2
+  },
+  {
+    "ID": 3,
+    "FCProjectPropertyFilterID": 3,
+    "ProcessTemplateID": 3
+  }
+]

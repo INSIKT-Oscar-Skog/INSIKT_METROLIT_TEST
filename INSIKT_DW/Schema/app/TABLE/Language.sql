@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[Language](	 [LanguageID] INT NOT NULL	,[Code] CHAR(3) COLLATE Finnish_Swedish_CI_AS NULL	,[Name] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK_Language] PRIMARY KEY CLUSTERED([LanguageID] ASC))GO

@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[DimensionPartTypeRelationType](	 [DimensionPartTypeRelationTypeID] VARCHAR(3) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Description] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK__Dimensio__AF660F8245B8BDDE] PRIMARY KEY CLUSTERED([DimensionPartTypeRelationTypeID] ASC))GO

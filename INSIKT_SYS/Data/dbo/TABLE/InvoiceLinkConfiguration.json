@@ -1,0 +1,50 @@
+[
+  {
+    "ID": 1,
+    "InvoiceLinkTypeID": 3,
+    "PathToInvoiceRoot": "",
+    "InvoiceFileType": "pdf",
+    "UseImpersonationWhenFetchingInvoice": true,
+    "UserNameToFetchInvoiceWith": "service_metrolit",
+    "DomainToFetchInvoiceWith": "bc",
+    "IsDefault": true
+  },
+  {
+    "ID": 2,
+    "InvoiceLinkTypeID": 3,
+    "PathToInvoiceRoot": "",
+    "InvoiceFileType": "tif",
+    "UseImpersonationWhenFetchingInvoice": true,
+    "UserNameToFetchInvoiceWith": "service_metrolit",
+    "DomainToFetchInvoiceWith": "bc",
+    "IsDefault": false
+  },
+  {
+    "ID": 3,
+    "InvoiceLinkTypeID": 1,
+    "UseImpersonationWhenFetchingInvoice": true,
+    "UserNameToFetchInvoiceWith": "service_metrolit",
+    "DomainToFetchInvoiceWith": "bc",
+    "IsDefault": false
+  },
+  {
+    "ID": 4,
+    "InvoiceLinkTypeID": 3,
+    "PathToInvoiceRoot": "",
+    "InvoiceFileType": "xml",
+    "UseImpersonationWhenFetchingInvoice": true,
+    "UserNameToFetchInvoiceWith": "service_metrolit",
+    "DomainToFetchInvoiceWith": "bc",
+    "PathToXSLFile": "",
+    "IsDefault": false
+  },
+  {
+    "ID": 5,
+    "InvoiceLinkTypeID": 5,
+    "UseImpersonationWhenFetchingInvoice": false,
+    "UserNameToFetchInvoiceWith": "service_metrolit",
+    "DomainToFetchInvoiceWith": "bc",
+    "IsDefault": true,
+    "DownloadAllLimit": 20000
+  }
+]

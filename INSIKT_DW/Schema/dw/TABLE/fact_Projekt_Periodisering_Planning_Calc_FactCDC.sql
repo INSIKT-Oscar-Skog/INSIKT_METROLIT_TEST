@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc_FactCDC](	 [CDC_ID] INT NOT NULL IDENTITY(1,1)	,[ID] INT NOT NULL	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[MonthID] INT NOT NULL	,[KontoID] INT NOT NULL	,[BeräknatPeriodiseratBelopp] DECIMAL(28,8) NULL	, CONSTRAINT [PK__fact_Pro__A70CE9350D5BB1F0] PRIMARY KEY CLUSTERED([CDC_ID] ASC))GO

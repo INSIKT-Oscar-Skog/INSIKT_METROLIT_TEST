@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Budget_old](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[Belopp] DECIMAL(18,8) NULL	,[FCObjectRadID] INT NOT NULL	, CONSTRAINT [PK_fact_Projekt_Budget] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [FCVersionID] ASC, [FCObjectRadID] ASC))GO

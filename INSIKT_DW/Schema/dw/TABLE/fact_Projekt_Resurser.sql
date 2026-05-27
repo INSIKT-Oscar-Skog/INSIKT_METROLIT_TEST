@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Resurser](	 [ID] INT NOT NULL IDENTITY(1,1)	,[AnställdID] INT NOT NULL	,[Schablon] DECIMAL(18,6) NULL	,[Från] DATE NULL	,[Till] DATE NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditTime] DATETIME NULL	,[RowTypeID] SMALLINT NOT NULL	, CONSTRAINT [PK_fact_Projekt_Resurser_1] PRIMARY KEY CLUSTERED([ID] ASC))GO

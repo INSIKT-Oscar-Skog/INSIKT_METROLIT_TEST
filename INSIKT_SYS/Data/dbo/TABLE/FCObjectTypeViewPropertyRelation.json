@@ -1,0 +1,74 @@
+[
+  {
+    "ID": 7,
+    "FCObjectTypeViewID": 2,
+    "PropertyID": 82,
+    "Level": 1
+  },
+  {
+    "ID": 11,
+    "FCObjectTypeViewID": 3,
+    "PropertyID": 70,
+    "Level": 1
+  },
+  {
+    "ID": 12,
+    "FCObjectTypeViewID": 3,
+    "PropertyID": 78,
+    "Level": 2
+  },
+  {
+    "ID": 17,
+    "FCObjectTypeViewID": 1,
+    "PropertyID": 50,
+    "Level": 2
+  },
+  {
+    "ID": 18,
+    "FCObjectTypeViewID": 1,
+    "PropertyID": 48,
+    "Level": 1
+  },
+  {
+    "ID": 19,
+    "FCObjectTypeViewID": 4,
+    "PropertyID": 8,
+    "Level": 1
+  },
+  {
+    "ID": 20,
+    "FCObjectTypeViewID": 5,
+    "PropertyID": 124,
+    "Level": 1
+  },
+  {
+    "ID": 21,
+    "FCObjectTypeViewID": 6,
+    "PropertyID": 271,
+    "Level": 1
+  },
+  {
+    "ID": 22,
+    "FCObjectTypeViewID": 7,
+    "PropertyID": 277,
+    "Level": 1
+  },
+  {
+    "ID": 23,
+    "FCObjectTypeViewID": 8,
+    "PropertyID": 277,
+    "Level": 1
+  },
+  {
+    "ID": 24,
+    "FCObjectTypeViewID": 10,
+    "PropertyID": 419,
+    "Level": 1
+  },
+  {
+    "ID": 25,
+    "FCObjectTypeViewID": 11,
+    "PropertyID": 282,
+    "Level": 1
+  }
+]

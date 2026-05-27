@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[Tmp_fact_Projekt_Inköp](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[InköpsprisBelopp] DECIMAL(18,6) NULL	,[InköpsvinstBelopp] DECIMAL(18,6) NULL)GO

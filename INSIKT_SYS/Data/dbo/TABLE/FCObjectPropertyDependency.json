@@ -1,0 +1,50 @@
+[
+  {
+    "MasterPropertyID": 83,
+    "DependentPropertyID": 82
+  },
+  {
+    "MasterPropertyID": 240,
+    "DependentPropertyID": 345
+  },
+  {
+    "MasterPropertyID": 249,
+    "DependentPropertyID": 250
+  },
+  {
+    "MasterPropertyID": 249,
+    "DependentPropertyID": 403
+  },
+  {
+    "MasterPropertyID": 250,
+    "DependentPropertyID": 403
+  },
+  {
+    "MasterPropertyID": 292,
+    "DependentPropertyID": 290
+  },
+  {
+    "MasterPropertyID": 292,
+    "DependentPropertyID": 294
+  },
+  {
+    "MasterPropertyID": 292,
+    "DependentPropertyID": 296
+  },
+  {
+    "MasterPropertyID": 295,
+    "DependentPropertyID": 292
+  },
+  {
+    "MasterPropertyID": 343,
+    "DependentPropertyID": 240
+  },
+  {
+    "MasterPropertyID": 419,
+    "DependentPropertyID": 420
+  },
+  {
+    "MasterPropertyID": 420,
+    "DependentPropertyID": 424
+  }
+]

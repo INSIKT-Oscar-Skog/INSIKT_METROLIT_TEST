@@ -1,0 +1,74 @@
+[
+  {
+    "ID": 1,
+    "FCObjectTypeID": 6,
+    "Caption": "Konto Åtgärd",
+    "Query": "exec INSIKT_METROLIT_DW.[insikt].[Action_FCObject_JusteraProjektKalkyl] @ID = @ID, @FCObjectID = @FCObjectID, @Elementkey = @Elementkey, @FCVersionID = @FCVersionID, @UserID = @UserID",
+    "CanExecuteSQL": "exec INSIKT_METROLIT_DW.[insikt].[Action_FCObject_JusteraProjektKalkyl_CanExecuteSQL] @ID = @ID, @FCObjectID = @FCObjectID, @FCVersionID = @FCVersionID, @UserID = @UserID, @Elementkey = @Elementkey",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 2
+  },
+  {
+    "ID": 2,
+    "FCObjectTypeID": 6,
+    "Caption": "Konto Delning",
+    "Query": "exec INSIKT_METROLIT_DW.[insikt].[Action_FCObject_Budget] @ID = @ID, @FCObjectID = @FCObjectID, @Elementkey = @Elementkey, @FCVersionID = @FCVersionID, @UserID = @UserID",
+    "CanExecuteSQL": "",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 2
+  },
+  {
+    "ID": 3,
+    "FCObjectTypeID": 18,
+    "Caption": "Kostnadsrader",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[DTD_FCObject_Fakturaunderlag_Underlag_Kostnader] @ID = @ID, @FCObjectID = @FCObjectID, @ElementKey = @ElementKey, @FCVersionID = @FCVersionID, @UserID = @UserID",
+    "CanExecuteSQL": "",
+    "SortOrder": 1,
+    "FCObjectQueryTypeID": 1
+  },
+  {
+    "ID": 4,
+    "FCObjectTypeID": 26,
+    "Caption": "fakturaunderlag",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[DTD_FCObject_Fakturaunderlag] @ID = @ID, @FCObjectID = @FCObjectID, @ElementKey = @ElementKey, @FCVersionID = @FCVersionID, @UserID = @UserID\n",
+    "CanExecuteSQL": "",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 1
+  },
+  {
+    "ID": 5,
+    "FCObjectTypeID": 31,
+    "Caption": "Delning",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[Action_FCObject_Kostnader_Delning]\n\t@ID = @ID,\n    @FCObjectID = @FCObjectID \/* The object ID in the SYS-database *\/,\n\t@Elementkey = @Elementkey,\n\t@UserID = @UserID",
+    "CanExecuteSQL": "",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 2
+  },
+  {
+    "ID": 6,
+    "FCObjectTypeID": 32,
+    "Caption": "Delning",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[Action_FCObject_Tider_Delning]\n\t@ID = @ID,\n    @FCObjectID = @FCObjectID \/* The object ID in the SYS-database *\/,\n\t@Elementkey = @Elementkey,\n\t@UserID = @UserID",
+    "CanExecuteSQL": "",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 2
+  },
+  {
+    "ID": 9,
+    "FCObjectTypeID": 31,
+    "Caption": "Faktura",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[DTD_FCObject_Kostnader] \n\t@ID = @ID, \n    @UserID = @UserID",
+    "CanExecuteSQL": "",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 1
+  },
+  {
+    "ID": 10,
+    "FCObjectTypeID": 26,
+    "Caption": "Öppna fakturaunderlag",
+    "Query": "exec INSIKT_METROLIT_DW.[insikt].[Action_FCObject_Fakturaunderlag_Öppna_fakturaunderlag] @ID = @ID, @FCObjectID = @FCObjectID, @Elementkey = @Elementkey, @FCVersionID = @FCVersionID, @UserID = @UserID",
+    "CanExecuteSQL": "exec INSIKT_METROLIT_DW.[insikt].[Action_FCObject_Fakturaunderlag_CanExecuteSQL_Öppna_fakturaunderlag] @ID = @ID, @FCObjectID = @FCObjectID, @Elementkey = @Elementkey, @FCVersionID = @FCVersionID, @UserID = @UserID",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 2
+  }
+]

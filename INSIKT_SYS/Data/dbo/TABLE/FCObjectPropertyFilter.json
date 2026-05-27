@@ -1,0 +1,86 @@
+[
+  {
+    "ID": 1,
+    "Caption": "Underlag Skrivskyddat",
+    "Description": "",
+    "FCObjectTypeID": 20,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "Caption": "Ej manuella fakturaunderlagsrader",
+    "Description": "Lås skrivbarheten när det inte är manuella underlag",
+    "FCObjectTypeID": 25,
+    "IsDeleted": false
+  },
+  {
+    "ID": 3,
+    "Caption": "Skrivskyddad",
+    "Description": "",
+    "FCObjectTypeID": 2,
+    "IsDeleted": false
+  },
+  {
+    "ID": 4,
+    "Caption": "Klarmarkering",
+    "Description": "När klarmarkeringen blir satt ska alla andra egenskaper inte bli skrivbara",
+    "FCObjectTypeID": 29,
+    "IsDeleted": false
+  },
+  {
+    "ID": 5,
+    "Caption": "Klarmarkerad",
+    "Description": "När underlaget klarmarkerats för fakturering ska den byta status",
+    "FCObjectTypeID": 24,
+    "IsDeleted": true
+  },
+  {
+    "ID": 6,
+    "Caption": "Skrivbara egenskap: kundId",
+    "Description": "För beställare",
+    "FCObjectTypeID": 26,
+    "IsDeleted": false
+  },
+  {
+    "ID": 7,
+    "Caption": "skrivbara egenskaper: referens, märkning, fakturaadress,referens",
+    "Description": "För ROT och Beställare",
+    "FCObjectTypeID": 26,
+    "IsDeleted": false
+  },
+  {
+    "ID": 8,
+    "Caption": "Skrivbar egenskap: motpart",
+    "Description": "Endast för koncern.",
+    "FCObjectTypeID": 26,
+    "IsDeleted": false
+  },
+  {
+    "ID": 9,
+    "Caption": "Delfakturera äta",
+    "Description": "Möjlighet att välja rad att delfakturera",
+    "FCObjectTypeID": 25,
+    "IsDeleted": true
+  },
+  {
+    "ID": 10,
+    "Caption": "Belopp att fakturera",
+    "Description": "Styra belopp att fakturera inmatning",
+    "FCObjectTypeID": 25,
+    "IsDeleted": false
+  },
+  {
+    "ID": 11,
+    "Caption": "Skrivbar egenskap Artikelnummer",
+    "Description": "Gråar artikelnummer om Rot är valt i kundtyp",
+    "FCObjectTypeID": 26,
+    "IsDeleted": false
+  },
+  {
+    "ID": 12,
+    "Caption": "Påslag",
+    "Description": "Endast kunna justera påslag för manuella rader",
+    "FCObjectTypeID": 25,
+    "IsDeleted": false
+  }
+]

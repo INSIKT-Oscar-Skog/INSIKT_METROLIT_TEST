@@ -1,0 +1,50 @@
+[
+  {
+    "ID": 1,
+    "Caption": "Planering",
+    "FCTypeGroupID": 1,
+    "SortOrder": 2
+  },
+  {
+    "ID": 2,
+    "Caption": "Betalplan",
+    "FCTypeGroupID": 1,
+    "SortOrder": 5
+  },
+  {
+    "ID": 3,
+    "Caption": "Produktion",
+    "FCTypeGroupID": 1,
+    "SortOrder": 8
+  },
+  {
+    "ID": 4,
+    "Caption": "Uppföljning",
+    "FCTypeGroupID": 1,
+    "SortOrder": 9
+  },
+  {
+    "ID": 5,
+    "Caption": "Fakturering",
+    "FCTypeGroupID": 1,
+    "SortOrder": 14
+  },
+  {
+    "ID": 6,
+    "Caption": "Inköp",
+    "FCTypeGroupID": 1,
+    "SortOrder": 4
+  },
+  {
+    "ID": 7,
+    "Caption": "Prognos",
+    "FCTypeGroupID": 1,
+    "SortOrder": 19
+  },
+  {
+    "ID": 8,
+    "Caption": "Projekt",
+    "FCTypeGroupID": 1,
+    "SortOrder": 1000000
+  }
+]

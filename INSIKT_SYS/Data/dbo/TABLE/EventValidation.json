@@ -1,0 +1,1852 @@
+[
+  {
+    "ID": 1,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 2,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 3,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 4,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 5,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 6,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 7,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 8,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 9,
+    "EventName": "FCObject_ProcessAll",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 10,
+    "EventName": "FCObject_ProcessObject",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 11,
+    "EventName": "FCProject_Inserting",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 12,
+    "EventName": "FCProject_Inserted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 13,
+    "EventName": "FCProject_Updating",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 14,
+    "EventName": "FCProject_Updated",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 15,
+    "EventName": "FCProject_Deleting",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 16,
+    "EventName": "FCProject_Deleted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 17,
+    "EventName": "FCProject_Indicator_Status_Updated",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 28,
+    "EventName": "FCVersion_Updated_DoProcess",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 30,
+    "EventName": "FCProcess_CompletingStep",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 31,
+    "EventName": "FCProcess_CompletedStep",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 32,
+    "EventName": "FCProcess_UncompletingStep",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 33,
+    "EventName": "FCProcess_UncompletedStep",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 34,
+    "EventName": "BudgetComment_Created",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 35,
+    "EventName": "BudgetComment_Updated",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 36,
+    "EventName": "BudgetComment_Deleted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 37,
+    "EventName": "DynamicFCColumnInserting",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 38,
+    "EventName": "DynamicFCColumnInserted",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 39,
+    "EventName": "DynamicFCColumnEditing",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 40,
+    "EventName": "DynamicFCColumnEdited",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 41,
+    "EventName": "DynamicFCColumnClosing",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 42,
+    "EventName": "DynamicFCColumnClosed",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 43,
+    "EventName": "UserOrganisationRelation_Updated",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 44,
+    "EventName": "OnCubeUpdated",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 45,
+    "EventName": "File_Uploaded",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 54,
+    "EventName": "FCVersion_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_UpdateInserting @CompanyID, @FCVersionID, @FiscalYear, @Type, @OriginVersionID, @PeriodMonth"
+  },
+  {
+    "ID": 55,
+    "EventName": "FCVersion_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_UpdateInserting @CompanyID, @FCVersionID, @FiscalYear, @Type, @OriginVersionID, @PeriodMonth"
+  },
+  {
+    "ID": 56,
+    "EventName": "FCVersion_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_Inserted @FCVersionID"
+  },
+  {
+    "ID": 57,
+    "EventName": "FCVersion_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_Updated @FCVersionID"
+  },
+  {
+    "ID": 58,
+    "EventName": "FCVersion_Inserted_DoProcess",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_Process"
+  },
+  {
+    "ID": 59,
+    "EventName": "FCVersion_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_Deleting @FCVersionID"
+  },
+  {
+    "ID": 60,
+    "EventName": "FCVersion_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_Deleted @FCVersionID"
+  },
+  {
+    "ID": 61,
+    "EventName": "FCVersion_Deleted_DoProcess",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].insikt.FCVersion_Process"
+  },
+  {
+    "ID": 62,
+    "EventName": "FCVersion_OnReload",
+    "SQLQuery": ""
+  },
+  {
+    "ID": 71,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 72,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\r\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 73,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 74,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 75,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 76,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\r\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 77,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 78,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_UE]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@ÄTA_Be = @ÄTA_Be\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Arvode = @Arvode\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n\t,@Old_Nr = @Old_Nr\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_ÄTA_Be = @Old_ÄTA_Be\n    ,@Old_Aviserat_datum = @Old_Aviserat_datum\n    ,@Old_Besked_senast = @Old_Besked_senast\n    ,@Old_Besked_erhållet = @Old_Besked_erhållet\n    ,@Old_Status = @Old_Status\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n    ,@Old_Utfall = @Old_Utfall\n    ,@Old_I_prognos = @Old_I_prognos",
+    "FCObjectTypeID": 4
+  },
+  {
+    "ID": 79,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n\t,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 80,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 81,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 82,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 83,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 84,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 85,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 86,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Arvode = @Arvode\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Arvode = @Old_Arvode\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 87,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 88,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_Deleting'\n   ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 89,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 90,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 91,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 92,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\r\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 93,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 94,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA_rader_UE]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n\t,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTA = @ÄTA\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Konto = @Konto\n    ,@Enhet = @Enhet\n    ,@Antal = @Antal\n    ,@Enhetspris = @Enhetspris\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n\t,@Old_ÄTA = @Old_ÄTA\n    ,@Old_Namn = @Old_Namn\n    ,@Old_Beskrivning = @Old_Beskrivning\n    ,@Old_Konto = @Old_Konto\n    ,@Old_Enhet = @Old_Enhet\n    ,@Old_Antal = @Old_Antal\n    ,@Old_Enhetspris = @Old_Enhetspris\n    ,@Old_Nettosumma = @Old_Nettosumma\n    ,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp",
+    "FCObjectTypeID": 5
+  },
+  {
+    "ID": 95,
+    "EventName": "File_Uploaded",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[File_Uploaded] @FileId = @FileID"
+  },
+  {
+    "ID": 99,
+    "EventName": "FCProject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCProject_Updating] @FCProjectID = @ProjectID",
+    "FCTypeID": 2
+  },
+  {
+    "ID": 100,
+    "EventName": "FCProject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCProject_Updated] @FCProjectID = @ProjectID, @UserID = @UserID",
+    "FCTypeID": 2
+  },
+  {
+    "ID": 101,
+    "EventName": "FCProject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCProject_Inserting] @FCProjectID = @ProjectID",
+    "FCTypeID": 2
+  },
+  {
+    "ID": 102,
+    "EventName": "FCProject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCProject_Inserted] @FCProjectID = @ProjectID, @UserID = @UserID",
+    "FCTypeID": 2
+  },
+  {
+    "ID": 103,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 104,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 105,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 106,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 107,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 108,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 109,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 110,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka_Yrkeskategorier]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Yrkeskategori = @Yrkeskategori",
+    "FCObjectTypeID": 8
+  },
+  {
+    "ID": 111,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 112,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 113,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 114,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 115,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 116,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 117,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 118,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vad]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vad = @Vad",
+    "FCObjectTypeID": 9
+  },
+  {
+    "ID": 119,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 120,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 121,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 122,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 123,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 124,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 125,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 126,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser_Vem]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 10
+  },
+  {
+    "ID": 127,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 128,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 129,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 130,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 131,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 132,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 133,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 134,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Väder]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Väder = @Väder",
+    "FCObjectTypeID": 11
+  },
+  {
+    "ID": 135,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 136,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 137,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 138,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 139,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 140,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 141,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 142,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Händelser]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Vad = @Vad\n    ,@Vem = @Vem",
+    "FCObjectTypeID": 13
+  },
+  {
+    "ID": 151,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 152,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 153,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 154,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 155,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 156,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 157,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n\t,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 158,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Närvaro_Arbetsstyrka]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Datum = @Datum\n    ,@Leverantör = @Leverantör\n    ,@Yrkeskategori = @Yrkeskategori\n    ,@ÄTA = @ÄTA\n    ,@UESE_h = @UESE_h\n    ,@Egen_h = @Egen_h\n    ,@UESE_st = @UESE_st\n    ,@Egen_st = @Egen_st",
+    "FCObjectTypeID": 12
+  },
+  {
+    "ID": 167,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\r\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 168,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 169,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 170,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 171,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 172,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 173,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 174,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Vecka = @Vecka\n    ,@Datum = @Datum\n    ,@Godkänd = @Godkänd\n    ,@Temp = @Temp\n    ,@Väder = @Väder\n    ,@Tid = @Tid\n    ,@Vind = @Vind\n    ,@Godkänd_Datum = @Godkänd_Datum\n    ,@Godkänd_Av = @Godkänd_Av\n\t,@Kopiera_från_fg_dag = @Kopiera_från_fg_dag\n    ,@Old_Kopiera_från_fg_dag = @Old_Kopiera_från_fg_dag",
+    "FCObjectTypeID": 7
+  },
+  {
+    "ID": 183,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_Deleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 184,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_Deleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 185,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_Inserted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 186,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_Inserting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 187,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Arbete]\n    @EventName = 'FCObject_UnDeleted'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 188,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_UnDeleting'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 189,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_Updated'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 190,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Dagbok_Arbete]\n    @EventName = 'FCObject_Updating'\n\t,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Benämning = @Benämning\n    ,@Status = @Status\n    ,@Notering = @Notering\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 14
+  },
+  {
+    "ID": 191,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 192,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 193,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 194,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 195,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 196,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 197,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 198,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp] \n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 16
+  },
+  {
+    "ID": 199,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 200,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 201,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 202,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 203,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 204,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 205,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 206,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Inköp_rader] \n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 17,
+    "Description": ""
+  },
+  {
+    "ID": 255,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 256,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 257,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 258,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 259,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 260,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 261,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\r\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 262,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Lyftplan]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Lyft = @Lyft\n    ,@Belopp = @Belopp\n    ,@Innehållet_belopp = @Innehållet_belopp\n    ,@Fakturerat_belopp = @Fakturerat_belopp\n    ,@Datum = @Datum\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 20
+  },
+  {
+    "ID": 263,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 264,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 265,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 266,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 267,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 268,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 269,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 270,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tidrader]\n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 22
+  },
+  {
+    "ID": 271,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 272,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 273,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 274,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 275,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 276,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 277,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid] \n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 278,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Tid]\n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 21
+  },
+  {
+    "ID": 279,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 280,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 281,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader]\n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 282,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader]\n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 283,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 284,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader]\n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 285,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader]\n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 286,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnadsrader]\n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 287,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader]\n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 288,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 289,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader] \n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 290,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader]\n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 291,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader]\n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 292,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader]\n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 293,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader]\n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 294,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Kostnader]\n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 18
+  },
+  {
+    "ID": 319,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 320,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 321,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 322,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 323,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 324,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 325,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 326,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlagsrader] \n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 25
+  },
+  {
+    "ID": 327,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 328,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 329,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 330,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 331,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 332,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 333,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 334,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag] \n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 26
+  },
+  {
+    "ID": 471,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 472,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_Deleting'\n            ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 473,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_Inserted'\n            ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 474,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 475,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_UnDeleted'\n            ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 476,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_UnDeleting'\n            ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 477,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_Updated'\n            ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 478,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [insikt_metrolit_dw].[insikt].[FCObject_EventValidation_Dagbok (övriga noteringar)] \n            @EventName = 'FCObject_Updating'\n            ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n\t\t\t ,@Datum = @Datum\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 27
+  },
+  {
+    "ID": 479,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 480,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 481,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 482,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd\n",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 483,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 484,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 485,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 486,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Resurser]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Anställd = @Anställd\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@TjänstemanArbetare = @TjänstemanArbetare\n    ,@Àpris = @Àpris\n    ,@Old_Anställd = @Old_Anställd",
+    "FCObjectTypeID": 28,
+    "Description": ""
+  },
+  {
+    "ID": 503,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 504,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 505,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 506,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 507,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 508,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 509,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 510,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_ROT]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Namn_1 = @Namn_1\n    ,@Namn_2 = @Namn_2\n    ,@Personnummer_1 = @Personnummer_1\n    ,@Personnummer_2 = @Personnummer_2\n    ,@Fastighetsbeteckning = @Fastighetsbeteckning\n    ,@Lägenhetsnummer = @Lägenhetsnummer\n    ,@Beskrivning = @Beskrivning\n    ,@Timmar_Bygg_Platssättning = @Timmar_Bygg_Platssättning\n    ,@Matrialkostnad_Bygg_Platssättning = @Matrialkostnad_Bygg_Platssättning\n    ,@Timmar_El = @Timmar_El\n    ,@Matrialkostnad_El = @Matrialkostnad_El\n    ,@Timmar_Glas_Plåt = @Timmar_Glas_Plåt\n    ,@Matrialkostnad_Glas_Plåt = @Matrialkostnad_Glas_Plåt\n    ,@Timmar_Mark_Dränering = @Timmar_Mark_Dränering\n    ,@Matrialkostnad_Mark_Dränering = @Matrialkostnad_Mark_Dränering\n    ,@Timmar_Murning = @Timmar_Murning\n    ,@Matrialkostnad_Murning = @Matrialkostnad_Murning\n    ,@Timmar_Målning_Tapetsering = @Timmar_Målning_Tapetsering\n    ,@Matrialkostnad_Målning_Tapetsering = @Matrialkostnad_Målning_Tapetsering\n    ,@Timmar_VVS = @Timmar_VVS\n    ,@Matrialkostnad_VVS = @Matrialkostnad_VVS\n    ,@Arbetskostnad_Totalt_Arbetade_Timmar = @Arbetskostnad_Totalt_Arbetade_Timmar\n    ,@Övrig_Kostnad = @Övrig_Kostnad\n    ,@Matrialkostnad_Totalt = @Matrialkostnad_Totalt\n    ,@Arbetade_Timmar_Totalt = @Arbetade_Timmar_Totalt\n    ,@Betalt_belopp = @Betalt_belopp\n    ,@Begärt_belopp = @Begärt_belopp\n    ,@Fakturans_bruttobelopp = @Fakturans_bruttobelopp\n    ,@Klar = @Klar\n    ,@Kontroll = @Kontroll\n    ,@BRF_Orgnr = @BRF_Orgnr",
+    "FCObjectTypeID": 29,
+    "Description": ""
+  },
+  {
+    "ID": 511,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 512,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 513,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 514,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 515,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 516,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 517,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 518,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Schablon]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Roll = @Roll\n    ,@Schablon = @Schablon\n    ,@Från_datum = @Från_datum\n    ,@Till_datum = @Till_datum\n    ,@Skapa_ny_schablon = @Skapa_ny_schablon\n    ,@SchablonID = @SchablonID\n    ,@Old_Roll = @Old_Roll",
+    "FCObjectTypeID": 30,
+    "Description": ""
+  },
+  {
+    "ID": 519,
+    "EventName": "OnCubeUpdated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[OnCubeUpdated_WaitFor_IncUpdate] @EventID = '24,13', @FCTypeID = 5",
+    "FCTypeID": 5,
+    "Description": ""
+  },
+  {
+    "ID": 520,
+    "EventName": "OnCubeUpdated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[OnCubeUpdated_WaitFor_IncUpdate] @EventID = '11,24,13', @FCTypeID = 3",
+    "FCTypeID": 3,
+    "Description": ""
+  },
+  {
+    "ID": 529,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 530,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 531,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 532,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 533,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 534,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\r\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 535,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 536,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Tider]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@DatumID = @DatumID\n    ,@AnställdID = @AnställdID\n    ,@Löneart = @Löneart\n    ,@FakturaunderlagID = @FakturaunderlagID\n    ,@Kategori = @Kategori\n    ,@Notering = @Notering\n    ,@Antal = @Antal\n    ,@Schablon = @Schablon\n    ,@Summa = @Summa\n    ,@ÄTA_Lista = @ÄTA_Lista\n    ,@Belopp = @Belopp\n    ,@KontoID = @KontoID\n    ,@Delning = @Delning\n    ,@Àpris = @Àpris",
+    "FCObjectTypeID": 32
+  },
+  {
+    "ID": 553,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 554,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 555,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 556,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 557,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 558,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 559,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 560,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Kostnader]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@ÄTAID = @ÄTAID\n    ,@KostnaderID = @KostnaderID",
+    "FCObjectTypeID": 33,
+    "Description": ""
+  },
+  {
+    "ID": 561,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 562,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 563,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 564,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 565,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 566,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 567,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 568,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA Tider]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@TiderID = @TiderID\n    ,@ÄTAID = @ÄTAID",
+    "FCObjectTypeID": 34
+  },
+  {
+    "ID": 569,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_Deleted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 570,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_Deleting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 571,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_Inserted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 572,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_Inserting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 573,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_UnDeleted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 574,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_UnDeleting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 575,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_Updated'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 576,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Kostnader]\r\n    @EventName = 'FCObject_Updating'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@ResurstypID = @ResurstypID\r\n    ,@Old_ResurstypID = @Old_ResurstypID",
+    "FCObjectTypeID": 31
+  },
+  {
+    "ID": 577,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_Deleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 578,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_Deleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 579,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_Inserted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 580,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_Inserting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 581,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_UnDeleted'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 582,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_UnDeleting'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 583,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_Updated'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 584,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_ÄTA ]\n    @EventName = 'FCObject_Updating'\n    ,@ID = @ID\n    ,@FCObjectID = @FCObjectID\n    ,@FCVersionID = @FCVersionID\n    ,@ElementKey = @ElementKey\n    ,@UserID = @UserID\n    ,@Nr = @Nr\n    ,@Namn = @Namn\n    ,@Beskrivning = @Beskrivning\n    ,@Aviserat_datum = @Aviserat_datum\n    ,@Besked_senast = @Besked_senast\n    ,@Besked_erhållet = @Besked_erhållet\n    ,@Status = @Status\n    ,@Nettosumma = @Nettosumma\n    ,@Debiterbart_belopp = @Debiterbart_belopp\n    ,@Utfall = @Utfall\n    ,@I_prognos = @I_prognos\n    ,@Upprättad_av = @Upprättad_av\n    ,@Upprättad = @Upprättad\n    ,@Reviderad = @Reviderad\n    ,@Typ_av_avvikelse = @Typ_av_avvikelse\n    ,@Tidsförlängning = @Tidsförlängning\n    ,@Förlängning_med_antal_dagar = @Förlängning_med_antal_dagar\n    ,@Beslutsstatus = @Beslutsstatus\n    ,@Utförandestatus = @Utförandestatus\n    ,@Ekonomistatus = @Ekonomistatus\n    ,@Beställare = @Beställare\n    ,@Underrättelse_gjord_till = @Underrättelse_gjord_till\n    ,@Datum_underrättelse_skickad = @Datum_underrättelse_skickad\n    ,@Underrättelse_per = @Underrättelse_per\n    ,@Orsak = @Orsak\n    ,@Förslag_till_åtgärd = @Förslag_till_åtgärd\n    ,@Position_läge_plats = @Position_läge_plats\n    ,@Vem_beställde = @Vem_beställde\n    ,@Datum_svar_på_beställning = @Datum_svar_på_beställning\n    ,@Skriftlig_beställning_mottagen = @Skriftlig_beställning_mottagen\n    ,@Debiteringsform = @Debiteringsform\n    ,@Bedömd_kostnad = @Bedömd_kostnad\n    ,@Offererat = @Offererat\n    ,@Avtalat = @Avtalat\n    ,@Fakturerat = @Fakturerat\n    ,@Intäktsjustering = @Intäktsjustering\n    ,@Fakturaunderlag = @Fakturaunderlag\n    ,@ÄTAtypID = @ÄTAtypID\n    ,@Skrivskyddad = @Skrivskyddad\n    ,@Fakt_märke = @Fakt_märke\n    ,@Kvar_att_fakturera = @Kvar_att_fakturera\n    ,@Anteckning = @Anteckning\n    ,@Beställning_gjord_datum = @Beställning_gjord_datum\n    ,@Old_Nr = @Old_Nr\n\t,@Old_Namn = @Old_Namn\n\t,@Old_Beskrivning = @Old_Beskrivning\n\t,@Old_Aviserat_datum = @Old_Aviserat_datum\n\t,@Old_Besked_senast = @Old_Besked_senast\n\t,@Old_Besked_erhållet = @Old_Besked_erhållet\n\t,@Old_Nettosumma = @Old_Nettosumma\n\t,@Old_Debiterbart_belopp = @Old_Debiterbart_belopp\n\t,@Old_Utfall = @Old_Utfall\n\t,@Old_I_prognos = @Old_I_prognos\n\t,@Old_Status = @Old_Status\n\t,@Old_Ekonomistatus = @Old_Ekonomistatus\n\t,@Old_Avtalat = @Old_Avtalat",
+    "FCObjectTypeID": 2,
+    "Description": ""
+  },
+  {
+    "ID": 802,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_Deleted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 803,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_Deleting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 804,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_Inserted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 805,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_Inserting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 806,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_UnDeleted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 807,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_UnDeleting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 808,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_Updated'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 809,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Fakturaunderlag_Underlag_Betalplan]\r\n    @EventName = 'FCObject_Updating'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum\r\n    ,@FakturaunderlagstatusID = @FakturaunderlagstatusID\r\n    ,@Klar = @Klar",
+    "FCObjectTypeID": 24
+  },
+  {
+    "ID": 810,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_Deleted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 811,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_Deleting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 812,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_Inserted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 813,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_Inserting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 814,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_UnDeleted'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 815,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_UnDeleting'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 816,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_Updated'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 817,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_Betalplan_Tidsbunden]\r\n    @EventName = 'FCObject_Updating'\r\n    ,@ID = @ID\r\n    ,@FCObjectID = @FCObjectID\r\n    ,@FCProjectID = @FCProjectID\r\n    ,@FCVersionID = @FCVersionID\r\n    ,@ElementKey = @ElementKey\r\n    ,@UserID = @UserID\r\n    ,@Nr = @Nr\r\n    ,@Namn = @Namn\r\n    ,@Belopp = @Belopp\r\n    ,@InnehålletBelopp = @InnehålletBelopp\r\n    ,@FaktureratBelopp = @FaktureratBelopp\r\n    ,@Datum = @Datum",
+    "FCObjectTypeID": 23
+  },
+  {
+    "ID": 826,
+    "EventName": "FCObject_Deleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_Deleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 827,
+    "EventName": "FCObject_Deleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_Deleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 828,
+    "EventName": "FCObject_Inserted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_Inserted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 829,
+    "EventName": "FCObject_Inserting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_Inserting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 830,
+    "EventName": "FCObject_UnDeleted",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_UnDeleted'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 831,
+    "EventName": "FCObject_UnDeleting",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_UnDeleting'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 832,
+    "EventName": "FCObject_Updated",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_Updated'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  },
+  {
+    "ID": 833,
+    "EventName": "FCObject_Updating",
+    "SQLQuery": "exec [INSIKT_METROLIT_DW].[insikt].[FCObject_EventValidation_JusteradProjektKalkyl] \n            @EventName = 'FCObject_Updating'\n             ,@ID = @ID\n             ,@FCObjectID = @FCObjectID\n             ,@FCVersionID = @FCVersionID\n             ,@ElementKey = @ElementKey\n             ,@UserID = @UserID",
+    "FCObjectTypeID": 6
+  }
+]

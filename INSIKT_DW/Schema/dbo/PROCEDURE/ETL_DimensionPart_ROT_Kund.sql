@@ -1,0 +1,69 @@
+﻿CREATE procedure [dbo].[ETL_DimensionPart_ROT_Kund]
+    (
+    @Type nvarchar(4000) = null
+   ,@ParamList nvarchar(4000) = null   
+   ,@ParentEventID int = null
+)
+as
+--
+-- Standardvariabler
+--
+declare @ProcName sysname, @TranCount int, @EventIDStack varbinary(max)
+set @ProcName = app.GetObjectFullName(@@procid)
+set @TranCount = @@trancount
+
+
+begin try
+   --------------------------------------------------------------------------
+   -- Start
+   --------------------------------------------------------------------------
+   exec app.LogEventStart @ParentEventID = @ParentEventID, @EventIDStack = @EventIDStack output, @EventObject = @ProcName
+           ,@EventTitle = 'ETL ROT-kund'
+           ,@Description = null
+
+       select
+            [Code] = src.customerId
+            ,[Name] = src.customerName
+            ,[DisplayName] = src.customerName
+            ,[KundID] = rot.customerId
+            ,[Namn 1] = isnull(src.customerName, '') --src.customerName1
+            ,[Namn 2] = '' --src.customerName2
+            ,[Personnummer 1] = rot.customFieldGroups_rot_personnr_1_fx
+            ,[Personnummer 2] = rot.customFieldGroups_rot_personnr_2_fx
+            ,[Fastighetsbeteckning] = rot.customFieldGroups_rot3_fastighetsbeteckning_fx
+            ,[Lägenhetsnummer] = rot.customFieldGroups_rot2_flatnr_fx
+            ,[BRF Org nr] = rot.customFieldGroups_rot2_brf_orgnr_fx
+            ,[Andel 1] = rot.customFieldGroups_rot_andel_1_fx
+            ,[Andel 2] = rot.customFieldGroups_rot_andel_2_fx
+        -- select *
+        into #ROT_kund
+        from [INSIKT_METROLIT_SA].[unit4].[Customers] src
+            inner join [INSIKT_METROLIT_SA].[unit4].[CustomersRotDetails] rot
+                on src.customerId = rot.customerId
+        where src.customerGroupId = 4 -- ROT customers only
+    -- select * from #ROT_kund
+    --------------------------------------------------------------------------
+    -- Sync Dimension Part
+       exec [app].[SyncDimensionPart]
+            @DimensionPartTypeID = 31 -- ROT-kund
+            ,@InputTable = '#ROT_kund'
+            ,@ChangesBy = @ProcName	
+            ,@ParentEventID = @EventIDStack       
+
+       -- select * from app.DimensionPartType
+   
+
+   exec app.LogEventStop @EventIDStack = @EventIDStack out
+   --------------------------------------------------------------------------
+   -- Stop
+   --------------------------------------------------------------------------
+end try
+begin catch    
+   --
+   -- Roll back any transactions and log errors
+   --
+   if @TranCount = 0 and @@trancount > 0 rollback tran
+   exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
+   exec app.ReThrowError
+end catch
+

@@ -1,0 +1,66 @@
+[
+  {
+    "FCColumnID": 1,
+    "FCVersionTypeID": 1
+  },
+  {
+    "FCColumnID": 2,
+    "FCVersionTypeID": 1
+  },
+  {
+    "FCColumnID": 3,
+    "FCVersionTypeID": 1
+  },
+  {
+    "FCColumnID": 4,
+    "FCVersionTypeID": 1
+  },
+  {
+    "FCColumnID": 5,
+    "FCVersionTypeID": 1
+  },
+  {
+    "FCColumnID": 6,
+    "FCVersionTypeID": 1
+  },
+  {
+    "FCColumnID": 7,
+    "FCVersionTypeID": 2
+  },
+  {
+    "FCColumnID": 8,
+    "FCVersionTypeID": 2
+  },
+  {
+    "FCColumnID": 9,
+    "FCVersionTypeID": 2
+  },
+  {
+    "FCColumnID": 10,
+    "FCVersionTypeID": 2
+  },
+  {
+    "FCColumnID": 11,
+    "FCVersionTypeID": 2
+  },
+  {
+    "FCColumnID": 12,
+    "FCVersionTypeID": 2
+  },
+  {
+    "FCColumnID": 18,
+    "FCVersionTypeID": 4
+  },
+  {
+    "FCColumnID": 18,
+    "FCVersionTypeID": 5
+  },
+  {
+    "FCColumnID": 18,
+    "FCVersionTypeID": 6
+  },
+  {
+    "FCColumnID": 18,
+    "FCVersionTypeID": 7
+  }
+]

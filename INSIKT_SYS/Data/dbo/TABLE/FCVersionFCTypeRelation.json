@@ -1,0 +1,77 @@
+[
+  {
+    "ID": 1,
+    "FCVersionID": 1,
+    "FCTypeID": 1
+  },
+  {
+    "ID": 2,
+    "FCVersionID": 1000,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 3,
+    "FCVersionID": 1001,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 4,
+    "FCVersionID": 1002,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 5,
+    "FCVersionID": 1003,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 6,
+    "FCVersionID": 1004,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 7,
+    "FCVersionID": 1005,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 8,
+    "FCVersionID": 1006,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 9,
+    "FCVersionID": 1007,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 10,
+    "FCVersionID": 1008,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 11,
+    "FCVersionID": 1009,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 12,
+    "FCVersionID": 1010,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 13,
+    "FCVersionID": 1011,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 14,
+    "FCVersionID": 1012,
+    "FCTypeID": 2
+  },
+  {
+    "ID": 15,
+    "FCVersionID": 1013,
+    "FCTypeID": 2
+  }
+]

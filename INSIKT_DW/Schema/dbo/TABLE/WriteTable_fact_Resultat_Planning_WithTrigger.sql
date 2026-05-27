@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger](	 [PlanningAmount_0] FLOAT NULL	,[PlanningQuantity_1] FLOAT NULL	,[KontoID_2] INT NULL	,[PlanningVersionID_3] INT NULL	,[DateID_4] INT NULL	,[Organisation_LeafID_5] INT NULL	,[BolagID_6] INT NULL	,[MS_AUDIT_TIME_7] DATETIME NULL	,[MS_AUDIT_USER_8] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL)GO

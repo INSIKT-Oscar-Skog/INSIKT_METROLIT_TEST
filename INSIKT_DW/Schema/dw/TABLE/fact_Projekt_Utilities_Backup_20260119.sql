@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Utilities_Backup_20260119](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[FCProjectStartMonthID] DECIMAL(18,0) NULL	,[FCProjectStartWritabilityMonthID] DECIMAL(18,0) NULL	,[FCProjectEndMonthID] DECIMAL(18,0) NULL	,[LastUtfallMonthID] DECIMAL(18,0) NULL)GO

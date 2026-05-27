@@ -1,0 +1,130 @@
+[
+  {
+    "ID": 1,
+    "FCViewID": 1,
+    "DimensionName": "Resultatkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "PreDrillStopLevel": 2,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 2,
+    "FCViewID": 2,
+    "DimensionName": "Resultatkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 12,
+    "FCViewID": 6,
+    "DimensionName": "BetalplanRad",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 2,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 13,
+    "FCViewID": 6,
+    "DimensionName": "Measures",
+    "PlacementTypeID": 3,
+    "DefaultMember": "[Measures].[Betalplan]",
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 18,
+    "FCViewID": 5,
+    "DimensionName": "Planeringsperiod",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 24,
+    "FCViewID": 5,
+    "DimensionName": "Projektkonto",
+    "PlacementTypeID": 3,
+    "DefaultMember": "0",
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 25,
+    "FCViewID": 3,
+    "DimensionName": "Projektkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 26,
+    "FCViewID": 4,
+    "DimensionName": "Projektkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 2,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 27,
+    "FCViewID": 7,
+    "DimensionName": "Projektkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 28,
+    "FCViewID": 8,
+    "DimensionName": "Projektkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 2,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 30,
+    "FCViewID": 10,
+    "DimensionName": "Resultatsammanställning",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "DoNotFilterOnQuery": false
+  },
+  {
+    "ID": 31,
+    "FCViewID": 11,
+    "DimensionName": "Projektkonto",
+    "PlacementTypeID": 1,
+    "PlacementSortOrder": 1,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": true,
+    "SortAlphabetically": false,
+    "DoNotFilterOnQuery": false
+  }
+]

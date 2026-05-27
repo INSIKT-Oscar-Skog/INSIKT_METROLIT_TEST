@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[DataType](	 [DataTypeID] CHAR(4) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Name] VARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	, CONSTRAINT [PK_app_DataType] PRIMARY KEY CLUSTERED([DataTypeID] ASC))GO

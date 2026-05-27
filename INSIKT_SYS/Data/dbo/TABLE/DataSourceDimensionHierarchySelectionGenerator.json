@@ -1,0 +1,18 @@
+[
+  {
+    "ID": 2,
+    "SourceDataSourceDimensionHierarchyID": 4,
+    "TargetDataSourceDimensionHierarchyID": 35,
+    "SelectionGeneratingMeasure": "[Measures].[Identiska projektdimensioner]",
+    "IsTwoWay": false,
+    "Description": ""
+  },
+  {
+    "ID": 3,
+    "SourceDataSourceDimensionHierarchyID": 4,
+    "TargetDataSourceDimensionHierarchyID": 24,
+    "SelectionGeneratingMeasure": "[Measures].[Identiska projektdimensioner]",
+    "IsTwoWay": false,
+    "Description": ""
+  }
+]

@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[HierarchyNodeImportMap](	 [SrcHierarchyID] INT NOT NULL	,[SrcHierarchyNodeID] INT NOT NULL	,[HierarchyID] INT NOT NULL	,[HierarchyNodeID] INT NOT NULL	,[ImportDate] DATETIME NOT NULL CONSTRAINT [DF__Hierarchy__Impor__47A6A41B] DEFAULT(getutcdate()))GO

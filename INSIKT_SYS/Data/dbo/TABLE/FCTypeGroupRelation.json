@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 1,
+    "GroupID": 1,
+    "FCTypeID": 2,
+    "SortOrder": 19,
+    "IsPrimary": true
+  },
+  {
+    "ID": 3,
+    "GroupID": 1,
+    "FCTypeID": 4,
+    "SortOrder": 6,
+    "IsPrimary": false
+  },
+  {
+    "ID": 5,
+    "GroupID": 1,
+    "FCTypeID": 6,
+    "SortOrder": 20,
+    "IsPrimary": false
+  }
+]

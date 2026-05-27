@@ -1,0 +1,47 @@
+[
+  {
+    "ID": 1,
+    "Caption": "Projekttyp Nybyggnation",
+    "CreatedBy": 1,
+    "CreatedDate": "2025-04-16T15:31:00",
+    "IsAvailableInProjectList": true,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 2,
+    "Caption": "Projekttyp Ombyggnation",
+    "CreatedBy": 1,
+    "CreatedDate": "2025-04-16T15:31:00",
+    "IsAvailableInProjectList": true,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 3,
+    "Caption": "Projekttyp Administration",
+    "CreatedBy": 1,
+    "CreatedDate": "2025-04-16T15:31:00",
+    "IsAvailableInProjectList": true,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 5,
+    "Caption": "Delprojekt",
+    "CreatedBy": 46,
+    "CreatedDate": "2026-03-25T14:01:00",
+    "IsAvailableInProjectList": true,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  },
+  {
+    "ID": 6,
+    "Caption": "Huvudprojekt",
+    "CreatedBy": 46,
+    "CreatedDate": "2026-03-29T00:00:00",
+    "IsAvailableInProjectList": true,
+    "FCTypeID": 2,
+    "CompanyID": 1
+  }
+]

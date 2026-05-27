@@ -1,0 +1,128 @@
+[
+  {
+    "ID": 1,
+    "FCObjectTypeID": 6,
+    "Name": "Wikells",
+    "ShowTotalRow": true,
+    "TotalRowName": "Totalkalkyl",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "SortOrder": 1,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 2,
+    "FCObjectTypeID": 7,
+    "Name": "Vecka",
+    "ShowTotalRow": true,
+    "TotalRowName": "Alla dagar",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "DefaultSortColumnID": 83,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 3,
+    "FCObjectTypeID": 6,
+    "Name": "Kontomappning per kategori",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": false,
+    "IsDeleted": false,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 4,
+    "FCObjectTypeID": 2,
+    "Name": "Gruppering",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": false,
+    "IsDeleted": true,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 5,
+    "FCObjectTypeID": 16,
+    "Name": "Inköp",
+    "ShowTotalRow": true,
+    "TotalRowName": "Kostnader",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "DefaultSortColumnID": 125,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 6,
+    "FCObjectTypeID": 2,
+    "Name": "Gruppering ÄTA-typer",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "IsReverseSortOrder": false,
+    "Description": "Grupperar på ÄTA-typer",
+    "IsHidden": false
+  },
+  {
+    "ID": 7,
+    "FCObjectTypeID": 3,
+    "Name": "Per kategori",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": false,
+    "IsDeleted": true,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 8,
+    "FCObjectTypeID": 3,
+    "Name": "Per kategori",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 9,
+    "FCObjectTypeID": 6,
+    "Name": "Lista",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": false,
+    "IsDeleted": false,
+    "DefaultSortColumnID": 63,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 10,
+    "FCObjectTypeID": 39,
+    "Name": "Kategori",
+    "ShowTotalRow": true,
+    "TotalRowName": "",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  },
+  {
+    "ID": 11,
+    "FCObjectTypeID": 28,
+    "Name": "Anställd",
+    "ShowTotalRow": false,
+    "TotalRowName": "",
+    "IsDefault": true,
+    "IsDeleted": false,
+    "IsReverseSortOrder": false,
+    "IsHidden": false
+  }
+]

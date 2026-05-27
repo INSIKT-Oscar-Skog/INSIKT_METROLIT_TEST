@@ -1,0 +1,72 @@
+[
+  {
+    "ID": 2,
+    "Caption": "Dagbok",
+    "FCTypeGroupID": 1,
+    "SortOrder": 8,
+    "HideBorders": false
+  },
+  {
+    "ID": 5,
+    "Caption": "Underlag (Kostnader)",
+    "FCTypeGroupID": 1,
+    "SortOrder": 15,
+    "HideBorders": false
+  },
+  {
+    "ID": 6,
+    "Caption": "Underlag (Tid)",
+    "FCTypeGroupID": 1,
+    "SortOrder": 16,
+    "HideBorders": false
+  },
+  {
+    "ID": 7,
+    "Caption": "Projektreskontra",
+    "FCTypeGroupID": 1,
+    "SortOrder": 13,
+    "HideBorders": false
+  },
+  {
+    "ID": 8,
+    "Caption": "Projektöversikt",
+    "FCTypeGroupID": 1,
+    "SortOrder": 9,
+    "HideBorders": false
+  },
+  {
+    "ID": 9,
+    "Caption": "Uppföljning tid",
+    "FCTypeGroupID": 1,
+    "SortOrder": 12,
+    "HideBorders": false
+  },
+  {
+    "ID": 10,
+    "Caption": "Fakturaunderlag",
+    "FCTypeGroupID": 1,
+    "SortOrder": 18,
+    "HideBorders": false
+  },
+  {
+    "ID": 11,
+    "Caption": "Betalplan - Tidsbunden",
+    "FCTypeGroupID": 1,
+    "SortOrder": 5,
+    "HideBorders": false
+  },
+  {
+    "ID": 12,
+    "Caption": "Kostnader",
+    "FCTypeGroupID": 1,
+    "SortOrder": 11,
+    "HideBorders": false
+  },
+  {
+    "ID": 15,
+    "Caption": "Resultatsammanställning",
+    "FCTypeGroupID": 1,
+    "SortOrder": 21,
+    "HideBorders": false
+  }
+]

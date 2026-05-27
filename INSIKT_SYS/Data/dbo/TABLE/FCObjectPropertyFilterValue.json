@@ -1,0 +1,200 @@
+[
+  {
+    "ID": 1,
+    "PropertyFilterID": 1,
+    "PropertyID": 195,
+    "Value": "2"
+  },
+  {
+    "ID": 2,
+    "PropertyFilterID": 1,
+    "PropertyID": 195,
+    "Value": "3"
+  },
+  {
+    "ID": 3,
+    "PropertyFilterID": 1,
+    "PropertyID": 195,
+    "Value": "4"
+  },
+  {
+    "ID": 4,
+    "PropertyFilterID": 1,
+    "PropertyID": 195,
+    "Value": "5"
+  },
+  {
+    "ID": 5,
+    "PropertyFilterID": 1,
+    "PropertyID": 195,
+    "Value": "6"
+  },
+  {
+    "ID": 6,
+    "PropertyFilterID": 1,
+    "PropertyID": 195,
+    "Value": "7"
+  },
+  {
+    "ID": 17,
+    "PropertyFilterID": 3,
+    "PropertyID": 272,
+    "Value": "1"
+  },
+  {
+    "ID": 18,
+    "PropertyFilterID": 4,
+    "PropertyID": 323,
+    "Value": "1"
+  },
+  {
+    "ID": 24,
+    "PropertyFilterID": 5,
+    "PropertyID": 255,
+    "Value": "1"
+  },
+  {
+    "ID": 36,
+    "PropertyFilterID": 6,
+    "PropertyID": 343,
+    "Value": "99"
+  },
+  {
+    "ID": 37,
+    "PropertyFilterID": 7,
+    "PropertyID": 343,
+    "Value": "4"
+  },
+  {
+    "ID": 38,
+    "PropertyFilterID": 7,
+    "PropertyID": 343,
+    "Value": "99"
+  },
+  {
+    "ID": 39,
+    "PropertyFilterID": 8,
+    "PropertyID": 343,
+    "Value": "1"
+  },
+  {
+    "ID": 40,
+    "PropertyFilterID": 8,
+    "PropertyID": 343,
+    "Value": "4"
+  },
+  {
+    "ID": 41,
+    "PropertyFilterID": 8,
+    "PropertyID": 343,
+    "Value": "99"
+  },
+  {
+    "ID": 43,
+    "PropertyFilterID": 9,
+    "PropertyID": 249,
+    "Value": "1"
+  },
+  {
+    "ID": 44,
+    "PropertyFilterID": 9,
+    "PropertyID": 249,
+    "Value": "2"
+  },
+  {
+    "ID": 45,
+    "PropertyFilterID": 9,
+    "PropertyID": 249,
+    "Value": "4"
+  },
+  {
+    "ID": 46,
+    "PropertyFilterID": 9,
+    "PropertyID": 249,
+    "Value": "5"
+  },
+  {
+    "ID": 47,
+    "PropertyFilterID": 9,
+    "PropertyID": 249,
+    "Value": "100"
+  },
+  {
+    "ID": 57,
+    "PropertyFilterID": 2,
+    "PropertyID": 249,
+    "Value": "1"
+  },
+  {
+    "ID": 58,
+    "PropertyFilterID": 2,
+    "PropertyID": 249,
+    "Value": "2"
+  },
+  {
+    "ID": 59,
+    "PropertyFilterID": 2,
+    "PropertyID": 249,
+    "Value": "4"
+  },
+  {
+    "ID": 60,
+    "PropertyFilterID": 2,
+    "PropertyID": 249,
+    "Value": "5"
+  },
+  {
+    "ID": 61,
+    "PropertyFilterID": 2,
+    "PropertyID": 403,
+    "Value": "0"
+  },
+  {
+    "ID": 62,
+    "PropertyFilterID": 10,
+    "PropertyID": 403,
+    "Value": "0"
+  },
+  {
+    "ID": 67,
+    "PropertyFilterID": 11,
+    "PropertyID": 343,
+    "Value": "99"
+  },
+  {
+    "ID": 68,
+    "PropertyFilterID": 11,
+    "PropertyID": 343,
+    "Value": "4"
+  },
+  {
+    "ID": 69,
+    "PropertyFilterID": 12,
+    "PropertyID": 249,
+    "Value": "1"
+  },
+  {
+    "ID": 70,
+    "PropertyFilterID": 12,
+    "PropertyID": 249,
+    "Value": "2"
+  },
+  {
+    "ID": 71,
+    "PropertyFilterID": 12,
+    "PropertyID": 249,
+    "Value": "3"
+  },
+  {
+    "ID": 72,
+    "PropertyFilterID": 12,
+    "PropertyID": 249,
+    "Value": "4"
+  },
+  {
+    "ID": 73,
+    "PropertyFilterID": 12,
+    "PropertyID": 249,
+    "Value": "5"
+  }
+]

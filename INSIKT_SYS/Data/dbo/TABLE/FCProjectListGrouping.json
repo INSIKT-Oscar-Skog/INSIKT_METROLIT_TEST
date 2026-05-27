@@ -1,0 +1,41 @@
+[
+  {
+    "ID": 1,
+    "Caption": "P.ledare - Status",
+    "FirstFCProjectPropertyID": 7,
+    "SecondFCProjectPropertyID": 5,
+    "IsDefault": false,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "Caption": "Projekttyp - Status",
+    "FirstFCProjectPropertyID": 6,
+    "SecondFCProjectPropertyID": 5,
+    "IsDefault": false,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "IsDeleted": false
+  },
+  {
+    "ID": 3,
+    "Caption": "Status",
+    "FirstFCProjectPropertyID": 5,
+    "IsDefault": false,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "IsDeleted": false
+  },
+  {
+    "ID": 4,
+    "Caption": "Arbetschef - Status",
+    "FirstFCProjectPropertyID": 26,
+    "SecondFCProjectPropertyID": 5,
+    "IsDefault": true,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "IsDeleted": false
+  }
+]

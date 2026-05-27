@@ -1,0 +1,72 @@
+[
+  {
+    "ID": 1,
+    "ProjectPropertyID": 3,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 2,
+    "ProjectPropertyID": 4,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 3,
+    "ProjectPropertyID": 5,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": false
+  },
+  {
+    "ID": 4,
+    "ProjectPropertyID": 6,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": false
+  },
+  {
+    "ID": 5,
+    "ProjectPropertyID": 27,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 6,
+    "ProjectPropertyID": 26,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 7,
+    "ProjectPropertyID": 37,
+    "DataSourceDimensionID": 18,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 8,
+    "ProjectPropertyID": 26,
+    "DataSourceDimensionID": 10,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 9,
+    "ProjectPropertyID": 27,
+    "DataSourceDimensionID": 10,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  },
+  {
+    "ID": 10,
+    "ProjectPropertyID": 37,
+    "DataSourceDimensionID": 10,
+    "ShowAsMeasure": true,
+    "ShowInTooltip": true
+  }
+]

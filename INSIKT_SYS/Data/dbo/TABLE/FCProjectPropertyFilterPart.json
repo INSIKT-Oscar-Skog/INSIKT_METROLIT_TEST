@@ -1,0 +1,27 @@
+[
+  {
+    "ID": 1,
+    "FCProjectPropertyFilterID": 1,
+    "Operator": 2
+  },
+  {
+    "ID": 2,
+    "FCProjectPropertyFilterID": 2,
+    "Operator": 2
+  },
+  {
+    "ID": 3,
+    "FCProjectPropertyFilterID": 3,
+    "Operator": 2
+  },
+  {
+    "ID": 4,
+    "FCProjectPropertyFilterID": 5,
+    "Operator": 2
+  },
+  {
+    "ID": 5,
+    "FCProjectPropertyFilterID": 6,
+    "Operator": 2
+  }
+]

@@ -1,0 +1,1 @@
+﻿CREATE TABLE [insikt].[TestarFakturaunderlagNR_for_alla_underlag](	 [Property_Insikt_fakturaunderlag_nr] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[underlag] INT NULL	,[fakturaunderlagtyp] INT NULL)GO

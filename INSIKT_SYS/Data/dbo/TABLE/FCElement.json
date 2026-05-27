@@ -1,0 +1,128 @@
+[
+  {
+    "ID": 1,
+    "Name": "Inställningar",
+    "Description": "Inställningar",
+    "isDimension": false,
+    "CompanyID": 1
+  },
+  {
+    "ID": 2,
+    "Name": "Resultatkonto",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 1
+  },
+  {
+    "ID": 3,
+    "Name": "Organisation",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 1
+  },
+  {
+    "ID": 4,
+    "Name": "Datum",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 1
+  },
+  {
+    "ID": 5,
+    "Name": "Planeringsversion",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 1
+  },
+  {
+    "ID": 6,
+    "Name": "Measures",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 1
+  },
+  {
+    "ID": 7,
+    "Name": "Resultatkonto",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 8,
+    "Name": "Projektplanering",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 9,
+    "Name": "Datum",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 10,
+    "Name": "Projektplaneringsversion",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 11,
+    "Name": "Measures",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 12,
+    "Name": "Projekt",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 13,
+    "Name": "Planeringsperiod",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 14,
+    "Name": "Konto",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 15,
+    "Name": "BetalplanRad",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 16,
+    "Name": "Resultatkonto Projekt",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 17,
+    "Name": "Projektkonto",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  },
+  {
+    "ID": 18,
+    "Name": "Resultatsammanställning",
+    "isDimension": true,
+    "CompanyID": 1,
+    "DataSourceID": 2
+  }
+]

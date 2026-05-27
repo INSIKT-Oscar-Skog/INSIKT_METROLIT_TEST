@@ -1,0 +1,44 @@
+[
+  {
+    "ID": 1,
+    "FCTypeID": 1,
+    "CompanyID": 1,
+    "FCElementID": 2,
+    "FCPropertyID": 1
+  },
+  {
+    "ID": 2,
+    "FCTypeID": 1,
+    "CompanyID": 1,
+    "FCElementID": 2,
+    "FCPropertyID": 2
+  },
+  {
+    "ID": 3,
+    "FCTypeID": 1,
+    "CompanyID": 1,
+    "FCElementID": 3,
+    "FCPropertyID": 280
+  },
+  {
+    "ID": 4,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "FCElementID": 7,
+    "FCPropertyID": 1
+  },
+  {
+    "ID": 5,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "FCElementID": 7,
+    "FCPropertyID": 2
+  },
+  {
+    "ID": 6,
+    "FCTypeID": 2,
+    "CompanyID": 1,
+    "FCElementID": 8,
+    "FCPropertyID": 280
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "ID": 1,
+    "FCVersionCategoryID": 0,
+    "FCProjectCalcStepTypeID": 1,
+    "Order": 1,
+    "IsOptional": false
+  },
+  {
+    "ID": 2,
+    "FCVersionCategoryID": 0,
+    "FCProjectCalcStepTypeID": 2,
+    "Order": 2,
+    "IsOptional": true
+  },
+  {
+    "ID": 3,
+    "FCVersionCategoryID": 0,
+    "FCProjectCalcStepTypeID": 3,
+    "Order": 3,
+    "IsOptional": true
+  },
+  {
+    "ID": 4,
+    "FCVersionCategoryID": 1,
+    "FCProjectCalcStepTypeID": 1,
+    "Order": 1,
+    "IsOptional": false
+  },
+  {
+    "ID": 5,
+    "FCVersionCategoryID": 1,
+    "FCProjectCalcStepTypeID": 2,
+    "Order": 2,
+    "IsOptional": true
+  },
+  {
+    "ID": 6,
+    "FCVersionCategoryID": 1,
+    "FCProjectCalcStepTypeID": 3,
+    "Order": 3,
+    "IsOptional": true
+  },
+  {
+    "ID": 7,
+    "FCVersionCategoryID": 2,
+    "FCProjectCalcStepTypeID": 1,
+    "Order": 1,
+    "IsOptional": false
+  },
+  {
+    "ID": 8,
+    "FCVersionCategoryID": 2,
+    "FCProjectCalcStepTypeID": 2,
+    "Order": 2,
+    "IsOptional": true
+  },
+  {
+    "ID": 9,
+    "FCVersionCategoryID": 2,
+    "FCProjectCalcStepTypeID": 3,
+    "Order": 3,
+    "IsOptional": true
+  },
+  {
+    "ID": 10,
+    "FCVersionCategoryID": 5,
+    "FCProjectCalcStepTypeID": 1,
+    "Order": 1,
+    "IsOptional": false
+  },
+  {
+    "ID": 11,
+    "FCVersionCategoryID": 5,
+    "FCProjectCalcStepTypeID": 2,
+    "Order": 2,
+    "IsOptional": true
+  },
+  {
+    "ID": 12,
+    "FCVersionCategoryID": 5,
+    "FCProjectCalcStepTypeID": 3,
+    "Order": 3,
+    "IsOptional": true
+  }
+]

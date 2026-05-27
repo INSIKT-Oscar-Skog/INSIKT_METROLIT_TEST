@@ -1,0 +1,1 @@
+﻿CREATE TABLE [app].[DatabaseVersion](	 [ID] INT NOT NULL IDENTITY(1,1)	,[Version] VARCHAR(20) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[InstalledDate] DATETIME NULL	,[InstalledBy] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[IsCurrent] BIT NOT NULL	, CONSTRAINT [PK_app_DatabaseVersion] PRIMARY KEY CLUSTERED([ID] ASC))GO

@@ -1,0 +1,68 @@
+[
+  {
+    "ID": 1,
+    "Name": "Start",
+    "FCTypeID": 2,
+    "SortOrder": 1
+  },
+  {
+    "ID": 4,
+    "Name": "Projektinfo",
+    "FCTypeID": 2,
+    "SortOrder": 2
+  },
+  {
+    "ID": 5,
+    "Name": "Prognos",
+    "FCTypeID": 2,
+    "SortOrder": 3
+  },
+  {
+    "ID": 7,
+    "Name": "Dagbok",
+    "FCTypeID": 2,
+    "SortOrder": 5
+  },
+  {
+    "ID": 8,
+    "Name": "Fakturaunderlag",
+    "FCTypeID": 2,
+    "SortOrder": 6
+  },
+  {
+    "ID": 9,
+    "Name": "Inköp",
+    "FCTypeID": 2,
+    "SortOrder": 7
+  },
+  {
+    "ID": 10,
+    "Name": "Betalplan",
+    "FCTypeID": 2,
+    "SortOrder": 8
+  },
+  {
+    "ID": 11,
+    "Name": "Projektöversikt",
+    "FCTypeID": 2,
+    "SortOrder": 9
+  },
+  {
+    "ID": 12,
+    "Name": "Projektreskontra",
+    "FCTypeID": 2,
+    "SortOrder": 10
+  },
+  {
+    "ID": 13,
+    "Name": "Periodisering",
+    "FCTypeID": 2,
+    "SortOrder": 11
+  },
+  {
+    "ID": 14,
+    "Name": "Uppföljning Tid",
+    "FCTypeID": 2,
+    "SortOrder": 12
+  }
+]

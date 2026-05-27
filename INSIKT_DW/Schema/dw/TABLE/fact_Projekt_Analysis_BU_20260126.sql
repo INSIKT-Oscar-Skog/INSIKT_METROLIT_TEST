@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Analysis_BU_20260126](	 [FCProjectID] INT NOT NULL	,[KontoID] INT NOT NULL	,[AktuellPrognos] NUMERIC NULL	,[PrevPrognos] NUMERIC NULL	,[AktuellÄta] NUMERIC NULL	,[PrevÄta] NUMERIC NULL	,[AktuellBudget] NUMERIC NULL	,[PrevBudget] NUMERIC NULL	,[AktuellInköp] NUMERIC NULL	,[PrevInköp] NUMERIC NULL)GO

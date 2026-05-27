@@ -1,0 +1,12 @@
+[
+  {
+    "ID": 1,
+    "MultipleChoiceGroupID": 1,
+    "Caption": "Rak fördelning"
+  },
+  {
+    "ID": 2,
+    "MultipleChoiceGroupID": 1,
+    "Caption": "Manuell fördelning"
+  }
+]

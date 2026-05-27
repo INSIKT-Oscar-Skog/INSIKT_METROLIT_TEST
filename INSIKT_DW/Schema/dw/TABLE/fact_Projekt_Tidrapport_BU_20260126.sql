@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Tidrapport_BU_20260126](	 [AffärsområdeID] INT NOT NULL	,[FCProjectID] INT NOT NULL	,[ProjektID] INT NOT NULL	,[MonthID] INT NOT NULL	,[AnställdID] INT NOT NULL	,[Timmar] DECIMAL(28,8) NULL)GO

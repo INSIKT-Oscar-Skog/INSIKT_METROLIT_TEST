@@ -1,0 +1,34 @@
+[
+  {
+    "ID": 1,
+    "Comment": "Beskrivning betalplan projektmodul"
+  },
+  {
+    "ID": 2,
+    "Comment": "Datum betalplan"
+  },
+  {
+    "ID": 3,
+    "Comment": "Projekt Projektkalkyl Periodisering - Periodiseringsmetod"
+  },
+  {
+    "ID": 4,
+    "Comment": "Projekt Projektkalkyl Periodisering - Startdatum"
+  },
+  {
+    "ID": 5,
+    "Comment": "Projekt Projektkalkyl Periodisering - Slutdatum"
+  },
+  {
+    "ID": 6,
+    "Comment": "Klar betalplan (prestationsbunden)"
+  },
+  {
+    "ID": 7,
+    "Comment": "Klar prognos"
+  },
+  {
+    "ID": 8,
+    "Comment": "Klar Resultatsammanställning"
+  }
+]

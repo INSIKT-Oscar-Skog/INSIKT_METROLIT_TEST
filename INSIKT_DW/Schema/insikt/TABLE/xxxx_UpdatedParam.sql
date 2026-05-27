@@ -1,0 +1,1 @@
+﻿CREATE TABLE [insikt].[xxxx_UpdatedParam](	 [FCObjectRadID] INT NULL	,[EventName] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[FCObjectID] INT NULL	,[FCVersionID] INT NULL	,[KontoMappning] INT NULL	,[Old_KontoMappning] INT NULL	,[UE] DECIMAL(28,8) NULL	,[Old_UE] DECIMAL(28,8) NULL	,[Summa] DECIMAL(28,8) NULL	,[Old_Summa] DECIMAL(28,8) NULL)GO
