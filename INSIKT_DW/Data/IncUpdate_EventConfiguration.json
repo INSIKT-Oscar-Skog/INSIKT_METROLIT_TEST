@@ -975,6 +975,39 @@
         ]
       },
       {
+        "EventID": 69,
+        "JobID": 1,
+        "Name": "Förändringar i Prognos Tider (Projekt)",
+        "Description": "Nya rader i FactCDC-tabellen [dw].[fact_Projekt_Prognos_Tider_FactCDC]",
+        "EventTriggerTypeID": "RowsExists",
+        "TriggerTable": "[dw].[fact_Projekt_Prognos_Tider_FactCDC]",
+        "TriggerIdColumnName": "CDC_ID",
+        "EventOrder": 10,
+        "EventPrio": 1,
+        "IsDisabled": false,
+        "ProcessEvents": [
+          {
+            "EventID": 69,
+            "Name": "Processa Prognos Tider",
+            "Description": "Processa Prognos Tider i projektkuben",
+            "LinkedServer": "INSIKT_METROLIT_AS",
+            "CubeDatabaseID": "INSIKT_METROLIT_Projekt",
+            "DataSourceID": "INSIKT_DW",
+            "CubeID": "Projekt",
+            "MeasureGroupID": "Fact Projekt Prognos Tider",
+            "PartitionID": "Fact Projekt Prognos Tider",
+            "ProcessOrder": 10,
+            "IsDisabled": false
+          }
+        ],
+        "TriggeredByEvent": [
+          
+        ],
+        "TriggersEvent": [
+          
+        ]
+      },
+      {
         "EventID": 23,
         "JobID": 1,
         "Name": "Kontomappning i budget",
