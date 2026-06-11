@@ -29,7 +29,7 @@ begin try
    --
    -- Skicka över Kostnader till ÄTA-rader för det objekt som identifieras av @ObjectReferenceID annars fullständig.
    --
-   drop table if exists #Kostnader
+   drop table if exists #FCObject_ÄTA_rader
    select
        [FCProjectID] = [k].[FCProjectID]
        ,[FCVersionID] = v.FCVersionID
@@ -62,7 +62,8 @@ begin try
                                end
        ,[Property_StilÄTA] = 1
        ,[Property_Fakturanummer] = [k].[Property_Fakturanummer]
-   into #Kostnader
+   into #FCObject_ÄTA_rader
+   -- select *
    from insikt.FCObject_Kostnader k
        inner join insikt.FCObject_ÄTA_Kostnader äk on 
            k.ID = äk.Property_KostnaderID
@@ -82,11 +83,11 @@ begin try
            or @ObjectReferenceID is null -- Fullständig uppdatering där alla rader uppdateras
        )
  
-   -- select * from #Kostnader
+   -- select * from #FCObject_ÄTA_rader
  
  
    exec [app].[SyncTable]
-       @SourceTable = '#Kostnader' -- Källtabell
+       @SourceTable = '#FCObject_ÄTA_rader' -- Källtabell
        ,@TargetTable = 'insikt.FCObject_ÄTA_rader' -- Måltabell
        ,@JoinColumns = 'FCProjectID, FCVersionID, Property_ÄTA, Property_LinkedObjectTypeReferenceID, Property_LinkedObjectReferenceID' -- Kolumner i joinvillkor mellan käll- och måltabell.
        --,@ValueColumns = 'ValueColumns' -- Värdekolumner vars data ska uppdateras
@@ -96,7 +97,7 @@ begin try
                            select 
                                1
                            from 
-                               #Kostnader sync_src 
+                               #FCObject_ÄTA_rader sync_src 
                            where 
                                sync_src.FCProjectID = insikt.FCObject_ÄTA_rader.FCProjectID 
                                and sync_src.FCVersionID = insikt.FCObject_ÄTA_rader.FCVersionID
@@ -105,7 +106,6 @@ begin try
                                and sync_src.Property_LinkedObjectReferenceID = insikt.FCObject_ÄTA_rader.Property_LinkedObjectReferenceID
                        )' -- Villkor för vilka rader i måltabellen som ska synkroniseras
        ,@SupressWarnings = 1 -- Ge ej varningar.
-  
 
 
     --
@@ -119,7 +119,7 @@ begin try
     else 
     begin
 
-    declare @ÄTAID int = (select Property_ÄTA from #Kostnader) 
+    declare @ÄTAID int = (select top 1 Property_ÄTA from #FCObject_ÄTA_rader) 
         exec [dbo].[ETL_FCObject_ÄTA]  @Type = @Type, @ParamList = @ParamList ,@ParentEventID = @ParentEventID,  @ObjectReferenceID = @ÄTAID
     end
 

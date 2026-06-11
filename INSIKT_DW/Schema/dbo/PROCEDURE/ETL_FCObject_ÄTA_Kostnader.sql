@@ -51,10 +51,10 @@ begin try
 
    -- Skicka upp denna lista till Kostnader(förälderobjektet)
    update k
-   set [Property_ÄTA_Lista] = äl.ÄTALista
+   set [Property_ÄTA_Lista] = isnull(äl.ÄTALista, '')
    from 
        insikt.FCObject_Kostnader k
-       inner join #ÄTA_Listor äl on
+       left join #ÄTA_Listor äl on
            k.ID = äl.KostnaderID
    where
        (
@@ -80,13 +80,13 @@ begin try
 
    -- Skicka även över denna lista till Fakturaunderlag_Underlag_Kostnadsrader(beror på Kostnader)
    update fuuk
-   set Property_ÄTA = äl.ÄTALista
+   set Property_ÄTA = isnull(äl.ÄTALista, '')
    from insikt.FCObject_Fakturaunderlag_Underlag_Kostnadsrader fuuk
        inner join insikt.FCObject_Kostnader k on
            fuuk.Property_Referensnyckel = k.Property_Referensnyckel
        inner join insikt.FCObject_Fakturaunderlag_Underlag_Kostnader fuk on
            fuk.ID = fuuk.Property_Underlag_kostnader
-       inner join #ÄTA_Listor äl on
+       left join #ÄTA_Listor äl on
            k.ID = äl.KostnaderID
    where
        isnull(fuk.Property_Klar, 0) = 0 -- Endast uppdatera rader där underlaget inte är klart, för att undvika att ändra på rader som är klara för fakturering

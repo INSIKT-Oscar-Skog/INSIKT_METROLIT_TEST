@@ -124,7 +124,7 @@ begin try
                 @ParentEventID = @ParentEventID
                 ,@FCProjectID = @ElementKey
 
-            exec [dbo].[ETL_FCObject_Fakturaunderlag_Underlag_Kostnadsrader_Skapa] 
+            exec [dbo].[ETL_FCObject_Fakturaunderlag_Underlag_Kostnadsrader_Flytta]
                 @ParentEventID = @ParentEventID
                 ,@FCProjectID = @ElementKey
 

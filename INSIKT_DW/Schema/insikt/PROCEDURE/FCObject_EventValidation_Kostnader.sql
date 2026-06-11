@@ -72,45 +72,39 @@ begin try
             --
             -- Changed
             --
+
+            
             if (@Old_ResurstypID != @ResurstypID)
             begin
 
 
-                -- Logik för när Resurstyp har ändrats
-                declare
-                    @UE_UE_INST int = 83
-                    ,@Matrial int = 84
-                    ,@Konsult int = 85
-                    ,@Hjälpmedel int = 86
+                exec [dbo].[ETL_FCObject_Kostnader_Arvode]
+                    @Type = null
+                    ,@ParamList = null
+                    ,@ParentEventID = @ParentEventID
+                    ,@FCProjectID = @ElementKey
+                    ,@ObjectReferenceID = @ID
 
-                update k
-                set k.Property_Arvode = 
-                    case 
-                        -- MTRL
-                        when @ResurstypID = 8 then isnull((select ppv.ValueNumeric from [INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue] ppv where ppv.ProjectPropertyID = @Matrial and ppv.ProjectID = @ElementKey), 0) 
-                        -- UE/UE INST
-                        when @ResurstypID in (9, 10) then isnull((select ppv.ValueNumeric from [INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue] ppv where ppv.ProjectPropertyID = @UE_UE_INST and ppv.ProjectID = @ElementKey), 0)
-                        -- KNSL
-                        when @ResurstypID = 12 then isnull((select ppv.ValueNumeric from [INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue] ppv where ppv.ProjectPropertyID = @Konsult and ppv.ProjectID = @ElementKey), 0) 
-                        -- HJÄLP
-                        when @ResurstypID = 14 then isnull((select ppv.ValueNumeric from [INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue] ppv where ppv.ProjectPropertyID = @Hjälpmedel and ppv.ProjectID = @ElementKey), 0)
-                        else 0
-                    end 
-                from insikt.FCObject_Kostnader k
-                where k.ID = @ID
-
-                
-                
 
             end
             -- select * from dw.base_Resurstyp
 
-            -- Beräkningar och uppdateringar som behöver göras när en Kostnad ändras eller skapas.
-            exec [dbo].[ETL_FCObject_Kostnader]
-                @Type = null
-                ,@ParamList = null
-                ,@ParentEventID = @ParentEventID
-                ,@ObjectReferenceID = @ID
+            else
+            begin
+                
+                -- Beräkningar och uppdateringar som behöver göras när en Kostnad ändras eller skapas.
+                exec [dbo].[ETL_FCObject_Kostnader]
+                    @Type = null
+                    ,@ParamList = null
+                    ,@ParentEventID = @ParentEventID
+                    ,@ObjectReferenceID = @ID
+
+            end
+
+            update insikt.FCObject_Kostnader
+            set HasChanged = 1
+            where 
+                ID = @ID
 
             -- select * from insikt.FCObject_ÄTA_rader
             
