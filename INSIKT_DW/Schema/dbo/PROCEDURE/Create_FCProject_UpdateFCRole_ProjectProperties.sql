@@ -1,5 +1,4 @@
 ﻿
-
 CREATE procedure [dbo].[Create_FCProject_UpdateFCRole_ProjectProperties]
 (
 	@Type nvarchar(4000) = null
@@ -27,17 +26,17 @@ begin try
 				[FrånStommen] = f.ID
 				,[FCRole] = 
 						case when f.ID = 16
-							then 120
-							when f.ID = 22
 							then 119
-							when f.ID = 26
-							then 115
-							when f.ID = 27
-							then 116
-							when f.ID = 29
+							when f.ID = 22
 							then 118
-							when f.ID = 37
+							when f.ID = 26
+							then 114
+							when f.ID = 27
+							then 115
+							when f.ID = 29
 							then 117
+							when f.ID = 37
+							then 116
 							else null
 						end
 			into #Mappning
@@ -47,7 +46,7 @@ begin try
 
 			
 
-			select 
+			select distinct
 				[ProjectID] = ppv.[ProjectID]
 				,[ProjectPropertyID] = f.[FCRole]
 				,[ValueNumeric] = usg.[UserID]
@@ -67,7 +66,7 @@ begin try
 				inner join [INSIKT_METROLIT_SYS].[dbo].[UserSecurityGroup] usg on
 					usg.[FullName] = anst.[DisplayName]
 
-		select * from INSIKT_METROLIT_SYS.dbo.FCProjectProperty
+		
 			
     exec [app].[SyncTable]
         @SourceTable = '#FCProjectPropertyValue_Update'

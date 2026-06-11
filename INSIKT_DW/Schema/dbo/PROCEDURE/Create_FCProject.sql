@@ -196,23 +196,23 @@ begin try
 	--Ladda base_FCProject med nya projekt
     exec [dbo].[ETL_DimensionPart_FCProject]
 
-	 declare @DynXMLA nvarchar(max)
-	set @DynXMLA = 
-		'<Batch xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
-			<ErrorConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100">
-				<KeyDuplicate>IgnoreError</KeyDuplicate>
-			</ErrorConfiguration>
-		  <Process xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200">
-			<Object>
-				<DatabaseID>INSIKT_METROLIT_Projekt</DatabaseID>
-				<DimensionID>Projektplanering</DimensionID>
-			</Object>
-			<Type>ProcessAdd</Type>
-			<WriteBackTableCreation>UseExisting</WriteBackTableCreation>
-		  </Process>
-		</Batch>'
-	--print @DynXMLA
-	exec (@DynXMLA) at [INSIKT_METROLIT_AS]
+	--  declare @DynXMLA nvarchar(max)
+	-- set @DynXMLA = 
+	-- 	'<Batch xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+	-- 		<ErrorConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100">
+	-- 			<KeyDuplicate>IgnoreError</KeyDuplicate>
+	-- 		</ErrorConfiguration>
+	-- 	  <Process xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200">
+	-- 		<Object>
+	-- 			<DatabaseID>INSIKT_METROLIT_Projekt</DatabaseID>
+	-- 			<DimensionID>Projektplanering</DimensionID>
+	-- 		</Object>
+	-- 		<Type>ProcessAdd</Type>
+	-- 		<WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+	-- 	  </Process>
+	-- 	</Batch>'
+	-- --print @DynXMLA
+	-- exec (@DynXMLA) at [INSIKT_METROLIT_AS]
 
 
 	

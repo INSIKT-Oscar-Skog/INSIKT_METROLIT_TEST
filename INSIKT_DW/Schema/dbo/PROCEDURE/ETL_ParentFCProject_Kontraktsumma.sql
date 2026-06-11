@@ -23,7 +23,7 @@ begin try
            ,@EventTitle = 'ETL_ParentFCProject_Kontraktsumma'
            ,@Description = 'Description'
 
-    -- Test declare @FCProjectID int = null
+    -- Test declare @FCProjectID int = 333
 
     drop table if exists #combo
     create table #combo
@@ -47,7 +47,7 @@ begin try
 
     -- select * from #combo
 
-    drop table if exists #kontraktsumma
+    drop table if exists #FCProjectPropertyValue
     ;with huvudprojekt as
     (
         select distinct
@@ -58,9 +58,12 @@ begin try
                 fcp.FCProjectID = c.FCProjectID
     )
     select
-        [FCProjectID] = fcp.[HuvudFCProjectID]
-        ,[Kontraktsumma] = sum(fcp.[Kontraktsumma])
-    into #kontraktsumma
+        [ProjectID] = fcp.[HuvudFCProjectID]
+        ,[ProjectPropertyID] = 45 -- Kontraktsumma
+        ,[ValueNumeric] = sum(fcp.[Kontraktsumma])
+        ,[ModifiedBy] = -1
+        ,[ModifiedDate] = getdate()
+    into #FCProjectPropertyValue
     from
         huvudprojekt hp
         inner join [dw].[base_FCProject] fcp on
@@ -68,34 +71,29 @@ begin try
     group by
         fcp.[HuvudFCProjectID]
 
-    -- select * from #kontraktsumma
-
+    -- select * from #FCProjectPropertyValue
 
     --
     -- Sätt kontraktsumma på huvudprojekt i FCProjectPropertyValue
     --
-    update ppv
-    set ppv.ValueNumeric = k.Kontraktsumma
-    -- select *
-    from
-        [INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue] ppv
-        inner join #kontraktsumma k on
-            k.FCProjectID = ppv.ProjectID
-    where
-        ppv.ProjectPropertyID = 45
+    exec [app].[SyncTable]
+        @SourceTable = '#FCProjectPropertyValue' -- Källtabell
+        ,@TargetTable = '[INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue]' -- Måltabell
+        ,@JoinColumns = 'ProjectID, ProjectPropertyID' -- Kolumner i joinvillkor mellan käll- och måltabell.
+        ,@DeleteMode = 3 -- Hur ska borttag hanteras. 1 = Borttagna rader raderas, 2 = Borttagna rader markeras som borttagna via flaggan IsDeleted, 3 = Borttagna lämnas kvar (endast insert/update)
+        ,@SupressWarnings = 1 -- Ge ej varningar.
+        ,@Debug = 0 -- Debugläge på eller av. Vid @Debug = 1 så skrivs synkroniserings-sqlen ut istället för att exekveras.
 
     -- Sätt @FCProjectID till det projekt som uppdaterats så att vi kan skicka det i eventet nedan
     select
         @FCProjectID = FCProjectID
-    from #combo
+    from 
+        #combo
 
     exec [dbo].[ETL_DimensionPart_FCProject]
 		@Type = 'FCProject_Updated'
 		,@FCProjectID = @FCProjectID
 
-    
-
-   
 
    exec app.LogEventStop @EventIDStack = @EventIDStack out
    --------------------------------------------------------------------------

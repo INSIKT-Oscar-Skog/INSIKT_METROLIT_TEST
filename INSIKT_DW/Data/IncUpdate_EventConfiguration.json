@@ -1030,6 +1030,28 @@
         ]
       },
       {
+        "EventID": 71,
+        "JobID": 1,
+        "Name": "Trigga procedur för uträkning av kontraksumma till huvudprojekt",
+        "Description": "Trigga procedur för uträkning av kontraksumma till huvudprojekt",
+        "EventTriggerTypeID": "RowsExists",
+        "TriggerTable": "[dbo].[TriggerEvent_FCProject_Kontaktssumma]",
+        "TriggerIdColumnName": "ID",
+        "CalculateProcedure": "[dbo].[ETL_ParentFCProject_Kontraktsumma]",
+        "EventOrder": 10,
+        "EventPrio": 1,
+        "IsDisabled": false,
+        "ProcessEvents": [
+          
+        ],
+        "TriggeredByEvent": [
+          
+        ],
+        "TriggersEvent": [
+          
+        ]
+      },
+      {
         "EventID": 23,
         "JobID": 1,
         "Name": "Kontomappning i budget",

@@ -1092,6 +1092,7 @@
     "Name": "Kontraktssumma",
     "Datatype": "numeric",
     "ReadOnly": true,
+    "QueryToSetReadOnly": "select\n    Editable = iif(\n        @IsHuvudProjekt <> 1 and usgr.SecurityGroupID in (5, 50) -- INSIKT - Admin, INSIKT Konsult - Metrolit\n        ,1\n        ,0\n    )\n    ,ReadOnlyReason = iif(\n        @IsHuvudProjekt = 1\n        ,'Det måste vara ett underprojekt och ha rätt behörighet för att kunna redigera denna kolumn.'\n        ,null)\n-- select *\nfrom \n    dbo.UserSecurityGroupRelation usgr\nwhere\n    usgr.UserID = @UserID",
     "ControlID": 1,
     "Visible": true,
     "isProjectID": false,
