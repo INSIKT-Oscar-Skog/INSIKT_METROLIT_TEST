@@ -1,0 +1,1 @@
+﻿CREATE TABLE [dw].[fact_Projekt_Tider](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[Referensnyckel] INT NOT NULL	,[KontoID] INT NOT NULL	,[TBelopp] NUMERIC NULL	, CONSTRAINT [PK_fact_Projekt_Tider] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [FCVersionID] ASC, [Referensnyckel] ASC))GO

@@ -3,6 +3,7 @@
     "ID": 2,
     "FCViewID": 6,
     "UniqueName": "[Measures].[BetalplanRadFilter]",
+    "NonZeroLimit": 0.000000000000000e+000,
     "Obligatory": false,
     "Level": 2
   },

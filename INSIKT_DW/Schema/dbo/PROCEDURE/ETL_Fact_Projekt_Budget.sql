@@ -28,70 +28,45 @@ begin try
 			,@Description = ''
 
 	
-
-
-
-
-	--drop table if exists #combo
-	--drop table if exists #Fact_Projekt_Budget
-	--declare @FCProjectID int = 8
-	--declare @FCVersionID int = 1000
-	--declare @Type nvarchar(4000) = 'Full'
 	declare @Incupdate int = app.CheckParamType(isnull(@Type, 'Full'), 'Incupdate')
-	
-	drop table if exists #combo
-	create table #Combo(
-		FCProjectID int
-		,FCVersionID int)
-		--,KontoID int)
 
-	insert into #Combo(FCProjectID,FCVersionID)
+	;with IncUpdate as
+	(
 		select distinct
-				FCProjectID = f.FCProjectID
-				,FCVersionID = f.FCVersionID
-				--,KontoID = isnull(f.Property_Kontomappning,
+			FCProjectID
+			,FCVersionID
+			,IncUpdate = 1
+		-- select *
 		from
-			insikt.FCObject_JusteraProjektKalkyl f
-			left join dbo.FCProject_TriggerIncUpdateEvent_JusteradProjektKalkyl trg on
-					trg.FCProjectID = f.FCProjectID
-					and trg.FCVersionID = f.FCVersionID
-		where
-			(
-				f.FCProjectID = @FCProjectID 
-				and f.FCVersionID = @FCVersionID 
-				and @Incupdate = 0
-			)
-			or
-			(
-				@FCProjectID is null 
-				and @FCVersionID is null
-				and 
-					(
-					trg.ID is not null 
-					or @Incupdate = 0
-					)
-			
-			)
-			
-		
+			dbo.FCProject_TriggerIncUpdateEvent_ProcessAdd_Budget
+	)
 
-
-	
-	  
-	  select
+	select
 		FCProjectID			= f.FCProjectID
 		,FCVersionID		= f.FCVersionID
 		,KontoID			= isnull(f.Property_Kontomappning,-1)-- byt ut till detta sen så tjongar vi in ej angivet för rader utan konton 
-		,Belopp				= SUM(cast(IIF(ISNULL(f.[IsDeleted], 0) = 0, isnull(f.[Property_Summa],0),0) as decimal (28,8)))
-		into #Fact_Projekt_Budget -- drop table #Fact_Projekt_Budget
+		,Belopp				= sum(cast(iif(isnull(f.[IsDeleted], 0) = 0, isnull(f.[Property_Summa],0),0) as decimal (28,8)))
+	into #Fact_Projekt_Budget
 		--select * 
 	from
-		INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl f
-		inner join #Combo c on
-				c.FCProjectID = f.FCProjectID
-				and c.FCVersionID = f.FCVersionID
-		group by f.FCProjectID,f.FCVersionID, f.Property_Kontomappning
-	--where f.Property_Kontomappning is not null
+		insikt.FCObject_JusteraProjektKalkyl f
+		left join IncUpdate i on
+			f.FCProjectID = i.FCProjectID
+			and f.FCVersionID = i.FCVersionID
+	where
+		@IncUpdate = 0
+		or i.IncUpdate = 1
+		or
+		(
+			f.FCProjectID = @FCProjectID
+			and f.FCVersionID = @FCVersionID
+		)
+	group by
+		f.FCProjectID
+		,f.FCVersionID
+		,Property_Kontomappning
+		
+		-- select * from #Fact_Projekt_Budget
 	
 
 
@@ -109,24 +84,13 @@ begin try
 				)', null)
 		)
 	
-
 	
-	/* om incupdate = 0 så stäng av fact_cdc
-	if @Incupdate = 0
-	begin
-		EXEC sys.sp_set_session_context 
-		@key = N'Disable:dw.fact_Projekt_Budget_FactCDC', 
-		@value = 1;
-	end
-	*/
-	
-	
-		exec app.SyncTable
-			@SourceTable  = '#Fact_Projekt_Budget'
-			,@JoinColumns = 'FCProjectID,FCVersionID,KontoID'
-			,@TargetTable = '[dw].[fact_Projekt_Budget]'
-			,@TargetFilter = @TargetFilter
-			,@DeleteMode  = 1
+	exec app.SyncTable
+		@SourceTable  = '#Fact_Projekt_Budget'
+		,@JoinColumns = 'FCProjectID,FCVersionID,KontoID'
+		,@TargetTable = '[dw].[fact_Projekt_Budget]'
+		,@TargetFilter = @TargetFilter
+		,@DeleteMode  = 1
 
 	
 
@@ -146,3 +110,4 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+

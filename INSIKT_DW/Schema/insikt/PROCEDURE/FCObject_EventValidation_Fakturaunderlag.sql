@@ -54,6 +54,9 @@ begin try
         --
         print 'FCObject is about to be changed (or created)'
 
+
+
+
         if exists (
         select 1
         from #objectPropertyValues
@@ -102,6 +105,28 @@ begin try
 			        ,@EventMessage = 'Vår referens saknar värde'
 			end
 		end
+
+		
+
+
+
+		--if exists (
+		--			select 1
+		--			from #objectPropertyValues
+		--			where
+		--			    [FCObjectPropertyID] = 241 -- er ref
+		--			    --and [HasChanged] = 1
+		--			    and LEN([ValueString]) > 25
+		--			)
+		--			begin
+		--
+		--			    select
+		--			        @EventStatus = -1
+		--			        ,@EventMessage = 'Er ref får inte vara längre än 25 tecken.'
+		--
+		--			end
+
+		
 
 
 		--if exists(
@@ -267,6 +292,19 @@ begin try
 									 @EventStatus = -1
 									,@EventMessage = 'Fakturaunderlaget kan inte markeras som "Klar" eftersom belopp att fakturera är negativt'
 							end
+							else if exists (
+										select 1
+										from #objectPropertyValues
+										where [FCObjectPropertyID] = 241 -- er ref
+										and LEN([ValueString]) > 25
+											)
+							begin
+
+								select
+									 @EventStatus = -1
+									,@EventMessage = 'Er ref får inte vara längre än 25 tecken.'
+
+							end
 							else
 							begin -- Validering OK: Bekräftelse på att skicka fakturaunderlaget
 							 select 
@@ -408,53 +446,13 @@ begin try
 
 
 				--uppdaterar statusen på fakturaunderlaget.
-				exec [insikt].[FCObject_Fakturaunderlag_SendSalesorders_Set_Fakturaunderlagstatus] @ObjectReferenceID = @ID, @CallFromEventValidation = 1
+				--exec [insikt].[FCObject_Fakturaunderlag_SendSalesorders_Set_Fakturaunderlagstatus] @ObjectReferenceID = @ID, @CallFromEventValidation = 1
 				--
 				---- skicka fakturaunderlag data
 				--
-				exec [insikt].[FCObject_Fakturaunderlag_Send_SalesOrders] @ObjectReferenceID = @ID
+				--exec [insikt].[FCObject_Fakturaunderlag_Send_SalesOrders] @ObjectReferenceID = @ID
 				----
-				------ skicka billaga. 10/3: Den här är helt onödig då den är beroende av response från send_salesorders. Den får ligga som ett steg istället i agent jobbet. bc\triandori
-				--exec [insikt].[FCObject_Fakturaunderlag_Send_Attachement] @ObjectReferenceID = @ID
-				
-				--exec [dbo].[ETL_FCObject_Fakturaunderlag_Skicka] @ObjectReferenceID = @ID
-
-                --update fk
-                --set [Property_FakturaunderlagstatusID] = 3 --Håller på att skickas
-                --    ,[IsReadOnly] = 1 --Lås skrivbarheten
-                --from [insikt].[FCObject_Fakturaunderlag_Underlag_Kostnader] fk
-                --    inner join [insikt].[FCObject_Fakturaunderlagsrader] fRad on 
-                --        fRad.[Property_Underlag] = fk.[FCObjectID]
-                --    inner join [insikt].[FCObject_Fakturaunderlag] f on
-                --        f.[ID] = fRad.[Property_Fakturaunderlag]
-                --where
-                --    f.[ID] = @ID
-				--
-                --update ft
-                --set [Property_FakturaunderlagstatusID] = 3 --Håller på att skickas
-                --    ,[IsReadOnly] = 1 --Lås skrivbarheten
-                --from [insikt].[FCObject_Fakturaunderlag_Underlag_Tid] ft
-                --    inner join [insikt].[FCObject_Fakturaunderlagsrader] fRad on 
-                --        fRad.[Property_Underlag] = ft.[FCObjectID]
-                --    inner join [insikt].[FCObject_Fakturaunderlag] f on
-                --        f.[ID] = fRad.[Property_Fakturaunderlag]
-                --where
-                --    f.[ID] = @ID
-
-                -- update äta
-                -- set [Property_Status] = 3 --Håller på att skickas --Lägg till en status som är håller på att skickas i ÄTA
-                --     ,[IsReadOnly] = 1 
-                -- from [insikt].[FCObject_ÄTA] äta
-                --     inner join [insikt].[FCObject_Fakturaunderlagsrader] fRad on 
-                --         fRad.[Property_Underlag] = äta.[FCObjectID]
-                --     inner join [insikt].[FCObject_Fakturaunderlag] f on
-                --         f.[ID] = fRad.[Property_Fakturaunderlag]
-                -- where
-                --     f.[ID] = @ID
-
-                --exec [dbo].[ETL_FCObject_Fakturaunderlag_Skicka]
-                --    @ParentEventID = @ParentEventID
-                --    ,@ObjectReferenceID = @ID
+				print 'OK'
 
             end
 
@@ -466,11 +464,25 @@ begin try
             from #objectPropertyValues
             where
                 [FCObjectPropertyID] = 343 -- kundtyp
-                and [HasChanged] = 1
+                --and [HasChanged] = 1
                 and [ValueNumeric] = 99
             )
 			begin
-				
+		
+				--declare @er_ref_beställare_validering nvarchar(max) = (select Referens_79 from
+				--	insikt.FCObject_Fakturaunderlag fk
+				--	inner join dw.base_FCProject_FCProjectSource_PropertyValues projProp on
+				--			projProp.FCProjectID = fk.FCProjectID
+				--	where fk.ID = @ID)
+				--
+				--if(len(@er_ref_beställare_validering) > 25)
+				--begin
+				--	 select
+				--	        @EventStatus = -1
+				--	        ,@EventMessage = 'Er ref får inte vara längre än 25 tecken.'
+				--end
+				--else
+				--begin
 				update fk
 					set fk.Property_Märkning = projProp.Märkning_78
 					    ,fk.Property_Fakturaadress = projProp.Fakturaadress_81
@@ -481,6 +493,7 @@ begin try
 					inner join dw.base_FCProject_FCProjectSource_PropertyValues projProp on
 							projProp.FCProjectID = fk.FCProjectID
 					where fk.ID = @ID
+				--end
 			end
 	
 

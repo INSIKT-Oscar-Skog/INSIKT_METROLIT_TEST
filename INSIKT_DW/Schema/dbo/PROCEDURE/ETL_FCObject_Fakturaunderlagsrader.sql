@@ -39,7 +39,8 @@ begin try
 		,[ModifiedDate] = GETUTCDATE()
 		,[Property_Belopp_att_fakturera] = CASE WHEN 
 												fakturaunderlagsrader.[Property_FakturaunderlagtypID] = 100
-												THEN fakturaunderlagsrader.[Property_Belopp_att_fakturera] * (1 + ISNULL(fakturaunderlagsrader.[Property_Påslag],0))
+												THEN fakturaunderlagsrader.[Property_Belopp_utan_påslag] * (1 + ISNULL(fakturaunderlagsrader.[Property_Påslag],0))
+												when ätaDelfakturering.FCObjectID_Parent is not null then fakturaunderlagsrader.Property_Belopp_att_fakturera
 												ELSE
 													underlag.Property_Belopp_att_fakturera
 												END
@@ -52,6 +53,8 @@ begin try
 			fcpv.[FCProjectID] = fakturaunderlagsrader.[FCProjectID]
 		left join [insikt].[FCObject_Fakturaunderlagsrader_Underlag_FCObjectProperty_Belopp_att_fakturera] underlag on
 			underlag.[FCObjectID] = fakturaunderlagsrader.[Property_Underlag]
+		left join insikt.FCObject_fakturaunderlagsrader_Underlag_FCObjectProperty_ÄTA_Delfakturerad ätaDelfakturering on
+			ätaDelfakturering.FCObjectID_Parent = fakturaunderlagsrader.Property_Underlag
 
 	where
 		fakturaunderlag.[Property_FakturaunderlagstatusID] = 1 --Öppen

@@ -532,11 +532,11 @@ begin try
 
 
 		--Trigga omräkning av [dw].[fact_Projekt_Resurser]
-		insert into [dbo].[FCProject_TriggerIncUpdateEvent]
-		(
-			[FCProjectID]
-			,[ProcessAdd_Resurser]
-		)values(@ElementKey, 1)
+		--insert into [dbo].[FCProject_TriggerIncUpdateEvent]
+		--(
+			--[FCProjectID]
+		--	,[ProcessAdd_Resurser]
+		--)values(@ElementKey, 1)
 
 
 

@@ -317,5 +317,32 @@
     "OpenForSuperUsers": false,
     "OnlyAvailableToSuperUsers": false,
     "OriginVersionID": 1012
+  },
+  {
+    "ID": 1014,
+    "Name": "Månadsprognos P7 2026",
+    "FiscalYear": 2026,
+    "IsBudget": false,
+    "IsActiveBudget": true,
+    "IsActivePrognos": true,
+    "PreviousBudgetID": 1013,
+    "PreviousPrognosID": 1013,
+    "PrevPreviousBudgetID": 1012,
+    "PreviousYear": 2026,
+    "PrevPreviousYear": 2026,
+    "Month": 7,
+    "PeriodMonth": 202607,
+    "CompanyCode": 1,
+    "Type": 8,
+    "IDWithinType": "7",
+    "CreatedBy": -1,
+    "CreatedDate": "2026-06-01T02:08:00",
+    "Attribute1": "202607",
+    "Attribute2": "Månadsprognos P7 2026",
+    "FCVersionCategoryID": 5,
+    "IsDeleted": false,
+    "OpenForSuperUsers": false,
+    "OnlyAvailableToSuperUsers": false,
+    "OriginVersionID": 1013
   }
 ]

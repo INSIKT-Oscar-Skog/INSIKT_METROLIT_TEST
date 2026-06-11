@@ -35,10 +35,10 @@ begin try
         ,@ParentEventID = @EventIDStack
 
 
-	exec [dbo].[Create_FCProject]
-		@Type = @Type
-        ,@ParamList = @ParamList
-        ,@ParentEventID = @EventIDStack
+	-- exec [dbo].[Create_FCProject]
+	-- 	@Type = @Type
+    --     ,@ParamList = @ParamList
+    --     ,@ParentEventID = @EventIDStack
 
 
 	exec [dbo].[Update_FCProjectPropertyValues]
@@ -81,13 +81,17 @@ exec [dbo].[ETL_Fact_Projekt_Utilities]
         ,@ParamList = @ParamList
         ,@ParentEventID = @EventIDStack
 
- --  ETL_Fact_Projekt_Analys
+--
+-- ETL_Fact_Projekt_Analys
+--
 exec [dbo].[ETL_Fact_Projekt_Analysis]
 		@Type = @Type
         ,@ParamList = @ParamList
         ,@ParentEventID = @EventIDStack
 
---- Betalplan 
+--
+-- Betalplan 
+--
 exec [dbo].[ETL_Fact_Projekt_Betalplan_Calc]
 		@Type = @Type
         ,@ParamList = @ParamList
@@ -102,8 +106,9 @@ exec [dbo].[ETL_Fakturaunderlag_Betalplan]
         @Type = @Type
         ,@ParamList = @ParamList
         ,@ParentEventID = @EventIDStack
-
---- Budget
+--
+-- Budget
+--
 exec [dbo].[ETL_FCObject_JusteradProjektKalkyl]
         @Type = @Type
         ,@ParamList = @ParamList
@@ -114,7 +119,9 @@ exec [dbo].[ETL_Fact_Projekt_Budget]
         ,@ParamList = @ParamList
         ,@ParentEventID = @EventIDStack
 
-  ----- Inköp
+--
+-- Inköp
+--
 exec [dbo].[ETL_Fact_Projekt_Inköp]
 		@Type = @Type
         ,@ParamList = @ParamList

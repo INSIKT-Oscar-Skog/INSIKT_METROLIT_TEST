@@ -46,5 +46,11 @@
     "Caption": "Projekt",
     "FCTypeGroupID": 1,
     "SortOrder": 1000000
+  },
+  {
+    "ID": 9,
+    "Caption": "test",
+    "FCTypeGroupID": 1,
+    "SortOrder": 1000000
   }
 ]

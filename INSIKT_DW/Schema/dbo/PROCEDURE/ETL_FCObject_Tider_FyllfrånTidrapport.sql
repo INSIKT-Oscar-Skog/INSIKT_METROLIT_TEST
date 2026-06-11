@@ -228,6 +228,10 @@ exec [app].[SyncTable]
 	--
 	exec [dbo].[ETL_FCObject_Fakturaunderlag_Underlag_Tidrader_FyllFrånTider] @FCProjectID = @FCProjectID
 
+
+
+
+
 	exec app.LogEventStop @EventIDStack = @EventIDStack out
 	--------------------------------------------------------------------------
 	-- Stop

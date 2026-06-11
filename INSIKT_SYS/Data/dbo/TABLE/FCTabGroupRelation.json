@@ -90,12 +90,6 @@
     "SortOrder": 4
   },
   {
-    "ID": 26,
-    "FCTabGroupID": 7,
-    "FCTypeID": 2,
-    "SortOrder": 19
-  },
-  {
     "ID": 27,
     "FCTabGroupID": 7,
     "FCTypeID": 6,
@@ -106,5 +100,11 @@
     "FCTabGroupID": 3,
     "FCDashboardID": 2,
     "SortOrder": 8
+  },
+  {
+    "ID": 34,
+    "FCTabGroupID": 7,
+    "FCTypeID": 2,
+    "SortOrder": 19
   }
 ]

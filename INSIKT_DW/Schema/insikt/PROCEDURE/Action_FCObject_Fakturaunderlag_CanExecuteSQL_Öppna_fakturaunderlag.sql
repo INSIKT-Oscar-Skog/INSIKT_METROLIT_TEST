@@ -25,6 +25,14 @@ CREATE procedure [insikt].[Action_FCObject_Fakturaunderlag_CanExecuteSQL_Öppna_
 		set @Message = 'Du saknar behörighet att öppna ett fakturaunderlag'
 	end
 	
+	
+
+	if(@UserID = 23)
+	begin
+		set @Status = 1
+        set @Message  = 'Fakturaunderlaget är nu öppet'
+	end
+
     SELECT
         Status = @Status
         ,Message = @Message

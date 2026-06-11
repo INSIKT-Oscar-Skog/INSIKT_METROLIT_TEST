@@ -131,7 +131,7 @@ begin try
         ,[Amount] = gl.Amount
 		,[Beskrivning] = isnull(gl.vertext, 'Saknar beskrivning') -- Vet inte om det här är rätt fält.
         ,[Leverantörsfakturanummer] = gl.Referensnummer
-        ,[Bokningsstatus] = 'Definitiv'--case when gl.VerifikationstypID = 26 then 'Definitiv' when gl.VerifikationstypID = 25 then 'Preliminär' end  ## Vi tar bort det här just nu. Sen kommer vi ha enligt case.
+        ,[Bokningsstatus] = case when gl.VerifikationstypID = 26 then 'Definitiv' when gl.VerifikationstypID = 25 then 'Preliminär' end
 		,[Underlag] = underlag.[ID]
 		-- select top 10 * 
     from 

@@ -44,21 +44,19 @@ begin try
 
 	select
 		[ID]                        = justProjKalkyl.[ID]
-		,[FCObjectID]               = justProjKalkyl.[FCObjectID]
 		,[FCProjectID]              = justProjKalkyl.[FCProjectID]
 		,[FCVersionID]              = justProjKalkyl.[FCVersionID]
-		,[Property_Mängd]           = justProjKalkyl.[Property_Mängd]
-		,[Property_Just_Mängd]      = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Spill, 0)
 		,[Property_Totaltid]        = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Tid, 0)
-		,[Property_Arbetskostnad]   = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Tid, 0) * fcp.Timpris
-		,[Property_Materialkostnad] = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Spill, 0) * isnull(justProjKalkyl.Property_Material, 0)
+		,[Property_Arbetskostnad]   = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Tid, 0) * isnull(fcp.Timpris, 0)
+		,[Property_Materialkostnad] = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Material, 0)
 		,[Property_UE_kostnad]      = isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_UE, 0)
-		,[Property_Summa]           = (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Tid, 0) * fcp.Timpris)
-									+ (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Spill, 0) * isnull(justProjKalkyl.Property_Material, 0))
+		,[Property_Summa]           = (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Tid, 0) * isnull(fcp.Timpris, 0))
+									+ (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Material, 0))
 									+ (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_UE, 0))
 									+ (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Övrigt, 0))
 	into #FCObject_JusteradProjektKalkyl
-	from 
+	-- select *
+	from
 		insikt.FCObject_JusteraProjektKalkyl justProjKalkyl
 		inner join dw.base_FCProject fcp
 			on fcp.FCProjectID = justProjKalkyl.FCProjectID
@@ -80,18 +78,13 @@ begin try
 			)
 		)
 		-- and fcp.Timpris is not null -- Tror inte denna är relevant är timpris null så blir den null i budgeten också. Vi vill inte exkludera dessa poster.
-
-	-- select FCObjectID, FCProjectID, FCVersionID from #FCObject_JusteradProjektKalkyl  f
-	-- group by FCObjectID, FCProjectID, FCVersionID
-	-- having count(*) > 1
-	-- select * from #FCObject_JusteradProjektKalkyl f where fcprojectid = 8 and FCVersionID = 1006
 	
 		
 	exec app.SyncTable
 		@SourceTable = '#FCObject_JusteradProjektKalkyl'
 		,@TargetTable = 'insikt.FCObject_JusteraProjektKalkyl'
 		,@DeleteMode = 3 -- 3 = InsertUpdate utan delete
-		,@JoinColumns = 'FCObjectID, FCProjectID,FCVersionID'
+		,@JoinColumns = 'ID,FCProjectID,FCVersionID'
 
 	if @IncUpdate = 1
 	begin

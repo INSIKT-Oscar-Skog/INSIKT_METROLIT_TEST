@@ -52,6 +52,7 @@ begin try
 	declare @Fakturaunderlag int = (select [ValueNumeric] from #objectPropertyValues where [FCObjectPropertyID] = 248) --Fakturaunderlag
             ,@FakturaunderlagtypID int = (select [ValueNumeric] from #objectPropertyValues where [FCObjectPropertyID] = 249) --FakturaunderlagTypID
             ,@Underlag int = (select [ValueNumeric] from #objectPropertyValues where [FCObjectPropertyID] = 250) -- Underlag
+			,@Belopp_att_fakturera int = (select [ValueNumeric] from #objectPropertyValues where [FCObjectPropertyID] = 252) -- Underlag
 
     declare @Fakturaunderlagtyp nvarchar(150) = (select [DisplayName] from [dw].[base_Fakturaunderlagtyp] where [FakturaunderlagtypID] = @FakturaunderlagtypID)
    
@@ -109,6 +110,19 @@ begin try
         --
         print 'FCObject is changed (or created)'
 
+		if exists(
+		select 1
+		from #objectPropertyValues
+		where 
+			[FCObjectPropertyID] = 252 --Belopp att fakturera
+			and HasChanged = 1)
+
+		begin
+			update f
+			set f.Property_Belopp_utan_påslag = @Belopp_att_fakturera
+			from insikt.FCObject_Fakturaunderlagsrader f
+			where ID = @ID
+		end
 
 
 	
