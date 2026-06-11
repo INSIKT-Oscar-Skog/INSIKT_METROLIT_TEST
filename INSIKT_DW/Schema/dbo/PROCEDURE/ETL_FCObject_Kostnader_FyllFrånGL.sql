@@ -38,6 +38,7 @@ begin try
             ,[Property_DatumID] = gl.[postingdateid]
             ,[Property_Bokningsstatus] = 
                                         case 
+                                            when gl.[verifikationstypid] in (40) then 'Manuell'
                                             when gl.[verifikationstypid] in (37) then 'Definitiv'
                                             when gl.[verifikationstypid] in (36) then 'Makulerad'
                                             when gl.[verifikationstypid] in (25) then 'Preliminär'
@@ -94,14 +95,15 @@ begin try
             ,[HasChanged] = 0
             ,[Prioritet] =
                             case
-                                when gl.VerifikationstypID = 37 then 1  -- Definitiv
-                                when gl.VerifikationstypID = 36 then 2  -- Makulerad
-                                when gl.VerifikationstypID = 25 then 3  -- Preliminär
+                                when gl.VerifikationstypID = 40 then 1  -- Manuell ombokning leverantörsfakturor
+                                when gl.VerifikationstypID = 37 then 2  -- Definitiv
+                                when gl.VerifikationstypID = 36 then 3  -- Makulerad
+                                when gl.VerifikationstypID = 25 then 4  -- Preliminär
                                 else 99
                             end
         -- select top(20) *
         from 
-            dw.fact_generalledger gl
+            dw.fact_generalledger gl -- where gl.Löpnummer = '586879'
             inner join [dw].[base_FCProject] fcp on 
                 fcp.[ProjektID] = gl.[ProjektID]
             inner join dw.base_konto konto on
@@ -116,16 +118,15 @@ begin try
             fcpv.[ProcessIsWriteEnabled] = 1
             and
             (
-                gl.VerifikationstypID in (25, 36, 37)--, 36, 37) -- Preliminär, Makulerade, Definitiv
+                gl.VerifikationstypID in (25, 36, 37, 40) -- Preliminär, Makulerade, Definitiv, Manuell ombokning leverantörsfakturor
             )
             and
             (
                 konto.[Code] >= '4000'
                 and konto.[Code] <= '4999'
             )
-
-    ),
-    KostnaderHögstPrioritet as -- Högsta prioritet per faktura och löpnummer är det som tas med
+    )
+    ,KostnaderHögstPrioritet as -- Högsta prioritet per faktura och löpnummer är det som tas med
     (
         select kp.*
         from KostnaderPrioriterade kp
@@ -155,18 +156,6 @@ begin try
         -- befintlig rad ej manuellt ändrad -> ok att synca
         or isnull(k.HasChanged, 0) = 0
 
-        -- befintlig rad manuellt ändrad -> tillåt bara om inkommande är bättre status alltså högre prioritet (lägre siffra)
-        or ( -- Tror denna kan vara onödig eftersom de med lägre prioritet inte kommer in i KostnaderHögstPrioritet, men tar med den för att vara på den säkra sidan
-            isnull(k.HasChanged, 0) = 1
-            and khp.Prioritet <
-                case k.Property_Bokningsstatus
-                    when 'Definitiv'  then 1
-                    when 'Makulerad'  then 2
-                    when 'Preliminär' then 3
-                    else 99
-                end
-        )
-
     -- select * from #Kostnader where Property_Bokningsstatus = 'Makulerad'
 
     -- Ta bort de makulerade raderna de ska inte in i kostnader utan bara plocka bort preliminära kostnader som har blivit makulerade i GL.
@@ -182,9 +171,11 @@ begin try
         deleted.Property_Löpnummer,
         deleted.Property_Fakturanummer
     into #MakuleradeKostnader (Löpnummer, Fakturanummer)
-    where Property_Bokningsstatus = 'Makulerad';
+    where 
+        Property_Bokningsstatus = 'Makulerad';
 
     -- select * from #MakuleradeKostnader
+    -- select * from #Kostnader
 
     -- Ta bort de preliminära raderna från kostnader med samma fakturanummer och löpnummer som de makulerade raderna, de definitiva makulerade raderna ska inte tas bort utan bara de preliminära som har blivit makulerade i GL.
     delete k
@@ -196,6 +187,7 @@ begin try
     where
         k.Property_Bokningsstatus = 'Preliminär' -- Endast preliminära kostnader ska tas bort, de definitiva makulerade kostnaderna ska inte tas bort.
 
+    -- select * from #Kostnader where Property_Löpnummer = '586879'
 
     exec [app].[SyncTable]
         @SourceTable = '#Kostnader' -- Källtabell
@@ -213,7 +205,6 @@ begin try
                             where 
                                 sync_src.Property_Löpnummer = insikt.FCObject_Kostnader.Property_Löpnummer
                                 and sync_src.Property_Fakturanummer = insikt.FCObject_Kostnader.Property_Fakturanummer
-                                and sync_src.Property_Bokningsstatus <> ''Konverterade''
                             )'
         ,@SupressWarnings = 1 -- Ge ej varningar.
         ,@Debug = 0 -- Debugläge på eller av. Vid @Debug = 1 så skrivs synkroniserings-sqlen ut istället för att exekveras.
@@ -239,11 +230,11 @@ begin try
 	--
 	-- Fyll nu även Underlag Kostnadsrader
 	--
-	-- exec [dbo].[ETL_FCObject_Fakturaunderlag_Underlag_Kostnadsrader_FyllFrånKostnader]
-	-- 	@Type = @Type
-	-- 	,@ParamList = @ParamList
-	-- 	,@ParentEventID = @ParentEventID
-	-- 	,@FCProjectID = null -- Fullständig körning
+	exec [dbo].[ETL_FCObject_Fakturaunderlag_Underlag_Kostnadsrader_FyllFrånKostnader]
+		@Type = @Type
+		,@ParamList = @ParamList
+		,@ParentEventID = @ParentEventID
+		,@FCProjectID = null -- Fullständig körning
 
 	
 	exec app.LogEventStop @EventIDStack = @EventIDStack out
