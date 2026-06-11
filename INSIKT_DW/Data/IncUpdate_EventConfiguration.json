@@ -1008,6 +1008,28 @@
         ]
       },
       {
+        "EventID": 70,
+        "JobID": 1,
+        "Name": "Trigga procedur för räkna ut arvode i kostnader",
+        "Description": "Nya rader i triggervyn [dbo].[FCProject_TriggerIncUpdateEvent_Kostnader]",
+        "EventTriggerTypeID": "RowsExists",
+        "TriggerTable": "[dbo].[FCProject_TriggerIncUpdateEvent_Kostnader]",
+        "TriggerIdColumnName": "ID",
+        "CalculateProcedure": "[dbo].[ETL_FCObject_Kostnader_Arvode]",
+        "EventOrder": 10,
+        "EventPrio": 1,
+        "IsDisabled": false,
+        "ProcessEvents": [
+          
+        ],
+        "TriggeredByEvent": [
+          
+        ],
+        "TriggersEvent": [
+          
+        ]
+      },
+      {
         "EventID": 23,
         "JobID": 1,
         "Name": "Kontomappning i budget",

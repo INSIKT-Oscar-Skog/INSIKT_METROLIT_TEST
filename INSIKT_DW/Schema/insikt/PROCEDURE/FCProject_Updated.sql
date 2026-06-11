@@ -1,6 +1,7 @@
 ﻿
 
 
+
 CREATE PROCEDURE [insikt].[FCProject_Updated]
 	@FCProjectID int
 	,@UserID int
@@ -106,10 +107,14 @@ begin try
 			and ppv.HasChanged = 1
 		)
 	begin 
-		insert into dbo.FCProject_TriggerIncUpdateEvent(FCProjectID, TriggerEvent_Resultatsammanställning)
+		insert into dbo.FCproject_TriggerIncUpdateEvent(FCProjectID, TriggerEvent_Resultatsammanställning)
 		values (@FCProjectID, 1)
 	end
 
+	--
+	-- Räkna om betalplan
+	--select * from [insikt].[FCProjectEventCurrentConfiguration] where FCProjectEventID = 4
+	--
 	if exists(
 		select 1 
 		from #projectPropertyValues ppv
@@ -124,6 +129,10 @@ begin try
 		values (@FCProjectID, 1)
 	end
 
+	-- 
+	-- Räkna om budget
+	--select * from [insikt].[FCProjectEventCurrentConfiguration] where FCProjectEventID = 5
+	--
 	if exists(
 		select 1 
 		from #projectPropertyValues ppv
@@ -138,6 +147,43 @@ begin try
 		values (@FCProjectID, 1)
 	end
 
+	--
+	-- Räkna om kostnader
+	--select * from [insikt].[FCProjectEventCurrentConfiguration] where FCProjectEventID = 6
+	--
+	if exists(
+		select 1 
+		from #projectPropertyValues ppv
+			inner join [insikt].[FCProjectPropertyEventRelation] e on -- UE/UE-INST, Material, Konsult, Hjälpmedel enligt ab/abt 
+				e.FCProjectPropertyID = ppv.FCProjectPropertyID
+		where 
+			e.FCProjectEventID = 6 -- Räkna om kostnader
+			and ppv.HasChanged = 1
+		)
+	begin 
+		insert into dbo.FCProject_TriggerIncUpdateEvent(FCProjectID, TriggerEvent_FCProject_Kostnader)
+		values (@FCProjectID, 1)
+	end
+
+	--
+	-- Räkna om kontraktssumma och summera upp till huvudprojekt
+	--select * from [insikt].[FCProjectEventCurrentConfiguration] where FCProjectEventID = 7
+	--
+	if exists(
+		select 1 
+		from #projectPropertyValues ppv
+			inner join [insikt].[FCProjectPropertyEventRelation] e on -- Kontraktssumma
+				e.FCProjectPropertyID = ppv.FCProjectPropertyID
+		where 
+			e.FCProjectEventID = 7 -- Summera om kontraktssumman till huvudprojekt
+			and ppv.HasChanged = 1
+		)
+	begin 
+		insert into dbo.FCProject_TriggerIncUpdateEvent(FCProjectID, TriggerEvent_FCProject_Kontaktssumma)
+		values (@FCProjectID, 1)
+	end
+
+	-- exec dbo.Create_FCProject_UpdateFCRole_ProjectProperties --För att trigga procedur när Övriga medlemmar väljs på projektkort
 
 	exec app.LogEventStop @EventIDStack = @EventIDStack out
 --------------------------------------------------------------------------
