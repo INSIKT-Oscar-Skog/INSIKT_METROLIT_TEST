@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE view [insikt].[FCProject_Versions] as
 with Versions as (
 select 
@@ -103,3 +107,4 @@ from INSIKT_METROLIT_SYS.dbo.FCProject p
         p.ID = firstV.FCProjectID
 
 
+GO

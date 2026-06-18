@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[DTD_FCObject_Kostnader] (
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[DTD_FCObject_Kostnader] (
 		@ID int
 		,@UserID int
 	)
@@ -37,3 +41,4 @@
 
 		where ID = @ID
 
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[LogEvent]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[LogEvent]
 (
 	 @ETLID int = null
 	,@EventObject nvarchar(255)
@@ -76,3 +80,4 @@ values
 )
 
 return scope_identity()
+GO

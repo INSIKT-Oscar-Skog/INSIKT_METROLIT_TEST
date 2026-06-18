@@ -1,4 +1,8 @@
-﻿CREATE function [app].[Day]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[Day]
 (
 	@DateID int
 ) returns int 
@@ -10,3 +14,4 @@ begin
 		@DateID % 100
 	)
 end
+GO

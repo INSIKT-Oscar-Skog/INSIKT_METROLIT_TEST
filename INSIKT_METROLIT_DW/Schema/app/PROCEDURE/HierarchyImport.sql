@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[HierarchyImport] 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[HierarchyImport] 
 (
 	@HierarchyData xml
 	,@IgnoreWarnings bit = 0
@@ -606,3 +610,4 @@ begin catch
 	if @TranCount = 0 and @@trancount > 0 rollback tran
 	exec app.ReThrowError
 end catch
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 --
 -- Eventhantering för FCObject: Dagbok
 --
@@ -256,3 +260,4 @@ end catch
   
 
 
+GO

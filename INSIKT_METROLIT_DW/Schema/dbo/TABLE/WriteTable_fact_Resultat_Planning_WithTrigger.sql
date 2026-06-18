@@ -1,1 +1,17 @@
-﻿CREATE TABLE [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger](	 [PlanningAmount_0] FLOAT NULL	,[PlanningQuantity_1] FLOAT NULL	,[KontoID_2] INT NULL	,[PlanningVersionID_3] INT NULL	,[DateID_4] INT NULL	,[Organisation_LeafID_5] INT NULL	,[BolagID_6] INT NULL	,[MS_AUDIT_TIME_7] DATETIME NULL	,[MS_AUDIT_USER_8] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger](
+	[PlanningAmount_0] [float] NULL,
+	[PlanningQuantity_1] [float] NULL,
+	[KontoID_2] [int] NULL,
+	[PlanningVersionID_3] [int] NULL,
+	[DateID_4] [int] NULL,
+	[Organisation_LeafID_5] [int] NULL,
+	[BolagID_6] [int] NULL,
+	[MS_AUDIT_TIME_7] [datetime] NULL,
+	[MS_AUDIT_USER_8] [nvarchar](255) NULL
+) ON [PRIMARY]
+
+GO

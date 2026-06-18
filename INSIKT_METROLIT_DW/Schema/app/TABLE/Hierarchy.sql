@@ -1,1 +1,16 @@
-﻿CREATE TABLE [app].[Hierarchy](	 [HierarchyID] INT NOT NULL IDENTITY(1,1)	,[Name] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Caption] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NULL	,[Description] NVARCHAR(500) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK_app_Hierarchy] PRIMARY KEY CLUSTERED([HierarchyID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [app].[Hierarchy](
+	[HierarchyID] [int] IDENTITY(1,1) NOT NULL,
+	[Name] [nvarchar](150) NOT NULL,
+	[Caption] [nvarchar](150) NULL,
+	[Description] [nvarchar](500) NULL,
+ CONSTRAINT [PK_app_Hierarchy] PRIMARY KEY CLUSTERED 
+(
+	[HierarchyID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[LogEventStart]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[LogEventStart]
 (
 	
 	
@@ -95,3 +99,4 @@ commit tran
 exec app.StackPushInt @LogID, @EventIDStack out
 
 return @LogID
+GO

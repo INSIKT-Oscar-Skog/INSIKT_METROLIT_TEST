@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 --
 -- Eventhantering för FCObject: ROT
 --
@@ -265,3 +269,4 @@ end catch
   
 
 
+GO

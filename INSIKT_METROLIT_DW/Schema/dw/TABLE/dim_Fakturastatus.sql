@@ -1,1 +1,31 @@
-﻿CREATE TABLE [dw].[dim_Fakturastatus](	 [L0_ID] INT NOT NULL	,[L0_DisplayName] NVARCHAR(500) COLLATE Finnish_Swedish_CI_AS NULL	,[L0_Sort] BIGINT NOT NULL	,[Fakturastatus_LeafID] INT NOT NULL	,[Fakturastatus_DisplayName] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NULL	,[FakturastatusID] INT NOT NULL	,[CreatedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL CONSTRAINT [DF__dim_Faktu__Creat__76625E5B] DEFAULT(suser_name())	,[CreatedDate] DATETIME NOT NULL CONSTRAINT [DF__dim_Faktu__Creat__77568294] DEFAULT(getdate())	,[ModifiedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[ModifiedDate] DATETIME NULL	, CONSTRAINT [PK_dim_Fakturastatus] PRIMARY KEY CLUSTERED([FakturastatusID] ASC))ALTER TABLE [dw].[dim_Fakturastatus] WITH CHECK ADD CONSTRAINT [FK_dim_Fakturastatus_Fakturastatus] FOREIGN KEY([FakturastatusID]) REFERENCES [dw].[base_Fakturastatus] ([FakturastatusID])ALTER TABLE [dw].[dim_Fakturastatus] CHECK CONSTRAINT [FK_dim_Fakturastatus_Fakturastatus]GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[dim_Fakturastatus](
+	[L0_ID] [int] NOT NULL,
+	[L0_DisplayName] [nvarchar](500) NULL,
+	[L0_Sort] [bigint] NOT NULL,
+	[Fakturastatus_LeafID] [int] NOT NULL,
+	[Fakturastatus_DisplayName] [nvarchar](150) NULL,
+	[FakturastatusID] [int] NOT NULL,
+	[CreatedBy] [nvarchar](50) NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedBy] [nvarchar](50) NULL,
+	[ModifiedDate] [datetime] NULL,
+ CONSTRAINT [PK_dim_Fakturastatus] PRIMARY KEY CLUSTERED 
+(
+	[FakturastatusID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [dw].[dim_Fakturastatus] ADD  DEFAULT (suser_name()) FOR [CreatedBy]
+GO
+ALTER TABLE [dw].[dim_Fakturastatus] ADD  DEFAULT (getdate()) FOR [CreatedDate]
+GO
+ALTER TABLE [dw].[dim_Fakturastatus]  WITH CHECK ADD  CONSTRAINT [FK_dim_Fakturastatus_Fakturastatus] FOREIGN KEY([FakturastatusID])
+REFERENCES [dw].[base_Fakturastatus] ([FakturastatusID])
+GO
+ALTER TABLE [dw].[dim_Fakturastatus] CHECK CONSTRAINT [FK_dim_Fakturastatus_Fakturastatus]
+GO

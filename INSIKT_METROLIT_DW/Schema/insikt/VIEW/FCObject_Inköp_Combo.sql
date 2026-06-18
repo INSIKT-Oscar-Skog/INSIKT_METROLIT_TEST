@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -99,3 +103,4 @@ CREATE view [insikt].[FCObject_Inköp_Combo] as
 		,[KontoID] 
 
 
+GO

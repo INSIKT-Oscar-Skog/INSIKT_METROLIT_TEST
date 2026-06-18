@@ -1,4 +1,8 @@
-﻿CREATE view [dw].[fact_Projekt_Lyftplan_Analysis_FactCDC] as 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [dw].[fact_Projekt_Lyftplan_Analysis_FactCDC] as 
 (
 	select
 		[CDC_ID] = f.[CDC_ID]
@@ -16,3 +20,4 @@
 
 )
 
+GO

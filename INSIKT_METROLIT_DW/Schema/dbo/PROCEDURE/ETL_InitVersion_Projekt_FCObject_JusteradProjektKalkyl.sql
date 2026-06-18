@@ -1,4 +1,8 @@
-﻿CREATE procedure [dbo].[ETL_InitVersion_Projekt_FCObject_JusteradProjektKalkyl]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [dbo].[ETL_InitVersion_Projekt_FCObject_JusteradProjektKalkyl]
 (
 	@Type nvarchar(4000) = null
 	,@ParamList nvarchar(4000) = null	
@@ -306,3 +310,4 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+GO

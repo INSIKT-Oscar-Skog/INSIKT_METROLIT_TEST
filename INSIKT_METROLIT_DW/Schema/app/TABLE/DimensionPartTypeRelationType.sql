@@ -1,1 +1,18 @@
-﻿CREATE TABLE [app].[DimensionPartTypeRelationType](	 [DimensionPartTypeRelationTypeID] VARCHAR(3) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Description] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK__Dimensio__AF660F8245B8BDDE] PRIMARY KEY CLUSTERED([DimensionPartTypeRelationTypeID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [app].[DimensionPartTypeRelationType](
+	[DimensionPartTypeRelationTypeID] [varchar](3) NOT NULL,
+	[Description] [nvarchar](255) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[DimensionPartTypeRelationTypeID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO

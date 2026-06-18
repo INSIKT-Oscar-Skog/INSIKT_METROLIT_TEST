@@ -1,4 +1,31 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Analysis](	 [FCProjectID] INT NOT NULL	,[KontoID] INT NOT NULL	,[AktuellPrognos] NUMERIC NULL	,[PrevPrognos] NUMERIC NULL	,[AktuellÄta] NUMERIC NULL	,[PrevÄta] NUMERIC NULL	,[AktuellBudget] NUMERIC NULL	,[PrevBudget] NUMERIC NULL	,[AktuellInköp] NUMERIC NULL	,[PrevInköp] NUMERIC NULL	, CONSTRAINT [PK_fact_Projekt_Analysis] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [KontoID] ASC))GOcreate trigger [CDC_fact_Projekt_Analysis_to_fact_Projekt_Analysis_FactCDC] on dw.fact_Projekt_Analysis for 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Analysis](
+	[FCProjectID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[AktuellPrognos] [numeric](28, 8) NULL,
+	[PrevPrognos] [numeric](28, 8) NULL,
+	[AktuellÄta] [numeric](28, 8) NULL,
+	[PrevÄta] [numeric](28, 8) NULL,
+	[AktuellBudget] [numeric](28, 8) NULL,
+	[PrevBudget] [numeric](28, 8) NULL,
+	[AktuellInköp] [numeric](28, 8) NULL,
+	[PrevInköp] [numeric](28, 8) NULL,
+ CONSTRAINT [PK_fact_Projekt_Analysis] PRIMARY KEY CLUSTERED 
+(
+	[FCProjectID] ASC,
+	[KontoID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create trigger [CDC_fact_Projekt_Analysis_to_fact_Projekt_Analysis_FactCDC] on dw.fact_Projekt_Analysis for 
 	insert, update, delete as
 begin
 	set nocount on
@@ -62,4 +89,7 @@ begin
 	from
 		inserted f		
 	
-endGO
+end
+GO
+ALTER TABLE [dw].[fact_Projekt_Analysis] ENABLE TRIGGER [CDC_fact_Projekt_Analysis_to_fact_Projekt_Analysis_FactCDC]
+GO

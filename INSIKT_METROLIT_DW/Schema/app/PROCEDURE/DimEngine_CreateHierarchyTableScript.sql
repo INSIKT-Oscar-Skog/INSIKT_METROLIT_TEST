@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[DimEngine_CreateHierarchyTableScript]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[DimEngine_CreateHierarchyTableScript]
 (
 	@SQL nvarchar(max) out
 	,@HierarchyID int	
@@ -26,3 +30,4 @@ order by
 
 select @SQL = @SQL +
 		')' + @NewLine
+GO

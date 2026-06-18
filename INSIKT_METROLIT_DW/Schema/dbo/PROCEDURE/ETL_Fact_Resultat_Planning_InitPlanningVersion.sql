@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [dbo].[ETL_Fact_Resultat_Planning_InitPlanningVersion] 
 (
 	@Type nvarchar(4000) = null
@@ -170,3 +174,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

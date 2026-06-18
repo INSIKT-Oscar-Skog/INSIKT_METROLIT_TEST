@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [dw].[fact_Projekt_Periodisering_Planning_Underlag_ManuellaMånader_Backup] as
@@ -20,3 +24,4 @@ group by
     ,[f].[MonthID]
 	,[f].[KontoID]
 
+GO

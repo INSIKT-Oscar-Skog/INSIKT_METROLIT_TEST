@@ -1,11 +1,16 @@
-[
+﻿[
   {
     "ID": 1,
     "DataSourceID": 1,
     "DimensionName": "Resultatkonto",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 2,
@@ -13,7 +18,12 @@
     "DimensionName": "Avdelning",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 3,
@@ -21,7 +31,12 @@
     "DimensionName": "Projekt",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 4,
@@ -29,7 +44,12 @@
     "DimensionName": "Transaktionstyp",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 5,
@@ -37,7 +57,12 @@
     "DimensionName": "Datum",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 6,
@@ -45,7 +70,12 @@
     "DimensionName": "Organisation",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 7,
@@ -53,7 +83,12 @@
     "DimensionName": "Planeringsversion",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 8,
@@ -61,7 +96,12 @@
     "DimensionName": "Balanskonto",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 9,
@@ -69,7 +109,12 @@
     "DimensionName": "Security Member Access Users",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 10,
@@ -77,8 +122,12 @@
     "DimensionName": "Projektplanering",
     "DisableCache": false,
     "GeographyEnabled": false,
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
     "FCTypeID": 2,
-    "IsProjectDimension": true
+    "IsProjectDimension": true,
+    "RootNodeCaption": null
   },
   {
     "ID": 11,
@@ -86,7 +135,12 @@
     "DimensionName": "Projektplaneringsversion",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 12,
@@ -94,7 +148,12 @@
     "DimensionName": "Resultatkonto",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 13,
@@ -102,7 +161,12 @@
     "DimensionName": "Projekt",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 14,
@@ -110,7 +174,12 @@
     "DimensionName": "Datum",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 15,
@@ -118,7 +187,12 @@
     "DimensionName": "Konto",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 16,
@@ -126,7 +200,12 @@
     "DimensionName": "Planeringsperiod",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 17,
@@ -134,7 +213,12 @@
     "DimensionName": "Projektkonto",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 18,
@@ -142,8 +226,12 @@
     "DimensionName": "INSIKTProjekt",
     "DisableCache": false,
     "GeographyEnabled": false,
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
     "FCTypeID": 2,
-    "IsProjectDimension": true
+    "IsProjectDimension": true,
+    "RootNodeCaption": null
   },
   {
     "ID": 19,
@@ -151,7 +239,12 @@
     "DimensionName": "Kundfaktura",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 20,
@@ -159,7 +252,12 @@
     "DimensionName": "Measures",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 21,
@@ -167,7 +265,12 @@
     "DimensionName": "Datum",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 22,
@@ -175,7 +278,12 @@
     "DimensionName": "Datum Calc",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 23,
@@ -183,7 +291,12 @@
     "DimensionName": "Fakturastatus",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 24,
@@ -191,7 +304,12 @@
     "DimensionName": "Leverantörfaktura",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 25,
@@ -199,7 +317,12 @@
     "DimensionName": "Projektkonto",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 26,
@@ -207,7 +330,12 @@
     "DimensionName": "Projektplaneringsversion",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 27,
@@ -215,7 +343,12 @@
     "DimensionName": "Anställd",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   },
   {
     "ID": 28,
@@ -223,6 +356,11 @@
     "DimensionName": "Resultatsammanställning",
     "DisableCache": false,
     "GeographyEnabled": false,
-    "IsProjectDimension": false
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   }
 ]

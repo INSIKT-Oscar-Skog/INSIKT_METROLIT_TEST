@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -15,3 +19,4 @@ CREATE view [dw].[fact_Projekt_Prognos_Tider_Sourceview] as
 	where isnull(IsDeleted, 0) = 0
 
 
+GO

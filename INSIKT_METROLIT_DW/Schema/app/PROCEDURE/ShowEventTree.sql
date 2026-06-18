@@ -1,4 +1,8 @@
-﻿--select * from DSS_ShowEventTree order by TreeOrder
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+--select * from DSS_ShowEventTree order by TreeOrder
 CREATE procedure [app].[ShowEventTree] 
 (
 	@ETLID int = null
@@ -69,3 +73,4 @@ from
 			err.EventID = e.ID
 order by
 	TreeOrder
+GO

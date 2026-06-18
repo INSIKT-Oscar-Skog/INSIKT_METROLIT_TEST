@@ -1,1 +1,47 @@
-﻿CREATE TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_Tidrader](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCObjectID] INT NULL	,[FCProjectID] INT NOT NULL	,[CreatedByUserID] INT NOT NULL	,[CreatedDate] DATETIME NOT NULL	,[ModifiedByUserID] INT NULL	,[ModifiedDate] DATETIME NULL	,[IsExternal] BIT NULL	,[IsReadOnly] BIT NULL	,[IsDeleted] BIT NULL	,[Property_Underlag_tid] INT NULL	,[Property_Datum] DATE NULL	,[Property_AnställdID] INT NULL	,[Property_KontoID] INT NULL	,[Property_Antal] DECIMAL(28,8) NULL	,[Property_Ej_fakturerbar_tid] DECIMAL(28,8) NULL	,[Property_Fakturerbar_tid] DECIMAL(28,8) NULL	,[Property_A_pris] DECIMAL(28,8) NULL	,[Property_Belopp_att_fakturera] DECIMAL(28,8) NULL	,[Property_Inkludera] BIT NULL	,[Property_Referensnyckel] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_ÄTA] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_HasChanged] INT NULL	, CONSTRAINT [PK_FCObject_Fakturaunderlag_Underlag_Tidrader] PRIMARY KEY CLUSTERED([ID] ASC))CREATE NONCLUSTERED INDEX [IX_FCObject_Fakturaunderlag_Underlag_Tidrader_FCObjectID] ON [insikt].[FCObject_Fakturaunderlag_Underlag_Tidrader] ([FCObjectID] ASC)CREATE UNIQUE NONCLUSTERED INDEX [IX_FCObject_Fakturaunderlag_Underlag_Tidrader_FCObjectID_Unique] ON [insikt].[FCObject_Fakturaunderlag_Underlag_Tidrader] ([FCObjectID] ASC)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_Tidrader](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCObjectID] [int] NULL,
+	[FCProjectID] [int] NOT NULL,
+	[CreatedByUserID] [int] NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedByUserID] [int] NULL,
+	[ModifiedDate] [datetime] NULL,
+	[IsExternal] [bit] NULL,
+	[IsReadOnly] [bit] NULL,
+	[IsDeleted] [bit] NULL,
+	[Property_Underlag_tid] [int] NULL,
+	[Property_Datum] [date] NULL,
+	[Property_AnställdID] [int] NULL,
+	[Property_KontoID] [int] NULL,
+	[Property_Antal] [decimal](28, 8) NULL,
+	[Property_Ej_fakturerbar_tid] [decimal](28, 8) NULL,
+	[Property_Fakturerbar_tid] [decimal](28, 8) NULL,
+	[Property_A_pris] [decimal](28, 8) NULL,
+	[Property_Belopp_att_fakturera] [decimal](28, 8) NULL,
+	[Property_Inkludera] [bit] NULL,
+	[Property_Referensnyckel] [nvarchar](1000) NULL,
+	[Property_ÄTA] [nvarchar](1000) NULL,
+	[Property_HasChanged] [int] NULL,
+ CONSTRAINT [PK_FCObject_Fakturaunderlag_Underlag_Tidrader] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+CREATE NONCLUSTERED INDEX [IX_FCObject_Fakturaunderlag_Underlag_Tidrader_FCObjectID] ON [insikt].[FCObject_Fakturaunderlag_Underlag_Tidrader]
+(
+	[FCObjectID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+CREATE UNIQUE NONCLUSTERED INDEX [IX_FCObject_Fakturaunderlag_Underlag_Tidrader_FCObjectID_Unique] ON [insikt].[FCObject_Fakturaunderlag_Underlag_Tidrader]
+(
+	[FCObjectID] ASC
+)
+WHERE ([FCObjectID] IS NOT NULL)
+WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO

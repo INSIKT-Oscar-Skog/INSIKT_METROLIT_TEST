@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 --
 -- Eventhantering för FCObject: ' + FCObject_EventValidation_Dagbok (övriga noteringar)'
 --
@@ -118,3 +122,4 @@ begin catch
 end catch
 
 
+GO

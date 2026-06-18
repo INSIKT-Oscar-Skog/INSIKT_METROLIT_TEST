@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ControlName": "2e357ea0-f67c-42e2-bd21-3d1f4da8f9ca",
     "ParentControlName": "Project",
@@ -7,6 +7,7 @@
   },
   {
     "ControlName": "Admin",
+    "ParentControlName": null,
     "SortOrder": 8,
     "IsSystemArticle": true
   },
@@ -210,11 +211,13 @@
   },
   {
     "ControlName": "Ai",
+    "ParentControlName": null,
     "SortOrder": 2,
     "IsSystemArticle": true
   },
   {
     "ControlName": "Analysis",
+    "ParentControlName": null,
     "SortOrder": 3,
     "IsSystemArticle": true
   },
@@ -586,16 +589,19 @@
   },
   {
     "ControlName": "Contact",
+    "ParentControlName": null,
     "SortOrder": 13,
     "IsSystemArticle": true
   },
   {
     "ControlName": "Feedback",
+    "ParentControlName": null,
     "SortOrder": 11,
     "IsSystemArticle": true
   },
   {
     "ControlName": "General",
+    "ParentControlName": null,
     "SortOrder": 1,
     "IsSystemArticle": true
   },
@@ -655,21 +661,25 @@
   },
   {
     "ControlName": "Modules",
+    "ParentControlName": null,
     "SortOrder": 9,
     "IsSystemArticle": true
   },
   {
     "ControlName": "News",
+    "ParentControlName": null,
     "SortOrder": 10,
     "IsSystemArticle": true
   },
   {
     "ControlName": "PersonalInformation",
+    "ParentControlName": null,
     "SortOrder": 12,
     "IsSystemArticle": true
   },
   {
     "ControlName": "Planning",
+    "ParentControlName": null,
     "SortOrder": 4,
     "IsSystemArticle": true
   },
@@ -777,6 +787,7 @@
   },
   {
     "ControlName": "Plugin",
+    "ParentControlName": null,
     "SortOrder": 7,
     "IsSystemArticle": true
   },
@@ -794,6 +805,7 @@
   },
   {
     "ControlName": "Project",
+    "ParentControlName": null,
     "SortOrder": 5,
     "IsSystemArticle": true
   },
@@ -913,6 +925,7 @@
   },
   {
     "ControlName": "Scorecard",
+    "ParentControlName": null,
     "SortOrder": 6,
     "IsSystemArticle": true
   },

@@ -1,4 +1,8 @@
-﻿create procedure [app].[StackPushInt]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure [app].[StackPushInt]
 (
 	@Value int
 	,@IntBuffer varbinary(max) output
@@ -8,3 +12,4 @@ if @IntBuffer is null
 	set @IntBuffer = cast(@Value as binary(4))
 else	
 	set @IntBuffer = @IntBuffer +  cast(@Value as binary(4))
+GO

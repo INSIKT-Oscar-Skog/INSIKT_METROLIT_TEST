@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 -- ==========================================================================================
 -- Author:		twoday INSIKT
@@ -130,3 +134,4 @@ begin catch
 end catch
 
 
+GO

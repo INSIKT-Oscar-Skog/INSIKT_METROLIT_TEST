@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -121,3 +125,4 @@ from [INSIKT_METROLIT_SYS].[dbo].[FCProjectUserRelation] fcProjectRel
 
 
 
+GO

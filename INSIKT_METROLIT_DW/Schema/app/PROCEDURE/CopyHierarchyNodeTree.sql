@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[CopyHierarchyNodeTree]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[CopyHierarchyNodeTree]
 (
 	@SourceNodeID int
 	,@TargetParentID int
@@ -91,3 +95,4 @@ while @ChildNodeID is not null
 
 
 return @NewNodeID
+GO

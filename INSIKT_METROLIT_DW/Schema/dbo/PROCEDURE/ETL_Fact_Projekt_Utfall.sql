@@ -1,4 +1,8 @@
-﻿--select top 20 * from app.eventlog order by 1 desc
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+--select top 20 * from app.eventlog order by 1 desc
 
 -- ==========================================================================================
 -- Author:		twoday INSIKT
@@ -123,3 +127,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

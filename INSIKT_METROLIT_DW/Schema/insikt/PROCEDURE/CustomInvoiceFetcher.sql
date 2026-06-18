@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[CustomInvoiceFetcher]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[CustomInvoiceFetcher]
 (
 	@FetcherID varchar(50)
 	,@FetcherParams nvarchar(max)
@@ -196,3 +200,4 @@ begin catch
 
 	exec app.ReThrowError
 end catch
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
  
 
@@ -25,3 +29,4 @@ where
 	f.ExistsInWriteTable = 0
 	and f.IncUpdate = 0
 
+GO

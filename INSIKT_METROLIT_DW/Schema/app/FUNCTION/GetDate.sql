@@ -1,4 +1,8 @@
-﻿CREATE function [app].[GetDate]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[GetDate]
 (
 	@dateID int
 ) returns datetime 
@@ -12,3 +16,4 @@ begin
 		--datefromparts(@dateID / 10000, @dateID / 100 % 100, @dateID % 100)
 	)
 end
+GO

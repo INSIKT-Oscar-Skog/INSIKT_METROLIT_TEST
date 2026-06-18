@@ -1,1 +1,18 @@
-﻿CREATE TABLE [insikt].[xxxx_UpdatedParam](	 [FCObjectRadID] INT NULL	,[EventName] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[FCObjectID] INT NULL	,[FCVersionID] INT NULL	,[KontoMappning] INT NULL	,[Old_KontoMappning] INT NULL	,[UE] DECIMAL(28,8) NULL	,[Old_UE] DECIMAL(28,8) NULL	,[Summa] DECIMAL(28,8) NULL	,[Old_Summa] DECIMAL(28,8) NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[xxxx_UpdatedParam](
+	[FCObjectRadID] [int] NULL,
+	[EventName] [nvarchar](50) NULL,
+	[FCObjectID] [int] NULL,
+	[FCVersionID] [int] NULL,
+	[KontoMappning] [int] NULL,
+	[Old_KontoMappning] [int] NULL,
+	[UE] [decimal](28, 8) NULL,
+	[Old_UE] [decimal](28, 8) NULL,
+	[Summa] [decimal](28, 8) NULL,
+	[Old_Summa] [decimal](28, 8) NULL
+) ON [PRIMARY]
+
+GO

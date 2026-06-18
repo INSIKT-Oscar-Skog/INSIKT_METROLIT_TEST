@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[PrintMax]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[PrintMax]
 (
 	@str nvarchar(max)
 )
@@ -47,3 +51,4 @@ begin
 	if len(@str) > 0
 		print @str	
 end
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[IncUpdate_Manage_Job]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[IncUpdate_Manage_Job]
 (
     --
     -- Action:
@@ -282,3 +286,4 @@ begin catch
     exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
     exec app.ReThrowError
 end CATCH
+GO

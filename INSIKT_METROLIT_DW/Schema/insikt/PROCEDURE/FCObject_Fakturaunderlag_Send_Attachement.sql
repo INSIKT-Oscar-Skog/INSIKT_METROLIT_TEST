@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE proc [insikt].[FCObject_Fakturaunderlag_Send_Attachement]
 (
@@ -543,3 +547,4 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+GO

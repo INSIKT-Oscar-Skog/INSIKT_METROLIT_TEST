@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "DataSourceID": 1,
@@ -10,6 +10,7 @@
     "ID": 2,
     "DataSourceID": 1,
     "MeasureGroup": "Resultat - Planering - INSIKT",
+    "DTDQuery": null,
     "DTDMethodID": 1
   },
   {
@@ -30,36 +31,42 @@
     "ID": 5,
     "DataSourceID": 1,
     "MeasureGroup": "SecurityMemberAccess_Organisation",
+    "DTDQuery": null,
     "DTDMethodID": 1
   },
   {
     "ID": 6,
     "DataSourceID": 2,
     "MeasureGroup": "Projektplanering",
+    "DTDQuery": null,
     "DTDMethodID": 1
   },
   {
     "ID": 7,
     "DataSourceID": 2,
     "MeasureGroup": "Utfall",
+    "DTDQuery": null,
     "DTDMethodID": 1
   },
   {
     "ID": 8,
     "DataSourceID": 2,
     "MeasureGroup": "Fact Projekt ÄTA",
+    "DTDQuery": null,
     "DTDMethodID": 3
   },
   {
     "ID": 9,
     "DataSourceID": 2,
     "MeasureGroup": "Fact Projekt Utfall",
+    "DTDQuery": null,
     "DTDMethodID": 3
   },
   {
     "ID": 10,
     "DataSourceID": 2,
     "MeasureGroup": "Projekt Budget",
+    "DTDQuery": null,
     "DTDMethodID": 3
   },
   {

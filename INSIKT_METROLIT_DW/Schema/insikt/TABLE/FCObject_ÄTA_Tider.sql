@@ -1,1 +1,43 @@
-﻿CREATE TABLE [insikt].[FCObject_ÄTA_Tider](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCObjectID] INT NULL	,[FCProjectID] INT NOT NULL	,[CreatedByUserID] INT NOT NULL	,[CreatedDate] DATETIME NOT NULL	,[ModifiedByUserID] INT NULL	,[ModifiedDate] DATETIME NULL	,[IsExternal] BIT NULL	,[IsReadOnly] BIT NULL	,[IsDeleted] BIT NULL	,[Property_TiderID] INT NULL	,[Property_ÄTAID] INT NULL	,[Property_ÄtatypID] INT NULL	,[Property_Namn] NVARCHAR(250) COLLATE Finnish_Swedish_CI_AS NULL	, CONSTRAINT [PK_FCObject_ÄTA_Tider] PRIMARY KEY NONCLUSTERED([ID] ASC))CREATE CLUSTERED INDEX [IX_FCObject_ÄTA_Tider_ClusteredIndex] ON [insikt].[FCObject_ÄTA_Tider] ([FCProjectID] ASC)CREATE NONCLUSTERED INDEX [IX_FCObject_ÄTA_Tider_FCObjectID] ON [insikt].[FCObject_ÄTA_Tider] ([FCObjectID] ASC)CREATE UNIQUE NONCLUSTERED INDEX [IX_FCObject_ÄTA_Tider_FCObjectID_Unique] ON [insikt].[FCObject_ÄTA_Tider] ([FCObjectID] ASC)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[FCObject_ÄTA_Tider](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCObjectID] [int] NULL,
+	[FCProjectID] [int] NOT NULL,
+	[CreatedByUserID] [int] NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedByUserID] [int] NULL,
+	[ModifiedDate] [datetime] NULL,
+	[IsExternal] [bit] NULL,
+	[IsReadOnly] [bit] NULL,
+	[IsDeleted] [bit] NULL,
+	[Property_TiderID] [int] NULL,
+	[Property_ÄTAID] [int] NULL,
+	[Property_ÄtatypID] [int] NULL,
+	[Property_Namn] [nvarchar](250) NULL,
+ CONSTRAINT [PK_FCObject_ÄTA_Tider] PRIMARY KEY NONCLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+CREATE CLUSTERED INDEX [IX_FCObject_ÄTA_Tider_ClusteredIndex] ON [insikt].[FCObject_ÄTA_Tider]
+(
+	[FCProjectID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+CREATE NONCLUSTERED INDEX [IX_FCObject_ÄTA_Tider_FCObjectID] ON [insikt].[FCObject_ÄTA_Tider]
+(
+	[FCObjectID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+CREATE UNIQUE NONCLUSTERED INDEX [IX_FCObject_ÄTA_Tider_FCObjectID_Unique] ON [insikt].[FCObject_ÄTA_Tider]
+(
+	[FCObjectID] ASC
+)
+WHERE ([FCObjectID] IS NOT NULL)
+WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO

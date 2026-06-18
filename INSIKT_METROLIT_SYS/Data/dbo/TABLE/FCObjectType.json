@@ -1,15 +1,22 @@
-[
+﻿[
   {
     "ID": 1,
     "Name": "FCVersion Properties",
     "IsStandAlone": true,
     "IsHidden": true,
     "IsDeleted": false,
+    "SystemDescription": null,
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
+    "DWDatabase": null,
+    "DWSchema": null,
+    "DWTable": null,
     "Compact": false,
     "SmartColumnWidths": false,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 2,
@@ -19,6 +26,7 @@
     "IsDeleted": false,
     "SystemDescription": "Änvänds för registrering av ÄTA mot beställare",
     "ScopeToFCVersion": true,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "ÄTA",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -26,7 +34,8 @@
     "DWTable": "FCObject_ÄTA",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 3,
@@ -38,12 +47,14 @@
     "ScopeToFCVersion": true,
     "ParentID": 2,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_ÄTA_rader",
     "Compact": true,
     "SmartColumnWidths": false,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 4,
@@ -53,13 +64,16 @@
     "IsDeleted": false,
     "SystemDescription": "Används för registrering av ÄTA mot underentreprenör",
     "ScopeToFCVersion": true,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_ÄTA_UE",
     "Compact": true,
     "SmartColumnWidths": false,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 5,
@@ -71,12 +85,14 @@
     "ScopeToFCVersion": true,
     "ParentID": 4,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_ÄTA_rader_UE",
     "Compact": true,
     "SmartColumnWidths": false,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 6,
@@ -86,6 +102,7 @@
     "IsDeleted": false,
     "SystemDescription": "Används för att konto-sätta kalkylen samt justeringar.",
     "ScopeToFCVersion": true,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Budget",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -93,7 +110,8 @@
     "DWTable": "FCObject_JusteraProjektKalkyl",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 7,
@@ -103,13 +121,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Dagbok",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 8,
@@ -119,6 +140,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Yrkeskategorier",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -126,7 +148,8 @@
     "DWTable": "FCObject_Dagbok_Närvaro_arbetsstyrka_yrkeskategorier",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 9,
@@ -136,6 +159,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Vad",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -143,7 +167,8 @@
     "DWTable": "FCObject_Dagbok_Händelser_vad",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 10,
@@ -153,6 +178,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Vem",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -160,7 +186,8 @@
     "DWTable": "FCObject_Dagbok_Händelser_vem",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 11,
@@ -170,6 +197,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Väder",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -177,7 +205,8 @@
     "DWTable": "FCObject_Dagbok_Väder",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 12,
@@ -187,6 +216,7 @@
     "IsDeleted": false,
     "SystemDescription": "Dagbok (Närvaro arbetsstyrka)",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Dagbok (Närvaro arbetsstyrka)",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -194,7 +224,8 @@
     "DWTable": "FCObject_Dagbok_Närvaro_Arbetsstyrka",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 13,
@@ -204,6 +235,7 @@
     "IsDeleted": false,
     "SystemDescription": "Dagbok (Händelser)",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Dagbok (Händelser)",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -211,7 +243,8 @@
     "DWTable": "FCObject_Dagbok_Händelser",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 14,
@@ -221,13 +254,16 @@
     "IsDeleted": false,
     "SystemDescription": "Dagbok Arbete",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Dagbok_arbete",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 15,
@@ -237,11 +273,16 @@
     "IsDeleted": true,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Status",
+    "DWDatabase": null,
+    "DWSchema": null,
+    "DWTable": null,
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 16,
@@ -251,14 +292,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": true,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Inköp",
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": true,
-    "CanAddObjectsSQL": "select 0 as Enabled, 'Skapas i prognos' as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Skapas i prognos\u0027 as DisabledReason"
   },
   {
     "ID": 17,
@@ -270,12 +313,14 @@
     "ScopeToFCVersion": true,
     "ParentID": 16,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Inköp_rader",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 18,
@@ -285,14 +330,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Fakturaunderlag_Underlag_Kostnader",
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (kostnader) skapas automatiskt' as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (kostnader) skapas automatiskt\u0027 as DisabledReason"
   },
   {
     "ID": 19,
@@ -304,13 +351,14 @@
     "ScopeToFCVersion": false,
     "ParentID": 18,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Fakturaunderlag_Underlag_Kostnadsrader",
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (kostnadsrader) skapas automatiskt' as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (kostnadsrader) skapas automatiskt\u0027 as DisabledReason"
   },
   {
     "ID": 20,
@@ -320,6 +368,7 @@
     "IsDeleted": true,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Underlag (Betalplan)",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -327,7 +376,8 @@
     "DWTable": "FCObject_Fakturaunderlag_Underlag_Lyftplan",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 21,
@@ -337,14 +387,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Fakturaunderlag_Underlag_Tid",
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (Tid) skapas automatiskt' as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (Tid) skapas automatiskt\u0027 as DisabledReason"
   },
   {
     "ID": 22,
@@ -356,13 +408,14 @@
     "ScopeToFCVersion": false,
     "ParentID": 21,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Fakturaunderlag_Underlag_Tidrader",
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (Tidrader) skapas automatiskt' as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (Tidrader) skapas automatiskt\u0027 as DisabledReason"
   },
   {
     "ID": 23,
@@ -372,6 +425,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Betalplan - Tidsbunden",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -379,7 +433,8 @@
     "DWTable": "FCObject_Betalplan_Tidsbunden",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 24,
@@ -389,6 +444,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "Underlag (Betalplan)",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -397,7 +453,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select \n\t0 as Enabled\n    ,'Skapas från Betalplan - Tidsbunden eller Betalplan - Prestationsbunden' as DisabledReason"
+    "CanAddObjectsSQL": "select \n\t0 as Enabled\n    ,\u0027Skapas från Betalplan - Tidsbunden eller Betalplan - Prestationsbunden\u0027 as DisabledReason"
   },
   {
     "ID": 25,
@@ -409,12 +465,14 @@
     "ScopeToFCVersion": false,
     "ParentID": 26,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Fakturaunderlagsrader",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 26,
@@ -424,13 +482,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Fakturaunderlag",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 27,
@@ -440,13 +501,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "insikt_metrolit_dw",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Dagbok_övriga_noteringar",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 28,
@@ -456,13 +520,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Resurser",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 29,
@@ -472,6 +539,7 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": "ROT-fakturering",
     "DWDatabase": "INSIKT_METROLIT_DW",
@@ -479,7 +547,8 @@
     "DWTable": "FCObject_Fakturaunderlag_Underlag_ROT",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 30,
@@ -489,13 +558,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Schablon",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 31,
@@ -505,14 +577,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Kostnader",
     "Compact": false,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select\n\tEnabled = 0\n    ,DisabledReason = 'Går ej att skapa då dessa rader hämtas från huvudboken'"
+    "CanAddObjectsSQL": "select\n\tEnabled = 0\n    ,DisabledReason = \u0027Går ej att skapa då dessa rader hämtas från huvudboken\u0027"
   },
   {
     "ID": 32,
@@ -522,14 +596,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Tider",
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, 'Går ej att skapa dessa rader, fylls automatiskt' as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Går ej att skapa dessa rader, fylls automatiskt\u0027 as DisabledReason"
   },
   {
     "ID": 33,
@@ -541,12 +617,14 @@
     "ScopeToFCVersion": false,
     "ParentID": 31,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_ÄTA_Kostnader",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 34,
@@ -558,12 +636,14 @@
     "ScopeToFCVersion": false,
     "ParentID": 32,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_ÄTA_Tider",
     "Compact": true,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 35,
@@ -573,13 +653,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Resultatsammanställning",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 36,
@@ -589,13 +672,16 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Kontaktuppgifter_Kategori",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 37,
@@ -607,12 +693,14 @@
     "ScopeToFCVersion": false,
     "ParentID": 36,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Kontaktuppgifter_Disciplin",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 38,
@@ -622,14 +710,16 @@
     "IsDeleted": true,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
-    "TabName": "Kontaktuppgifter Leverantör\/Kund",
+    "TabName": "Kontaktuppgifter Leverantör/Kund",
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Kontaktuppgifter_Leverantör_Kund",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": false
+    "UseCreateDialog": false,
+    "CanAddObjectsSQL": null
   },
   {
     "ID": 39,
@@ -639,12 +729,15 @@
     "IsDeleted": false,
     "SystemDescription": "",
     "ScopeToFCVersion": false,
+    "ParentID": null,
     "EnableCommentsAndDocuments": true,
+    "TabName": null,
     "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Kontaktuppgifter",
     "Compact": false,
     "SmartColumnWidths": true,
-    "UseCreateDialog": true
+    "UseCreateDialog": true,
+    "CanAddObjectsSQL": null
   }
 ]

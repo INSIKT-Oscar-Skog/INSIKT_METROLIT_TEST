@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[Support_Insikt_ExportFCTypeConfiguration]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[Support_Insikt_ExportFCTypeConfiguration]
 (
 	@INSIKT_SYS nvarchar(max)
     ,@FCTypeIDs varchar(max) 
@@ -187,3 +191,4 @@ select
 	,@FCTypeData = @FCTypeData output
 
 select FCTypeData = @FCTypeData
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -89,3 +93,4 @@ from
     [insikt_metrolit_sys].dbo.FCProjectPropertyValue ppv
 group by
     ppv.ProjectID
+GO

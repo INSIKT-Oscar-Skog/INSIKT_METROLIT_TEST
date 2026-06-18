@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE view [dw].[fact_Projekt_Periodisering_Planning_Underlag_Utfall] as
 with facttable as
 (
@@ -37,3 +41,4 @@ group by
     -- FLER KODDELAR: Om periodisering ska ske på fler koddelar läggs de till här
     ,f.KontoID
 
+GO

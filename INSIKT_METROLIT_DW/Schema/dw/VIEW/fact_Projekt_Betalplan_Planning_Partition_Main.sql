@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE view [dw].[fact_Projekt_Betalplan_Planning_Partition_Main] as
 
 SELECT [ID]
@@ -16,3 +20,4 @@ SELECT [ID]
 where
 	ExistsInWriteTable = 0
 	and IncUpdate = 0
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[SyncTable]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[SyncTable]
 (
 	@SourceTable sysname -- Källtabell
 	,@TargetTable sysname -- Måltabell
@@ -1286,3 +1290,4 @@ begin catch
 	exec app.ReThrowError
 	return -1
 end catch
+GO

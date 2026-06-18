@@ -1,4 +1,6 @@
 .vs/
 .vscode/
 /*.slnx
-INSIKT_DW/Schema/lastrun.txt
+/**/modify_date.txt
+/**/index.compact.jsonl
+/**/index.metadata.jsonl

@@ -1,4 +1,8 @@
-﻿CREATE procedure app.CreateFactDimensionPartRelations
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure app.CreateFactDimensionPartRelations
 (
 	@FactTable nvarchar(256)
 )
@@ -129,3 +133,4 @@ if len(@Message) = 0
 	
 print 'FK Relation from ' + @FactTable + ' to DimensionParts tables'
 print @Message
+GO

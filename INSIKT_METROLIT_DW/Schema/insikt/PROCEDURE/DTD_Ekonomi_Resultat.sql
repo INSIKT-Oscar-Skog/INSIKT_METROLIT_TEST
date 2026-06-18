@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [insikt].[DTD_Ekonomi_Resultat]
 (
 	@measureUniqueName varchar(200),
@@ -73,3 +77,4 @@ as
 			[Datum].[DateID] = f.[PostingDateID]
 			
 
+GO

@@ -1,1 +1,12 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Inköp_BU_20260126](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[InköpsvinstBelopp] DECIMAL(18,6) NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Inköp_BU_20260126](
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[InköpsvinstBelopp] [decimal](18, 6) NULL
+) ON [PRIMARY]
+
+GO

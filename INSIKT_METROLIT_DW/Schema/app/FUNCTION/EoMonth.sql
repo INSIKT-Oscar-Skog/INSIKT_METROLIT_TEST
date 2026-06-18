@@ -1,4 +1,8 @@
-﻿CREATE function [app].[EoMonth]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[EoMonth]
 (
 	@DateID int	
 ) returns int 
@@ -26,3 +30,4 @@ begin
 		end
 	)
 end
+GO

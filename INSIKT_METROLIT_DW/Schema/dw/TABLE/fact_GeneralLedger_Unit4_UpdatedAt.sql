@@ -1,1 +1,17 @@
-﻿CREATE TABLE [dw].[fact_GeneralLedger_Unit4_UpdatedAt](	 [ID] INT NOT NULL IDENTITY(1,1)	,[Unit4LastUpdatedAt] DATETIME2(7) NOT NULL	,[DwUpdatedAt] DATETIME2(7) NOT NULL CONSTRAINT [DF_fact_GeneralLedger_Unit4_UpdatedAt_DwUpdatedAt] DEFAULT(getdate())	, CONSTRAINT [PK__fact_Gen__3214EC27AF178649] PRIMARY KEY CLUSTERED([ID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_GeneralLedger_Unit4_UpdatedAt](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[Unit4LastUpdatedAt] [datetime2](7) NOT NULL,
+	[DwUpdatedAt] [datetime2](7) NOT NULL,
+ CONSTRAINT [PK__fact_Gen__3214EC27AF178649] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [dw].[fact_GeneralLedger_Unit4_UpdatedAt] ADD  CONSTRAINT [DF_fact_GeneralLedger_Unit4_UpdatedAt_DwUpdatedAt]  DEFAULT (getdate()) FOR [DwUpdatedAt]
+GO

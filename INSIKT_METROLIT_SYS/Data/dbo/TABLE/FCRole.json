@@ -1,8 +1,9 @@
-[
+﻿[
   {
     "ID": 1,
     "RoleTypeID": 1,
     "Name": "Budgetläggare",
+    "Description": null,
     "Order": 1,
     "SortOrder": 1
   },
@@ -10,6 +11,7 @@
     "ID": 2,
     "RoleTypeID": 2,
     "Name": "Första godkännare",
+    "Description": null,
     "Order": 1,
     "SortOrder": 2
   },
@@ -17,6 +19,7 @@
     "ID": 3,
     "RoleTypeID": 2,
     "Name": "Andra godkännare",
+    "Description": null,
     "Order": 2,
     "SortOrder": 3
   },
@@ -31,11 +34,17 @@
   {
     "ID": 5,
     "RoleTypeID": 5,
-    "Name": "Projektledare"
+    "Name": "Projektledare",
+    "Description": null,
+    "Order": null,
+    "SortOrder": null
   },
   {
     "ID": 6,
     "RoleTypeID": 5,
-    "Name": ""
+    "Name": "",
+    "Description": null,
+    "Order": null,
+    "SortOrder": null
   }
 ]

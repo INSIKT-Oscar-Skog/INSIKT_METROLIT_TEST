@@ -1,4 +1,26 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Budget](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[Belopp] DECIMAL(18,8) NULL	, CONSTRAINT [PK_fact_Projekt_Budget_1] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [FCVersionID] ASC, [KontoID] ASC))GOcreate trigger [CDC_fact_Projekt_Budget_to_fact_Projekt_Budget_FactCDC] on [dw].[fact_Projekt_Budget] for 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Budget](
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[Belopp] [decimal](18, 8) NULL,
+ CONSTRAINT [PK_fact_Projekt_Budget_1] PRIMARY KEY CLUSTERED 
+(
+	[FCProjectID] ASC,
+	[FCVersionID] ASC,
+	[KontoID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create trigger [CDC_fact_Projekt_Budget_to_fact_Projekt_Budget_FactCDC] on [dw].[fact_Projekt_Budget] for 
 	insert, update, delete as
 begin
 	set nocount on
@@ -44,4 +66,7 @@ begin
 	from
 		inserted f		
 	
-endGO
+end
+GO
+ALTER TABLE [dw].[fact_Projekt_Budget] ENABLE TRIGGER [CDC_fact_Projekt_Budget_to_fact_Projekt_Budget_FactCDC]
+GO

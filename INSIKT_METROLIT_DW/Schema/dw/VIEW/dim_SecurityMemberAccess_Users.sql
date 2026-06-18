@@ -1,4 +1,8 @@
-﻿CREATE view [dw].[dim_SecurityMemberAccess_Users] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [dw].[dim_SecurityMemberAccess_Users] as
 select
     UserName
     ,DisplayName = FullName
@@ -9,3 +13,4 @@ where
     (
         64 -- Security group
     )
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[CDC_Disable]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[CDC_Disable]
 (
 	@TableName sysname	
 	,@CDCTableName sysname = null
@@ -76,3 +80,4 @@ else
 
 		exec (@DropScript)
 	end
+GO

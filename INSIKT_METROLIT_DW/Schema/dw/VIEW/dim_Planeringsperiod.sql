@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE view [dw].[dim_Planeringsperiod] as 
 select
@@ -20,3 +24,4 @@ from
 where
     t.Day = 1
 
+GO

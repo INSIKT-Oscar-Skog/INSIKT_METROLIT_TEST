@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [insikt].[DTD_Ekonomi_Balans]
 (
 	@measureUniqueName varchar(200),
@@ -71,3 +75,4 @@ as
 		where f.RowTypeID <> 11
 	
 
+GO

@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "Caption": "Dagbok",
@@ -6,6 +6,7 @@
   },
   {
     "ID": 2,
-    "Caption": "Kontaktuppgifter"
+    "Caption": "Kontaktuppgifter",
+    "SortOrder": null
   }
 ]

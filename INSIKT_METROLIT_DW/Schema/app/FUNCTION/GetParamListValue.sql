@@ -1,4 +1,8 @@
-﻿CREATE function [app].[GetParamListValue]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[GetParamListValue]
 (
 	@ParamList nvarchar(4000)
 	,@ParamName nvarchar(128)
@@ -22,3 +26,4 @@ return
 			,1,1,''
 		)
 end
+GO

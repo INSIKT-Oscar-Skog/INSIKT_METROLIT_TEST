@@ -1,13 +1,15 @@
-[
+﻿[
   {
     "ID": 1,
     "Name": "Budget",
+    "Description": null,
     "SortOrder": 0,
     "HideInVersionAdmin": false
   },
   {
     "ID": 2,
     "Name": "Prognos",
+    "Description": null,
     "SortOrder": 0,
     "HideInVersionAdmin": false
   },

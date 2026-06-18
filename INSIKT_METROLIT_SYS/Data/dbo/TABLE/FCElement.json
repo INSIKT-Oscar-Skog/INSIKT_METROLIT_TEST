@@ -1,14 +1,16 @@
-[
+﻿[
   {
     "ID": 1,
     "Name": "Inställningar",
     "Description": "Inställningar",
     "isDimension": false,
-    "CompanyID": 1
+    "CompanyID": 1,
+    "DataSourceID": null
   },
   {
     "ID": 2,
     "Name": "Resultatkonto",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 1
@@ -16,6 +18,7 @@
   {
     "ID": 3,
     "Name": "Organisation",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 1
@@ -23,6 +26,7 @@
   {
     "ID": 4,
     "Name": "Datum",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 1
@@ -30,6 +34,7 @@
   {
     "ID": 5,
     "Name": "Planeringsversion",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 1
@@ -37,6 +42,7 @@
   {
     "ID": 6,
     "Name": "Measures",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 1
@@ -44,6 +50,7 @@
   {
     "ID": 7,
     "Name": "Resultatkonto",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -51,6 +58,7 @@
   {
     "ID": 8,
     "Name": "Projektplanering",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -58,6 +66,7 @@
   {
     "ID": 9,
     "Name": "Datum",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -65,6 +74,7 @@
   {
     "ID": 10,
     "Name": "Projektplaneringsversion",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -72,6 +82,7 @@
   {
     "ID": 11,
     "Name": "Measures",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -79,6 +90,7 @@
   {
     "ID": 12,
     "Name": "Projekt",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -86,6 +98,7 @@
   {
     "ID": 13,
     "Name": "Planeringsperiod",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -93,6 +106,7 @@
   {
     "ID": 14,
     "Name": "Konto",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -100,6 +114,7 @@
   {
     "ID": 15,
     "Name": "BetalplanRad",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -107,6 +122,7 @@
   {
     "ID": 16,
     "Name": "Resultatkonto Projekt",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -114,6 +130,7 @@
   {
     "ID": 17,
     "Name": "Projektkonto",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2
@@ -121,6 +138,7 @@
   {
     "ID": 18,
     "Name": "Resultatsammanställning",
+    "Description": null,
     "isDimension": true,
     "CompanyID": 1,
     "DataSourceID": 2

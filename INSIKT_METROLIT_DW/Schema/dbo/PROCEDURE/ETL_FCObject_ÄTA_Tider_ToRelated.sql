@@ -1,4 +1,8 @@
-﻿CREATE procedure [dbo].[ETL_FCObject_ÄTA_Tider_ToRelated]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [dbo].[ETL_FCObject_ÄTA_Tider_ToRelated]
 (
    @Type nvarchar(4000) = null
    ,@ParamList nvarchar(4000) = null
@@ -125,3 +129,4 @@ begin catch
    exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
    exec app.ReThrowError
 end catch
+GO

@@ -1,4 +1,8 @@
-﻿-------------------------------------------------------------------------------------
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-------------------------------------------------------------------------------------
 -- Procedurbeskrivning
 -------------------------------------------------------------------------------------
 -- Paraplyprocedur för att hantera initering av versioner
@@ -75,3 +79,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

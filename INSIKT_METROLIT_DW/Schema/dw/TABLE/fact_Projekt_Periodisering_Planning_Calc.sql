@@ -1,4 +1,31 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[MonthID] INT NOT NULL	,[KontoID] INT NOT NULL CONSTRAINT [DF_fact_Projekt_Periodisering_Planning_Calc_AktivitetID] DEFAULT((-5))	,[BeräknatPeriodiseratBelopp] DECIMAL(28,8) NULL	, CONSTRAINT [PK__fact_Projekt_Periodisering_Planning_Calc] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [FCVersionID] ASC, [MonthID] ASC, [KontoID] ASC))GOcreate trigger [CDC_fact_Projekt_Periodisering_Planning_Calc_to_fact_Projekt_Periodisering_Planning_Calc_FactCDC] on [dw].[fact_Projekt_Periodisering_Planning_Calc] for 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[MonthID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[BeräknatPeriodiseratBelopp] [decimal](28, 8) NULL,
+ CONSTRAINT [PK__fact_Projekt_Periodisering_Planning_Calc] PRIMARY KEY CLUSTERED 
+(
+	[FCProjectID] ASC,
+	[FCVersionID] ASC,
+	[KontoID] ASC,
+	[MonthID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc] ADD  CONSTRAINT [DF_fact_Projekt_Periodisering_Planning_Calc_AktivitetID]  DEFAULT ((-5)) FOR [KontoID]
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create trigger [CDC_fact_Projekt_Periodisering_Planning_Calc_to_fact_Projekt_Periodisering_Planning_Calc_FactCDC] on [dw].[fact_Projekt_Periodisering_Planning_Calc] for 
 	insert, update, delete as
 begin
 	set nocount on
@@ -50,4 +77,7 @@ begin
 	from
 		inserted f		
 	
-endGO
+end
+GO
+ALTER TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc] ENABLE TRIGGER [CDC_fact_Projekt_Periodisering_Planning_Calc_to_fact_Projekt_Periodisering_Planning_Calc_FactCDC]
+GO

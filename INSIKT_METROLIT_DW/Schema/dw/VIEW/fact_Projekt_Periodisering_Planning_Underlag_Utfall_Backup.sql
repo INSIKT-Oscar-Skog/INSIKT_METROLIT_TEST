@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [dw].[fact_Projekt_Periodisering_Planning_Underlag_Utfall_Backup] as
@@ -23,3 +27,4 @@ group by
     f.FCProjectID
 	,f.KontoID
 
+GO

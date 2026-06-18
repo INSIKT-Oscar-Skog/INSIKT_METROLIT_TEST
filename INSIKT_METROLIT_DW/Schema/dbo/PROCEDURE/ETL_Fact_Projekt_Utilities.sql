@@ -1,4 +1,8 @@
-﻿-- select 1
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- select 1
 -- select * from app.DbSchemaLog
 -- ==========================================================================================
 --
@@ -115,3 +119,4 @@ begin catch
 end catch
 
 
+GO

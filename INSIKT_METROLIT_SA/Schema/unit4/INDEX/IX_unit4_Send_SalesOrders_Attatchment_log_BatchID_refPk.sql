@@ -1,0 +1,11 @@
+SET ANSI_PADDING ON
+
+GO
+CREATE NONCLUSTERED INDEX [IX_unit4_Send_SalesOrders_Attatchment_log_BatchID_refPk] ON [unit4].[Send_SalesOrders_Attatchment_log]
+(
+	[SA_BatchID] ASC,
+	[companyId] ASC,
+	[SA_SendSourceId] ASC,
+	[fileName] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO

@@ -1,0 +1,68 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [unit4].[Companies](
+	[companyId] [nvarchar](20) NOT NULL,
+	[companyName] [nvarchar](100) NOT NULL,
+	[companyRegistrationNumber] [nvarchar](20) NOT NULL,
+	[country] [nvarchar](20) NOT NULL,
+	[countryCode] [nvarchar](20) NOT NULL,
+	[currentAccountingPeriod] [int] NOT NULL,
+	[employerId] [nvarchar](20) NOT NULL,
+	[languageCode] [nvarchar](20) NOT NULL,
+	[maximumPaymentDifference] [decimal](19, 2) NOT NULL,
+	[maximumTransactionDifference] [decimal](19, 3) NOT NULL,
+	[municipal] [nvarchar](20) NOT NULL,
+	[numberOfPeriods] [int] NOT NULL,
+	[overrun] [decimal](9, 2) NOT NULL,
+	[payReference] [nvarchar](50) NOT NULL,
+	[remindReference] [nvarchar](50) NOT NULL,
+	[systemSetupCode] [nvarchar](20) NOT NULL,
+	[taxOfficeName] [nvarchar](20) NOT NULL,
+	[taxOfficeReference] [nvarchar](20) NOT NULL,
+	[taxSystem] [nvarchar](20) NOT NULL,
+	[vatRegistrationNumber] [nvarchar](20) NOT NULL,
+	[multiCompanyInformation_currencyCompanyId] [nvarchar](20) NOT NULL,
+	[multiCompanyInformation_headOffice] [nvarchar](20) NOT NULL,
+	[multiCompanyInformation_legalActingCompanyId] [nvarchar](20) NOT NULL,
+	[multiCompanyInformation_remittanceCompanyId] [nvarchar](20) NOT NULL,
+	[accounting_amount3BalanceAccount] [nvarchar](20) NOT NULL,
+	[accounting_amount4BalanceAccount] [nvarchar](20) NOT NULL,
+	[accounting_balancingAttributeAccount] [nvarchar](20) NOT NULL,
+	[accounting_costCapitalisation] [nvarchar](20) NOT NULL,
+	[accounting_differenceAccount] [nvarchar](20) NOT NULL,
+	[accounting_exchangeGainAccount] [nvarchar](20) NOT NULL,
+	[accounting_exchangeLossAccount] [nvarchar](20) NOT NULL,
+	[accounting_incomeCapitalisationAccount] [nvarchar](20) NOT NULL,
+	[accounting_invoiceFee] [nvarchar](20) NOT NULL,
+	[accounting_paymentDifferenceGain] [nvarchar](20) NOT NULL,
+	[accounting_paymentDifferenceLoss] [nvarchar](20) NOT NULL,
+	[accounting_reversedPaymentAccount] [nvarchar](20) NOT NULL,
+	[accounting_undeclaredVatAccount] [nvarchar](20) NOT NULL,
+	[currencyInformation_amount3Currency] [nvarchar](20) NOT NULL,
+	[currencyInformation_amount3DifferenceAccount] [nvarchar](20) NOT NULL,
+	[currencyInformation_amount3MaxTransactionDifference] [decimal](9, 2) NOT NULL,
+	[currencyInformation_amount4Currency] [nvarchar](20) NOT NULL,
+	[currencyInformation_amount4DifferenceAccount] [nvarchar](20) NOT NULL,
+	[currencyInformation_amount4MaxTransactionDifference] [decimal](9, 2) NOT NULL,
+	[currencyInformation_balanceAttribute] [nvarchar](20) NOT NULL,
+	[currencyInformation_currencyCode] [nvarchar](20) NOT NULL,
+	[currencyInformation_currencySplit] [bit] NOT NULL,
+	[currencyInformation_currencyType] [nvarchar](20) NOT NULL,
+	[currencyInformation_triangulationCurrency] [nvarchar](20) NOT NULL,
+	[vatInformation_reverseVatWhenDiscountAp] [bit] NOT NULL,
+	[vatInformation_reverseVatWhenDiscountAr] [bit] NOT NULL,
+	[vatInformation_undeclVatForAp] [nvarchar](20) NOT NULL,
+	[vatInformation_undeclVatForApNotes] [nvarchar](20) NOT NULL,
+	[vatInformation_undeclVatForAr] [nvarchar](20) NOT NULL,
+	[vatInformation_undeclVatForArNotes] [nvarchar](20) NOT NULL,
+	[lastUpdated_updatedAt] [datetime] NOT NULL,
+	[lastUpdated_updatedBy] [nvarchar](50) NOT NULL,
+ CONSTRAINT [PK_unit4_Companies] PRIMARY KEY CLUSTERED 
+(
+	[companyId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

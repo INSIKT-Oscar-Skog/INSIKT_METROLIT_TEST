@@ -1,4 +1,8 @@
-﻿create procedure app.DbSchemaLog_InitAll as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure app.DbSchemaLog_InitAll as
 declare 
 	@ObjectID int
 	,@SQL nvarchar(max)
@@ -142,3 +146,4 @@ select
 ' as xml)
 from
 	ObjectData o
+GO

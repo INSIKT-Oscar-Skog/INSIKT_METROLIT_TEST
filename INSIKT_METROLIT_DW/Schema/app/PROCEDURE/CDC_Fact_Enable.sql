@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[CDC_Fact_Enable] 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[CDC_Fact_Enable] 
 (
 	@SourceFactTable nvarchar(512)
 	,@UpdateTrigger bit = null
@@ -327,3 +331,4 @@ end try
 begin catch
 	throw;
 end catch
+GO

@@ -1,1 +1,63 @@
-﻿CREATE TABLE [insikt].[FCObject_ÄTA_Copy](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCObjectID] INT NULL	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[CreatedByUserID] INT NOT NULL	,[CreatedDate] DATETIME NOT NULL	,[ModifiedByUserID] INT NULL	,[ModifiedDate] DATETIME NULL	,[IsExternal] BIT NULL	,[IsDeleted] BIT NULL	,[Property_Nr] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Namn] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Beskrivning] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Aviserat_datum] DATE NULL	,[Property_Besked_senast] DATE NULL	,[Property_Besked_erhållet] DATE NULL	,[Property_Status] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Nettosumma] INT NULL	,[Property_Debiterbart_belopp] INT NULL	,[Property_Utfall] INT NULL	,[Property_I_prognos] BIT NULL	,[Property_Upprättad_av] INT NULL	,[Property_Upprättad] DATE NULL	,[Property_Reviderad] DATE NULL	,[Property_Typ_av_avvikelse] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Tidsförlängning] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Förlängning_med_antal_dagar] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Beslutsstatus] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Utförandestatus] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Ekonomistatus] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Beställare] INT NULL	,[Property_Underrättelse_gjord_till] INT NULL	,[Property_Datum_underrättelse_skickad] DATE NULL	,[Property_Underrättelse_per] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Besked_senast_beställare] DATE NULL	,[Property_Orsak] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Förslag_till_åtgärd] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Position_läge_plats] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Vem_beställde] INT NULL	,[Property_Datum_svar_på_beställning] DATE NULL	,[Property_Skriftlig_beställning_mottagen] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Debiteringsform] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Bedömd_kostnad] DECIMAL(28,8) NULL	,[Property_Offererat] DECIMAL(28,8) NULL	,[Property_Avtalat] DECIMAL(28,8) NULL	,[Property_Fakturerat] DECIMAL(28,8) NULL	,[Property_Intäktsjustering] DECIMAL(28,8) NULL	,[Property_Fakturaunderlag] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_ÄTAtypID] INT NULL	,[Property_Skrivskyddad] BIT NULL	,[Property_Fakt_Märke] NVARCHAR(250) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Kvar_att_fakturera] INT NULL	,[Property_Anteckning] NVARCHAR(250) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Beställning_gjord_datum] DATE NULL	,[Property_Sortering] INT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[FCObject_ÄTA_Copy](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCObjectID] [int] NULL,
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[CreatedByUserID] [int] NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedByUserID] [int] NULL,
+	[ModifiedDate] [datetime] NULL,
+	[IsExternal] [bit] NULL,
+	[IsDeleted] [bit] NULL,
+	[Property_Nr] [nvarchar](50) NULL,
+	[Property_Namn] [nvarchar](1000) NULL,
+	[Property_Beskrivning] [nvarchar](max) NULL,
+	[Property_Aviserat_datum] [date] NULL,
+	[Property_Besked_senast] [date] NULL,
+	[Property_Besked_erhållet] [date] NULL,
+	[Property_Status] [nvarchar](1000) NULL,
+	[Property_Nettosumma] [int] NULL,
+	[Property_Debiterbart_belopp] [int] NULL,
+	[Property_Utfall] [int] NULL,
+	[Property_I_prognos] [bit] NULL,
+	[Property_Upprättad_av] [int] NULL,
+	[Property_Upprättad] [date] NULL,
+	[Property_Reviderad] [date] NULL,
+	[Property_Typ_av_avvikelse] [nvarchar](50) NULL,
+	[Property_Tidsförlängning] [nvarchar](50) NULL,
+	[Property_Förlängning_med_antal_dagar] [nvarchar](100) NULL,
+	[Property_Beslutsstatus] [nvarchar](50) NULL,
+	[Property_Utförandestatus] [nvarchar](50) NULL,
+	[Property_Ekonomistatus] [nvarchar](50) NULL,
+	[Property_Beställare] [int] NULL,
+	[Property_Underrättelse_gjord_till] [int] NULL,
+	[Property_Datum_underrättelse_skickad] [date] NULL,
+	[Property_Underrättelse_per] [nvarchar](50) NULL,
+	[Property_Besked_senast_beställare] [date] NULL,
+	[Property_Orsak] [nvarchar](50) NULL,
+	[Property_Förslag_till_åtgärd] [nvarchar](max) NULL,
+	[Property_Position_läge_plats] [nvarchar](max) NULL,
+	[Property_Vem_beställde] [int] NULL,
+	[Property_Datum_svar_på_beställning] [date] NULL,
+	[Property_Skriftlig_beställning_mottagen] [nvarchar](50) NULL,
+	[Property_Debiteringsform] [nvarchar](50) NULL,
+	[Property_Bedömd_kostnad] [decimal](28, 8) NULL,
+	[Property_Offererat] [decimal](28, 8) NULL,
+	[Property_Avtalat] [decimal](28, 8) NULL,
+	[Property_Fakturerat] [decimal](28, 8) NULL,
+	[Property_Intäktsjustering] [decimal](28, 8) NULL,
+	[Property_Fakturaunderlag] [nvarchar](1000) NULL,
+	[Property_ÄTAtypID] [int] NULL,
+	[Property_Skrivskyddad] [bit] NULL,
+	[Property_Fakt_Märke] [nvarchar](250) NULL,
+	[Property_Kvar_att_fakturera] [int] NULL,
+	[Property_Anteckning] [nvarchar](250) NULL,
+	[Property_Beställning_gjord_datum] [date] NULL,
+	[Property_Sortering] [int] NULL
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO

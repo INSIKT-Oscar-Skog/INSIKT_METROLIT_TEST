@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[HierarchyExport] 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[HierarchyExport] 
 (
 	@HierarcyID varchar(max)
 	,@HierarchyData xml = null output
@@ -115,3 +119,4 @@ select
 
 
 select HierarchyData = @HierarchyData
+GO

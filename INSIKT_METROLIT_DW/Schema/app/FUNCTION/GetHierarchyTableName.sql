@@ -1,4 +1,8 @@
-﻿create function [app].[GetHierarchyTableName]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create function [app].[GetHierarchyTableName]
 (
 	@HierarchyID int
 )
@@ -14,3 +18,4 @@ begin
 		HierarchyID = @HierarchyID
 	return @TableName
 end
+GO

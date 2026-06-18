@@ -1,4 +1,8 @@
-﻿CREATE function app.DimEngine_HierarchyLeafNodeTable
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function app.DimEngine_HierarchyLeafNodeTable
 (
 	@HierarchyID int
 )
@@ -35,3 +39,4 @@ return
 	from
 		HierarchyNodeTable
 )
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [dw].[fact_Projekt_Periodisering_Planning_Underlag_Metod] as
@@ -14,3 +18,4 @@ select
 	-- select * 
 	from dw.fact_Projekt_Projektkalkyl_Periodisering_Planning_sum f
 
+GO

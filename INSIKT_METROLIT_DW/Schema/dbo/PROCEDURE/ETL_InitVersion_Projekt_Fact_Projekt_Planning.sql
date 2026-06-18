@@ -1,4 +1,8 @@
-﻿cREATE procedure [dbo].[ETL_InitVersion_Projekt_Fact_Projekt_Planning]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+cREATE procedure [dbo].[ETL_InitVersion_Projekt_Fact_Projekt_Planning]
 (
 	@Type nvarchar(4000) = null
 	,@ParamList nvarchar(4000) = null	
@@ -87,3 +91,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

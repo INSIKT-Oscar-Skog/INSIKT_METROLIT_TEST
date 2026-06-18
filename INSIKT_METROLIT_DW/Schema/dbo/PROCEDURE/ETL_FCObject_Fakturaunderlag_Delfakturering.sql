@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -219,3 +223,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

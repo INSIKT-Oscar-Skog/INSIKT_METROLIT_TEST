@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[DimEngine_CreateHierarchyTable]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[DimEngine_CreateHierarchyTable]
 (
 	@HierarchyID int	
 	,@TableName sysname
@@ -40,3 +44,4 @@ else
 					,@Target = @Target
 					,@Debug = @Debug
 	end
+GO

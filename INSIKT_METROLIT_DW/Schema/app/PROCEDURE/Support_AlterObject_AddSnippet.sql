@@ -1,4 +1,8 @@
-﻿create procedure app.Support_AlterObject_AddSnippet
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure app.Support_AlterObject_AddSnippet
 (
 	@AlterObject nvarchar(max)
 	,@SnippetDescription nvarchar(max)
@@ -99,3 +103,4 @@ begin catch
 	if @TranCount = 0 and @@trancount > 0 rollback tran;
 	throw;
 end catch
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [dbo].[ETL_FCObject_Fakturaunderlag_Skicka]
 (
 	@Type nvarchar(4000) = null
@@ -144,3 +148,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

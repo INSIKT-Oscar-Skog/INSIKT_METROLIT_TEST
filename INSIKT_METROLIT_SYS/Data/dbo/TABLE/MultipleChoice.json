@@ -1,12 +1,18 @@
-[
+﻿[
   {
     "ID": 1,
     "MultipleChoiceGroupID": 1,
-    "Caption": "Rak fördelning"
+    "Caption": "Rak fördelning",
+    "Color": null,
+    "SubGroupCaption": null,
+    "Value": null
   },
   {
     "ID": 2,
     "MultipleChoiceGroupID": 1,
-    "Caption": "Manuell fördelning"
+    "Caption": "Manuell fördelning",
+    "Color": null,
+    "SubGroupCaption": null,
+    "Value": null
   }
 ]

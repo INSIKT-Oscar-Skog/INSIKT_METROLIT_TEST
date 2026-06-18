@@ -1,4 +1,8 @@
-﻿CREATE function [app].[StackListInt]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[StackListInt]
 (
 	@IntBuffer varbinary(max)
 )
@@ -29,3 +33,4 @@ return
 	from
 		BinIntList
 )
+GO

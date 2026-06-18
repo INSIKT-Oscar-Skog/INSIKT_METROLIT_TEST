@@ -1,0 +1,15 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [unit4].[Send_SalesOrders_Response](
+	[SA_BatchID] [int] NOT NULL,
+	[externalOrderId] [nvarchar](20) NOT NULL,
+	[orderNumber] [int] NOT NULL,
+ CONSTRAINT [PK_unit4_Send_SalesOrders_Response] PRIMARY KEY CLUSTERED 
+(
+	[SA_BatchID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

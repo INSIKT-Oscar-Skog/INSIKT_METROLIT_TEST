@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[IncUpdate_EventHandler_ExecEventProc]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[IncUpdate_EventHandler_ExecEventProc]
 (
     @ProcName nvarchar(1024)
     ,@Type nvarchar(4000) = null
@@ -84,3 +88,4 @@ begin
           
               
 end
+GO

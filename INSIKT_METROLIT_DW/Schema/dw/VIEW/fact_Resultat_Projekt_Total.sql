@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 create view [dw].[fact_Resultat_Projekt_Total] as
 select 
 	[FCProjectID] = f.FCProjectID
@@ -12,3 +16,4 @@ from
 group by
 	f.[FCProjectID]
 
+GO

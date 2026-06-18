@@ -1,1 +1,9 @@
-﻿CREATE TABLE [insikt].[xxxx_FCProjectParam](	 [FCProjectID] INT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[xxxx_FCProjectParam](
+	[FCProjectID] [int] NULL
+) ON [PRIMARY]
+
+GO

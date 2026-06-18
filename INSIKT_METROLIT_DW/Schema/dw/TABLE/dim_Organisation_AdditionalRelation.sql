@@ -1,1 +1,13 @@
-﻿CREATE TABLE [dw].[dim_Organisation_AdditionalRelation](	 [BolagID] INT NOT NULL	, CONSTRAINT [PK_dim_Organisation_AdditionalRelation] PRIMARY KEY CLUSTERED([BolagID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[dim_Organisation_AdditionalRelation](
+	[BolagID] [int] NOT NULL,
+ CONSTRAINT [PK_dim_Organisation_AdditionalRelation] PRIMARY KEY CLUSTERED 
+(
+	[BolagID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

@@ -1,4 +1,8 @@
-﻿-- ============================================= 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- ============================================= 
 --  0 = Failed 
 --  1 = Succeeded 
 --  2 = Retry 
@@ -46,3 +50,4 @@ begin
 		@res r			
 			
 end
+GO

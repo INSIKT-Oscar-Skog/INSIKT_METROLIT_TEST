@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[LogEventError]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[LogEventError]
 (
 	@EventIDStack varbinary(max) = null output
 	,@LogEventStop bit = 1
@@ -89,3 +93,4 @@ begin catch
     execute app.PrintError
     return -1;
 end catch
+GO

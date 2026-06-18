@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [dw].[fact_Projekt_Periodisering_Planning_Partition_Main] as
@@ -21,3 +25,4 @@ where
     f.IncUpdate = 0
     and f.ExistsInWriteTable = 0
 
+GO

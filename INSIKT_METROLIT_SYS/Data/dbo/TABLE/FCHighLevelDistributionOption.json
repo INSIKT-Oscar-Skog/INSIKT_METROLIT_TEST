@@ -1,7 +1,8 @@
-[
+﻿[
   {
     "ID": 1,
     "Caption": "Utfall fg år",
+    "UnitName": null,
     "UniqueName": "[Measures].[INSIKTPlanering Utfall (1-2 år sedan)]",
     "FCHighLevelDistributionTypeID": 1,
     "FCTypeID": 1,
@@ -23,6 +24,7 @@
   {
     "ID": 3,
     "Caption": "Jämnt",
+    "UnitName": null,
     "UniqueName": "[Measures].[Ett]",
     "FCHighLevelDistributionTypeID": 1,
     "FCTypeID": 1,

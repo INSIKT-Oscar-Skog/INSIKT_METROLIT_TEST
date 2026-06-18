@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE VIEW [dw].[dim_PlanningVersion_Projekt] AS
@@ -23,3 +27,4 @@ vet inte varför man har gjort nedanstående för. Ovanstående är ny för att 
 */
 
 
+GO

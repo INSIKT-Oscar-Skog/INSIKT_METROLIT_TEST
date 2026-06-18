@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE view [dw].[dim_PlanningVersion] as
 SELECT 
 	[PlanningVersionID] = pv.[ID]
@@ -51,3 +55,4 @@ FROM
 			pvPreviousBudget.[ID] = pv.[PreviousBudgetID]
 		left join [INSIKT_METROLIT_SYS].dbo.[FCVersion] pvPreviousPrognos on
 			pvPreviousPrognos.[ID] = pv.[PreviousPrognosID]
+GO

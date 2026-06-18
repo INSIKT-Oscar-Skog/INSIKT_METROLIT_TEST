@@ -1,0 +1,26 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [scorecard].[KPIGoalRelation](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[KPIID] [int] NOT NULL,
+	[GoalID] [int] NOT NULL,
+	[SortOrder] [int] NOT NULL,
+ CONSTRAINT [PK_Scorecard_KPIGoalRelation] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [scorecard].[KPIGoalRelation]  WITH CHECK ADD  CONSTRAINT [FK_Scorecard_KPIGoalRelation_Goal] FOREIGN KEY([GoalID])
+REFERENCES [scorecard].[Goal] ([ID])
+GO
+ALTER TABLE [scorecard].[KPIGoalRelation] CHECK CONSTRAINT [FK_Scorecard_KPIGoalRelation_Goal]
+GO
+ALTER TABLE [scorecard].[KPIGoalRelation]  WITH CHECK ADD  CONSTRAINT [FK_Scorecard_KPIGoalRelation_KPI] FOREIGN KEY([KPIID])
+REFERENCES [scorecard].[KPI] ([ID])
+GO
+ALTER TABLE [scorecard].[KPIGoalRelation] CHECK CONSTRAINT [FK_Scorecard_KPIGoalRelation_KPI]
+GO

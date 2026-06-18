@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE procedure [rs].[Dagbok_Arbete]
@@ -115,3 +119,4 @@ begin catch
     exec app.ReThrowError
 end catch
 
+GO

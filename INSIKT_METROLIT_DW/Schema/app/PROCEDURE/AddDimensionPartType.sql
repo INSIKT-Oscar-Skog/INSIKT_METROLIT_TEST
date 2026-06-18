@@ -1,4 +1,8 @@
-﻿-- ==========================================================================================
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- ==========================================================================================
 -- Author:		TRIMMA Affärsutveckling AB
 -- Description:	Add dimension part and create dimension part type table
 -- ==========================================================================================
@@ -463,3 +467,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 return @DimensionPartTypeID
+GO

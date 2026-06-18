@@ -1,1 +1,14 @@
-﻿CREATE TABLE [app].[DimensionPartType_20260312](	 [DimensionPartTypeID] INT NOT NULL	,[Name] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Description] NVARCHAR(512) COLLATE Finnish_Swedish_CI_AS NULL	,[IDColumnName] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[AddNullMembers] BIT NOT NULL	,[TableName] NVARCHAR(263) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [app].[DimensionPartType_20260312](
+	[DimensionPartTypeID] [int] NOT NULL,
+	[Name] [nvarchar](100) NOT NULL,
+	[Description] [nvarchar](512) NULL,
+	[IDColumnName] [nvarchar](100) NULL,
+	[AddNullMembers] [bit] NOT NULL,
+	[TableName] [nvarchar](263) NULL
+) ON [PRIMARY]
+
+GO

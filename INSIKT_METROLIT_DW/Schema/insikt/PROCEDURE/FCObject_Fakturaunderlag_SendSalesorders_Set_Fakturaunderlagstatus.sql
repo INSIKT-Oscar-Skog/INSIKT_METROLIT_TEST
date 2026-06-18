@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE proc [insikt].[FCObject_Fakturaunderlag_SendSalesorders_Set_Fakturaunderlagstatus]
 (
@@ -162,47 +166,19 @@ begin
 				bplan.FCObjectID = u.FCObjectID
 			and bplan.FCProjectID = u.FCProjectID
 
-
-
-	-- sätta fakturanummer (insikt nr) på kostnader i fcobject_kostnare
-	--update kst
-	--	set kst.Property_FakturaunderlagID = underlag.INSIKT_Fakturanummer
-	--		--,kst.IsReadOnly = 1
-	--		-- select * 
-	--from
-	--	insikt.FCObject_Kostnader kst
-	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Kostnadsrader kstRad on
-	--		kstRad.Property_Referensnyckel = kst.Property_Referensnyckel
-	--		and kstRad.Property_Inkludera = 1
-	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Kostnader underlagKst on
-	--		underlagKst.ID = kstRad.Property_Underlag_kostnader
-	--	inner join #underlagsRader underlagsRader on
-	--			underlagKst.FCObjectID = underlagsRader.FCObjectID
-	--		and underlagKst.FCProjectID = underlagsRader.FCProjectID
-	--	inner join #Property_Underlag underlag on
-	--			underlagsRader.FCObjectID = underlagsRader.FCObjectID
-	--where
-	--	isnull(kst.IsDeleted,0) = 0 -- Den här kommer ju inte behövas sen? Vi ska väl inte ha IsDeleted = 1 rader. Dom tar vi väl bort?
-	--
-	--
-	--
-	--	-- sätta fakturanummer (insikt nr) på tider i fcobject_tider
-	--update tid
-	--	set --tid.IsReadOnly = 1
-	--		tid.Property_FakturaunderlagID = underlag.INSIKT_Fakturanummer
-	--from
-	--	insikt.FCObject_Tider tid
-	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Tidrader tidRad on
-	--		tidRad.Property_Referensnyckel = tid.Property_Referensnyckel
-	--		and tidRad.Property_Inkludera = 1
-	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Tid underlagTid on
-	--		underlagTid.ID = tidRad.Property_Underlag_tid
-	--	inner join #underlagsRader underlagsRader on
-	--			underlagTid.FCObjectID = underlagsRader.FCObjectID
-	--		and underlagTid.FCProjectID = underlagsRader.FCProjectID
-	--	inner join #Property_Underlag underlag on
-	--			underlagsRader.FCObjectID = underlagsRader.FCObjectID
-
+	update äta
+	set äta.Property_Kvar_att_fakturera = 
+											iif(
+												isnull(äta.Property_Kvar_att_fakturera, 0) = 0
+												,äta.Property_Avtalat - isnull(fur.Property_Belopp_att_fakturera, 0)
+												,äta.Property_Kvar_att_fakturera - isnull(fur.Property_Belopp_att_fakturera, 0)
+											)
+	-- select *
+	from 
+		insikt.FCObject_ÄTA äta
+		inner join #underlagsRader u on
+			äta.FCObjectID = u.FCObjectID
+			and äta.FCProjectID = u.FCProjectID
 
 
 end
@@ -445,3 +421,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

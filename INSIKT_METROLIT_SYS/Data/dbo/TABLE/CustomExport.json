@@ -1,8 +1,9 @@
-[
+﻿[
   {
     "ID": 1,
     "Name": "Dagbok",
-    "ReportPath": "\/INSIKT_METROLIT\/Test\/Dagbok export\/RS\/Dagbok",
+    "ReportPath": "/INSIKT_METROLIT/Test/Dagbok export/RS/Dagbok",
+    "Description": null,
     "RowContextDependent": true,
     "IsDeleted": false,
     "IsDefault": false
@@ -10,7 +11,8 @@
   {
     "ID": 2,
     "Name": "Fakturaunderlag",
-    "ReportPath": "\/INSIKT_METROLIT\/Test\/Fakturaunderlag Export\/RS\/Fakturaunderlag",
+    "ReportPath": "/INSIKT_METROLIT/Test/Fakturaunderlag Export/RS/Fakturaunderlag",
+    "Description": null,
     "RowContextDependent": true,
     "IsDeleted": false,
     "IsDefault": false
@@ -18,7 +20,7 @@
   {
     "ID": 3,
     "Name": "ÄTA Kostnader",
-    "ReportPath": "\/INSIKT_METROLIT\/Test\/ÄTA Export\/RS\/ÄTA formulär",
+    "ReportPath": "/INSIKT_METROLIT/Test/ÄTA Export/RS/ÄTA formulär",
     "Description": "",
     "RowContextDependent": true,
     "IsDeleted": false,
@@ -27,7 +29,7 @@
   {
     "ID": 4,
     "Name": "Kontaktuppgifter",
-    "ReportPath": "\/INSIKT_METROLIT\/Test\/Kontaktuppgifter export\/Kontaktuppgifter export\/RS\/Kontaktuppgifter",
+    "ReportPath": "/INSIKT_METROLIT/Test/Kontaktuppgifter export/Kontaktuppgifter export/RS/Kontaktuppgifter",
     "Description": "",
     "RowContextDependent": true,
     "IsDeleted": false,

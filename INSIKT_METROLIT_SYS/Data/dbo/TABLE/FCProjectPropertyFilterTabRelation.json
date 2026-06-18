@@ -1,232 +1,324 @@
-[
+﻿[
   {
     "ID": 1,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 11
+    "FCTypeID": null,
+    "FCDashboardID": 11,
+    "FCObjectTypeID": null
   },
   {
     "ID": 2,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 2
+    "FCTypeID": null,
+    "FCDashboardID": 2,
+    "FCObjectTypeID": null
   },
   {
     "ID": 4,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 5
+    "FCTypeID": null,
+    "FCDashboardID": 5,
+    "FCObjectTypeID": null
   },
   {
     "ID": 5,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 6
+    "FCTypeID": null,
+    "FCDashboardID": 6,
+    "FCObjectTypeID": null
   },
   {
     "ID": 6,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 9
+    "FCTypeID": null,
+    "FCDashboardID": 9,
+    "FCObjectTypeID": null
   },
   {
     "ID": 7,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 10
+    "FCTypeID": null,
+    "FCDashboardID": 10,
+    "FCObjectTypeID": null
   },
   {
     "ID": 8,
     "FCProjectPropertyFilterID": 5,
-    "FCDashboardID": 12
+    "FCTypeID": null,
+    "FCDashboardID": 12,
+    "FCObjectTypeID": null
   },
   {
     "ID": 9,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 28
   },
   {
     "ID": 10,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 28
   },
   {
     "ID": 11,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 6
   },
   {
     "ID": 12,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 6
   },
   {
     "ID": 13,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 16
   },
   {
     "ID": 14,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 16
   },
   {
     "ID": 15,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 2
   },
   {
     "ID": 16,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 2
   },
   {
     "ID": 17,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 29
   },
   {
     "ID": 18,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 29
   },
   {
     "ID": 19,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 20,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 21,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 32
   },
   {
     "ID": 22,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 32
   },
   {
     "ID": 23,
     "FCProjectPropertyFilterID": 5,
-    "FCTypeID": 4
+    "FCTypeID": 4,
+    "FCDashboardID": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 25,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 16
   },
   {
     "ID": 26,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 16
   },
   {
     "ID": 27,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 28,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 29,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 30,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 31,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 32,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 33,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 34,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 35,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 36,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 37,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 38,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 39,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 40,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 24
   },
   {
     "ID": 41,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 32
   },
   {
     "ID": 42,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 32
   },
   {
     "ID": 43,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 28
   },
   {
     "ID": 44,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 28
   },
   {
     "ID": 45,
     "FCProjectPropertyFilterID": 5,
-    "FCTypeID": 6
+    "FCTypeID": 6,
+    "FCDashboardID": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 53,
     "FCProjectPropertyFilterID": 6,
-    "FCDashboardID": 15
+    "FCTypeID": null,
+    "FCDashboardID": 15,
+    "FCObjectTypeID": null
   },
   {
     "ID": 54,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 6
   },
   {
     "ID": 55,
     "FCProjectPropertyFilterID": 5,
+    "FCTypeID": null,
+    "FCDashboardID": null,
     "FCObjectTypeID": 6
   }
 ]

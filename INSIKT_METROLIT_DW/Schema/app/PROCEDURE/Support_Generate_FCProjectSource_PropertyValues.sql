@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[Support_Generate_FCProjectSource_PropertyValues]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[Support_Generate_FCProjectSource_PropertyValues]
 (
     @INSIKT_SYS nvarchar(max) -- SYS-databas där FCProject finns
 )
@@ -71,3 +75,4 @@ end try
 begin catch
     throw;
 end catch
+GO

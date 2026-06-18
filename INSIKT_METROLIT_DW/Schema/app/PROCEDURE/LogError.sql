@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[LogError]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[LogError]
 (	 
 	 @ErrorMessage nvarchar(4000) = null
 	,@ErrorNumber int = null
@@ -104,3 +108,4 @@ begin catch
     execute app.PrintError
     return -1;
 end catch
+GO

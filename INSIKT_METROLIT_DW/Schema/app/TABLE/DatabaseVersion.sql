@@ -1,1 +1,21 @@
-﻿CREATE TABLE [app].[DatabaseVersion](	 [ID] INT NOT NULL IDENTITY(1,1)	,[Version] VARCHAR(20) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[InstalledDate] DATETIME NULL	,[InstalledBy] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[IsCurrent] BIT NOT NULL	, CONSTRAINT [PK_app_DatabaseVersion] PRIMARY KEY CLUSTERED([ID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [app].[DatabaseVersion](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[Version] [varchar](20) NOT NULL,
+	[InstalledDate] [datetime] NULL,
+	[InstalledBy] [nvarchar](100) NULL,
+	[IsCurrent] [bit] NOT NULL,
+ CONSTRAINT [PK_app_DatabaseVersion] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO

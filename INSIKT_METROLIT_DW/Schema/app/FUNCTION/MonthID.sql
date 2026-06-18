@@ -1,4 +1,8 @@
-﻿CREATE function [app].[MonthID]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[MonthID]
 (
 	@DateID int
 ) returns int
@@ -10,3 +14,4 @@ begin
 		@DateID / 100
 	)
 end
+GO

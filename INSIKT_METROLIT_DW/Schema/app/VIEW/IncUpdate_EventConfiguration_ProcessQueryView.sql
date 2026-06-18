@@ -1,4 +1,8 @@
-﻿CREATE view [app].[IncUpdate_EventConfiguration_ProcessQueryView] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [app].[IncUpdate_EventConfiguration_ProcessQueryView] as
 select
     EventID = e.EventID
     ,p.Name
@@ -29,3 +33,4 @@ from
     [app].IncUpdate_EventConfiguration_Process p
             inner join [app].IncUpdate_EventConfiguration e on
                 e.EventID = p.EventID
+GO

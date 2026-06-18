@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -44,3 +48,4 @@ from
 where
     p.FCTypeID = 2
 
+GO

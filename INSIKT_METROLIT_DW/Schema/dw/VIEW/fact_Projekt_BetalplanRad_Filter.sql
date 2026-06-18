@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [dw].[fact_Projekt_BetalplanRad_Filter] as
@@ -21,3 +25,4 @@ from
 	dw.fact_Projekt_Betalplan_Planning betalplan
 
 
+GO

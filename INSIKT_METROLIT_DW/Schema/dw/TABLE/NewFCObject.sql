@@ -1,1 +1,10 @@
-﻿CREATE TABLE [dw].[NewFCObject](	 [FCObjectID] INT NULL	,[PRevFCObjectID] INT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[NewFCObject](
+	[FCObjectID] [int] NULL,
+	[PRevFCObjectID] [int] NULL
+) ON [PRIMARY]
+
+GO

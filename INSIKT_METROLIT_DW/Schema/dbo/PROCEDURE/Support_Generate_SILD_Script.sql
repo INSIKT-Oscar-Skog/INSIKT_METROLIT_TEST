@@ -1,4 +1,8 @@
-﻿CREATE procedure [dbo].[Support_Generate_SILD_Script]  
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [dbo].[Support_Generate_SILD_Script]  
 (
     @Mode int = 0 -- 0 = select, 1 = insert, 2 = list tables, 3 = delete
     ,@AllVersions int = 0 -- 0 = only specified version, 1 = all versions
@@ -350,3 +354,4 @@ begin
 end
 
  
+GO

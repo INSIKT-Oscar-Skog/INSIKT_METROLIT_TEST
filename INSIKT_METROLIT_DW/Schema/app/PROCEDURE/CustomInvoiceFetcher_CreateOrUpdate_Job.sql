@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[CustomInvoiceFetcher_CreateOrUpdate_Job]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[CustomInvoiceFetcher_CreateOrUpdate_Job]
 (  
      @FetcherID nvarchar(50)
     ,@DatabaseName varchar(512) = null
@@ -404,3 +408,4 @@ begin catch
     exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
     exec app.ReThrowError
 end catch
+GO

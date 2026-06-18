@@ -1,4 +1,8 @@
-﻿create view dw.fact_Projekt_Periodisering_Planning_Underlag_ManuellaMånader as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create view dw.fact_Projekt_Periodisering_Planning_Underlag_ManuellaMånader as
 select
         [FCProjectID] = [f].[FCProjectID]
         ,[FCVersionID] = [f].[FCVersionID]
@@ -19,3 +23,4 @@ group by
     ,[f].[KontoID]
     ,[f].[MonthID]
 
+GO

@@ -1,1 +1,19 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Budget_old](	 [FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[Belopp] DECIMAL(18,8) NULL	,[FCObjectRadID] INT NOT NULL	, CONSTRAINT [PK_fact_Projekt_Budget] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [FCVersionID] ASC, [FCObjectRadID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Budget_old](
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[Belopp] [decimal](18, 8) NULL,
+	[FCObjectRadID] [int] NOT NULL,
+ CONSTRAINT [PK_fact_Projekt_Budget] PRIMARY KEY CLUSTERED 
+(
+	[FCVersionID] ASC,
+	[FCProjectID] ASC,
+	[FCObjectRadID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

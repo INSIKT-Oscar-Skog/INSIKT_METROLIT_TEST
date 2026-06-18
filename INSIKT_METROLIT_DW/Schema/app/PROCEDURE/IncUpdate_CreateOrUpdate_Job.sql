@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[IncUpdate_CreateOrUpdate_Job] 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[IncUpdate_CreateOrUpdate_Job] 
 (	
 	@AgentJobName nvarchar(1024) = null
 	,@Description nvarchar(4000) = null
@@ -293,3 +297,4 @@ begin catch
 end catch
 
 return @JobID
+GO

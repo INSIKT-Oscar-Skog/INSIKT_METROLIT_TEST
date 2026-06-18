@@ -1,4 +1,24 @@
-﻿CREATE TABLE [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger_old](	 [PlanningAmount_0] FLOAT NULL	,[PlanningQuantity_1] FLOAT NULL	,[KontoID_2] INT NULL	,[PlanningVersionID_3] INT NULL	,[DateID_4] INT NULL	,[Organisation_LeafID_5] INT NULL	,[MS_AUDIT_TIME_6] DATETIME NULL	,[MS_AUDIT_USER_7] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger_old](
+	[PlanningAmount_0] [float] NULL,
+	[PlanningQuantity_1] [float] NULL,
+	[KontoID_2] [int] NULL,
+	[PlanningVersionID_3] [int] NULL,
+	[DateID_4] [int] NULL,
+	[Organisation_LeafID_5] [int] NULL,
+	[MS_AUDIT_TIME_6] [datetime] NULL,
+	[MS_AUDIT_USER_7] [nvarchar](255) NULL
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 create TRIGGER [dbo].[TriggerInsert_WriteTable_fact_Resultat_Planning_WithTrigger]
 	ON [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger_old]
 	AFTER INSERT
@@ -48,4 +68,7 @@ BEGIN
 			left join [dw].[dim_Organisation_PlanningMap] [dimOrganisation] on
 				[dimOrganisation].[Organisation_LeafID] =  w.[Organisation_LeafID_5]
 END
-GO
+
+GO
+ALTER TABLE [dbo].[WriteTable_fact_Resultat_Planning_WithTrigger_old] ENABLE TRIGGER [TriggerInsert_WriteTable_fact_Resultat_Planning_WithTrigger]
+GO

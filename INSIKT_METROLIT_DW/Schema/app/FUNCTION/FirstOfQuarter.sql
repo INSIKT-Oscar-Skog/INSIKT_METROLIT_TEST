@@ -1,4 +1,8 @@
-﻿create function [app].[FirstOfQuarter]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create function [app].[FirstOfQuarter]
 (
 	@DateID int	
 ) returns int 
@@ -12,3 +16,4 @@ begin
 		+ 1
 	)
 end
+GO

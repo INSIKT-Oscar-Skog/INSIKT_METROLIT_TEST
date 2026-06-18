@@ -1,1 +1,20 @@
-﻿CREATE TABLE [dw].[fact_Kundfaktura_BU_20260126](	 [ID] INT NOT NULL IDENTITY(1,1)	,[KundID] INT NOT NULL	,[ProjektID] INT NOT NULL	,[KundfakturaID] INT NOT NULL	,[FakturastatusID] INT NOT NULL	,[DateID] INT NOT NULL	,[Balans] NUMERIC NULL	,[Moms] NUMERIC NULL	,[Nettosumma] NUMERIC NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditTime] DATETIME NULL	,[RowTypeID] SMALLINT NOT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Kundfaktura_BU_20260126](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[KundID] [int] NOT NULL,
+	[ProjektID] [int] NOT NULL,
+	[KundfakturaID] [int] NOT NULL,
+	[FakturastatusID] [int] NOT NULL,
+	[DateID] [int] NOT NULL,
+	[Balans] [numeric](28, 8) NULL,
+	[Moms] [numeric](28, 8) NULL,
+	[Nettosumma] [numeric](28, 8) NULL,
+	[AuditUser] [nvarchar](255) NULL,
+	[AuditTime] [datetime] NULL,
+	[RowTypeID] [smallint] NOT NULL
+) ON [PRIMARY]
+
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE view [dw].[fact_Projekt_Analysis_SourceView] as
 with source_fact as (
 select
@@ -119,3 +123,4 @@ group by
 
 
 
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[DTD_FCObject_Fakturaunderlag_Underlag_Kostnader] (
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[DTD_FCObject_Fakturaunderlag_Underlag_Kostnader] (
     @ID int /* The object ID in the DW-database */
     ,@FCObjectID int /* The object ID in the SYS-database */
     ,@ElementKey nvarchar(50)
@@ -58,3 +62,4 @@ as
 
 
 
+GO

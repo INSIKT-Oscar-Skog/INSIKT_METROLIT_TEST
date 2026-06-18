@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 create   VIEW [dbo].[FCProject_TriggerIncUpdateEvent_Kostnader] as
@@ -12,3 +16,4 @@ from
 where
 	t.TriggerEvent_FCProject_Kostnader = 1
 
+GO

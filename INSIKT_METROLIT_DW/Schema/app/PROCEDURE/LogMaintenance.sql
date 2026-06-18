@@ -1,4 +1,8 @@
-﻿create procedure [app].[LogMaintenance]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure [app].[LogMaintenance]
 (
 	@MonthsInLog int
 	,@Reseed bit = 0
@@ -154,3 +158,4 @@ begin catch
 	if @TranCount = 0 and @@TRANCOUNT > 0 rollback tran;
 	throw;
 end catch
+GO

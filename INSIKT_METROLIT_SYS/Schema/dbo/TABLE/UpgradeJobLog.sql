@@ -1,0 +1,33 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[UpgradeJobLog](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[UpgradeJobID] [int] NOT NULL,
+	[LogLevelID] [int] NOT NULL,
+	[Message] [nvarchar](max) NOT NULL,
+	[EventDate] [datetime] NOT NULL,
+	[MessageSent] [bit] NULL,
+ CONSTRAINT [PK_UpgradeJobLog] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+CREATE NONCLUSTERED INDEX [IX_UpgradeJobLog_NewJobs] ON [dbo].[UpgradeJobLog]
+(
+	[MessageSent] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[UpgradeJobLog]  WITH CHECK ADD  CONSTRAINT [FK_UpgradeJobLog_LogLevel] FOREIGN KEY([LogLevelID])
+REFERENCES [dbo].[LogLevel] ([ID])
+GO
+ALTER TABLE [dbo].[UpgradeJobLog] CHECK CONSTRAINT [FK_UpgradeJobLog_LogLevel]
+GO
+ALTER TABLE [dbo].[UpgradeJobLog]  WITH CHECK ADD  CONSTRAINT [FK_UpgradeJobLog_UpgradeJob] FOREIGN KEY([UpgradeJobID])
+REFERENCES [dbo].[UpgradeJob] ([ID])
+GO
+ALTER TABLE [dbo].[UpgradeJobLog] CHECK CONSTRAINT [FK_UpgradeJobLog_UpgradeJob]
+GO

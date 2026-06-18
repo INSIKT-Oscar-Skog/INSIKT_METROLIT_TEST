@@ -1,771 +1,1754 @@
-[
+﻿[
   {
     "ID": 2,
     "RoleID": 1,
-    "TaskID": 7
+    "TaskID": 7,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 6,
     "RoleID": 1,
-    "TaskID": 28
+    "TaskID": 28,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 7,
     "RoleID": 1,
-    "TaskID": 4014
+    "TaskID": 4014,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 8,
     "RoleID": 1,
-    "TaskID": 4015
+    "TaskID": 4015,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 9,
     "RoleID": 1,
-    "TaskID": 4106
+    "TaskID": 4106,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 10,
     "RoleID": 1,
-    "TaskID": 4107
+    "TaskID": 4107,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 11,
     "RoleID": 1,
-    "TaskID": 4108
+    "TaskID": 4108,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 12,
     "RoleID": 1,
-    "TaskID": 4114
+    "TaskID": 4114,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 13,
     "RoleID": 1,
-    "TaskID": 4119
+    "TaskID": 4119,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 14,
     "RoleID": 2,
-    "TaskID": 1
+    "TaskID": 1,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 15,
     "RoleID": 2,
-    "TaskID": 2
+    "TaskID": 2,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 16,
     "RoleID": 2,
-    "TaskID": 4
+    "TaskID": 4,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 17,
     "RoleID": 2,
-    "TaskID": 6
+    "TaskID": 6,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 18,
     "RoleID": 2,
-    "TaskID": 9
+    "TaskID": 9,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 19,
     "RoleID": 2,
-    "TaskID": 10
+    "TaskID": 10,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 20,
     "RoleID": 2,
-    "TaskID": 14
+    "TaskID": 14,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 21,
     "RoleID": 2,
-    "TaskID": 15
+    "TaskID": 15,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 22,
     "RoleID": 2,
-    "TaskID": 22
+    "TaskID": 22,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 23,
     "RoleID": 2,
-    "TaskID": 24
+    "TaskID": 24,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 24,
     "RoleID": 2,
-    "TaskID": 25
+    "TaskID": 25,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 25,
     "RoleID": 2,
-    "TaskID": 28
+    "TaskID": 28,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 26,
     "RoleID": 2,
-    "TaskID": 32
+    "TaskID": 32,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 27,
     "RoleID": 2,
-    "TaskID": 33
+    "TaskID": 33,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 28,
     "RoleID": 2,
-    "TaskID": 35
+    "TaskID": 35,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 29,
     "RoleID": 2,
-    "TaskID": 4100
+    "TaskID": 4100,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 30,
     "RoleID": 2,
-    "TaskID": 4101
+    "TaskID": 4101,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 31,
     "RoleID": 2,
-    "TaskID": 4103
+    "TaskID": 4103,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 32,
     "RoleID": 2,
-    "TaskID": 4104
+    "TaskID": 4104,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 33,
     "RoleID": 2,
-    "TaskID": 4105
+    "TaskID": 4105,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 34,
     "RoleID": 2,
-    "TaskID": 4109
+    "TaskID": 4109,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 35,
     "RoleID": 2,
-    "TaskID": 4110
+    "TaskID": 4110,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 36,
     "RoleID": 2,
-    "TaskID": 4116
+    "TaskID": 4116,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 37,
     "RoleID": 2,
-    "TaskID": 4118
+    "TaskID": 4118,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 38,
     "RoleID": 2,
-    "TaskID": 4119
+    "TaskID": 4119,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 39,
     "RoleID": 3,
-    "TaskID": 1
+    "TaskID": 1,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 40,
     "RoleID": 3,
-    "TaskID": 4
+    "TaskID": 4,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 41,
     "RoleID": 3,
-    "TaskID": 6
+    "TaskID": 6,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 42,
     "RoleID": 3,
-    "TaskID": 10
+    "TaskID": 10,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 43,
     "RoleID": 3,
     "TaskID": 11,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 44,
     "RoleID": 3,
-    "TaskID": 28
+    "TaskID": 28,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 45,
     "RoleID": 3,
     "TaskID": 33,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 46,
     "RoleID": 3,
-    "TaskID": 4119
+    "TaskID": 4119,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 47,
     "RoleID": 7,
-    "TaskID": 2001
+    "TaskID": 2001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 48,
     "RoleID": 7,
-    "TaskID": 2047
+    "TaskID": 2047,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 49,
     "RoleID": 8,
-    "TaskID": 2002
+    "TaskID": 2002,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 50,
     "RoleID": 8,
-    "TaskID": 2003
+    "TaskID": 2003,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 51,
     "RoleID": 8,
-    "TaskID": 2004
+    "TaskID": 2004,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 52,
     "RoleID": 8,
-    "TaskID": 2005
+    "TaskID": 2005,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 53,
     "RoleID": 8,
-    "TaskID": 2013
+    "TaskID": 2013,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 54,
     "RoleID": 8,
-    "TaskID": 2014
+    "TaskID": 2014,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 55,
     "RoleID": 8,
-    "TaskID": 2016
+    "TaskID": 2016,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 56,
     "RoleID": 8,
-    "TaskID": 2017
+    "TaskID": 2017,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 57,
     "RoleID": 8,
-    "TaskID": 2020
+    "TaskID": 2020,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 58,
     "RoleID": 8,
-    "TaskID": 2021
+    "TaskID": 2021,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 59,
     "RoleID": 8,
-    "TaskID": 2022
+    "TaskID": 2022,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 60,
     "RoleID": 8,
-    "TaskID": 2023
+    "TaskID": 2023,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 61,
     "RoleID": 8,
-    "TaskID": 2024
+    "TaskID": 2024,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 62,
     "RoleID": 8,
-    "TaskID": 2025
+    "TaskID": 2025,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 63,
     "RoleID": 8,
-    "TaskID": 2026
+    "TaskID": 2026,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 64,
     "RoleID": 8,
-    "TaskID": 2027
+    "TaskID": 2027,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 65,
     "RoleID": 8,
-    "TaskID": 2028
+    "TaskID": 2028,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 66,
     "RoleID": 8,
-    "TaskID": 2029
+    "TaskID": 2029,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 67,
     "RoleID": 8,
-    "TaskID": 2030
+    "TaskID": 2030,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 68,
     "RoleID": 8,
-    "TaskID": 2031
+    "TaskID": 2031,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 69,
     "RoleID": 8,
-    "TaskID": 2034
+    "TaskID": 2034,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 70,
     "RoleID": 8,
-    "TaskID": 2048
+    "TaskID": 2048,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 71,
     "RoleID": 8,
-    "TaskID": 2049
+    "TaskID": 2049,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 72,
     "RoleID": 8,
-    "TaskID": 2050
+    "TaskID": 2050,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 73,
     "RoleID": 8,
-    "TaskID": 2052
+    "TaskID": 2052,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 74,
     "RoleID": 8,
-    "TaskID": 2053
+    "TaskID": 2053,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 75,
     "RoleID": 8,
-    "TaskID": 2054
+    "TaskID": 2054,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 76,
     "RoleID": 8,
-    "TaskID": 2055
+    "TaskID": 2055,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 77,
     "RoleID": 8,
-    "TaskID": 2056
+    "TaskID": 2056,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 78,
     "RoleID": 8,
-    "TaskID": 2057
+    "TaskID": 2057,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 79,
     "RoleID": 8,
-    "TaskID": 2059
+    "TaskID": 2059,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 80,
     "RoleID": 8,
-    "TaskID": 2061
+    "TaskID": 2061,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 81,
     "RoleID": 9,
-    "TaskID": 1001
+    "TaskID": 1001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 82,
     "RoleID": 9,
-    "TaskID": 1002
+    "TaskID": 1002,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 83,
     "RoleID": 9,
-    "TaskID": 1003
+    "TaskID": 1003,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 84,
     "RoleID": 9,
-    "TaskID": 1004
+    "TaskID": 1004,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 85,
     "RoleID": 9,
-    "TaskID": 1005
+    "TaskID": 1005,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 86,
     "RoleID": 9,
-    "TaskID": 1006
+    "TaskID": 1006,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 87,
     "RoleID": 9,
-    "TaskID": 1007
+    "TaskID": 1007,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 88,
     "RoleID": 10,
-    "TaskID": 2018
+    "TaskID": 2018,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 90,
     "RoleID": 12,
-    "TaskID": 4014
+    "TaskID": 4014,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 91,
     "RoleID": 12,
-    "TaskID": 4015
+    "TaskID": 4015,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 92,
     "RoleID": 13,
-    "TaskID": 4001
+    "TaskID": 4001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 93,
     "RoleID": 13,
-    "TaskID": 4003
+    "TaskID": 4003,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 94,
     "RoleID": 13,
-    "TaskID": 4004
+    "TaskID": 4004,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 95,
     "RoleID": 13,
-    "TaskID": 4005
+    "TaskID": 4005,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 96,
     "RoleID": 13,
-    "TaskID": 4007
+    "TaskID": 4007,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 97,
     "RoleID": 13,
-    "TaskID": 4008
+    "TaskID": 4008,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 98,
     "RoleID": 13,
-    "TaskID": 4009
+    "TaskID": 4009,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 99,
     "RoleID": 13,
-    "TaskID": 4012
+    "TaskID": 4012,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 100,
     "RoleID": 20,
-    "TaskID": 3007
+    "TaskID": 3007,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 101,
     "RoleID": 21,
-    "TaskID": 3001
+    "TaskID": 3001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 102,
     "RoleID": 22,
-    "TaskID": 3002
+    "TaskID": 3002,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 103,
     "RoleID": 22,
-    "TaskID": 3004
+    "TaskID": 3004,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 104,
     "RoleID": 22,
-    "TaskID": 3005
+    "TaskID": 3005,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 105,
     "RoleID": 22,
-    "TaskID": 3006
+    "TaskID": 3006,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 106,
     "RoleID": 22,
-    "TaskID": 3008
+    "TaskID": 3008,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 107,
     "RoleID": 31,
-    "TaskID": 2057
+    "TaskID": 2057,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 108,
     "RoleID": 3,
     "TaskID": 32,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 109,
     "RoleID": 3,
     "TaskID": 4100,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 110,
     "RoleID": 3,
     "TaskID": 4101,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 111,
     "RoleID": 3,
     "TaskID": 4103,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 112,
     "RoleID": 3,
     "TaskID": 4104,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 113,
     "RoleID": 3,
     "TaskID": 4105,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 114,
     "RoleID": 2,
-    "TaskID": 36
+    "TaskID": 36,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 117,
     "RoleID": 1,
     "TaskID": 4016,
-    "FCTypeID": 2
+    "FCTypeID": 2,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 118,
     "RoleID": 2,
-    "TaskID": 16
+    "TaskID": 16,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 121,
     "RoleID": 2,
-    "TaskID": 4120
+    "TaskID": 4120,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 122,
     "RoleID": 3,
-    "TaskID": 4120
+    "TaskID": 4120,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 123,
     "RoleID": 1,
     "TaskID": 1001,
-    "FCObjectTypeID": 18
+    "FCTypeID": null,
+    "FCObjectTypeID": 18,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 124,
     "RoleID": 1,
     "TaskID": 1002,
-    "FCObjectTypeID": 18
+    "FCTypeID": null,
+    "FCObjectTypeID": 18,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 125,
     "RoleID": 1,
     "TaskID": 1004,
-    "FCObjectTypeID": 18
+    "FCTypeID": null,
+    "FCObjectTypeID": 18,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 126,
     "RoleID": 1,
     "TaskID": 1005,
-    "FCObjectTypeID": 18
+    "FCTypeID": null,
+    "FCObjectTypeID": 18,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 127,
     "RoleID": 1,
     "TaskID": 1007,
-    "FCObjectTypeID": 18
+    "FCTypeID": null,
+    "FCObjectTypeID": 18,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 128,
     "RoleID": 1,
     "TaskID": 1001,
-    "FCObjectTypeID": 19
+    "FCTypeID": null,
+    "FCObjectTypeID": 19,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 129,
     "RoleID": 1,
     "TaskID": 1002,
-    "FCObjectTypeID": 19
+    "FCTypeID": null,
+    "FCObjectTypeID": 19,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 132,
     "RoleID": 1,
     "TaskID": 1007,
-    "FCObjectTypeID": 19
+    "FCTypeID": null,
+    "FCObjectTypeID": 19,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 133,
     "RoleID": 1,
     "TaskID": 1001,
-    "FCObjectTypeID": 21
+    "FCTypeID": null,
+    "FCObjectTypeID": 21,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 134,
     "RoleID": 1,
     "TaskID": 1002,
-    "FCObjectTypeID": 21
+    "FCTypeID": null,
+    "FCObjectTypeID": 21,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 135,
     "RoleID": 1,
     "TaskID": 1004,
-    "FCObjectTypeID": 21
+    "FCTypeID": null,
+    "FCObjectTypeID": 21,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 136,
     "RoleID": 1,
     "TaskID": 1005,
-    "FCObjectTypeID": 21
+    "FCTypeID": null,
+    "FCObjectTypeID": 21,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 137,
     "RoleID": 1,
     "TaskID": 1007,
-    "FCObjectTypeID": 21
+    "FCTypeID": null,
+    "FCObjectTypeID": 21,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 138,
     "RoleID": 1,
     "TaskID": 1001,
-    "FCObjectTypeID": 22
+    "FCTypeID": null,
+    "FCObjectTypeID": 22,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 139,
     "RoleID": 1,
     "TaskID": 1002,
-    "FCObjectTypeID": 22
+    "FCTypeID": null,
+    "FCObjectTypeID": 22,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 140,
     "RoleID": 1,
     "TaskID": 1004,
-    "FCObjectTypeID": 22
+    "FCTypeID": null,
+    "FCObjectTypeID": 22,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 141,
     "RoleID": 1,
     "TaskID": 1005,
-    "FCObjectTypeID": 22
+    "FCTypeID": null,
+    "FCObjectTypeID": 22,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 142,
     "RoleID": 1,
     "TaskID": 1007,
-    "FCObjectTypeID": 22
+    "FCTypeID": null,
+    "FCObjectTypeID": 22,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 143,
     "RoleID": 1,
     "TaskID": 1003,
-    "FCObjectTypeID": 18
+    "FCTypeID": null,
+    "FCObjectTypeID": 18,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 144,
     "RoleID": 1,
     "TaskID": 1003,
-    "FCObjectTypeID": 19
+    "FCTypeID": null,
+    "FCObjectTypeID": 19,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 145,
     "RoleID": 1,
     "TaskID": 1003,
-    "FCObjectTypeID": 21
+    "FCTypeID": null,
+    "FCObjectTypeID": 21,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 146,
     "RoleID": 1,
     "TaskID": 1003,
-    "FCObjectTypeID": 22
+    "FCTypeID": null,
+    "FCObjectTypeID": 22,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 158,
     "RoleID": 1,
-    "TaskID": 38
+    "TaskID": 38,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 159,
     "RoleID": 12,
-    "TaskID": 4017
+    "TaskID": 4017,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 160,
     "RoleID": 1,
     "TaskID": 4,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 161,
     "RoleID": 1,
     "TaskID": 11,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 162,
     "RoleID": 1,
     "TaskID": 16,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 163,
     "RoleID": 1,
     "TaskID": 21,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 164,
     "RoleID": 1,
     "TaskID": 22,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 165,
     "RoleID": 1,
     "TaskID": 27,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 166,
     "RoleID": 1,
     "TaskID": 33,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 167,
     "RoleID": 1,
     "TaskID": 35,
-    "FCRoleID": 5
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": 5,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   },
   {
     "ID": 168,
     "RoleID": 1,
-    "TaskID": 4016
+    "TaskID": 4016,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
   }
 ]

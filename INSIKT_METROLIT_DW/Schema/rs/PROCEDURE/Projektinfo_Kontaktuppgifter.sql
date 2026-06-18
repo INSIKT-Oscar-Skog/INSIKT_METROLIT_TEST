@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [rs].[Projektinfo_Kontaktuppgifter]
 	@INSIKT_FCProjectID	int = null
 	,@INSIKT_UserID	int = null
@@ -27,57 +31,26 @@ begin try
             ,@EventTitle = 'RS: Projektinfo_Kontaktuppgifter'
             ,@Description = @Desc
 
-	select 
-		[FCProjectID] = fcp.[FCProjectID]
-		,[Arbetschef] = max(anst26.DisplayName)
-		,[Projektchef] = max (anst27.DisplayName)
-		,[Platschef] = max (anst37.DisplayName)
-		,[Projektingenjör] = max( anst29.DisplayName)
-		,[Arbetsledare] = max( anst22.DisplayName)
-		,[Övriga Projektmedlemmar] = STRING_AGG(anst16.DisplayName, ', ')
-		,[Beställare] = ISNULL(max(anst61.DisplayName), 'Ej angivet')
-	from [dw].[base_FCProject] fcp
-		inner join [dw].[base_Projekt] p on 
-			p.[ProjektID] = fcp.[ProjektID]
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv26 on --Arbetschef
-			ppv26.ProjectID = fcp.FCProjectID
-			and ppv26.ProjectPropertyID = 26
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv27 on --Projekchef
-			ppv27.ProjectID = fcp.FCProjectID
-			and ppv27.ProjectPropertyID = 27
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv37 on --Platschef
-			ppv37.ProjectID = fcp.FCProjectID
-			and ppv37.ProjectPropertyID = 37
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv29 on --Projektingenjör
-			ppv29.ProjectID = fcp.FCProjectID
-			and ppv29.ProjectPropertyID = 29
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv22 on --Arbetsleadre
-			ppv22.ProjectID = fcp.FCProjectID
-			and ppv22.ProjectPropertyID = 22
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv16 on --Övriga Projektmedlemmar
-			ppv16.ProjectID = fcp.FCProjectID
-			and ppv16.ProjectPropertyID = 16
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv61 on --Beställare
-			ppv61.ProjectID = fcp.FCProjectID
-			and ppv61.ProjectPropertyID = 61
-		left join dw.base_Anställd anst26 on 
-			anst26.AnställdID = ppv26.ValueNumeric
-		left join dw.base_Anställd anst27 on 
-			anst27.AnställdID = ppv27.ValueNumeric
-		left join dw.base_Anställd anst37 on 
-			anst37.AnställdID = ppv37.ValueNumeric
-		left join dw.base_Anställd anst29 on 
-			anst29.AnställdID = ppv29.ValueNumeric
-		left join dw.base_Anställd anst22 on 
-			anst22.AnställdID = ppv29.ValueNumeric
-		left join dw.base_Anställd anst16 on 
-			anst16.AnställdID = ppv16.ValueNumeric
-		left join dw.base_Anställd anst61 on 
-			anst61.AnställdID = ppv61.ValueNumeric		
-	where
-		[FCProjectID] = @INSIKT_FCProjectID
-	group by
-		fcp.[FCProjectID]
+		select 
+			[FCProjectID] = ppv.[ProjectID],
+			[Arbetschef] = isnull(max(case when ppv.ProjectPropertyID = 26 then anst.DisplayName end), 'Ej angivet'),
+			[Projektchef] = isnull(max(case when ppv.ProjectPropertyID = 27 then anst.DisplayName end), 'Ej angivet'),
+			[Platschef] = isnull(max(case when ppv.ProjectPropertyID = 37 then anst.DisplayName end), 'Ej angivet'),
+			[Projektingenjör] = isnull(max(case when ppv.ProjectPropertyID = 29 then anst.DisplayName end), 'Ej angivet'),
+			[Arbetsledare] = isnull(max(case when ppv.ProjectPropertyID = 22 then anst.DisplayName end), 'Ej angivet'),
+			[Övriga Projektmedlemmar] = isnull(string_agg(case when ppv.ProjectPropertyID = 16 then anst.DisplayName end, ', '), 'Ej angivet'),
+			[Beställare] = isnull(max(case when ppv.ProjectPropertyID = 61 then anst.DisplayName end), 'Ej angivet')
+		from 
+			INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv
+			inner join dw.base_Anställd anst on
+				ppv.ValueNumeric = anst.AnställdID
+		where
+			ppv.[ProjectID] = @INSIKT_FCProjectID
+			and ppv.ProjectPropertyID in (16, 22, 26, 27, 29, 37, 61) -- Övriga Projektmedlemmar, Arbetsledare, Arbetschef, Projektchef, Projektingenjör, Platschef, Beställare
+		group by
+			ppv.[ProjectID]
+		
+		
 
 	
 
@@ -95,3 +68,4 @@ begin catch
     exec app.ReThrowError
 end catch
 
+GO

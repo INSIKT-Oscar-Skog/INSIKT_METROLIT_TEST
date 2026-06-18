@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[TableToHtml]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[TableToHtml]
 (
 	@SourceTable  nvarchar(500)
 	,@TableCssClass nvarchar(150) = null
@@ -138,3 +142,4 @@ as
 
 
 	set @HtmlTable = @HtmlTable + '</table>'
+GO

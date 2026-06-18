@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [rs].[Dagbok_Notering]
 (
 	@INSIKT_FCProjectID	int = null
@@ -64,3 +68,4 @@ begin catch
     exec app.ReThrowError
 end catch
 
+GO

@@ -1,4 +1,8 @@
-﻿create function [app].[GetParamList](@ParamList nvarchar(4000)) 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create function [app].[GetParamList](@ParamList nvarchar(4000)) 
 returns table 
 as
 return
@@ -11,3 +15,4 @@ return
 				outer apply (select * From app.Split(params.Item, '=') where ListPos = 1) pn
 				outer apply (select * From app.Split(params.Item, '=') where ListPos = 2) pv
 		)
+GO

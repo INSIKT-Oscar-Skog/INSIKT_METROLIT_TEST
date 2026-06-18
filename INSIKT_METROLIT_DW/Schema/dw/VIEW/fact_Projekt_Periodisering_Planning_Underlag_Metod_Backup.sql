@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [dw].[fact_Projekt_Periodisering_Planning_Underlag_Metod_Backup] as
@@ -11,3 +15,4 @@ select
     ,StartMonthID = null
     ,EndMonthID = null
 
+GO

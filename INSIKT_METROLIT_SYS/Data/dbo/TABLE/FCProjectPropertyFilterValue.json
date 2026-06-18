@@ -1,32 +1,42 @@
-[
+﻿[
   {
     "ID": 1,
     "FCProjectPropertyFilterPartID": 1,
     "FCProjectPropertyID": 6,
+    "ValueNumeric": null,
+    "ValueString": null,
     "FCProjectPropertyPredefinedValueID": 1
   },
   {
     "ID": 2,
     "FCProjectPropertyFilterPartID": 2,
     "FCProjectPropertyID": 6,
+    "ValueNumeric": null,
+    "ValueString": null,
     "FCProjectPropertyPredefinedValueID": 2
   },
   {
     "ID": 3,
     "FCProjectPropertyFilterPartID": 3,
     "FCProjectPropertyID": 6,
+    "ValueNumeric": null,
+    "ValueString": null,
     "FCProjectPropertyPredefinedValueID": 3
   },
   {
     "ID": 4,
     "FCProjectPropertyFilterPartID": 4,
     "FCProjectPropertyID": 62,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null,
+    "FCProjectPropertyPredefinedValueID": null
   },
   {
     "ID": 5,
     "FCProjectPropertyFilterPartID": 5,
     "FCProjectPropertyID": 62,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCProjectPropertyPredefinedValueID": null
   }
 ]

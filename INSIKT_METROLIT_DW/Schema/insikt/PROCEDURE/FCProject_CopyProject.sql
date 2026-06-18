@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[FCProject_CopyProject]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[FCProject_CopyProject]
 (
     @Type nvarchar(4000) = null
     ,@ParamList nvarchar(4000) = null
@@ -304,3 +308,4 @@ begin catch
     exec app.ReThrowError
 end catch  
 
+GO

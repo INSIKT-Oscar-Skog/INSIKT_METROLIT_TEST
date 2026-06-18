@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[Support_Update_FCObjectEvent_Parameters]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[Support_Update_FCObjectEvent_Parameters]
 (
     @INSIKT_SYS nvarchar(max) -- SYS-databas där FCObject finns
     ,@FCObjectTypeID int -- FCObjectTypeID
@@ -147,3 +151,4 @@ begin catch
     throw;
 end catch
 
+GO

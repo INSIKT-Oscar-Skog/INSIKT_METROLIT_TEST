@@ -1,4 +1,8 @@
-﻿CREATE PROCEDURE [app].[StartJob]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [app].[StartJob]
 (
 	@JobName sysname
 	
@@ -76,3 +80,4 @@ if @StartJob = 1
 				return -1;
 			end
 	end
+GO

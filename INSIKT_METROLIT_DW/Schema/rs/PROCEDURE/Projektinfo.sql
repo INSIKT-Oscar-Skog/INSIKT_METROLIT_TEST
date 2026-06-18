@@ -1,4 +1,8 @@
-﻿CREATE procedure [rs].[Projektinfo]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [rs].[Projektinfo]
 	@INSIKT_FCProjectID	int = null
 	,@INSIKT_UserID	int = null
 	,@INSIKT_UserName nvarchar(max) = null
@@ -50,3 +54,4 @@ begin catch
     exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
     exec app.ReThrowError
 end catch
+GO

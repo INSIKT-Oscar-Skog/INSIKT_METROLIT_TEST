@@ -1,4 +1,8 @@
-﻿create view [dw].[fact_Projekt_Utfall_Fryst_SourceView] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create view [dw].[fact_Projekt_Utfall_Fryst_SourceView] as
 select 
     [FCProjectID] = f.FCProjectID
     ,[FCVersionID] = v.FCVersionID
@@ -24,3 +28,4 @@ group by
 ------- INSIKT_DW\dw\VIEW\fact_Projekt_Utfall_Fryst_SourceView.sql -----END
 
 
+GO

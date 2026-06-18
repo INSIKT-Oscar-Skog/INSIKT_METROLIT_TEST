@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -230,3 +234,4 @@ CREATE view [insikt].[FCObject_Fakturaunderlagsrader_Underlag_FCObjectProperty_U
 
 
 
+GO

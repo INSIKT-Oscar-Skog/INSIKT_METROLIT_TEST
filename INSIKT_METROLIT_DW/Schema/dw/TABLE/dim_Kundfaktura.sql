@@ -1,1 +1,40 @@
-﻿CREATE TABLE [dw].[dim_Kundfaktura](	 [L0_ID] INT NOT NULL	,[L0_DisplayName] NVARCHAR(500) COLLATE Finnish_Swedish_CI_AS NULL	,[L0_Sort] BIGINT NOT NULL	,[L1_ID] INT NOT NULL	,[L1_DisplayName] NVARCHAR(500) COLLATE Finnish_Swedish_CI_AS NULL	,[L1_Sort] BIGINT NOT NULL	,[Kundfaktura_LeafID] INT NOT NULL	,[Kundfaktura_DisplayName] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NULL	,[KundfakturaID] INT NOT NULL	,[KundID] INT NOT NULL	,[CreatedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL CONSTRAINT [DF__dim_Kundf__Creat__6908633D] DEFAULT(suser_name())	,[CreatedDate] DATETIME NOT NULL CONSTRAINT [DF__dim_Kundf__Creat__69FC8776] DEFAULT(getdate())	,[ModifiedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[ModifiedDate] DATETIME NULL	, CONSTRAINT [PK_dim_Kundfaktura] PRIMARY KEY CLUSTERED([KundfakturaID] ASC))ALTER TABLE [dw].[dim_Kundfaktura] WITH CHECK ADD CONSTRAINT [FK_dim_Kundfaktura_Kund] FOREIGN KEY([KundID]) REFERENCES [dw].[base_Kund] ([KundID])ALTER TABLE [dw].[dim_Kundfaktura] CHECK CONSTRAINT [FK_dim_Kundfaktura_Kund]ALTER TABLE [dw].[dim_Kundfaktura] WITH CHECK ADD CONSTRAINT [FK_dim_Kundfaktura_Kundfaktura] FOREIGN KEY([KundfakturaID]) REFERENCES [dw].[base_Kundfaktura] ([KundfakturaID])ALTER TABLE [dw].[dim_Kundfaktura] CHECK CONSTRAINT [FK_dim_Kundfaktura_Kundfaktura]GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[dim_Kundfaktura](
+	[L0_ID] [int] NOT NULL,
+	[L0_DisplayName] [nvarchar](500) NULL,
+	[L0_Sort] [bigint] NOT NULL,
+	[L1_ID] [int] NOT NULL,
+	[L1_DisplayName] [nvarchar](500) NULL,
+	[L1_Sort] [bigint] NOT NULL,
+	[Kundfaktura_LeafID] [int] NOT NULL,
+	[Kundfaktura_DisplayName] [nvarchar](150) NULL,
+	[KundfakturaID] [int] NOT NULL,
+	[KundID] [int] NOT NULL,
+	[CreatedBy] [nvarchar](50) NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedBy] [nvarchar](50) NULL,
+	[ModifiedDate] [datetime] NULL,
+ CONSTRAINT [PK_dim_Kundfaktura] PRIMARY KEY CLUSTERED 
+(
+	[KundfakturaID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [dw].[dim_Kundfaktura] ADD  DEFAULT (suser_name()) FOR [CreatedBy]
+GO
+ALTER TABLE [dw].[dim_Kundfaktura] ADD  DEFAULT (getdate()) FOR [CreatedDate]
+GO
+ALTER TABLE [dw].[dim_Kundfaktura]  WITH CHECK ADD  CONSTRAINT [FK_dim_Kundfaktura_Kund] FOREIGN KEY([KundID])
+REFERENCES [dw].[base_Kund] ([KundID])
+GO
+ALTER TABLE [dw].[dim_Kundfaktura] CHECK CONSTRAINT [FK_dim_Kundfaktura_Kund]
+GO
+ALTER TABLE [dw].[dim_Kundfaktura]  WITH CHECK ADD  CONSTRAINT [FK_dim_Kundfaktura_Kundfaktura] FOREIGN KEY([KundfakturaID])
+REFERENCES [dw].[base_Kundfaktura] ([KundfakturaID])
+GO
+ALTER TABLE [dw].[dim_Kundfaktura] CHECK CONSTRAINT [FK_dim_Kundfaktura_Kundfaktura]
+GO

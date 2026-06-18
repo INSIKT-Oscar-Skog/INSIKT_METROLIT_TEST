@@ -1,4 +1,24 @@
-﻿CREATE TABLE [dbo].[WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger](	 [Periodiseringsmetod_0] INT NULL	,[Startdatum_1] INT NULL	,[Slutdatum_2] INT NULL	,[FCProjectID_3] INT NULL	,[FCVersionID_4] INT NULL	,[KontoID_5] INT NULL	,[MS_AUDIT_TIME_6] DATETIME NULL	,[MS_AUDIT_USER_7] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger](
+	[Periodiseringsmetod_0] [int] NULL,
+	[Startdatum_1] [int] NULL,
+	[Slutdatum_2] [int] NULL,
+	[FCProjectID_3] [int] NULL,
+	[FCVersionID_4] [int] NULL,
+	[KontoID_5] [int] NULL,
+	[MS_AUDIT_TIME_6] [datetime] NULL,
+	[MS_AUDIT_USER_7] [nvarchar](255) NULL
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -41,4 +61,7 @@ INSERT INTO [dw].[fact_Projekt_Projektkalkyl_Periodisering_Planning]
 		--[dbo].[WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger] w
 END
 
-GO
+
+GO
+ALTER TABLE [dbo].[WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger] ENABLE TRIGGER [TriggerInsert_WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger]
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -98,3 +102,4 @@ select
 	,sequenceNumber  --sequencenumber i cross apply istället för rownumber() så slipper vi ha en sort i query plan. bc\triandori
  from pivot_rot
 
+GO

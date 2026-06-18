@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[DimEngine_CreateHierarchyTableConstraints]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[DimEngine_CreateHierarchyTableConstraints]
 (
 	@HierarchyID int	
 	,@TableName sysname
@@ -170,3 +174,4 @@ else
 	begin
 		exec app.PrintMax @Constraints
 	end
+GO

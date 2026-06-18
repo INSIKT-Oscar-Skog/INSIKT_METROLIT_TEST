@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[GetUniqueObjectName]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[GetUniqueObjectName]
 (	
 	@ObjectName nvarchar(256) output
 	,@ObjectDatabase nvarchar(128) = null
@@ -52,3 +56,4 @@ begin
 	set @ObjectName = isnull(quotename(@DatabasePart) + '.', '') + isnull(quotename(@ObjectSchema) + '.', '') + quotename(@ObjectName)
 			
 end
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[GetCreateTableScript]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[GetCreateTableScript]
 (	
 	@SQL                                NVARCHAR(MAX) output
 	,@object_id                          int = null
@@ -215,3 +219,4 @@ SELECT @SQL =
     as nvarchar(max))
 
 --PRINT @SQL
+GO

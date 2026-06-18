@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE procedure [insikt].[Action_FCObject_JusteraProjektKalkyl_CanExecuteSQL] (
 		@ID int /* The object ID in the DW-database */,
@@ -33,3 +37,4 @@ CREATE procedure [insikt].[Action_FCObject_JusteraProjektKalkyl_CanExecuteSQL] (
         ,Message = @Message
 		
 
+GO

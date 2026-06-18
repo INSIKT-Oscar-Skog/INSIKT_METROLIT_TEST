@@ -1,4 +1,8 @@
-﻿-- Eventhantering för FCObject: Tider
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- Eventhantering för FCObject: Tider
 --
   
 -- Stubbkod för denna procedur är genererad via:
@@ -139,3 +143,4 @@ end catch
   
 
 
+GO

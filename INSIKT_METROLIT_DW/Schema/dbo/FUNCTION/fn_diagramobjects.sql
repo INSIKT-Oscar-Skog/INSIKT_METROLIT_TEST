@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 	CREATE FUNCTION dbo.fn_diagramobjects() 
 	RETURNS int
 	WITH EXECUTE AS N'dbo'
@@ -45,3 +49,6 @@
 		return @InstalledObjects 
 	END
 	
+GO
+EXEC sys.sp_addextendedproperty @name=N'microsoft_database_tools_support', @value=1 , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'FUNCTION',@level1name=N'fn_diagramobjects'
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE procedure [insikt].[Action_FCObject_Fakturaunderlag_CanExecuteSQL_Öppna_fakturaunderlag] (
@@ -36,3 +40,4 @@ CREATE procedure [insikt].[Action_FCObject_Fakturaunderlag_CanExecuteSQL_Öppna_
     SELECT
         Status = @Status
         ,Message = @Message
+GO

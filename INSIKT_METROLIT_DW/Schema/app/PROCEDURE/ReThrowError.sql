@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[ReThrowError] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[ReThrowError] as
        
 -- Return if there is no error information to retrieve.
 if error_number() is null
@@ -40,3 +44,4 @@ raiserror
     @ErrorProcedure, -- parameter: original error procedure name.
     @ErrorLine       -- parameter: original error line number.
     );
+GO

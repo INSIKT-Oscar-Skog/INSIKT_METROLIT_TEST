@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[DimEngine_SyncHierarchyTableStructure]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[DimEngine_SyncHierarchyTableStructure]
 (
 	@HierarchyID int
 	,@Debug bit = 0
@@ -483,3 +487,4 @@ if exists(select 1 from #TableChanges)
 exec ('drop table ' + @TempNewTableName)
 drop table #ColumnsAfter
 drop table #ColumnsBefore
+GO

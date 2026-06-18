@@ -1,1 +1,14 @@
-﻿CREATE TABLE [insikt].[__ActionJusterProjektKalkylKontoMappning](	 [FCObjectID] INT NULL	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NULL	,[Property_Benämning] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Kategori] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Kontomappning] INT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[__ActionJusterProjektKalkylKontoMappning](
+	[FCObjectID] [int] NULL,
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NULL,
+	[Property_Benämning] [nvarchar](1000) NULL,
+	[Property_Kategori] [nvarchar](1000) NULL,
+	[Property_Kontomappning] [int] NULL
+) ON [PRIMARY]
+
+GO

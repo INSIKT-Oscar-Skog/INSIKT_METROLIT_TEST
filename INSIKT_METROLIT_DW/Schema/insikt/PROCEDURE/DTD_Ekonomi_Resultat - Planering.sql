@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [insikt].[DTD_Ekonomi_Resultat - Planering]
 (
 	@measureUniqueName varchar(200),
@@ -90,3 +94,4 @@ as
 									,[Planeringsversion].[PlanningVersionID]
 					,[Planeringsversion].Name
 		end
+GO

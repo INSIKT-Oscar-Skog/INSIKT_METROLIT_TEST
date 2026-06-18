@@ -1,4 +1,8 @@
-﻿CREATE view [app].[showDimensionPartTypeRelation] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [app].[showDimensionPartTypeRelation] as
 select	
 	DimensionPartTypeID = tabType.DimensionPartTypeID
 	,ParentDimensionPartTypeID = pkTabType.DimensionPartTypeID
@@ -57,3 +61,4 @@ union select
 	,FKRel = 0
 from
 	app.DimensionPartTypeNonFKRelation nonFkRel
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[PrintError] 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[PrintError] 
 as
 begin
     set nocount on;
@@ -11,3 +15,4 @@ begin
           ', Line ' + convert(varchar(5), error_line());
     print error_message();
 end;
+GO

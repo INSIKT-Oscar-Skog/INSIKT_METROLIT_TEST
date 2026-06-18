@@ -1,1 +1,70 @@
-﻿CREATE TABLE [dw].[dim_Time](	 [DateID] INT NOT NULL	,[Date] DATETIME NOT NULL	,[DateName] VARCHAR(10) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Year] INT NOT NULL	,[YearName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Halfyear] INT NOT NULL	,[HalfyearID] INT NOT NULL	,[HalfyearName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[HalfyearNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[ThreePartYear] INT NOT NULL	,[ThreePartYearID] INT NOT NULL	,[ThreePartYearName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[ThreePartYearNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Quarter] INT NOT NULL	,[QuarterID] INT NOT NULL	,[QuarterName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[QuarterNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Month] INT NOT NULL	,[MonthID] INT NOT NULL	,[MonthName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[MonthNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[MonthShortName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[MonthShortNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Week] INT NOT NULL	,[WeekID] INT NOT NULL	,[WeekName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[WeekNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[YearForWeek] INT NOT NULL	,[YearForWeekName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Day] INT NOT NULL	,[DayName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[DayOfWeek] INT NOT NULL	,[DayOfWeekName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[DayOfYear] INT NOT NULL	,[DayOfYearName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[DayOfYearWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalYear] INT NOT NULL	,[FiscalYearName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalPeriod] INT NULL	,[FiscalPeriodID] INT NULL	,[FiscalPeriodName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalPeriodNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalQuarter] INT NOT NULL	,[FiscalQuarterID] INT NOT NULL	,[FiscalQuarterName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalQuarterNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[IsHoliday] BIT NOT NULL	,[HolidayName] VARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[IsWorkday] BIT NOT NULL	,[FiscalThreePartYear] INT NOT NULL	,[FiscalThreePartYearID] INT NOT NULL	,[FiscalThreePartYearName] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalThreePartYearNameWithYear] VARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FiscalDateID] INT NOT NULL	, CONSTRAINT [PK_dw_dim_Time] PRIMARY KEY CLUSTERED([DateID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [dw].[dim_Time](
+	[DateID] [int] NOT NULL,
+	[Date] [datetime] NOT NULL,
+	[DateName] [varchar](10) NOT NULL,
+	[Year] [int] NOT NULL,
+	[YearName] [varchar](50) NOT NULL,
+	[Halfyear] [int] NOT NULL,
+	[HalfyearID] [int] NOT NULL,
+	[HalfyearName] [varchar](50) NOT NULL,
+	[HalfyearNameWithYear] [varchar](50) NOT NULL,
+	[ThreePartYear] [int] NOT NULL,
+	[ThreePartYearID] [int] NOT NULL,
+	[ThreePartYearName] [varchar](50) NOT NULL,
+	[ThreePartYearNameWithYear] [varchar](50) NOT NULL,
+	[Quarter] [int] NOT NULL,
+	[QuarterID] [int] NOT NULL,
+	[QuarterName] [varchar](50) NOT NULL,
+	[QuarterNameWithYear] [varchar](50) NOT NULL,
+	[Month] [int] NOT NULL,
+	[MonthID] [int] NOT NULL,
+	[MonthName] [varchar](50) NOT NULL,
+	[MonthNameWithYear] [varchar](50) NOT NULL,
+	[MonthShortName] [varchar](50) NOT NULL,
+	[MonthShortNameWithYear] [varchar](50) NOT NULL,
+	[Week] [int] NOT NULL,
+	[WeekID] [int] NOT NULL,
+	[WeekName] [varchar](50) NULL,
+	[WeekNameWithYear] [varchar](50) NULL,
+	[YearForWeek] [int] NOT NULL,
+	[YearForWeekName] [varchar](50) NOT NULL,
+	[Day] [int] NOT NULL,
+	[DayName] [varchar](50) NOT NULL,
+	[DayOfWeek] [int] NOT NULL,
+	[DayOfWeekName] [varchar](50) NOT NULL,
+	[DayOfYear] [int] NOT NULL,
+	[DayOfYearName] [varchar](50) NOT NULL,
+	[DayOfYearWithYear] [varchar](50) NOT NULL,
+	[FiscalYear] [int] NOT NULL,
+	[FiscalYearName] [varchar](50) NOT NULL,
+	[FiscalPeriod] [int] NULL,
+	[FiscalPeriodID] [int] NULL,
+	[FiscalPeriodName] [varchar](50) NOT NULL,
+	[FiscalPeriodNameWithYear] [varchar](50) NOT NULL,
+	[FiscalQuarter] [int] NOT NULL,
+	[FiscalQuarterID] [int] NOT NULL,
+	[FiscalQuarterName] [varchar](50) NOT NULL,
+	[FiscalQuarterNameWithYear] [varchar](50) NOT NULL,
+	[IsHoliday] [bit] NOT NULL,
+	[HolidayName] [varchar](100) NULL,
+	[IsWorkday] [bit] NOT NULL,
+	[FiscalThreePartYear] [int] NOT NULL,
+	[FiscalThreePartYearID] [int] NOT NULL,
+	[FiscalThreePartYearName] [varchar](50) NOT NULL,
+	[FiscalThreePartYearNameWithYear] [varchar](50) NOT NULL,
+	[FiscalDateID] [int] NOT NULL,
+ CONSTRAINT [PK_dw_dim_Time] PRIMARY KEY CLUSTERED 
+(
+	[DateID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO

@@ -1,4 +1,8 @@
-﻿CREATE view [app].[showDimensionPartTypeKeys] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [app].[showDimensionPartTypeKeys] as
 with PrimaryKeyBuilder as
 (
 	select
@@ -53,3 +57,4 @@ group by
 	,t.Name
 	,k.DPDistance
 	,pkCol.key_ordinal
+GO

@@ -1,4 +1,8 @@
-﻿CREATE PROCEDURE [app].[StartJobAndWait]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [app].[StartJobAndWait]
 (
 	@JobName sysname
 	
@@ -86,3 +90,4 @@ while @Status in (2,4)
 	end 
 
 return @Status
+GO

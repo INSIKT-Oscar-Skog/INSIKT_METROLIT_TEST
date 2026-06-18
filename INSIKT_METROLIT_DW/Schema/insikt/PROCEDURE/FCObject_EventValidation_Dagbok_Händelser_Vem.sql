@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 --
 -- Eventhantering för FCObject: Dagbok (Händelser vem)
 --
@@ -136,3 +140,4 @@ begin catch
     exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
     exec app.ReThrowError
 end catch
+GO

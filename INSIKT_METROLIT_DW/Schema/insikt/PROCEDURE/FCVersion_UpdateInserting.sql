@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE PROCEDURE [insikt].[FCVersion_UpdateInserting]
 	@CompanyID int
 	,@FCVersionID int
@@ -94,3 +98,4 @@ BEGIN
 	
 	SELECT Status = 1, Message =  'OK'
 END
+GO

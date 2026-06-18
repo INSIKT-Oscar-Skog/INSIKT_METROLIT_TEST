@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE procedure [insikt].[File_Uploaded_ProjektKalkylfil]
 (
@@ -220,3 +224,4 @@ begin catch
 	exec app.ReThrowError
 end CATCH
 
+GO

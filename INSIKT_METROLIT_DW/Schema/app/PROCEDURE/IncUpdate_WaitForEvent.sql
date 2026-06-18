@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[IncUpdate_WaitForEvent]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[IncUpdate_WaitForEvent]
 (
     @JobID int
 )
@@ -133,3 +137,4 @@ begin catch
 end catch
 
 if @StopJob = 1 raiserror ('Stopping job', 11, 10)
+GO

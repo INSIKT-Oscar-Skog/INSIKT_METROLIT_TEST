@@ -1,1 +1,25 @@
-﻿CREATE TABLE [dw].[fact_Kundfaktura](	 [ID] INT NOT NULL IDENTITY(1,1)	,[KundID] INT NOT NULL	,[ProjektID] INT NOT NULL	,[KundfakturaID] INT NOT NULL	,[FakturastatusID] INT NOT NULL	,[DateID] INT NOT NULL	,[Nettosumma] NUMERIC NULL	,[Fakturanummer] BIGINT NULL	,[Löpnummer] BIGINT NULL	,[INSIKT_Internt_Fakturanummer] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditTime] DATETIME NULL	,[RowTypeID] SMALLINT NOT NULL	, CONSTRAINT [PK_fact_Kundfaktura] PRIMARY KEY CLUSTERED([ID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Kundfaktura](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[KundID] [int] NOT NULL,
+	[ProjektID] [int] NOT NULL,
+	[KundfakturaID] [int] NOT NULL,
+	[FakturastatusID] [int] NOT NULL,
+	[DateID] [int] NOT NULL,
+	[Nettosumma] [numeric](28, 8) NULL,
+	[Fakturanummer] [bigint] NULL,
+	[Löpnummer] [bigint] NULL,
+	[INSIKT_Internt_Fakturanummer] [nvarchar](100) NULL,
+	[AuditUser] [nvarchar](255) NULL,
+	[AuditTime] [datetime] NULL,
+	[RowTypeID] [smallint] NOT NULL,
+ CONSTRAINT [PK_fact_Kundfaktura] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

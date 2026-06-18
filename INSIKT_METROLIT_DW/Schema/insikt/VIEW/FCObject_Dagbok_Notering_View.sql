@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -26,3 +30,4 @@ CREATE VIEW [insikt].[FCObject_Dagbok_Notering_View] as
 )
 
 
+GO

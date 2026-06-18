@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[LogEventStop]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[LogEventStop]
 (
 	@EventIDStack varbinary(max) = null output
 	,@ETLID int = null
@@ -61,3 +65,4 @@ if @@ROWCOUNT = 0
 		set @Description = coalesce(@Description, '')
 		raiserror('Unable to log event stop because ID: %d does not exist in table app.EventLog. Description for event stop: %s', 0, 10, @EventLogID, @Description)
 	end
+GO

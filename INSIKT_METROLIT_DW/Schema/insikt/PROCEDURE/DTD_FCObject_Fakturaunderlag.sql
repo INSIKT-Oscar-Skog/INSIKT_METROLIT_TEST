@@ -1,4 +1,8 @@
-﻿	
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+	
 	CREATE procedure [insikt].[DTD_FCObject_Fakturaunderlag] (
 		@ID int /* The object ID in the DW-database */,
 		@FCObjectID int /* The object ID in the SYS-database */,
@@ -305,3 +309,4 @@
 
 
 
+GO

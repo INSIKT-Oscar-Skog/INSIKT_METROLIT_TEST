@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[File_Uploaded]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[File_Uploaded]
 (
 	@FileID int
 	,@Type nvarchar(4000) = null
@@ -69,3 +73,4 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end CATCH
+GO

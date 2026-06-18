@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -147,3 +151,4 @@ INSERT INTO [insikt].[FCObject_Inköp_rader]
                 ,[ProcessAdd_Inköp] = 1
 			from
 				#inköp_insert_return
+GO

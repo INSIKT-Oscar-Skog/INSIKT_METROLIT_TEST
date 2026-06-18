@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "DataSourceID": 1,
@@ -8,7 +8,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 2,
@@ -19,7 +21,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 3,
@@ -30,7 +34,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 4,
@@ -41,7 +47,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 5,
@@ -52,7 +60,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 6,
@@ -63,7 +73,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 7,
@@ -74,7 +86,9 @@
     "Summation": false,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 8,
@@ -85,7 +99,9 @@
     "Summation": false,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 9,
@@ -96,7 +112,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 10,
@@ -107,7 +125,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 11,
@@ -118,7 +138,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 12,
@@ -129,7 +151,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 13,
@@ -140,7 +164,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 14,
@@ -151,7 +177,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 15,
@@ -162,7 +190,9 @@
     "Summation": false,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 16,
@@ -173,7 +203,9 @@
     "Summation": false,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 33,
@@ -184,7 +216,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 34,
@@ -195,7 +229,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 35,
@@ -206,7 +242,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 36,
@@ -217,7 +255,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 37,
@@ -228,7 +268,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 38,
@@ -239,7 +281,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 39,
@@ -250,7 +294,9 @@
     "Summation": false,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 40,
@@ -261,7 +307,9 @@
     "Summation": false,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 42,
@@ -272,7 +320,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 43,
@@ -283,7 +333,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 45,
@@ -294,56 +346,73 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 46,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 18
   },
   {
     "ID": 47,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp att fakturera exkl arvode",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 18
   },
   {
     "ID": 48,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp att fakturera inkl arvode",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 18
   },
   {
     "ID": 49,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Faktura",
     "FormatAsLink": true,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 18
   },
   {
     "ID": 50,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Fakturakonfiguration",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 18
   },
   {
@@ -355,7 +424,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": true
+    "IsAmount": true,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 52,
@@ -366,7 +437,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 53,
@@ -377,50 +450,66 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 54,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Faktura",
     "FormatAsLink": true,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 26
   },
   {
     "ID": 55,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Fakturakonfiguration",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 26
   },
   {
     "ID": 56,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Faktura",
     "FormatAsLink": true,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 31
   },
   {
     "ID": 57,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Fakturakonfiguration",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 31
   },
   {
     "ID": 58,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Arvode",
     "FormatAsLink": false,
     "Summation": true,
@@ -432,6 +521,8 @@
   },
   {
     "ID": 59,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp",
     "FormatAsLink": false,
     "Summation": true,
@@ -443,12 +534,15 @@
   },
   {
     "ID": 62,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Dummy",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 26
   },
   {
@@ -460,7 +554,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 67,
@@ -471,7 +567,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 68,
@@ -482,7 +580,9 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 69,
@@ -493,56 +593,73 @@
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
-    "IsAmount": false
+    "IsAmount": false,
+    "FormatString": null,
+    "FCObjectTypeID": null
   },
   {
     "ID": 70,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 19
   },
   {
     "ID": 71,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp att fakturera exkl arvode",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 19
   },
   {
     "ID": 72,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Belopp att fakturera inkl arvode",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": true,
+    "FormatString": null,
     "FCObjectTypeID": 19
   },
   {
     "ID": 73,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Faktura",
     "FormatAsLink": true,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": false,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 19
   },
   {
     "ID": 74,
+    "DataSourceID": null,
+    "DataSourcesMeasureGroupID": null,
     "ColumnName": "Fakturakonfiguration",
     "FormatAsLink": false,
     "Summation": true,
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
     "IsAmount": false,
+    "FormatString": null,
     "FCObjectTypeID": 19
   }
 ]

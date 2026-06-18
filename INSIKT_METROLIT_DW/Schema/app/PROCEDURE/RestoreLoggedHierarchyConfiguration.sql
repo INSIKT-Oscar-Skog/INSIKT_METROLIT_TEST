@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[RestoreLoggedHierarchyConfiguration]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[RestoreLoggedHierarchyConfiguration]
 (
 	@HierarchyID int
 	,@LogID int	
@@ -268,3 +272,4 @@ begin catch
 	if @TranCount = 0 and @@trancount > 0 rollback tran
 	exec app.ReThrowError
 end catch
+GO

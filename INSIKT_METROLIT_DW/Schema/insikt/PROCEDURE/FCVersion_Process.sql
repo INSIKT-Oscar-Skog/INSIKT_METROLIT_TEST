@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE PROCEDURE [insikt].[FCVersion_Process] AS
 BEGIN
 	DECLARE @status int
@@ -14,3 +18,4 @@ BEGIN
 		SELECT 1 as Status, '' as Message
 	END
 END
+GO

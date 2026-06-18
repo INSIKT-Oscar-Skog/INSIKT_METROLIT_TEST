@@ -1,1 +1,15 @@
-﻿CREATE TABLE [app].[HierarchyNodeImportMap](	 [SrcHierarchyID] INT NOT NULL	,[SrcHierarchyNodeID] INT NOT NULL	,[HierarchyID] INT NOT NULL	,[HierarchyNodeID] INT NOT NULL	,[ImportDate] DATETIME NOT NULL CONSTRAINT [DF__Hierarchy__Impor__47A6A41B] DEFAULT(getutcdate()))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [app].[HierarchyNodeImportMap](
+	[SrcHierarchyID] [int] NOT NULL,
+	[SrcHierarchyNodeID] [int] NOT NULL,
+	[HierarchyID] [int] NOT NULL,
+	[HierarchyNodeID] [int] NOT NULL,
+	[ImportDate] [datetime] NOT NULL
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [app].[HierarchyNodeImportMap] ADD  DEFAULT (getutcdate()) FOR [ImportDate]
+GO

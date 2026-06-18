@@ -1,1 +1,12 @@
-﻿CREATE TABLE [insikt].[FCObject_fakturaunderlag_felsok](	 [Fakturaunderlag] INT NULL	,[FakturaunderlagTypID] INT NULL	,[underlag] INT NULL	,[FakturaunderlagTyp] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[FCObject_fakturaunderlag_felsok](
+	[Fakturaunderlag] [int] NULL,
+	[FakturaunderlagTypID] [int] NULL,
+	[underlag] [int] NULL,
+	[FakturaunderlagTyp] [nvarchar](150) NULL
+) ON [PRIMARY]
+
+GO

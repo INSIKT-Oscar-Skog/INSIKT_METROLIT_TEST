@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -65,3 +69,4 @@ from
 	inner join insikt.FCProject_SourceView fcp on
 			fcp.ParentCode = a.projectId
 
+GO

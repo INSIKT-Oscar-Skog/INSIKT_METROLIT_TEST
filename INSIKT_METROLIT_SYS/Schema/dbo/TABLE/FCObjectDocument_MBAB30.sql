@@ -1,0 +1,11 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[FCObjectDocument_MBAB30](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCObjectID] [int] NOT NULL,
+	[DocumentID] [int] NOT NULL
+) ON [PRIMARY]
+
+GO

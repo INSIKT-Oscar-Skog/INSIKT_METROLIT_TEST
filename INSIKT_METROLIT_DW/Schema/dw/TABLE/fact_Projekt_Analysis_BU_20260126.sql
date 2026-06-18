@@ -1,1 +1,18 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Analysis_BU_20260126](	 [FCProjectID] INT NOT NULL	,[KontoID] INT NOT NULL	,[AktuellPrognos] NUMERIC NULL	,[PrevPrognos] NUMERIC NULL	,[AktuellÄta] NUMERIC NULL	,[PrevÄta] NUMERIC NULL	,[AktuellBudget] NUMERIC NULL	,[PrevBudget] NUMERIC NULL	,[AktuellInköp] NUMERIC NULL	,[PrevInköp] NUMERIC NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Analysis_BU_20260126](
+	[FCProjectID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[AktuellPrognos] [numeric](28, 8) NULL,
+	[PrevPrognos] [numeric](28, 8) NULL,
+	[AktuellÄta] [numeric](28, 8) NULL,
+	[PrevÄta] [numeric](28, 8) NULL,
+	[AktuellBudget] [numeric](28, 8) NULL,
+	[PrevBudget] [numeric](28, 8) NULL,
+	[AktuellInköp] [numeric](28, 8) NULL,
+	[PrevInköp] [numeric](28, 8) NULL
+) ON [PRIMARY]
+
+GO

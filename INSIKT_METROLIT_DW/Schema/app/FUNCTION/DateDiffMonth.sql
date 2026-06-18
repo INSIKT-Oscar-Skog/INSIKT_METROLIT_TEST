@@ -1,4 +1,8 @@
-﻿CREATE function [app].[DateDiffMonth]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[DateDiffMonth]
 (
 	@StartDateID int
 	,@EndDateID int
@@ -13,3 +17,4 @@ begin
 		(@EndDateID / 100 % 100) - (@StartDateID / 100 % 100)
 	)
 end
+GO

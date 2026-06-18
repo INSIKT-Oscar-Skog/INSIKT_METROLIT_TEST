@@ -1,4 +1,8 @@
-﻿create view [dw].[fact_Projekt_Utilities_Analysis] as 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create view [dw].[fact_Projekt_Utilities_Analysis] as 
 (
 	select
 		[FCProjectID] = f.[FCProjectID]
@@ -15,3 +19,4 @@
 )
 
 
+GO

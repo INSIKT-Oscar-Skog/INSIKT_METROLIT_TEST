@@ -1,404 +1,471 @@
-[
+﻿[
   {
     "SystemPropertyID": 1206,
     "Name": "DrillOnLeftMouseButton",
     "Description": "Activate drill, instead of Show Children on left mouse button. Used for backwards compatibility.",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1040,
     "Name": "StartModuleActive",
     "Description": "Activate the start module, i.e. the welcome page",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1043,
     "Name": "DefaultLanguageID",
     "Description": "The default language in the user interface.",
-    "ValueNumeric": 2.000000000000000e+000
+    "ValueNumeric": 2,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1091,
     "Name": "UserManagementType",
     "Description": "Vilket typ av användare installationen har.",
-    "ValueNumeric": 3.000000000000000e+000
+    "ValueNumeric": 3,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1094,
     "Name": "SendMailToUserOnUnknownDeviceLogin",
     "Description": "If this setting is set an email will be sent if a user logs into INSIKT from an unknown device.",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1092,
     "Name": "SyncOrganizationalStructure",
     "Description": "Ifall DirectorySync även ska synka organisationsstruktur.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1001,
     "Name": "MailServer",
     "Description": "IP or Name of SMTP server to use when sending emails.",
+    "ValueNumeric": null,
     "ValueString": "10.40.50.2"
   },
   {
     "SystemPropertyID": 3015,
     "Name": "SubscriptionMailFrom",
     "Description": "Sender name",
+    "ValueNumeric": null,
     "ValueString": "INSIKT"
   },
   {
     "SystemPropertyID": 3016,
     "Name": "SubscriptionMailReturnAddress",
     "Description": "Sender address",
+    "ValueNumeric": null,
     "ValueString": "INSIKT@insikt.se"
   },
   {
     "SystemPropertyID": 9104,
     "Name": "IsDirectorySyncEnabled",
     "Description": "Aktiverar AD-synkroniseringar.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9105,
     "Name": "DirectorySyncInterval",
     "Description": " Tidsintervall i millisekunder mellan AD-synkroniseringar eller 0 för att stänga av (900000 = 15 min).",
-    "ValueNumeric": 9.000000000000000e+005
+    "ValueNumeric": 900000,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9107,
     "Name": "IsWarmUpEnabled",
     "Description": "Aktiverar funktionen för att värma upp INSIKT.",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9108,
     "Name": "WarmUpInterval",
     "Description": "Hur ofta i sekunder som tjänsten ska kontakta INSIKT för att hålla igång applikationen.",
-    "ValueNumeric": 1.800000000000000e+003
+    "ValueNumeric": 1800,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9110,
     "Name": "IsSubscriptionServiceEnabled",
     "Description": "Aktiverar prenumerationstjänsten.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9111,
     "Name": "IsBatchCommitEnabled",
     "Description": "Aktiverar funktionen för batch-skrivning till kub.",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9112,
     "Name": "BatchCommitIntervalSec",
     "Description": "Tidintervall i sekunder mellan batch-skrivningar till kub.",
-    "ValueNumeric": 1.600000000000000e+003
+    "ValueNumeric": 1600,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9118,
     "Name": "ImpersonateForReportSnapshot",
     "Description": "Säger om INSIKT Service ska logga in som (impersonate) användaren som skapade snapshot-schemat när datan läses upp från kuben",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9131,
     "Name": "ServiceName",
     "Description": "The service name used for the Windows service. If there are multiple instances of the service running on the same machine, they must have different names.",
+    "ValueNumeric": null,
     "ValueString": "INSIKT Service METROLIT"
   },
   {
     "SystemPropertyID": 9132,
     "Name": "IsIndexMaintenanceEnabled",
     "Description": "If the index maintenance task should be executed",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9133,
     "Name": "IndexMaintenanceDatabase",
     "Description": "Database on which to perform index maintenance task",
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_SYS"
   },
   {
     "SystemPropertyID": 9135,
     "Name": "ReportErrors",
     "Description": "If INSIKTService should report a summary of errors on the installation to VersionTracker every day",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1087,
     "Name": "LicenseServerUser",
     "Description": "The user name of a user with access to the license server",
+    "ValueNumeric": null,
     "ValueString": "versiontracker"
   },
   {
     "SystemPropertyID": 1090,
     "Name": "LicenseServerUrl",
     "Description": "The url to the license server",
-    "ValueString": "https:\/\/license.insikt.se"
+    "ValueNumeric": null,
+    "ValueString": "https://license.insikt.se"
   },
   {
     "SystemPropertyID": 9127,
     "Name": "IsUpdateLicenseServiceEnabled",
     "Description": "Om InsiktService ska uppdatera licensen",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9128,
     "Name": "UpdateLicenseServiceHour",
     "Description": "Vilken timme på dygnet InsiktService ska uppdatera licensen",
-    "ValueNumeric": 2.000000000000000e+000
+    "ValueNumeric": 2,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9129,
     "Name": "IsReportMetaDataServiceEnabled",
     "Description": "Om InsikService ska rapportera hem metadata",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9130,
     "Name": "ReportMetaDataServiceHour",
     "Description": "Vilken timme på dygnet InsiktService ska rapportera hem metadata",
-    "ValueNumeric": 2.000000000000000e+000
+    "ValueNumeric": 2,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9125,
     "Name": "IsAutomaticUpgradeServiceEnabled",
     "Description": "A service the upgrades INSIKT to the latest patch when avilable",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9126,
     "Name": "AutomaticUpgradeServiceHour",
     "Description": "Time of day that INSIKT should schedule automatic upgrades",
-    "ValueNumeric": 4.000000000000000e+000
+    "ValueNumeric": 4,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9001,
     "Name": "EnableDatabaseBackupPath",
     "Description": "Bestämmer om INSIKTConfig tar automatiskt backup vid uppgradering.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9002,
     "Name": "DatabaseBackupPath",
     "Description": "Lokal sökväg på SQL-servern som används när INSIKTConfig tar automatiskt backup.",
+    "ValueNumeric": null,
     "ValueString": "E:\\SQL\\BACKUP"
   },
   {
     "SystemPropertyID": 3024,
     "Name": "EnableDescendantSelections",
     "Description": "Enable or disable the new report selection method for descendant selections (on level).",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 9136,
     "Name": "InstallerCertificateSubject",
     "Description": "The expected certificate subject for installer files.",
+    "ValueNumeric": null,
     "ValueString": "O=twoday INSIKT AB, C=SE"
   },
   {
     "SystemPropertyID": 1072,
     "Name": "WebDavLicense",
     "Description": "The license for webdav",
+    "ValueNumeric": null,
     "ValueString": "3bdd2f2d-19c6-45ee-9954-8b854e7abe47"
   },
   {
     "SystemPropertyID": 1116,
     "Name": "RefreshSessionAutomatically",
     "Description": "Refreshes the user session automatically so that the user isnt logged out after staying inactive for 20 minutes. Note that the user will still be logged out during the night.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1211,
     "Name": "UseInteractiveLogon",
     "Description": "If set, INSIKT will use LOGON32_LOGON_INTERACTIVE as logon type. Otherwise default is to use LOGON32_LOGON_NETWORK. Note that setting this as true may affect API call performance.",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1069,
     "Name": "ApplicationURL",
     "Description": "The URL to INSIKT. It will be used when generating links to include in emails, for example. This setting only needs to be set when INSIKT itself cannot determine the correct URL. ",
-    "ValueString": "https:\/\/test.insikt.se\/METROLIT"
+    "ValueNumeric": null,
+    "ValueString": "https://test.insikt.se/METROLIT"
   },
   {
     "SystemPropertyID": 2022,
     "Name": "DimensionEditorServer",
     "Description": "Används för att koppla upp mot DimensionEditor",
+    "ValueNumeric": null,
     "ValueString": "INS-SQL01T"
   },
   {
     "SystemPropertyID": 2023,
     "Name": "DimensionEditorDatabase",
     "Description": "Används för att koppla upp mot DimensionEditor",
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_DW"
   },
   {
     "SystemPropertyID": 1210,
     "Name": "EnableGridTooltipIndicator",
     "Description": "Activate the Excel style tooltip indicator in the grid.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 2301,
     "Name": "DimensionEditorAddress",
     "Description": "Adress till dimensionseditorns website",
-    "ValueString": "https:\/\/testdimeditor.insikt.se\/METROLIT"
+    "ValueNumeric": null,
+    "ValueString": "https://testdimeditor.insikt.se/METROLIT"
   },
   {
     "SystemPropertyID": 9133,
     "Name": "IndexMaintenanceDatabase",
     "Description": "Database on which to perform index maintenance task",
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_DW"
   },
   {
     "SystemPropertyID": 9133,
     "Name": "IndexMaintenanceDatabase",
     "Description": "Database on which to perform index maintenance task",
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_SA"
   },
   {
     "SystemPropertyID": 2011,
     "Name": "ManageFCVersionsActive",
     "Description": "",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1076,
     "Name": "LicenseGraceDate",
     "Description": "Start date of license grace period",
+    "ValueNumeric": null,
     "ValueString": ""
   },
   {
     "SystemPropertyID": 1089,
     "Name": "LicenseServerPassword",
     "Description": "The password of the user with access to the license server",
-    "ValueString": "bJSW6voMZPJ0zMESLDHf2sCRanM6WUhRo21544P8XIPfDxXrNNYW3PCgPBADVegfYwFJzBxxA+z08Hzr9iy5zQvR5d+eL4JvVwfXwF7dlj2o72yiX8Cs7uX1A9YO9kJFa+AgrNNYZ+XEKhT2oKqtL0RKW8KiFzB6LFDR3UxQ+Hp22euvcM3kVZTZC8zY1Yp16bOJoAT6ovixxJAM9iK\/uU313oHR6I\/458BKkK\/dRhv2ujjy3XXaIXdJbtw78ZwsUD\/1qzBOfsCZmlqCLgbAN8E6eQguR4dScX+b9KOsHMwesZcQmf94ejSjYPH7s+JOndHSO6ABx4\/W0+EvcCfXUA=="
+    "ValueNumeric": null,
+    "ValueString": "bJSW6voMZPJ0zMESLDHf2sCRanM6WUhRo21544P8XIPfDxXrNNYW3PCgPBADVegfYwFJzBxxA+z08Hzr9iy5zQvR5d+eL4JvVwfXwF7dlj2o72yiX8Cs7uX1A9YO9kJFa+AgrNNYZ+XEKhT2oKqtL0RKW8KiFzB6LFDR3UxQ+Hp22euvcM3kVZTZC8zY1Yp16bOJoAT6ovixxJAM9iK/uU313oHR6I/458BKkK/dRhv2ujjy3XXaIXdJbtw78ZwsUD/1qzBOfsCZmlqCLgbAN8E6eQguR4dScX+b9KOsHMwesZcQmf94ejSjYPH7s+JOndHSO6ABx4/W0+EvcCfXUA=="
   },
   {
     "SystemPropertyID": 1077,
     "Name": "ASAdminUser",
     "Description": "Användarnamn till adminanvändare för AS",
+    "ValueNumeric": null,
     "ValueString": "bc\\service_metrolit"
   },
   {
     "SystemPropertyID": 1078,
     "Name": "ASAdminUserPassword",
     "Description": "Lösenord till adminanvändare för AS",
-    "ValueString": "eDItQ3irRGKspsNzD4n7QkGiFL4luoUEUT1\/5eqxlUFDDmVPyylShsMNoM163hAq6b2V8NqqIBgIWv9smghcjiZGjnvKxKIHVe1BLOckCPzoIzwNhGisnZgF\/iKIHyJqP21WIEM\/ozwFI3AG1orjWOC+4dKvzDOlwyI1gdC6CoEZfEs+1G7Zcz2dTcnJsIfgAymv\/BIOR+Hhtb37HZ3s46Ew7EqR\/1lf+OT4+pWkxGUGUaQC2GyhOeKsCtcVGzqxSOACpTA\/J\/8q6wUDJzvu+AVS29yDW9dccnYlsuWmW1rAHCsL9T6lKtBLSKWjMIBCfnMpm+EEk1Zvc44+kQGUJQ=="
+    "ValueNumeric": null,
+    "ValueString": "eDItQ3irRGKspsNzD4n7QkGiFL4luoUEUT1/5eqxlUFDDmVPyylShsMNoM163hAq6b2V8NqqIBgIWv9smghcjiZGjnvKxKIHVe1BLOckCPzoIzwNhGisnZgF/iKIHyJqP21WIEM/ozwFI3AG1orjWOC+4dKvzDOlwyI1gdC6CoEZfEs+1G7Zcz2dTcnJsIfgAymv/BIOR+Hhtb37HZ3s46Ew7EqR/1lf+OT4+pWkxGUGUaQC2GyhOeKsCtcVGzqxSOACpTA/J/8q6wUDJzvu+AVS29yDW9dccnYlsuWmW1rAHCsL9T6lKtBLSKWjMIBCfnMpm+EEk1Zvc44+kQGUJQ=="
   },
   {
     "SystemPropertyID": 1067,
     "Name": "MailFrom",
     "Description": "Sender address to use for mail sent from INSIKT.",
+    "ValueNumeric": null,
     "ValueString": "insikt@insikt.se"
   },
   {
     "SystemPropertyID": 1093,
     "Name": "SystemMonitoringAdminMailAddress",
     "Description": "An email address which will be used to send system monitoring notifications to. For example If this is set and INSIKTService is down, a mail will be sent to this address.",
+    "ValueNumeric": null,
     "ValueString": "monitor@insikt.se"
   },
   {
     "SystemPropertyID": 1110,
     "Name": "SendMailAsUser",
     "Description": "1 ifall den inloggade användarens e-postadress ska användas som avsändare för användarinitierade mail (default), eller 0 om den generella INSIKT-adressen ska användas (SystemProperty MailFrom).",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 2020,
     "Name": "DimensionEditorUser",
     "Description": "Används för att koppla upp mot DimensionEditor",
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_USER"
   },
   {
     "SystemPropertyID": 2021,
     "Name": "DimensionEditorPassword",
     "Description": "Används för att koppla upp mot DimensionEditor",
-    "ValueString": "FdwXyHr7nsrB+D\/7rrQxxLN8FE7jDKMLv9Zw15TUPpD7KGMCgefil4fAMP+zkZ5T9qJwasSJRV334rN+7R4r6K\/jzgRa3kD0XKVbaG9hYxC3heAv97DmGMIkThIaE1dqPWZZN2CjoIFc5St5ktImtoSn\/9lKUT8l5chMV2Okiq0VL8Jrwf6nk9G5DUUBwbvHfgFngGYxAseSFu8s9gVXLt90ae6nYuoZV3gmVq7Sh1ye0dM3cbrf9KADqop7uav4QDLwUowOz1OG6ys8O5MW7duMc7UNUTNiTImyKCPGJIhmHID267Mayyh4y2jC1tC158QviK5UsuRPixa6kJyGHQ=="
+    "ValueNumeric": null,
+    "ValueString": "FdwXyHr7nsrB+D/7rrQxxLN8FE7jDKMLv9Zw15TUPpD7KGMCgefil4fAMP+zkZ5T9qJwasSJRV334rN+7R4r6K/jzgRa3kD0XKVbaG9hYxC3heAv97DmGMIkThIaE1dqPWZZN2CjoIFc5St5ktImtoSn/9lKUT8l5chMV2Okiq0VL8Jrwf6nk9G5DUUBwbvHfgFngGYxAseSFu8s9gVXLt90ae6nYuoZV3gmVq7Sh1ye0dM3cbrf9KADqop7uav4QDLwUowOz1OG6ys8O5MW7duMc7UNUTNiTImyKCPGJIhmHID267Mayyh4y2jC1tC158QviK5UsuRPixa6kJyGHQ=="
   },
   {
     "SystemPropertyID": 1081,
     "Name": "SSOIdentityProviderURL",
     "Description": "SSO Identity provider url",
-    "ValueString": "https:\/\/login.microsoftonline.com\/b5926af9-f3da-4b9a-af02-4e14e7961dd8\/saml2"
+    "ValueNumeric": null,
+    "ValueString": "https://login.microsoftonline.com/b5926af9-f3da-4b9a-af02-4e14e7961dd8/saml2"
   },
   {
     "SystemPropertyID": 1080,
     "Name": "SSOIdentityProviderCertificate",
     "Description": "SSO Identity provider certificate",
-    "ValueString": "MIIC8DCCAdigAwIBAgIQbogAb46foKBPamv32fXUoDANBgkqhkiG9w0BAQsFADA0MTIwMAYDVQQDEylNaWNyb3NvZnQgQXp1cmUgRmVkZXJhdGVkIFNTTyBDZXJ0aWZpY2F0ZTAeFw0yNjA0MzAwODI0MTBaFw0yOTA0MzAwODI0MDhaMDQxMjAwBgNVBAMTKU1pY3Jvc29mdCBBenVyZSBGZWRlcmF0ZWQgU1NPIENlcnRpZmljYXRlMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwsAp4q6DRMM2AM0uYwc9bFJ9\/7CtFR76xGj1VOq9lx6zYBmYErPJlK4wj9pdWQnqlQ1IJLEVmtAFSr0Aun6LyVfta5co9pNS5YdkAm9so7tDIQv349UHctzHlKvd4vVAxTo15Xj20kH+oGRkX0bzfEpXfOuDOIHOtm2VYOD3EwXQj9SU419zxk85NyFbFbQhwAsOhJ78skFdc8oM7zegbdUTfIkUTxnOUzJky6SWaICJhhjuh6Ugl\/r+It8GvqCQ8E3QaqB2wZDgzcIfTbZdKnWriAl7l+Nd1\/E0NFtKfiwxbjYzreK+SihkzaYJn9pCoM0PPqeObI1ati5Mnnme3QIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQAho4Rd9qPF7Jb3KJIFARXv+BVyrNLQZ33VjDG8h65ILs5MXvoRekwtirMbffjm1yAddWfZ6ru6xDngBjDSZD0BQsIzbJ8qiC6ztcaP2SwxtF6h98NUV7jeYaj0zJZj4OlBvB70O2UtBD9ARXFidN7qe8LRTu8K9Mer8mgD4joIe9IQPYXYUbYqyOTZOedzhsyrlZoi5tBkgihrmaOs7Qq58uHAy\/oX8BC\/onihImTt5T7It3GvLNWJjvQkMqDAr2f5DuwvmeFnTZE5raGOpc8F70wybV1PTyNTtOUqUyNBZ4xy\/ZmcFtMQJI9ta7GEPhCuOqBzIyuQd7bd1qgEi4Ym"
+    "ValueNumeric": null,
+    "ValueString": "MIIC8DCCAdigAwIBAgIQbogAb46foKBPamv32fXUoDANBgkqhkiG9w0BAQsFADA0MTIwMAYDVQQDEylNaWNyb3NvZnQgQXp1cmUgRmVkZXJhdGVkIFNTTyBDZXJ0aWZpY2F0ZTAeFw0yNjA0MzAwODI0MTBaFw0yOTA0MzAwODI0MDhaMDQxMjAwBgNVBAMTKU1pY3Jvc29mdCBBenVyZSBGZWRlcmF0ZWQgU1NPIENlcnRpZmljYXRlMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwsAp4q6DRMM2AM0uYwc9bFJ9/7CtFR76xGj1VOq9lx6zYBmYErPJlK4wj9pdWQnqlQ1IJLEVmtAFSr0Aun6LyVfta5co9pNS5YdkAm9so7tDIQv349UHctzHlKvd4vVAxTo15Xj20kH+oGRkX0bzfEpXfOuDOIHOtm2VYOD3EwXQj9SU419zxk85NyFbFbQhwAsOhJ78skFdc8oM7zegbdUTfIkUTxnOUzJky6SWaICJhhjuh6Ugl/r+It8GvqCQ8E3QaqB2wZDgzcIfTbZdKnWriAl7l+Nd1/E0NFtKfiwxbjYzreK+SihkzaYJn9pCoM0PPqeObI1ati5Mnnme3QIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQAho4Rd9qPF7Jb3KJIFARXv+BVyrNLQZ33VjDG8h65ILs5MXvoRekwtirMbffjm1yAddWfZ6ru6xDngBjDSZD0BQsIzbJ8qiC6ztcaP2SwxtF6h98NUV7jeYaj0zJZj4OlBvB70O2UtBD9ARXFidN7qe8LRTu8K9Mer8mgD4joIe9IQPYXYUbYqyOTZOedzhsyrlZoi5tBkgihrmaOs7Qq58uHAy/oX8BC/onihImTt5T7It3GvLNWJjvQkMqDAr2f5DuwvmeFnTZE5raGOpc8F70wybV1PTyNTtOUqUyNBZ4xy/ZmcFtMQJI9ta7GEPhCuOqBzIyuQd7bd1qgEi4Ym"
   },
   {
     "SystemPropertyID": 1600,
     "Name": "SSOEnabled",
     "Description": "If SSO is enabled and available as a login method",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1082,
     "Name": "SSOAssertionConsumerServiceURL",
     "Description": "SSO Assertion Consumer Service URL. If this is not set INSIKT will use the URL of the web requests to the server.",
-    "ValueString": "https:\/\/test.insikt.se\/METROLIT\/login"
+    "ValueNumeric": null,
+    "ValueString": "https://test.insikt.se/METROLIT/login"
   },
   {
     "SystemPropertyID": 1603,
     "Name": "SSOMetadataURL",
     "Description": "(Optional) If set, the settings in the metadata of the set URL will be kept synced to SSO settings in INSIKT",
-    "ValueString": "https:\/\/login.microsoftonline.com\/b5926af9-f3da-4b9a-af02-4e14e7961dd8\/federationmetadata\/2007-06\/federationmetadata.xml?appid=ff7602ad-82f6-4f93-a4b8-87fdf1a1b2b0"
+    "ValueNumeric": null,
+    "ValueString": "https://login.microsoftonline.com/b5926af9-f3da-4b9a-af02-4e14e7961dd8/federationmetadata/2007-06/federationmetadata.xml?appid=ff7602ad-82f6-4f93-a4b8-87fdf1a1b2b0"
   },
   {
     "SystemPropertyID": 1095,
     "Name": "TwoFactorAuthenticationConfigurationType",
     "Description": "A value of 1 means it is mandatory, all users will have to set it up on login. A value of 2 means it is completely optional. A value of 3 means it is optional but the user will be suggested to set it up.",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1601,
     "Name": "SSOIdentityProviderName",
     "Description": "SSO Identity provider name displayed in INSIKT to users",
+    "ValueNumeric": null,
     "ValueString": "Azure"
   },
   {
     "SystemPropertyID": 9011,
     "Name": "EnableBetaUpgrade",
     "Description": "Säger om versiontracker ska tillåta och rekommendera att uppgradera till betor",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1050,
     "Name": "ReportingServicesServerURL",
     "Description": "The URL of the Reporting Services Server to use in INSIKT.",
-    "ValueString": "https:\/\/rs01.insikt.se\/ReportServer\/"
+    "ValueNumeric": null,
+    "ValueString": "https://rs01.insikt.se/ReportServer/"
   },
   {
     "SystemPropertyID": 1053,
     "Name": "ReportingServicesUseASAdminUserCredentials",
     "Description": "If set, ASAdminUser credentials will be used instead of windows authentication",
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1052,
     "Name": "ReportingServicesReportServiceExtension",
     "Description": "",
-    "ValueString": "\/ReportService2005.asmx"
+    "ValueNumeric": null,
+    "ValueString": "/ReportService2005.asmx"
   },
   {
     "SystemPropertyID": 3036,
     "Name": "EnableCustomExports",
     "Description": "Enables use of custom exports",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 3035,
     "Name": "EnableMergeDocuments",
     "Description": "Enables merging of documents into one pdf",
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "SystemPropertyID": 1114,
     "Name": "ProxyIP",
     "Description": "If the site is accessed through a fixed proxy, set this to the proxy IP to enable parsing of the X-Forwarded-For header. Set this to a comma-separated list of IPs if there are multiple proxies (the order does not matter).",
+    "ValueNumeric": null,
     "ValueString": "10.100.21.12"
   }
 ]

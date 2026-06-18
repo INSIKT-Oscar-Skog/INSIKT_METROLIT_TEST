@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [dbo].[Create_FCProject_UpdateFCRole_ProjectProperties]
 (
 	@Type nvarchar(4000) = null
@@ -91,3 +95,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

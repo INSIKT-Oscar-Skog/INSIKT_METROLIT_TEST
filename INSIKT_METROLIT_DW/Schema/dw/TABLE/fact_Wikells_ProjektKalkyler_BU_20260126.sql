@@ -1,1 +1,36 @@
-﻿CREATE TABLE [dw].[fact_Wikells_ProjektKalkyler_BU_20260126](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FileID] INT NOT NULL	,[FCProjectID] INT NULL	,[Kapitel] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[Kalkylpost] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[Identitet] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[Sorteringssiffra] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[ArtikelNr] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[Benämning] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[Mängd] INT NULL	,[Enhet] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[Material] DECIMAL(28,8) NULL	,[Grossist] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[Tid] DECIMAL(28,8) NULL	,[UE] DECIMAL(28,8) NULL	,[Rabatt] DECIMAL(28,8) NULL	,[Spill] DECIMAL(28,8) NULL	,[Yrke] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[Konto] NVARCHAR(5) COLLATE Finnish_Swedish_CI_AS NULL	,[PE-Konto] NVARCHAR(5) COLLATE Finnish_Swedish_CI_AS NULL	,[P2-Konto] NVARCHAR(5) COLLATE Finnish_Swedish_CI_AS NULL	,[Vikt] DECIMAL(28,8) NULL	,[Viktklass] NVARCHAR(5) COLLATE Finnish_Swedish_CI_AS NULL	,[kg CO2e] DECIMAL(28,8) NULL	,[CO2klass] NVARCHAR(10) COLLATE Finnish_Swedish_CI_AS NULL	,[KopplatKontoID] INT NOT NULL	,[IncUpdate] INT NOT NULL	,[FCObjectRadID] INT NOT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Wikells_ProjektKalkyler_BU_20260126](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FileID] [int] NOT NULL,
+	[FCProjectID] [int] NULL,
+	[Kapitel] [nvarchar](max) NULL,
+	[Kalkylpost] [nvarchar](10) NULL,
+	[Identitet] [nvarchar](max) NULL,
+	[Sorteringssiffra] [nvarchar](10) NULL,
+	[ArtikelNr] [nvarchar](10) NULL,
+	[Benämning] [nvarchar](max) NULL,
+	[Mängd] [int] NULL,
+	[Enhet] [nvarchar](10) NULL,
+	[Material] [decimal](28, 8) NULL,
+	[Grossist] [nvarchar](10) NULL,
+	[Tid] [decimal](28, 8) NULL,
+	[UE] [decimal](28, 8) NULL,
+	[Rabatt] [decimal](28, 8) NULL,
+	[Spill] [decimal](28, 8) NULL,
+	[Yrke] [nvarchar](10) NULL,
+	[Konto] [nvarchar](5) NULL,
+	[PE-Konto] [nvarchar](5) NULL,
+	[P2-Konto] [nvarchar](5) NULL,
+	[Vikt] [decimal](28, 8) NULL,
+	[Viktklass] [nvarchar](5) NULL,
+	[kg CO2e] [decimal](28, 8) NULL,
+	[CO2klass] [nvarchar](10) NULL,
+	[KopplatKontoID] [int] NOT NULL,
+	[IncUpdate] [int] NOT NULL,
+	[FCObjectRadID] [int] NOT NULL
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO

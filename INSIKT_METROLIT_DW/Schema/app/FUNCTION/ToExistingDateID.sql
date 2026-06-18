@@ -1,4 +1,8 @@
-﻿CREATE function [app].[ToExistingDateID]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[ToExistingDateID]
 (
 	@DateID int	
 ) returns int 
@@ -57,3 +61,4 @@ begin
 		
 	)
 end
+GO

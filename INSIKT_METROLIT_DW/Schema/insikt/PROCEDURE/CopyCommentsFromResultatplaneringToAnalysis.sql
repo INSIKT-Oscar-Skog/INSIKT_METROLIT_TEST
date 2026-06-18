@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE PROCEDURE [insikt].[CopyCommentsFromResultatplaneringToAnalysis]
 	@FCVersionID int = null,
 	@ParentEventID int = null
@@ -254,3 +258,4 @@ AS BEGIN
 		exec app.ReThrowError
 	end catch
 END
+GO

@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[FCObject_EventValidation_Dagbok_Arbete]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[FCObject_EventValidation_Dagbok_Arbete]
 (
     @EventName nvarchar(50)
 	,@ID int 
@@ -102,3 +106,4 @@ end catch
   
 
 
+GO

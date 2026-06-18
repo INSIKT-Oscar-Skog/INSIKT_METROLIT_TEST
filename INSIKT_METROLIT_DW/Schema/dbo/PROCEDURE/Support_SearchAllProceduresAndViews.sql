@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
  
 CREATE procedure [dbo].[Support_SearchAllProceduresAndViews]
@@ -56,3 +60,4 @@ begin
 end
  
 
+GO

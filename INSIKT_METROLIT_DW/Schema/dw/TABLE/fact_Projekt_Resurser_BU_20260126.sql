@@ -1,1 +1,18 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Resurser_BU_20260126](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[AnställdID] INT NOT NULL	,[FiscalPeriodID] INT NOT NULL	,[Tjänsteman/Arbetare] DECIMAL(18,0) NULL	,[À-pris] DECIMAL(18,6) NULL	,[Schablon] DECIMAL(18,6) NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditTime] DATETIME NULL	,[RowTypeID] SMALLINT NOT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Resurser_BU_20260126](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCProjectID] [int] NOT NULL,
+	[AnställdID] [int] NOT NULL,
+	[FiscalPeriodID] [int] NOT NULL,
+	[Tjänsteman/Arbetare] [decimal](18, 0) NULL,
+	[À-pris] [decimal](18, 6) NULL,
+	[Schablon] [decimal](18, 6) NULL,
+	[AuditUser] [nvarchar](255) NULL,
+	[AuditTime] [datetime] NULL,
+	[RowTypeID] [smallint] NOT NULL
+) ON [PRIMARY]
+
+GO

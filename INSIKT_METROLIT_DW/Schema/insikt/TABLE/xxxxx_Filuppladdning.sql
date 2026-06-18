@@ -1,1 +1,14 @@
-﻿CREATE TABLE [insikt].[xxxxx_Filuppladdning](	 [FileUploaded] VARCHAR(4) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[FileID] INT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [insikt].[xxxxx_Filuppladdning](
+	[FileUploaded] [varchar](4) NOT NULL,
+	[FileID] [int] NULL
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO

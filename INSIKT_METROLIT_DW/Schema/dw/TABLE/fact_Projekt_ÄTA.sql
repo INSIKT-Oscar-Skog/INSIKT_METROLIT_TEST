@@ -1,4 +1,32 @@
-﻿CREATE TABLE [dw].[fact_Projekt_ÄTA](	 [ID] INT NOT NULL IDENTITY(1,1)	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[KontoID] INT NOT NULL	,[ÄTAStatusID] INT NOT NULL	,[ÄTABelopp] DECIMAL(18,0) NULL	,[AuditUser] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL	,[AuditTime] DATETIME NULL	,[RowTypeID] INT NULL	, CONSTRAINT [PK_fact_Projekt_ÄTA] PRIMARY KEY CLUSTERED([FCProjectID] ASC, [FCVersionID] ASC, [KontoID] ASC, [ÄTAStatusID] ASC))GOcreate trigger [CDC_fact_Projekt_ÄTA_to_fact_Projekt_ÄTA_FactCDC] on dw.fact_Projekt_ÄTA for 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_ÄTA](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[ÄTAStatusID] [int] NOT NULL,
+	[ÄTABelopp] [decimal](18, 0) NULL,
+	[AuditUser] [nvarchar](255) NULL,
+	[AuditTime] [datetime] NULL,
+	[RowTypeID] [int] NULL,
+ CONSTRAINT [PK_fact_Projekt_ÄTA] PRIMARY KEY CLUSTERED 
+(
+	[FCProjectID] ASC,
+	[FCVersionID] ASC,
+	[KontoID] ASC,
+	[ÄTAStatusID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create trigger [CDC_fact_Projekt_ÄTA_to_fact_Projekt_ÄTA_FactCDC] on dw.fact_Projekt_ÄTA for 
 	insert, update, delete as
 begin
 	set nocount on
@@ -59,4 +87,7 @@ begin
 	from
 		inserted f		
 	
-endGO
+end
+GO
+ALTER TABLE [dw].[fact_Projekt_ÄTA] ENABLE TRIGGER [CDC_fact_Projekt_ÄTA_to_fact_Projekt_ÄTA_FactCDC]
+GO

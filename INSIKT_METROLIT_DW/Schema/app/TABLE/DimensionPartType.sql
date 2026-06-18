@@ -1,4 +1,36 @@
-﻿CREATE TABLE [app].[DimensionPartType](	 [DimensionPartTypeID] INT NOT NULL	,[Name] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[Description] NVARCHAR(512) COLLATE Finnish_Swedish_CI_AS NULL	,[IDColumnName] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[AddNullMembers] BIT NOT NULL CONSTRAINT [DF_DimensionPartType_AddNullMembers] DEFAULT((0))	,[TableName]  AS ('[dw].'+quotename('base_'+[Name]))	, CONSTRAINT [PK_app_DimensionPartType] PRIMARY KEY CLUSTERED([DimensionPartTypeID] ASC))CREATE UNIQUE NONCLUSTERED INDEX [IX_DimensionPartType] ON [app].[DimensionPartType] ([Name] ASC)GOCREATE trigger [app].[AppDimensionPartTypeCheckTrigger] on [app].[DimensionPartType]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [app].[DimensionPartType](
+	[DimensionPartTypeID] [int] NOT NULL,
+	[Name] [nvarchar](100) NOT NULL,
+	[Description] [nvarchar](512) NULL,
+	[IDColumnName] [nvarchar](100) NULL,
+	[AddNullMembers] [bit] NOT NULL,
+	[TableName]  AS ('[dw].'+quotename('base_'+[Name])),
+ CONSTRAINT [PK_app_DimensionPartType] PRIMARY KEY CLUSTERED 
+(
+	[DimensionPartTypeID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING ON
+
+GO
+CREATE UNIQUE NONCLUSTERED INDEX [IX_DimensionPartType] ON [app].[DimensionPartType]
+(
+	[Name] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+ALTER TABLE [app].[DimensionPartType] ADD  CONSTRAINT [DF_DimensionPartType_AddNullMembers]  DEFAULT ((0)) FOR [AddNullMembers]
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE trigger [app].[AppDimensionPartTypeCheckTrigger] on [app].[DimensionPartType]
    after insert,update
 as 
 begin
@@ -21,4 +53,7 @@ begin
 				rollback tran		
 			end
 	end
-endGO
+end
+GO
+ALTER TABLE [app].[DimensionPartType] ENABLE TRIGGER [AppDimensionPartTypeCheckTrigger]
+GO

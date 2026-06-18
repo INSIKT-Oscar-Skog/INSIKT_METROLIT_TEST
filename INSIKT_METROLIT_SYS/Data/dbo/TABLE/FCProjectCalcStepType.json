@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "Name": "Klarmarkering",
@@ -6,7 +6,9 @@
     "StatusName": "Öppen",
     "ProcessIsWriteEnabled": true,
     "FCTypeID": 2,
-    "CompanyID": 1
+    "CompanyID": 1,
+    "FinishConfirmText": null,
+    "Description": null
   },
   {
     "ID": 2,
@@ -15,7 +17,9 @@
     "StatusName": "Inväntar godkännande",
     "ProcessIsWriteEnabled": false,
     "FCTypeID": 2,
-    "CompanyID": 1
+    "CompanyID": 1,
+    "FinishConfirmText": null,
+    "Description": null
   },
   {
     "ID": 3,
@@ -24,6 +28,8 @@
     "StatusName": "Inväntar andragodkännande",
     "ProcessIsWriteEnabled": false,
     "FCTypeID": 2,
-    "CompanyID": 1
+    "CompanyID": 1,
+    "FinishConfirmText": null,
+    "Description": null
   }
 ]

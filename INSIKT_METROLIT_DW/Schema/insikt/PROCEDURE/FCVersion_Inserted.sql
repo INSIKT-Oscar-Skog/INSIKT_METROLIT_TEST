@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE PROCEDURE [insikt].[FCVersion_Inserted] 
 	@EventName nvarchar(50)
 	,@FCVersionID int
@@ -52,3 +56,4 @@ BEGIN
 
 	SELECT 1 as Status, 'Version skapad' as Message
 END
+GO

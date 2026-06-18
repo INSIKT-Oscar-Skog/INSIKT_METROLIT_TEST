@@ -1,1 +1,18 @@
-﻿CREATE TABLE [insikt].[XXX_projectPropertyValues](	 [FCProjectPropertyID] INT NULL	,[FCProjectPropertyGroupInstanceID] INT NULL	,[IsCurrentGroupInstance] BIT NULL	,[ValueNumeric] FLOAT NULL	,[ValueString] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[FCProjectPropertyPredefinedValueID] INT NULL	,[OldValueNumeric] FLOAT NULL	,[OldValueString] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[OldFCProjectPropertyPredefinedValueID] INT NULL	,[HasChanged] BIT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[XXX_projectPropertyValues](
+	[FCProjectPropertyID] [int] NULL,
+	[FCProjectPropertyGroupInstanceID] [int] NULL,
+	[IsCurrentGroupInstance] [bit] NULL,
+	[ValueNumeric] [float] NULL,
+	[ValueString] [nvarchar](max) NULL,
+	[FCProjectPropertyPredefinedValueID] [int] NULL,
+	[OldValueNumeric] [float] NULL,
+	[OldValueString] [nvarchar](max) NULL,
+	[OldFCProjectPropertyPredefinedValueID] [int] NULL,
+	[HasChanged] [bit] NULL
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO

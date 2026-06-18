@@ -1,1 +1,25 @@
-﻿CREATE TABLE [app].[DbSchemaLog](	 [Id] INT NOT NULL IDENTITY(1,1)	,[DateTime] DATETIME NOT NULL CONSTRAINT [DF_DatabaseLogs_DateTime] DEFAULT(getutcdate())	,[EventType] NVARCHAR(128) COLLATE Finnish_Swedish_CI_AS NULL	,[SchemaName] NVARCHAR(128) COLLATE Finnish_Swedish_CI_AS NULL	,[ObjectType] NVARCHAR(128) COLLATE Finnish_Swedish_CI_AS NULL	,[ObjectName] NVARCHAR(128) COLLATE Finnish_Swedish_CI_AS NULL	,[TargetObjectName] NVARCHAR(128) COLLATE Finnish_Swedish_CI_AS NULL	,[TargetObjectType] NVARCHAR(128) COLLATE Finnish_Swedish_CI_AS NULL	,[TargetObjectDefinition] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[DbSchemaLogBatchID] INT NULL	,[EventData] XML NULL	, CONSTRAINT [PK_DbSchemaLog] PRIMARY KEY CLUSTERED([Id] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [app].[DbSchemaLog](
+	[Id] [int] IDENTITY(1,1) NOT NULL,
+	[DateTime] [datetime] NOT NULL,
+	[EventType] [nvarchar](128) NULL,
+	[SchemaName] [nvarchar](128) NULL,
+	[ObjectType] [nvarchar](128) NULL,
+	[ObjectName] [nvarchar](128) NULL,
+	[TargetObjectName] [nvarchar](128) NULL,
+	[TargetObjectType] [nvarchar](128) NULL,
+	[TargetObjectDefinition] [nvarchar](max) NULL,
+	[DbSchemaLogBatchID] [int] NULL,
+	[EventData] [xml] NULL,
+ CONSTRAINT [PK_DbSchemaLog] PRIMARY KEY CLUSTERED 
+(
+	[Id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+ALTER TABLE [app].[DbSchemaLog] ADD  CONSTRAINT [DF_DatabaseLogs_DateTime]  DEFAULT (getutcdate()) FOR [DateTime]
+GO

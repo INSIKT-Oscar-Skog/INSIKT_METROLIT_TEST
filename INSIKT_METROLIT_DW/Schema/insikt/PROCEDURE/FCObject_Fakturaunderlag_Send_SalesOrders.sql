@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE proc [insikt].[FCObject_Fakturaunderlag_Send_SalesOrders]
@@ -348,3 +352,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

@@ -1,4 +1,8 @@
-﻿create view [dw].[fact_Projekt_Planning_Analysis]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create view [dw].[fact_Projekt_Planning_Analysis]
 as
     select
         [ID] = f.ID
@@ -17,3 +21,4 @@ as
         inner join insikt.FCProject_Versions v on
             f.FCProjectID = v.FCProjectID
 
+GO

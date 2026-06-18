@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE proc [insikt].[BSO_migrering_script] as
@@ -402,3 +406,4 @@ from
 
 -- körs sep i insikt.BSO_migrering_Script_inköp
 
+GO

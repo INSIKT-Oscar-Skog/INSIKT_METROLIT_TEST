@@ -1,4 +1,8 @@
-﻿create view dw.fact_Projekt_Periodisering_Planning_Underlag_Periodisering as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create view dw.fact_Projekt_Periodisering_Planning_Underlag_Periodisering as
 with facttable as
 (
     select
@@ -34,3 +38,4 @@ group by
     -- FLER KODDELAR: Om periodisering ska ske pÃ¥ fler koddelar lÃ¤ggs de till hÃ¤r
     ,f.KontoID
 
+GO

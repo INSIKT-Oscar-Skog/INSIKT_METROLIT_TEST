@@ -1,4 +1,8 @@
-﻿CREATE FUNCTION [app].[ISOweek] (@DATE datetime)
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE FUNCTION [app].[ISOweek] (@DATE datetime)
 RETURNS int
 with schemabinding
 AS
@@ -8,3 +12,4 @@ BEGIN
 		(datepart(ISO_WEEK,@DATE))
 
 END
+GO

@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -18,3 +22,4 @@ where
 	äta.Property_Ekonomistatus = 8
 	and isnull(äta.IsDeleted,0) = 0
 
+GO

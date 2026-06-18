@@ -1,4 +1,8 @@
-﻿create function app.GetErrorMessage
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create function app.GetErrorMessage
 (	
 )
 returns nvarchar(max)
@@ -39,3 +43,4 @@ BEGIN
 			@ErrorMessage
 		);
 end
+GO

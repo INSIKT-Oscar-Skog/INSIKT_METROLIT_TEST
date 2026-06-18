@@ -1,4 +1,23 @@
-﻿CREATE TABLE [dbo].[WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger](	 [RSBelopp_0] FLOAT NULL	,[RSKlar_1] BIT NULL	,[FCProjectID_2] INT NULL	,[FCVersionID_3] INT NULL	,[ResultatsammanställningID_4] INT NULL	,[MS_AUDIT_TIME_5] DATETIME NULL	,[MS_AUDIT_USER_6] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger](
+	[RSBelopp_0] [float] NULL,
+	[RSKlar_1] [bit] NULL,
+	[FCProjectID_2] [int] NULL,
+	[FCVersionID_3] [int] NULL,
+	[ResultatsammanställningID_4] [int] NULL,
+	[MS_AUDIT_TIME_5] [datetime] NULL,
+	[MS_AUDIT_USER_6] [nvarchar](255) NULL
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE TRIGGER [dbo].[TriggerInsert_WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger]
 	ON [dbo].[WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger]
@@ -35,4 +54,7 @@ INSERT INTO [dw].[fact_Projekt_Resultatsammanställning]
 		INSERTED w
 		--[dbo].[WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger] w
 END
-GO
+
+GO
+ALTER TABLE [dbo].[WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger] ENABLE TRIGGER [TriggerInsert_WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger]
+GO

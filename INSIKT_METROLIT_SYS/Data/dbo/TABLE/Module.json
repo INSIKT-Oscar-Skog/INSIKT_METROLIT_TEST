@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 2,
     "Caption": "CapAdmin",
@@ -6,7 +6,9 @@
     "SortOrder": 1,
     "ModuleGroupID": 2,
     "SystemModuleID": 2,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   },
   {
     "ID": 3,
@@ -15,7 +17,9 @@
     "SortOrder": 1,
     "ModuleGroupID": 3,
     "SystemModuleID": 3,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   },
   {
     "ID": 5,
@@ -24,7 +28,9 @@
     "SortOrder": 1,
     "ModuleGroupID": 5,
     "SystemModuleID": 4,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   },
   {
     "ID": 6,
@@ -33,7 +39,9 @@
     "SortOrder": 2,
     "ModuleGroupID": 6,
     "SystemModuleID": 4,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   },
   {
     "ID": 7,
@@ -42,7 +50,9 @@
     "SortOrder": 1,
     "ModuleGroupID": 7,
     "SystemModuleID": 11,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   },
   {
     "ID": 8,
@@ -51,7 +61,9 @@
     "SortOrder": 1,
     "ModuleGroupID": 8,
     "SystemModuleID": 10,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   },
   {
     "ID": 9,
@@ -60,6 +72,8 @@
     "SortOrder": 1,
     "ModuleGroupID": 9,
     "SystemModuleID": 5,
-    "OpenInNewFrame": false
+    "URL": null,
+    "OpenInNewFrame": false,
+    "ProjectPortfolioCategoryID": null
   }
 ]

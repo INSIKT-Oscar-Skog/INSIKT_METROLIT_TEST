@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[DTD_Projektanalys_Fact Resultat Projekt Analysis]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[DTD_Projektanalys_Fact Resultat Projekt Analysis]
 (
 	@measureUniqueName varchar(200),
 	@userID int
@@ -62,3 +66,4 @@ as
                 [Transaktionstyp].[GLTransactionTypeID] = f.[GLTransactionTypeID]
 
 
+GO

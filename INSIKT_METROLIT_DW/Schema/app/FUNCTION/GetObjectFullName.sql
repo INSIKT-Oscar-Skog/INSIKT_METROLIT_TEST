@@ -1,4 +1,8 @@
-﻿create function [app].[GetObjectFullName]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create function [app].[GetObjectFullName]
 (
 	@object_id int
 ) returns varchar(512) as
@@ -17,3 +21,4 @@ begin
 	)
 	
 end
+GO

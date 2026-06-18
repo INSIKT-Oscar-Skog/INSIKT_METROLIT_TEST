@@ -1,4 +1,8 @@
-﻿create procedure app.ShowHierarchyConfiguration
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure app.ShowHierarchyConfiguration
 (
 	@HierarchyID int
 ) as	
@@ -77,3 +81,4 @@ from
 			t.DimensionPartTypeID = n.DimensionPartTypeID
 order by
 	n.TreeOrder
+GO

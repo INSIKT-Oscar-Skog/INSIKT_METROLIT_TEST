@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "FCObjectTypeID": 6,
@@ -39,7 +39,7 @@
     "ID": 5,
     "FCObjectTypeID": 31,
     "Caption": "Delning",
-    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[Action_FCObject_Kostnader_Delning]\n\t@ID = @ID,\n    @FCObjectID = @FCObjectID \/* The object ID in the SYS-database *\/,\n\t@Elementkey = @Elementkey,\n\t@UserID = @UserID",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[Action_FCObject_Kostnader_Delning]\n\t@ID = @ID,\n    @FCObjectID = @FCObjectID /* The object ID in the SYS-database */,\n\t@Elementkey = @Elementkey,\n\t@UserID = @UserID",
     "CanExecuteSQL": "",
     "SortOrder": 0,
     "FCObjectQueryTypeID": 2
@@ -48,7 +48,7 @@
     "ID": 6,
     "FCObjectTypeID": 32,
     "Caption": "Delning",
-    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[Action_FCObject_Tider_Delning]\n\t@ID = @ID,\n    @FCObjectID = @FCObjectID \/* The object ID in the SYS-database *\/,\n\t@Elementkey = @Elementkey,\n\t@UserID = @UserID",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[Action_FCObject_Tider_Delning]\n\t@ID = @ID,\n    @FCObjectID = @FCObjectID /* The object ID in the SYS-database */,\n\t@Elementkey = @Elementkey,\n\t@UserID = @UserID",
     "CanExecuteSQL": "",
     "SortOrder": 0,
     "FCObjectQueryTypeID": 2

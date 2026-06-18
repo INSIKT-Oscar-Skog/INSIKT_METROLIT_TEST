@@ -1,4 +1,8 @@
-﻿create view [dw].[fact_SecurityMemberAccess_Ekonomi_Organisation] as 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create view [dw].[fact_SecurityMemberAccess_Ekonomi_Organisation] as 
 with Map as 
 ( 
     select distinct 
@@ -41,3 +45,4 @@ from
 where 
     rel.FCTypeID = 1 
     and isnull(u.isDeleted,0) <> 1
+GO

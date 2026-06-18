@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE procedure [rs].[Fakturaunderlag_Underlag_Betalplan_total_lyft]
 	@INSIKT_FCProjectID	int = null
@@ -142,3 +146,4 @@ begin catch
     exec app.ReThrowError
 end catch
 
+GO

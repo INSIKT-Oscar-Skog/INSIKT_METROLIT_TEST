@@ -1,9 +1,10 @@
-[
+﻿[
   {
     "ID": 5,
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Resultatkonto",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -13,6 +14,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektkonto",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -22,6 +24,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektkonto",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -31,6 +34,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Planeringsperiod",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -40,6 +44,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "BetalplanRad",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -49,6 +54,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -58,6 +64,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektkonto",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -67,6 +74,7 @@
     "Name": "ViewDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Resultatsammanställning",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -76,6 +84,7 @@
     "Name": "On column",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -85,6 +94,7 @@
     "Name": "On column",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -94,6 +104,7 @@
     "Name": "On column",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -103,6 +114,7 @@
     "Name": "On column",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Planeringsperiod",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -112,6 +124,7 @@
     "Name": "On column",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -121,6 +134,7 @@
     "Name": "On column",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -130,6 +144,7 @@
     "Name": "FCProcessDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisation",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -139,6 +154,7 @@
     "Name": "FCProcessDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplanering",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -148,6 +164,7 @@
     "Name": "FCProcessDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplanering",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -157,6 +174,7 @@
     "Name": "FCProcessDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplanering",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -166,6 +184,7 @@
     "Name": "FCProcessDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplanering",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -175,6 +194,7 @@
     "Name": "FCProcessDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplanering",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -184,6 +204,7 @@
     "Name": "VersionDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Planeringsversion",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -193,6 +214,7 @@
     "Name": "VersionDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplaneringsversion",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -202,6 +224,7 @@
     "Name": "VersionDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplaneringsversion",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -211,6 +234,7 @@
     "Name": "VersionDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplaneringsversion",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -220,6 +244,7 @@
     "Name": "VersionDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplaneringsversion",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -229,6 +254,7 @@
     "Name": "VersionDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Projektplaneringsversion",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -238,6 +264,7 @@
     "Name": "DateDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Datum",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -247,6 +274,7 @@
     "Name": "DateDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Datum",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -256,6 +284,7 @@
     "Name": "DateDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Planeringsperiod",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -265,6 +294,7 @@
     "Name": "DateDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Planeringsperiod",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -274,6 +304,7 @@
     "Name": "DateDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Planeringsperiod",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -283,6 +314,7 @@
     "Name": "DateDimension",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Datum",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -292,6 +324,7 @@
     "Name": "Hierarchy",
     "FCElementID": 2,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Resultatuppställning",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -301,6 +334,7 @@
     "Name": "Hierarchy",
     "FCElementID": 3,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Hierarki",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -310,6 +344,7 @@
     "Name": "Hierarchy",
     "FCElementID": 4,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Redovisningsår-Period",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -319,6 +354,7 @@
     "Name": "Hierarchy",
     "FCElementID": 5,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Lista",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -328,6 +364,7 @@
     "Name": "Hierarchy",
     "FCElementID": 6,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -337,6 +374,7 @@
     "Name": "Hierarchy",
     "FCElementID": 8,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "FCProjectID",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -346,6 +384,7 @@
     "Name": "Hierarchy",
     "FCElementID": 8,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "FCProjectID",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -355,6 +394,7 @@
     "Name": "Hierarchy",
     "FCElementID": 8,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "FCProjectID",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -364,6 +404,7 @@
     "Name": "Hierarchy",
     "FCElementID": 8,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "FCProjectID",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -373,6 +414,7 @@
     "Name": "Hierarchy",
     "FCElementID": 8,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "FCProjectID",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -382,6 +424,7 @@
     "Name": "Hierarchy",
     "FCElementID": 9,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Redovisningsår-Period",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -391,6 +434,7 @@
     "Name": "Hierarchy",
     "FCElementID": 9,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "År - Månad",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -400,6 +444,7 @@
     "Name": "Hierarchy",
     "FCElementID": 10,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Lista",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -409,6 +454,7 @@
     "Name": "Hierarchy",
     "FCElementID": 10,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Lista",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -418,6 +464,7 @@
     "Name": "Hierarchy",
     "FCElementID": 10,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Lista",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -427,6 +474,7 @@
     "Name": "Hierarchy",
     "FCElementID": 10,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Lista",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -436,6 +484,7 @@
     "Name": "Hierarchy",
     "FCElementID": 10,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Lista",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -445,6 +494,7 @@
     "Name": "Hierarchy",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -454,6 +504,7 @@
     "Name": "Hierarchy",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -463,6 +514,7 @@
     "Name": "Hierarchy",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -472,6 +524,7 @@
     "Name": "Hierarchy",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -481,6 +534,7 @@
     "Name": "Hierarchy",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Measures",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -490,6 +544,7 @@
     "Name": "Hierarchy",
     "FCElementID": 13,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "År - Månad",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -499,6 +554,7 @@
     "Name": "Hierarchy",
     "FCElementID": 13,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "År - Månad",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -508,6 +564,7 @@
     "Name": "Hierarchy",
     "FCElementID": 13,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "År - Månad",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -517,6 +574,7 @@
     "Name": "Hierarchy",
     "FCElementID": 15,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Betalplan Rad ID",
     "FCTypeID": 4,
     "CompanyID": 1
@@ -526,6 +584,7 @@
     "Name": "Hierarchy",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Hierarchy",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -535,6 +594,7 @@
     "Name": "Hierarchy",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Hierarchy",
     "FCTypeID": 3,
     "CompanyID": 1
@@ -544,6 +604,7 @@
     "Name": "Hierarchy",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Hierarchy",
     "FCTypeID": 5,
     "CompanyID": 1
@@ -553,6 +614,7 @@
     "Name": "Hierarchy",
     "FCElementID": 18,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Hierarki",
     "FCTypeID": 6,
     "CompanyID": 1
@@ -562,7 +624,8 @@
     "Name": "DefaultView",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueNumeric": 2,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -571,7 +634,8 @@
     "Name": "DefaultView",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 4.000000000000000e+000,
+    "ValueNumeric": 4,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -580,7 +644,8 @@
     "Name": "DefaultView",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 5.000000000000000e+000,
+    "ValueNumeric": 5,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -589,7 +654,8 @@
     "Name": "DefaultView",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 6.000000000000000e+000,
+    "ValueNumeric": 6,
+    "ValueString": null,
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -598,7 +664,8 @@
     "Name": "DefaultView",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 8.000000000000000e+000,
+    "ValueNumeric": 8,
+    "ValueString": null,
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -607,7 +674,8 @@
     "Name": "DefaultView",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+001,
+    "ValueNumeric": 10,
+    "ValueString": null,
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -616,6 +684,7 @@
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -625,6 +694,7 @@
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -634,62 +704,77 @@
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 3
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 31,
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 4
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 31,
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 5
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 31,
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 6
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 31,
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 7
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 31,
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 8
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 31,
     "Name": "OrganisationCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Organisationen",
-    "FCTypeID": 9
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -699,6 +784,7 @@
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -708,63 +794,78 @@
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 3
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 4
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 5
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 6
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 7
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 8
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 32,
     "Name": "MyDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Mina k-ställen",
-    "FCTypeID": 9
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 55,
     "Name": "BookingDateString",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Redovisningsår].&[¤¤¤¤]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Redovisningsår].\u0026[¤¤¤¤]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -773,7 +874,8 @@
     "Name": "BookingDateString",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Redovisningsår].&[¤¤¤¤]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Redovisningsår].\u0026[¤¤¤¤]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -782,7 +884,8 @@
     "Name": "BookingDateString",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[År].&[¤¤¤¤]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[År].\u0026[¤¤¤¤]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -791,7 +894,8 @@
     "Name": "BookingDateString",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[År].&[¤¤¤¤]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[År].\u0026[¤¤¤¤]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -800,7 +904,8 @@
     "Name": "BookingDateString",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[År].&[¤¤¤¤]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[År].\u0026[¤¤¤¤]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -809,7 +914,8 @@
     "Name": "BookingDateString",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[År].&[¤¤¤¤]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[År].\u0026[¤¤¤¤]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -818,7 +924,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 2,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -827,7 +934,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -836,7 +944,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 13,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -845,7 +954,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 15,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -854,7 +964,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -863,7 +974,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -872,7 +984,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -881,7 +994,8 @@
     "Name": "AllMembersAreWritable",
     "FCElementID": 18,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -890,7 +1004,8 @@
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -899,7 +1014,8 @@
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -908,63 +1024,78 @@
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
-    "FCTypeID": 3
+    "ValueNumeric": 0,
+    "ValueString": null,
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 85,
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
-    "FCTypeID": 4
+    "ValueNumeric": 0,
+    "ValueString": null,
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 85,
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
-    "FCTypeID": 5
+    "ValueNumeric": 0,
+    "ValueString": null,
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 85,
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
-    "FCTypeID": 6
+    "ValueNumeric": 0,
+    "ValueString": null,
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 85,
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 7
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 85,
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 8
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 85,
     "Name": "FilterTimeDimensionOnQuery",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 9
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 151,
     "Name": "fc_DistPeriod1",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0101]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0101]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -973,7 +1104,8 @@
     "Name": "fc_DistPeriod1",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0101]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0101]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -982,7 +1114,8 @@
     "Name": "fc_DistPeriod1",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤01]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤01]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -991,7 +1124,8 @@
     "Name": "fc_DistPeriod1",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤01]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤01]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1000,7 +1134,8 @@
     "Name": "fc_DistPeriod1",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤01]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤01]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1009,7 +1144,8 @@
     "Name": "fc_DistPeriod1",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0101]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0101]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1018,7 +1154,8 @@
     "Name": "fc_DistPeriod2",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0201]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0201]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1027,7 +1164,8 @@
     "Name": "fc_DistPeriod2",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0201]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0201]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1036,7 +1174,8 @@
     "Name": "fc_DistPeriod2",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤02]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤02]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1045,7 +1184,8 @@
     "Name": "fc_DistPeriod2",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤02]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤02]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1054,7 +1194,8 @@
     "Name": "fc_DistPeriod2",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤02]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤02]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1063,7 +1204,8 @@
     "Name": "fc_DistPeriod2",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0201]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0201]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1072,7 +1214,8 @@
     "Name": "fc_DistPeriod3",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0301]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0301]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1081,7 +1224,8 @@
     "Name": "fc_DistPeriod3",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0301]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0301]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1090,7 +1234,8 @@
     "Name": "fc_DistPeriod3",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤03]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤03]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1099,7 +1244,8 @@
     "Name": "fc_DistPeriod3",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤03]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤03]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1108,7 +1254,8 @@
     "Name": "fc_DistPeriod3",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤03]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤03]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1117,7 +1264,8 @@
     "Name": "fc_DistPeriod3",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0301]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0301]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1126,7 +1274,8 @@
     "Name": "fc_DistPeriod4",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0401]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0401]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1135,7 +1284,8 @@
     "Name": "fc_DistPeriod4",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0401]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0401]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1144,7 +1294,8 @@
     "Name": "fc_DistPeriod4",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤04]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤04]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1153,7 +1304,8 @@
     "Name": "fc_DistPeriod4",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤04]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤04]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1162,7 +1314,8 @@
     "Name": "fc_DistPeriod4",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤04]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤04]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1171,7 +1324,8 @@
     "Name": "fc_DistPeriod4",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0401]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0401]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1180,7 +1334,8 @@
     "Name": "fc_DistPeriod5",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0501]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0501]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1189,7 +1344,8 @@
     "Name": "fc_DistPeriod5",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0501]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0501]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1198,7 +1354,8 @@
     "Name": "fc_DistPeriod5",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤05]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤05]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1207,7 +1364,8 @@
     "Name": "fc_DistPeriod5",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤05]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤05]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1216,7 +1374,8 @@
     "Name": "fc_DistPeriod5",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤05]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤05]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1225,7 +1384,8 @@
     "Name": "fc_DistPeriod5",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0501]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0501]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1234,7 +1394,8 @@
     "Name": "fc_DistPeriod6",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0601]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0601]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1243,7 +1404,8 @@
     "Name": "fc_DistPeriod6",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0601]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0601]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1252,7 +1414,8 @@
     "Name": "fc_DistPeriod6",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤06]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤06]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1261,7 +1424,8 @@
     "Name": "fc_DistPeriod6",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤06]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤06]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1270,7 +1434,8 @@
     "Name": "fc_DistPeriod6",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤06]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤06]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1279,7 +1444,8 @@
     "Name": "fc_DistPeriod6",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0601]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0601]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1288,7 +1454,8 @@
     "Name": "fc_DistPeriod7",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0701]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0701]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1297,7 +1464,8 @@
     "Name": "fc_DistPeriod7",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0701]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0701]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1306,7 +1474,8 @@
     "Name": "fc_DistPeriod7",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤07]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤07]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1315,7 +1484,8 @@
     "Name": "fc_DistPeriod7",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤07]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤07]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1324,7 +1494,8 @@
     "Name": "fc_DistPeriod7",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤07]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤07]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1333,7 +1504,8 @@
     "Name": "fc_DistPeriod7",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0701]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0701]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1342,7 +1514,8 @@
     "Name": "fc_DistPeriod8",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0801]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0801]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1351,7 +1524,8 @@
     "Name": "fc_DistPeriod8",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0801]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0801]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1360,7 +1534,8 @@
     "Name": "fc_DistPeriod8",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤08]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤08]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1369,7 +1544,8 @@
     "Name": "fc_DistPeriod8",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤08]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤08]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1378,7 +1554,8 @@
     "Name": "fc_DistPeriod8",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤08]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤08]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1387,7 +1564,8 @@
     "Name": "fc_DistPeriod8",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0801]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0801]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1396,7 +1574,8 @@
     "Name": "fc_DistPeriod9",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0901]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0901]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1405,7 +1584,8 @@
     "Name": "fc_DistPeriod9",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤0901]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤0901]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1414,7 +1594,8 @@
     "Name": "fc_DistPeriod9",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤09]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤09]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1423,7 +1604,8 @@
     "Name": "fc_DistPeriod9",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤09]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤09]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1432,7 +1614,8 @@
     "Name": "fc_DistPeriod9",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤09]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤09]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1441,7 +1624,8 @@
     "Name": "fc_DistPeriod9",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤0901]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤0901]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1450,7 +1634,8 @@
     "Name": "fc_DistPeriod10",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1001]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤1001]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1459,7 +1644,8 @@
     "Name": "fc_DistPeriod10",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1001]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤1001]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1468,7 +1654,8 @@
     "Name": "fc_DistPeriod10",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤10]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤10]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1477,7 +1664,8 @@
     "Name": "fc_DistPeriod10",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤10]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤10]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1486,7 +1674,8 @@
     "Name": "fc_DistPeriod10",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤10]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤10]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1495,7 +1684,8 @@
     "Name": "fc_DistPeriod10",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤1001]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤1001]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1504,7 +1694,8 @@
     "Name": "fc_DistPeriod11",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1101]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤1101]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1513,7 +1704,8 @@
     "Name": "fc_DistPeriod11",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1101]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤1101]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1522,7 +1714,8 @@
     "Name": "fc_DistPeriod11",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤11]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤11]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1531,7 +1724,8 @@
     "Name": "fc_DistPeriod11",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤11]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤11]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1540,7 +1734,8 @@
     "Name": "fc_DistPeriod11",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤11]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤11]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1549,7 +1744,8 @@
     "Name": "fc_DistPeriod11",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤1101]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤1101]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1558,7 +1754,8 @@
     "Name": "fc_DistPeriod12",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1201]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤1201]",
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1567,7 +1764,8 @@
     "Name": "fc_DistPeriod12",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].&[¤¤¤¤1201]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[Redovisningsår-Period].[Dag].\u0026[¤¤¤¤1201]",
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1576,7 +1774,8 @@
     "Name": "fc_DistPeriod12",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤12]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤12]",
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -1585,7 +1784,8 @@
     "Name": "fc_DistPeriod12",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤12]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤12]",
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -1594,7 +1794,8 @@
     "Name": "fc_DistPeriod12",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].&[¤¤¤¤12]",
+    "ValueNumeric": null,
+    "ValueString": "[Planeringsperiod].[År - Månad].[Månad].\u0026[¤¤¤¤12]",
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -1603,7 +1804,8 @@
     "Name": "fc_DistPeriod12",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueString": "[Datum].[År - Månad].[Dag].&[¤¤¤¤1201]",
+    "ValueNumeric": null,
+    "ValueString": "[Datum].[År - Månad].[Dag].\u0026[¤¤¤¤1201]",
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1612,7 +1814,8 @@
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1621,7 +1824,8 @@
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1630,62 +1834,77 @@
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 3
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 173,
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 4
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 173,
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 5
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 173,
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 6
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 173,
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 7
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 173,
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 8
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 173,
     "Name": "ShowMyOrgsStructure",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 9
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
     "FCTypeID": 1,
     "CompanyID": 1
@@ -1695,6 +1914,7 @@
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -1704,62 +1924,77 @@
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 3
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 4
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 5
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 6
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 7
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 8
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 200,
     "Name": "MyApproverDepartmentsCaption",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Att godkänna",
-    "FCTypeID": 9
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 236,
     "Name": "FCProjectProcessJobServer",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "INS-SQL01T",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -1769,6 +2004,7 @@
     "Name": "FCProjectProcessJobName",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT - Processa projektdimension",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -1778,7 +2014,8 @@
     "Name": "RunJobOnEditProject",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1787,7 +2024,8 @@
     "Name": "EnableBudgetCommentDetailAll",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1796,7 +2034,8 @@
     "Name": "EnableBudgetCommentDetailAll",
     "FCElementID": 18,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -1805,7 +2044,8 @@
     "Name": "EnableBudgetCommentDetailTabFirst",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1814,7 +2054,8 @@
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1823,7 +2064,8 @@
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1832,63 +2074,78 @@
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 3
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 318,
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 4
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 318,
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 5
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 318,
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 6
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 318,
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 7
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 318,
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 8
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 318,
     "Name": "UseBlockedMonthsForProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 9
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -1897,7 +2154,8 @@
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1906,62 +2164,77 @@
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 3
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 3,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 4
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 4,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 5
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 5,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 6
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 6,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 7
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 7,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 8
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 8,
+    "CompanyID": null
   },
   {
     "ID": 389,
     "Name": "UseElementKeyForCommentDimensions",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
-    "FCTypeID": 9
+    "ValueNumeric": 1,
+    "ValueString": null,
+    "FCTypeID": 9,
+    "CompanyID": null
   },
   {
     "ID": 402,
     "Name": "StartDateProjectPropertyName",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Startdatum",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -1971,6 +2244,7 @@
     "Name": "StopDateProjectPropertyName",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
+    "ValueNumeric": null,
     "ValueString": "Slutdatum",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -1980,7 +2254,7 @@
     "Name": "ProjectCalcVersionsAbleToStartSQL",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
     "ValueString": "exec [INSIKT_METROLIT_DW].[insikt].[ProjectCalcVersionsAbleToStartSQL] @fcTypeID = @fcTypeId, @companyId = @companyID, @projectID = @projectID, @userID = @userID",
     "FCTypeID": 2,
     "CompanyID": 1
@@ -1990,7 +2264,8 @@
     "Name": "DisablePeriodicDistribution",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -1999,7 +2274,8 @@
     "Name": "DisablePeriodicDistribution",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -2008,7 +2284,8 @@
     "Name": "DisablePeriodicDistribution",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -2017,7 +2294,8 @@
     "Name": "DisablePeriodicDistribution",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -2026,7 +2304,8 @@
     "Name": "DisablePeriodicDistribution",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -2035,7 +2314,8 @@
     "Name": "EnableProjectProcess",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -2044,7 +2324,8 @@
     "Name": "EnableSubProjects",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -2053,7 +2334,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 2,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 1,
     "CompanyID": 1
   },
@@ -2062,7 +2344,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 11,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -2071,7 +2354,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 13,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -2080,7 +2364,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 15,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueNumeric": 0,
+    "ValueString": null,
     "FCTypeID": 4,
     "CompanyID": 1
   },
@@ -2089,7 +2374,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -2098,7 +2384,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -2107,7 +2394,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 17,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 5,
     "CompanyID": 1
   },
@@ -2116,7 +2404,8 @@
     "Name": "AllLeavesAreWritable",
     "FCElementID": 18,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 6,
     "CompanyID": 1
   },
@@ -2125,7 +2414,8 @@
     "Name": "FCProjectCalcProcessListOrder",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 4.000000000000000e+000,
+    "ValueNumeric": 4,
+    "ValueString": null,
     "FCTypeID": 2,
     "CompanyID": 1
   },
@@ -2134,7 +2424,8 @@
     "Name": "FCProjectCalcProcessListOrder",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 3,
     "CompanyID": 1
   },
@@ -2143,7 +2434,8 @@
     "Name": "FCProjectCalcProcessListOrder",
     "FCElementID": 1,
     "ElementKey": "Inställningar",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "FCTypeID": 5,
     "CompanyID": 1
   }

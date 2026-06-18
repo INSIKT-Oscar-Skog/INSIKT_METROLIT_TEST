@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[CopyHierarchy]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[CopyHierarchy]
 (
 	@SourceHierarchyID int
 	,@TargetHierarchyID int
@@ -184,3 +188,4 @@ begin catch
 	exec app.PrintError
 	exec app.ReThrowError
 end catch
+GO

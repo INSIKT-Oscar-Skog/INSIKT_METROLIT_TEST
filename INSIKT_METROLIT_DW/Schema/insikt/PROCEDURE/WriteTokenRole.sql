@@ -1,4 +1,8 @@
-﻿-- Insert access tokens and roles into table [app].TokenRole
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- Insert access tokens and roles into table [app].TokenRole
 CREATE PROCEDURE [insikt].[WriteTokenRole]
 (
     @Token UNIQUEIDENTIFIER,
@@ -20,3 +24,4 @@ VALUES
 -- Remove any expired tokens
 DELETE FROM [app].[TokenRole]
 WHERE Expires < GETUTCDATE()
+GO

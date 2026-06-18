@@ -1,26 +1,34 @@
-[
+﻿[
   {
     "ID": 1,
     "CustomExportID": 1,
+    "FCTypeID": null,
     "FCObjectTypeID": 7,
+    "FCDashboardID": null,
     "IsDeleted": false
   },
   {
     "ID": 2,
     "CustomExportID": 2,
+    "FCTypeID": null,
     "FCObjectTypeID": 26,
+    "FCDashboardID": null,
     "IsDeleted": false
   },
   {
     "ID": 3,
     "CustomExportID": 3,
+    "FCTypeID": null,
     "FCObjectTypeID": 2,
+    "FCDashboardID": null,
     "IsDeleted": false
   },
   {
     "ID": 4,
     "CustomExportID": 4,
+    "FCTypeID": null,
     "FCObjectTypeID": 39,
+    "FCDashboardID": null,
     "IsDeleted": false
   }
 ]

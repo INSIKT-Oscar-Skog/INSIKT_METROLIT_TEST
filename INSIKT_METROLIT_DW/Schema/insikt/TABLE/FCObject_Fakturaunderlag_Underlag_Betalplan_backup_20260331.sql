@@ -1,1 +1,22 @@
-﻿CREATE TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_Betalplan_backup_20260331](	 [FCProjectID] INT NOT NULL	,[CreatedByUserID] INT NOT NULL	,[CreatedDate] DATETIME NOT NULL	,[Property_Nr] INT NULL	,[Property_Lyft] NVARCHAR(1000) COLLATE Finnish_Swedish_CI_AS NULL	,[Property_Belopp] DECIMAL(28,8) NULL	,[Property_Innehållet_belopp] DECIMAL(28,8) NULL	,[Property_Fakturerat_belopp] DECIMAL(28,8) NULL	,[Property_FakturaunderlagstatusID] INT NULL	,[Property_Klar] BIT NULL	,[Property_Is_Tidsbunden] BIT NULL	,[Property_Is_Prestationsbunden] BIT NULL	,[Property_Lyft_MonthID] INT NULL	,[Property_DatumID] DATE NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_Betalplan_backup_20260331](
+	[FCProjectID] [int] NOT NULL,
+	[CreatedByUserID] [int] NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[Property_Nr] [int] NULL,
+	[Property_Lyft] [nvarchar](1000) NULL,
+	[Property_Belopp] [decimal](28, 8) NULL,
+	[Property_Innehållet_belopp] [decimal](28, 8) NULL,
+	[Property_Fakturerat_belopp] [decimal](28, 8) NULL,
+	[Property_FakturaunderlagstatusID] [int] NULL,
+	[Property_Klar] [bit] NULL,
+	[Property_Is_Tidsbunden] [bit] NULL,
+	[Property_Is_Prestationsbunden] [bit] NULL,
+	[Property_Lyft_MonthID] [int] NULL,
+	[Property_DatumID] [date] NULL
+) ON [PRIMARY]
+
+GO

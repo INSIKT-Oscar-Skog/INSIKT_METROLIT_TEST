@@ -1,4 +1,8 @@
-﻿CREATE function [app].[EndOfQuarter]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[EndOfQuarter]
 (
 	@DateID int	
 ) returns int 
@@ -20,3 +24,4 @@ begin
 		end
 	)
 end
+GO

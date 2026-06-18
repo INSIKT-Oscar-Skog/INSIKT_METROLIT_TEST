@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 -- ==========================================================================================
 -- Author:		TRIMMA Aff�rsutveckling AB
@@ -279,3 +283,4 @@ begin catch
 end catch
 
 
+GO

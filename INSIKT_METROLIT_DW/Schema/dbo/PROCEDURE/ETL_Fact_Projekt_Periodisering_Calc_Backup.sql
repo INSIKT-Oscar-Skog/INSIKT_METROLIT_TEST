@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 create procedure [dbo].[ETL_Fact_Projekt_Periodisering_Calc_Backup]
 (
     @Type nvarchar(4000) = null
@@ -196,3 +200,4 @@ begin catch
     exec app.ReThrowError
 end catch
 
+GO

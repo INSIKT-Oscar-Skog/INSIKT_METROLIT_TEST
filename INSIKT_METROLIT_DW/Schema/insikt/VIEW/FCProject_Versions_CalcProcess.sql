@@ -1,4 +1,8 @@
-﻿CREATE view [insikt].[FCProject_Versions_CalcProcess] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [insikt].[FCProject_Versions_CalcProcess] as
 with CalcProcess as
 (
     select
@@ -37,3 +41,4 @@ from CalcProcess f
         f.FCProjectID = prev.FCProjectID
         and f.FCVersionOrder + 1 = prev.FCVersionOrder
 
+GO

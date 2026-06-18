@@ -1,4 +1,8 @@
-﻿-- =============================================
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
 -- Author:		<Author,,Name>
 -- Create date: <Create Date, ,>
 -- Description:	<Description, ,>
@@ -15,3 +19,4 @@ BEGIN
 	select @Result = REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(@Value,'&', '&amp;'),'<', '&lt;'),'>', '&gt;'),'"', '&quot;'),'''', '&#39;')
 	return  @Result
 END
+GO

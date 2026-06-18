@@ -1,4 +1,8 @@
-﻿create procedure [app].[IncUpdate_IsJobRunning]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure [app].[IncUpdate_IsJobRunning]
 (
 	@IsRunning bit out
 	,@JobId varchar(512) = null
@@ -43,3 +47,4 @@ begin
 			select @IterateJobID = min(JobID) from @JobsToCheck where JobID > @IterateJobID
 		end
 end
+GO

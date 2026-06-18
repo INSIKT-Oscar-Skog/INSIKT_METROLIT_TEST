@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[RemoveHierarchy]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[RemoveHierarchy]
 (
 	@HierarchyID int
 )
@@ -62,3 +66,4 @@ begin catch
 	if @TranCount = 0 and @@trancount > 0 rollback tran	
 	exec app.ReThrowError
 end catch
+GO

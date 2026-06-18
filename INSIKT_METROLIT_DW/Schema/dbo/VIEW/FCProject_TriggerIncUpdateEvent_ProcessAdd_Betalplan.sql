@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -15,3 +19,4 @@ where
 	[ProcessAdd_Betalplan] = 1
 
 
+GO

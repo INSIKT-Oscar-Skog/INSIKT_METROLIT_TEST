@@ -1,4 +1,8 @@
-﻿CREATE procedure [insikt].[DTD_Projektanalys_Fact_Projekt_Kundfaktura_Analysis]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [insikt].[DTD_Projektanalys_Fact_Projekt_Kundfaktura_Analysis]
 (
 	@measureUniqueName varchar(200),
 	@userID int
@@ -81,3 +85,4 @@ as
 
 
 
+GO

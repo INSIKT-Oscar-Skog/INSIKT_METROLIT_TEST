@@ -1,8 +1,9 @@
-[
+﻿[
   {
     "ID": 1,
     "VisibleName": "Ej påbörjad",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 8,
     "isDefault": true,
     "SortOrder": 0,
@@ -14,6 +15,7 @@
     "ID": 2,
     "VisibleName": "Pågående",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 8,
     "isDefault": false,
     "SortOrder": 1,
@@ -25,6 +27,7 @@
     "ID": 3,
     "VisibleName": "Godkänd",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 8,
     "isDefault": false,
     "SortOrder": 2,
@@ -36,6 +39,7 @@
     "ID": 4,
     "VisibleName": "Ej godkänd",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 8,
     "isDefault": false,
     "SortOrder": 3,
@@ -47,411 +51,487 @@
     "ID": 5,
     "VisibleName": "kr",
     "ValueString": "1",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 19,
     "isDefault": true,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 6,
     "VisibleName": "kg",
     "ValueString": "2",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueNumeric": 2,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 7,
     "VisibleName": "st",
     "ValueString": "3",
-    "ValueNumeric": 3.000000000000000e+000,
+    "ValueNumeric": 3,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 8,
     "VisibleName": "m2",
     "ValueString": "4",
-    "ValueNumeric": 4.000000000000000e+000,
+    "ValueNumeric": 4,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 9,
     "VisibleName": "m3",
     "ValueString": "5",
-    "ValueNumeric": 5.000000000000000e+000,
+    "ValueNumeric": 5,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 10,
     "VisibleName": "liter",
     "ValueString": "6",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 5,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 11,
     "VisibleName": "Ej påbörjad",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 32,
     "isDefault": true,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 12,
     "VisibleName": "Pågående",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 32,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 13,
     "VisibleName": "Godkänd",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 32,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 14,
     "VisibleName": "Ej godkänd",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 32,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 15,
     "VisibleName": "kr",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 43,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 16,
     "VisibleName": "kg",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 43,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 17,
     "VisibleName": "st",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 43,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 18,
     "VisibleName": "m2",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 43,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 19,
     "VisibleName": "m3",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 43,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 20,
     "VisibleName": "liter",
     "ValueString": "6",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 43,
     "isDefault": false,
     "SortOrder": 5,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 21,
     "VisibleName": "Material",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 78,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 22,
     "VisibleName": "Egentid",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 78,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 23,
     "VisibleName": "Maskin",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 78,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 24,
     "VisibleName": "UE",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 78,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 25,
     "VisibleName": "Yrkesarbetare",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 78,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 26,
     "VisibleName": "Påbörjad",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 120,
     "isDefault": true,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 27,
     "VisibleName": "Pågående",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 2,
     "FCObjectPropertyID": 120,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 28,
     "VisibleName": "Avslutat",
-    "ValueNumeric": 3.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 3,
     "FCObjectPropertyID": 120,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 29,
     "VisibleName": "Ändringsarbete",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 30,
     "VisibleName": "Tilläggsarbete",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 31,
     "VisibleName": "Avgående arbete",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 32,
     "VisibleName": "Likställd ÄTA",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 33,
     "VisibleName": "Hinder",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 34,
     "VisibleName": "Ja",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 201,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 35,
     "VisibleName": "Ja enligt AB04",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 201,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 36,
     "VisibleName": "Ja enligt ABT06",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 201,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 37,
     "VisibleName": "Nej",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 201,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 38,
     "VisibleName": "Åtgärdsbeslut saknas",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 203,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 39,
     "VisibleName": "Accepterad utan åtgärd",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 203,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 40,
     "VisibleName": "Åtgärdas enligt beslut",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 203,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 41,
     "VisibleName": "Åtgärdad och godkänd",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 203,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 42,
     "VisibleName": "Ej utförd",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 204,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 43,
     "VisibleName": "Pågår",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 204,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 44,
     "VisibleName": "Utförd enligt beslut",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 204,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 45,
     "VisibleName": "Under prissättning",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 0,
@@ -463,6 +543,7 @@
     "ID": 46,
     "VisibleName": "Överlämnad för beslut",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 1,
@@ -474,26 +555,31 @@
     "ID": 47,
     "VisibleName": "Justeras",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 48,
     "VisibleName": "Accepterad",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 49,
     "VisibleName": "Prissättning godkänd",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 2,
@@ -505,6 +591,7 @@
     "ID": 50,
     "VisibleName": "Godkänd att fakturera",
     "ValueString": "6",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 3,
@@ -516,6 +603,7 @@
     "ID": 51,
     "VisibleName": "Fakturerad",
     "ValueString": "7",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 4,
@@ -527,6 +615,7 @@
     "ID": 52,
     "VisibleName": "Delfakturerad",
     "ValueString": "8",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 5,
@@ -538,156 +627,187 @@
     "ID": 53,
     "VisibleName": "Byggmöte",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 54,
     "VisibleName": "Dagbok",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 55,
     "VisibleName": "Telefon",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 56,
     "VisibleName": "Personligen",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 57,
     "VisibleName": "Brev",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 58,
     "VisibleName": "E-post",
     "ValueString": "6",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 5,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 59,
     "VisibleName": "Dokumentportal (iBinder etc.)",
     "ValueString": "7",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 6,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 60,
     "VisibleName": "Beställare",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 61,
     "VisibleName": "Avvikande förhållande",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 62,
     "VisibleName": "Myndighet",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 63,
     "VisibleName": "Oförutsedd händelse",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 64,
     "VisibleName": "Ej angivet",
     "ValueString": "6",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": true,
     "SortOrder": 5,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 65,
     "VisibleName": "Ej angivet",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 201,
     "isDefault": true,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 66,
     "VisibleName": "Ej angivet",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 203,
     "isDefault": true,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 67,
     "VisibleName": "Ej angivet",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 204,
     "isDefault": true,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 68,
     "VisibleName": "Ej angivet",
     "ValueString": "9",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 6,
@@ -699,409 +819,487 @@
     "ID": 69,
     "VisibleName": "Ej angivet",
     "ValueString": "8",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": true,
     "SortOrder": 8,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 70,
     "VisibleName": "Ej angivet",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": true,
     "SortOrder": 6,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 71,
     "VisibleName": "Ja",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 216,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 72,
     "VisibleName": "Nej",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 216,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 73,
     "VisibleName": "Ej angivet",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 216,
     "isDefault": true,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 74,
     "VisibleName": "Löpande räkning",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 217,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 75,
     "VisibleName": "Fast pris",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 217,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 76,
     "VisibleName": "Enligt á-prislista",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 217,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 77,
     "VisibleName": "Budgetpris",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 217,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 78,
     "VisibleName": "Ej angivet",
     "ValueString": "5",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 217,
     "isDefault": true,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 79,
     "VisibleName": "m",
     "ValueString": "7",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 6,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 80,
     "VisibleName": "mm",
     "ValueString": "23",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 22,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 81,
     "VisibleName": "C (grader celcius)",
     "ValueString": "22",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 21,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 82,
     "VisibleName": "grader",
     "ValueString": "21",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 20,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 83,
     "VisibleName": "bar",
     "ValueString": "20",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 19,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 84,
-    "VisibleName": "m\/s",
+    "VisibleName": "m/s",
     "ValueString": "19",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 18,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 85,
-    "VisibleName": "m\/min",
+    "VisibleName": "m/min",
     "ValueString": "18",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 17,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 86,
     "VisibleName": "km",
     "ValueString": "17",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 16,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 87,
     "VisibleName": "cm",
     "ValueString": "24",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 23,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 88,
     "VisibleName": "maskintimme",
     "ValueString": "16",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 15,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 89,
     "VisibleName": "tim",
     "ValueString": "7",
-    "ValueNumeric": 7.000000000000000e+000,
+    "ValueNumeric": 7,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 6,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 90,
     "VisibleName": "%",
     "ValueString": "13",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 12,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 91,
     "VisibleName": "kWh",
     "ValueString": "12",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 11,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 92,
     "VisibleName": "set",
     "ValueString": "11",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 10,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 93,
     "VisibleName": "pkt",
     "ValueString": "10",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 9,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 94,
     "VisibleName": "lm",
     "ValueString": "6",
-    "ValueNumeric": 6.000000000000000e+000,
+    "ValueNumeric": 6,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 5,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 95,
     "VisibleName": "m3",
     "ValueString": "8",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 7,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 96,
     "VisibleName": "bdag",
     "ValueString": "8",
-    "ValueNumeric": 8.000000000000000e+000,
+    "ValueNumeric": 8,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 7,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 97,
     "VisibleName": "g",
     "ValueString": "25",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 19,
     "isDefault": false,
     "SortOrder": 24,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 98,
     "VisibleName": "Förfrågning",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 264,
     "isDefault": true,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 99,
     "VisibleName": "Förfrågan skickad",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 264,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 100,
     "VisibleName": "Utvärdering",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 264,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 101,
     "VisibleName": "Kontrakt klart",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 264,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 102,
-    "VisibleName": "Fråga\/svar",
+    "VisibleName": "Fråga/svar",
     "ValueString": "7",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 200,
     "isDefault": false,
     "SortOrder": 6,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 103,
-    "VisibleName": "Arbete\/personal",
+    "VisibleName": "Arbete/personal",
     "ValueString": "1",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 277,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 104,
     "VisibleName": "Materialkostnader",
     "ValueString": "2",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 277,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 105,
-    "VisibleName": "Maskin\/hjälpmedel",
+    "VisibleName": "Maskin/hjälpmedel",
     "ValueString": "3",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 277,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 106,
     "VisibleName": "UE",
     "ValueString": "4",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 277,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 107,
     "VisibleName": "Tjänsteman",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 286,
     "isDefault": true,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 108,
     "VisibleName": "Arbetare",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 2,
     "FCObjectPropertyID": 286,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 109,
     "VisibleName": "Ja",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 0,
@@ -1112,7 +1310,8 @@
   {
     "ID": 110,
     "VisibleName": "Nej",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 1,
@@ -1123,17 +1322,20 @@
   {
     "ID": 111,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": true,
-    "AllowSelection": false
+    "AllowSelection": false,
+    "StyleID": null
   },
   {
     "ID": 112,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 0,
@@ -1144,17 +1346,20 @@
   {
     "ID": 113,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 114,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 325,
     "isDefault": true,
     "SortOrder": 0,
@@ -1165,6 +1370,8 @@
   {
     "ID": 115,
     "VisibleName": "",
+    "ValueString": null,
+    "ValueNumeric": null,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 0,
@@ -1175,158 +1382,188 @@
   {
     "ID": 116,
     "VisibleName": "Snickare",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 328,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 117,
     "VisibleName": "Målare",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 2,
     "FCObjectPropertyID": 328,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 118,
     "VisibleName": "EGENTID YA",
     "ValueString": "EGENTID YA",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 119,
     "VisibleName": "EGENTID YA Byggservic",
     "ValueString": "EGENTID YA Byggservic",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 120,
     "VisibleName": "EGENTID YA Lärling",
     "ValueString": "EGENTID YA Lärling",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 2,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 121,
     "VisibleName": "EGENTID YA Inhyrd",
     "ValueString": "EGENTID YA Inhyrd",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 3,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 122,
     "VisibleName": "EGENTID",
     "ValueString": "EGENTID",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 123,
     "VisibleName": "MTRL",
     "ValueString": "MTRL",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 5,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 124,
     "VisibleName": "UE",
     "ValueString": "UE",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 6,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 125,
     "VisibleName": "UE-INST",
     "ValueString": "UE-INST",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 7,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 126,
     "VisibleName": "APO",
     "ValueString": "APO",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 8,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 127,
     "VisibleName": "KNSL",
     "ValueString": "KNSL",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 9,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 128,
     "VisibleName": "AO",
     "ValueString": "AO",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 10,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 129,
     "VisibleName": "",
     "ValueString": "",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 11,
     "IsDeleted": true,
-    "AllowSelection": false
+    "AllowSelection": false,
+    "StyleID": null
   },
   {
     "ID": 130,
     "VisibleName": "HJLP",
     "ValueString": "HJÄLP",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 362,
     "isDefault": false,
     "SortOrder": 11,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 131,
     "VisibleName": "Felaktig resursplanering",
     "ValueString": "1",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 393,
     "isDefault": false,
     "SortOrder": 0,
@@ -1337,16 +1574,20 @@
   {
     "ID": 132,
     "VisibleName": "Korrekt resursplanering",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 393,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 133,
     "VisibleName": "Personen har tidrader innan angivet tidsintervall i resursplaneringen",
+    "ValueString": null,
+    "ValueNumeric": null,
     "FCObjectPropertyID": 393,
     "isDefault": false,
     "SortOrder": 2,
@@ -1357,7 +1598,8 @@
   {
     "ID": 134,
     "VisibleName": "Uppdaterad",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 2,
     "FCObjectPropertyID": 393,
     "isDefault": false,
     "SortOrder": 2,
@@ -1368,7 +1610,8 @@
   {
     "ID": 135,
     "VisibleName": "Resurstyp utanför konto intervall",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 397,
     "isDefault": false,
     "SortOrder": 0,
@@ -1379,17 +1622,20 @@
   {
     "ID": 136,
     "VisibleName": "Inom rätt konto intervall",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 397,
     "isDefault": true,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 137,
     "VisibleName": "Kostnader",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 400,
     "isDefault": false,
     "SortOrder": 0,
@@ -1400,7 +1646,8 @@
   {
     "ID": 138,
     "VisibleName": "Tider",
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 2,
     "FCObjectPropertyID": 400,
     "isDefault": false,
     "SortOrder": 1,
@@ -1411,36 +1658,44 @@
   {
     "ID": 139,
     "VisibleName": "",
+    "ValueString": null,
+    "ValueNumeric": null,
     "FCObjectPropertyID": 400,
     "isDefault": true,
     "SortOrder": 2,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 140,
     "VisibleName": "Leverantör",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 406,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 141,
     "VisibleName": "Kund",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 406,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 142,
     "VisibleName": "Har förändrats",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 413,
     "isDefault": false,
     "SortOrder": 0,
@@ -1451,44 +1706,56 @@
   {
     "ID": 143,
     "VisibleName": "",
+    "ValueString": null,
+    "ValueNumeric": null,
     "FCObjectPropertyID": 413,
     "isDefault": true,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 144,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": true,
-    "AllowSelection": false
+    "AllowSelection": false,
+    "StyleID": null
   },
   {
     "ID": 145,
     "VisibleName": "",
+    "ValueString": null,
+    "ValueNumeric": null,
     "FCObjectPropertyID": 325,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": true,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 146,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 414,
     "isDefault": false,
     "SortOrder": 0,
     "IsDeleted": true,
-    "AllowSelection": false
+    "AllowSelection": false,
+    "StyleID": null
   },
   {
     "ID": 147,
     "VisibleName": "",
+    "ValueString": null,
+    "ValueNumeric": null,
     "FCObjectPropertyID": 414,
     "isDefault": true,
     "SortOrder": 1,
@@ -1498,48 +1765,57 @@
   },
   {
     "ID": 148,
-    "VisibleName": "Fråga\/Svar",
+    "VisibleName": "Fråga/Svar",
     "ValueString": "9",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 209,
     "isDefault": false,
     "SortOrder": 7,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 149,
     "VisibleName": "Förslag",
     "ValueString": "6",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": false,
     "SortOrder": 4,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 150,
     "VisibleName": "Annat",
     "ValueString": "7",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 211,
     "isDefault": false,
     "SortOrder": 5,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 151,
     "VisibleName": "Ingen kostnadsförändring",
     "ValueString": "9",
+    "ValueNumeric": null,
     "FCObjectPropertyID": 205,
     "isDefault": false,
     "SortOrder": 6,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   },
   {
     "ID": 152,
     "VisibleName": "",
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 1,
     "FCObjectPropertyID": 434,
     "isDefault": false,
     "SortOrder": 0,
@@ -1550,11 +1826,13 @@
   {
     "ID": 153,
     "VisibleName": "",
-    "ValueNumeric": 0.000000000000000e+000,
+    "ValueString": null,
+    "ValueNumeric": 0,
     "FCObjectPropertyID": 434,
     "isDefault": false,
     "SortOrder": 1,
     "IsDeleted": false,
-    "AllowSelection": true
+    "AllowSelection": true,
+    "StyleID": null
   }
 ]

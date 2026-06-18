@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -237,3 +241,4 @@ inner join dw.base_Projekt p on
 
 	*/
 
+GO

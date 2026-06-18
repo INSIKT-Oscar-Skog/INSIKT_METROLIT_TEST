@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE VIEW [dw].[dim_PlaneringsProjekt] AS
@@ -30,3 +34,4 @@ CREATE VIEW [dw].[dim_PlaneringsProjekt] AS
 	WHERE 
 		FCTypeID = 2
 
+GO

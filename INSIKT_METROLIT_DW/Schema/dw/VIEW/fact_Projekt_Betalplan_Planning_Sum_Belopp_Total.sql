@@ -1,4 +1,8 @@
-﻿-- select * from [dw].[fact_Projekt_Betalplan_Planning_Sum_Belopp_Total]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- select * from [dw].[fact_Projekt_Betalplan_Planning_Sum_Belopp_Total]
 
 CREATE view [dw].[fact_Projekt_Betalplan_Planning_Sum_Belopp_Total] as
 with
@@ -234,3 +238,4 @@ select
 from
     TotalCalculations f
 
+GO

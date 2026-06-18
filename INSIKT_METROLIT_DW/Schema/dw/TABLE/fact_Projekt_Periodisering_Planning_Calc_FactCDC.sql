@@ -1,1 +1,19 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc_FactCDC](	 [CDC_ID] INT NOT NULL IDENTITY(1,1)	,[ID] INT NOT NULL	,[FCProjectID] INT NOT NULL	,[FCVersionID] INT NOT NULL	,[MonthID] INT NOT NULL	,[KontoID] INT NOT NULL	,[BeräknatPeriodiseratBelopp] DECIMAL(28,8) NULL	, CONSTRAINT [PK__fact_Pro__A70CE9350D5BB1F0] PRIMARY KEY CLUSTERED([CDC_ID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Periodisering_Planning_Calc_FactCDC](
+	[CDC_ID] [int] IDENTITY(1,1) NOT NULL,
+	[ID] [int] NOT NULL,
+	[FCProjectID] [int] NOT NULL,
+	[FCVersionID] [int] NOT NULL,
+	[MonthID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[BeräknatPeriodiseratBelopp] [decimal](28, 8) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[CDC_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO

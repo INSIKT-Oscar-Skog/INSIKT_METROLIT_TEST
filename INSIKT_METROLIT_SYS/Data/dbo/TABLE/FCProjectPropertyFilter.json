@@ -1,9 +1,12 @@
-[
+﻿[
   {
     "ID": 1,
     "Caption": "Projekttyp Nybyggnation",
+    "Description": null,
     "CreatedBy": 1,
-    "CreatedDate": "2025-04-16T15:31:00",
+    "CreatedDate": "2025-04-16T15:31:00.000",
+    "ModifiedBy": null,
+    "ModifiedDate": null,
     "IsAvailableInProjectList": true,
     "FCTypeID": 2,
     "CompanyID": 1
@@ -11,8 +14,11 @@
   {
     "ID": 2,
     "Caption": "Projekttyp Ombyggnation",
+    "Description": null,
     "CreatedBy": 1,
-    "CreatedDate": "2025-04-16T15:31:00",
+    "CreatedDate": "2025-04-16T15:31:00.000",
+    "ModifiedBy": null,
+    "ModifiedDate": null,
     "IsAvailableInProjectList": true,
     "FCTypeID": 2,
     "CompanyID": 1
@@ -20,8 +26,11 @@
   {
     "ID": 3,
     "Caption": "Projekttyp Administration",
+    "Description": null,
     "CreatedBy": 1,
-    "CreatedDate": "2025-04-16T15:31:00",
+    "CreatedDate": "2025-04-16T15:31:00.000",
+    "ModifiedBy": null,
+    "ModifiedDate": null,
     "IsAvailableInProjectList": true,
     "FCTypeID": 2,
     "CompanyID": 1
@@ -29,8 +38,11 @@
   {
     "ID": 5,
     "Caption": "Delprojekt",
+    "Description": null,
     "CreatedBy": 46,
-    "CreatedDate": "2026-03-25T14:01:00",
+    "CreatedDate": "2026-03-25T14:01:00.000",
+    "ModifiedBy": null,
+    "ModifiedDate": null,
     "IsAvailableInProjectList": true,
     "FCTypeID": 2,
     "CompanyID": 1
@@ -38,8 +50,11 @@
   {
     "ID": 6,
     "Caption": "Huvudprojekt",
+    "Description": null,
     "CreatedBy": 46,
-    "CreatedDate": "2026-03-29T00:00:00",
+    "CreatedDate": "2026-03-29T00:00:00.000",
+    "ModifiedBy": null,
+    "ModifiedDate": null,
     "IsAvailableInProjectList": true,
     "FCTypeID": 2,
     "CompanyID": 1

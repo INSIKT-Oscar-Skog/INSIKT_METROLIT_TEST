@@ -1,1 +1,14 @@
-﻿CREATE TABLE [dw].[fact_Projekt_Tidrapport_BU_20260126](	 [AffärsområdeID] INT NOT NULL	,[FCProjectID] INT NOT NULL	,[ProjektID] INT NOT NULL	,[MonthID] INT NOT NULL	,[AnställdID] INT NOT NULL	,[Timmar] DECIMAL(28,8) NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Projekt_Tidrapport_BU_20260126](
+	[AffärsområdeID] [int] NOT NULL,
+	[FCProjectID] [int] NOT NULL,
+	[ProjektID] [int] NOT NULL,
+	[MonthID] [int] NOT NULL,
+	[AnställdID] [int] NOT NULL,
+	[Timmar] [decimal](28, 8) NULL
+) ON [PRIMARY]
+
+GO

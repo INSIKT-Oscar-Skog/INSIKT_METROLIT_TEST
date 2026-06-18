@@ -1,7 +1,9 @@
-[
+﻿[
   {
     "ID": 1,
     "Name": "Alla",
+    "Description": null,
+    "CompanyID": null,
     "IsDeleted": false
   }
 ]

@@ -1,6 +1,7 @@
-[
+﻿[
   {
     "MasterPropertyID": 88,
-    "DependentPropertyID": 89
+    "DependentPropertyID": 89,
+    "QueryToComputeNewValue": null
   }
 ]

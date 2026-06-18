@@ -1,1 +1,13 @@
-﻿CREATE TABLE [dw].[fact_Resultat_Projekt_tabort_BU_20260126](	 [FCProjectID] INT NOT NULL	,[ProjektID] INT NOT NULL	,[MonthID] INT NOT NULL	,[KontoID] INT NOT NULL	,[Amount] NUMERIC NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[fact_Resultat_Projekt_tabort_BU_20260126](
+	[FCProjectID] [int] NOT NULL,
+	[ProjektID] [int] NOT NULL,
+	[MonthID] [int] NOT NULL,
+	[KontoID] [int] NOT NULL,
+	[Amount] [numeric](38, 8) NULL
+) ON [PRIMARY]
+
+GO

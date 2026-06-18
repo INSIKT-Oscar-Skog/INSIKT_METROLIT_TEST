@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE   VIEW [dbo].[TriggerEvent_FCProject_Kontaktssumma] as
@@ -12,3 +16,4 @@ from
 where
 	t.TriggerEvent_FCProject_Kontaktssumma = 1
 
+GO

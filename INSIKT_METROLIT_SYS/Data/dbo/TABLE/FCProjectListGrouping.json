@@ -1,12 +1,16 @@
-[
+﻿[
   {
     "ID": 1,
     "Caption": "P.ledare - Status",
     "FirstFCProjectPropertyID": 7,
     "SecondFCProjectPropertyID": 5,
+    "ThirdFCProjectPropertyID": null,
+    "FourthFCProjectPropertyID": null,
+    "FifthFCProjectPropertyID": null,
     "IsDefault": false,
     "FCTypeID": 2,
     "CompanyID": 1,
+    "DefaultFCProjectPropertyFilterID": null,
     "IsDeleted": false
   },
   {
@@ -14,18 +18,27 @@
     "Caption": "Projekttyp - Status",
     "FirstFCProjectPropertyID": 6,
     "SecondFCProjectPropertyID": 5,
+    "ThirdFCProjectPropertyID": null,
+    "FourthFCProjectPropertyID": null,
+    "FifthFCProjectPropertyID": null,
     "IsDefault": false,
     "FCTypeID": 2,
     "CompanyID": 1,
+    "DefaultFCProjectPropertyFilterID": null,
     "IsDeleted": false
   },
   {
     "ID": 3,
     "Caption": "Status",
     "FirstFCProjectPropertyID": 5,
+    "SecondFCProjectPropertyID": null,
+    "ThirdFCProjectPropertyID": null,
+    "FourthFCProjectPropertyID": null,
+    "FifthFCProjectPropertyID": null,
     "IsDefault": false,
     "FCTypeID": 2,
     "CompanyID": 1,
+    "DefaultFCProjectPropertyFilterID": null,
     "IsDeleted": false
   },
   {
@@ -33,9 +46,13 @@
     "Caption": "Arbetschef - Status",
     "FirstFCProjectPropertyID": 26,
     "SecondFCProjectPropertyID": 5,
+    "ThirdFCProjectPropertyID": null,
+    "FourthFCProjectPropertyID": null,
+    "FifthFCProjectPropertyID": null,
     "IsDefault": true,
     "FCTypeID": 2,
     "CompanyID": 1,
+    "DefaultFCProjectPropertyFilterID": null,
     "IsDeleted": false
   }
 ]

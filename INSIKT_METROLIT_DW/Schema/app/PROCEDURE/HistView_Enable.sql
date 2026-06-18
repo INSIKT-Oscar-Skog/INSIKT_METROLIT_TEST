@@ -1,4 +1,8 @@
-﻿-- ==================================================================================================
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- ==================================================================================================
 -- Author:		TRIMMA Affärsutveckling AB
 -- Description:	Procedur för att underlätta skapande av historik på exempelvis en vy
 --				innehållande snapshot-data.
@@ -480,3 +484,4 @@ print '-------------------------------------------------------------------------
 print @SnippetHelp
 
 drop table #__SourceColumns
+GO

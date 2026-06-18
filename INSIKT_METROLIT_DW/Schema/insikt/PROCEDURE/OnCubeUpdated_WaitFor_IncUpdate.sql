@@ -1,4 +1,8 @@
-﻿create procedure [insikt].[OnCubeUpdated_WaitFor_IncUpdate]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+create procedure [insikt].[OnCubeUpdated_WaitFor_IncUpdate]
 ( 
     @EventID varchar(4000)
     ,@FCTypeID int
@@ -182,3 +186,4 @@ begin catch
         ,Message = isnull(error_message(), 'Error in ' + @ProcName)
   
 end catch
+GO

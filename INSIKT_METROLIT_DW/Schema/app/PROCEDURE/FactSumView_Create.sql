@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE procedure [app].[FactSumView_Create]
 (
     @SourceFactTable nvarchar(512)
@@ -794,3 +798,4 @@ begin catch
 		
     throw;
 end catch
+GO

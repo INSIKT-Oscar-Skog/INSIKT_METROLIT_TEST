@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 CREATE VIEW [dw].[fact_Projekt_Resultatsammanställning_Huvudprojekt_Sourceview] AS
 
@@ -107,3 +111,4 @@ SELECT FCProjectID, FCVersionID, ResultatsammanställningID, RSBelopp FROM Kontr
 UNION ALL
 SELECT FCProjectID, FCVersionID, ResultatsammanställningID, RSBelopp FROM BeräknadeRader;
 
+GO

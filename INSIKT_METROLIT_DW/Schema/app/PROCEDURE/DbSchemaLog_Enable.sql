@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[DbSchemaLog_Enable] 
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[DbSchemaLog_Enable] 
 (
 	@Enable bit = 1
 )
@@ -160,3 +164,4 @@ else
 		--	exec ('DISABLE TRIGGER [Trigger_Add_DbSchemaLog] ON DATABASE')
 		exec ('DROP TRIGGER [Trigger_Add_DbSchemaLog] ON DATABASE')
 	end
+GO

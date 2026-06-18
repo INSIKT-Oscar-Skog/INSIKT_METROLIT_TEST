@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -18,3 +22,4 @@ as
       from
             dw.base_FCProject p
 
+GO

@@ -1,4 +1,8 @@
-﻿CREATE VIEW [dbo].[FCProject_TriggerIncUpdateEvent_ProcessAdd_Resurser] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE VIEW [dbo].[FCProject_TriggerIncUpdateEvent_ProcessAdd_Resurser] as
 select
 	[ID]
 	,[FCProjectID]
@@ -8,3 +12,4 @@ from
 where
 	[ProcessAdd_Resurser] = 1
 
+GO

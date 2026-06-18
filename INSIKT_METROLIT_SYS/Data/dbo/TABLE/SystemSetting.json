@@ -1,337 +1,404 @@
-[
+﻿[
   {
     "ID": 1,
     "SystemPropertyID": 1206,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 2,
     "SystemPropertyID": 1040,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 3,
     "SystemPropertyID": 1043,
-    "ValueNumeric": 2.000000000000000e+000
+    "ValueNumeric": 2,
+    "ValueString": null
   },
   {
     "ID": 4,
     "SystemPropertyID": 1091,
-    "ValueNumeric": 3.000000000000000e+000
+    "ValueNumeric": 3,
+    "ValueString": null
   },
   {
     "ID": 5,
     "SystemPropertyID": 1094,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 6,
     "SystemPropertyID": 1092,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 7,
     "SystemPropertyID": 1001,
+    "ValueNumeric": null,
     "ValueString": "10.40.50.2"
   },
   {
     "ID": 8,
     "SystemPropertyID": 3015,
+    "ValueNumeric": null,
     "ValueString": "INSIKT"
   },
   {
     "ID": 9,
     "SystemPropertyID": 3016,
+    "ValueNumeric": null,
     "ValueString": "INSIKT@insikt.se"
   },
   {
     "ID": 10,
     "SystemPropertyID": 9104,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 11,
     "SystemPropertyID": 9105,
-    "ValueNumeric": 9.000000000000000e+005
+    "ValueNumeric": 900000,
+    "ValueString": null
   },
   {
     "ID": 12,
     "SystemPropertyID": 9107,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 13,
     "SystemPropertyID": 9108,
-    "ValueNumeric": 1.800000000000000e+003
+    "ValueNumeric": 1800,
+    "ValueString": null
   },
   {
     "ID": 14,
     "SystemPropertyID": 9110,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 15,
     "SystemPropertyID": 9111,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 16,
     "SystemPropertyID": 9112,
-    "ValueNumeric": 1.600000000000000e+003
+    "ValueNumeric": 1600,
+    "ValueString": null
   },
   {
     "ID": 18,
     "SystemPropertyID": 9118,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 19,
     "SystemPropertyID": 9131,
+    "ValueNumeric": null,
     "ValueString": "INSIKT Service METROLIT"
   },
   {
     "ID": 20,
     "SystemPropertyID": 9132,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 21,
     "SystemPropertyID": 9133,
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_SYS"
   },
   {
     "ID": 22,
     "SystemPropertyID": 9135,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 23,
     "SystemPropertyID": 1087,
+    "ValueNumeric": null,
     "ValueString": "versiontracker"
   },
   {
     "ID": 24,
     "SystemPropertyID": 1090,
-    "ValueString": "https:\/\/license.insikt.se"
+    "ValueNumeric": null,
+    "ValueString": "https://license.insikt.se"
   },
   {
     "ID": 25,
     "SystemPropertyID": 9127,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 26,
     "SystemPropertyID": 9128,
-    "ValueNumeric": 2.000000000000000e+000
+    "ValueNumeric": 2,
+    "ValueString": null
   },
   {
     "ID": 27,
     "SystemPropertyID": 9129,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 28,
     "SystemPropertyID": 9130,
-    "ValueNumeric": 2.000000000000000e+000
+    "ValueNumeric": 2,
+    "ValueString": null
   },
   {
     "ID": 29,
     "SystemPropertyID": 9125,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 30,
     "SystemPropertyID": 9126,
-    "ValueNumeric": 4.000000000000000e+000
+    "ValueNumeric": 4,
+    "ValueString": null
   },
   {
     "ID": 31,
     "SystemPropertyID": 9001,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 32,
     "SystemPropertyID": 9002,
+    "ValueNumeric": null,
     "ValueString": "E:\\SQL\\BACKUP"
   },
   {
     "ID": 33,
     "SystemPropertyID": 3024,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 34,
     "SystemPropertyID": 9136,
+    "ValueNumeric": null,
     "ValueString": "O=twoday INSIKT AB, C=SE"
   },
   {
     "ID": 35,
     "SystemPropertyID": 1072,
+    "ValueNumeric": null,
     "ValueString": "3bdd2f2d-19c6-45ee-9954-8b854e7abe47"
   },
   {
     "ID": 36,
     "SystemPropertyID": 1116,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 37,
     "SystemPropertyID": 1211,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 38,
     "SystemPropertyID": 1069,
-    "ValueString": "https:\/\/test.insikt.se\/METROLIT"
+    "ValueNumeric": null,
+    "ValueString": "https://test.insikt.se/METROLIT"
   },
   {
     "ID": 39,
     "SystemPropertyID": 2022,
+    "ValueNumeric": null,
     "ValueString": "INS-SQL01T"
   },
   {
     "ID": 40,
     "SystemPropertyID": 2023,
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_DW"
   },
   {
     "ID": 41,
     "SystemPropertyID": 1210,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 42,
     "SystemPropertyID": 2301,
-    "ValueString": "https:\/\/testdimeditor.insikt.se\/METROLIT"
+    "ValueNumeric": null,
+    "ValueString": "https://testdimeditor.insikt.se/METROLIT"
   },
   {
     "ID": 43,
     "SystemPropertyID": 9133,
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_DW"
   },
   {
     "ID": 44,
     "SystemPropertyID": 9133,
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_SA"
   },
   {
     "ID": 45,
     "SystemPropertyID": 2011,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 47,
     "SystemPropertyID": 1076,
+    "ValueNumeric": null,
     "ValueString": ""
   },
   {
     "ID": 48,
     "SystemPropertyID": 1089,
-    "ValueString": "bJSW6voMZPJ0zMESLDHf2sCRanM6WUhRo21544P8XIPfDxXrNNYW3PCgPBADVegfYwFJzBxxA+z08Hzr9iy5zQvR5d+eL4JvVwfXwF7dlj2o72yiX8Cs7uX1A9YO9kJFa+AgrNNYZ+XEKhT2oKqtL0RKW8KiFzB6LFDR3UxQ+Hp22euvcM3kVZTZC8zY1Yp16bOJoAT6ovixxJAM9iK\/uU313oHR6I\/458BKkK\/dRhv2ujjy3XXaIXdJbtw78ZwsUD\/1qzBOfsCZmlqCLgbAN8E6eQguR4dScX+b9KOsHMwesZcQmf94ejSjYPH7s+JOndHSO6ABx4\/W0+EvcCfXUA=="
+    "ValueNumeric": null,
+    "ValueString": "bJSW6voMZPJ0zMESLDHf2sCRanM6WUhRo21544P8XIPfDxXrNNYW3PCgPBADVegfYwFJzBxxA+z08Hzr9iy5zQvR5d+eL4JvVwfXwF7dlj2o72yiX8Cs7uX1A9YO9kJFa+AgrNNYZ+XEKhT2oKqtL0RKW8KiFzB6LFDR3UxQ+Hp22euvcM3kVZTZC8zY1Yp16bOJoAT6ovixxJAM9iK/uU313oHR6I/458BKkK/dRhv2ujjy3XXaIXdJbtw78ZwsUD/1qzBOfsCZmlqCLgbAN8E6eQguR4dScX+b9KOsHMwesZcQmf94ejSjYPH7s+JOndHSO6ABx4/W0+EvcCfXUA=="
   },
   {
     "ID": 49,
     "SystemPropertyID": 1077,
+    "ValueNumeric": null,
     "ValueString": "bc\\service_metrolit"
   },
   {
     "ID": 50,
     "SystemPropertyID": 1078,
-    "ValueString": "eDItQ3irRGKspsNzD4n7QkGiFL4luoUEUT1\/5eqxlUFDDmVPyylShsMNoM163hAq6b2V8NqqIBgIWv9smghcjiZGjnvKxKIHVe1BLOckCPzoIzwNhGisnZgF\/iKIHyJqP21WIEM\/ozwFI3AG1orjWOC+4dKvzDOlwyI1gdC6CoEZfEs+1G7Zcz2dTcnJsIfgAymv\/BIOR+Hhtb37HZ3s46Ew7EqR\/1lf+OT4+pWkxGUGUaQC2GyhOeKsCtcVGzqxSOACpTA\/J\/8q6wUDJzvu+AVS29yDW9dccnYlsuWmW1rAHCsL9T6lKtBLSKWjMIBCfnMpm+EEk1Zvc44+kQGUJQ=="
+    "ValueNumeric": null,
+    "ValueString": "eDItQ3irRGKspsNzD4n7QkGiFL4luoUEUT1/5eqxlUFDDmVPyylShsMNoM163hAq6b2V8NqqIBgIWv9smghcjiZGjnvKxKIHVe1BLOckCPzoIzwNhGisnZgF/iKIHyJqP21WIEM/ozwFI3AG1orjWOC+4dKvzDOlwyI1gdC6CoEZfEs+1G7Zcz2dTcnJsIfgAymv/BIOR+Hhtb37HZ3s46Ew7EqR/1lf+OT4+pWkxGUGUaQC2GyhOeKsCtcVGzqxSOACpTA/J/8q6wUDJzvu+AVS29yDW9dccnYlsuWmW1rAHCsL9T6lKtBLSKWjMIBCfnMpm+EEk1Zvc44+kQGUJQ=="
   },
   {
     "ID": 51,
     "SystemPropertyID": 1067,
+    "ValueNumeric": null,
     "ValueString": "insikt@insikt.se"
   },
   {
     "ID": 52,
     "SystemPropertyID": 1093,
+    "ValueNumeric": null,
     "ValueString": "monitor@insikt.se"
   },
   {
     "ID": 53,
     "SystemPropertyID": 1110,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 54,
     "SystemPropertyID": 2020,
+    "ValueNumeric": null,
     "ValueString": "INSIKT_METROLIT_USER"
   },
   {
     "ID": 55,
     "SystemPropertyID": 2021,
-    "ValueString": "FdwXyHr7nsrB+D\/7rrQxxLN8FE7jDKMLv9Zw15TUPpD7KGMCgefil4fAMP+zkZ5T9qJwasSJRV334rN+7R4r6K\/jzgRa3kD0XKVbaG9hYxC3heAv97DmGMIkThIaE1dqPWZZN2CjoIFc5St5ktImtoSn\/9lKUT8l5chMV2Okiq0VL8Jrwf6nk9G5DUUBwbvHfgFngGYxAseSFu8s9gVXLt90ae6nYuoZV3gmVq7Sh1ye0dM3cbrf9KADqop7uav4QDLwUowOz1OG6ys8O5MW7duMc7UNUTNiTImyKCPGJIhmHID267Mayyh4y2jC1tC158QviK5UsuRPixa6kJyGHQ=="
+    "ValueNumeric": null,
+    "ValueString": "FdwXyHr7nsrB+D/7rrQxxLN8FE7jDKMLv9Zw15TUPpD7KGMCgefil4fAMP+zkZ5T9qJwasSJRV334rN+7R4r6K/jzgRa3kD0XKVbaG9hYxC3heAv97DmGMIkThIaE1dqPWZZN2CjoIFc5St5ktImtoSn/9lKUT8l5chMV2Okiq0VL8Jrwf6nk9G5DUUBwbvHfgFngGYxAseSFu8s9gVXLt90ae6nYuoZV3gmVq7Sh1ye0dM3cbrf9KADqop7uav4QDLwUowOz1OG6ys8O5MW7duMc7UNUTNiTImyKCPGJIhmHID267Mayyh4y2jC1tC158QviK5UsuRPixa6kJyGHQ=="
   },
   {
     "ID": 57,
     "SystemPropertyID": 1081,
-    "ValueString": "https:\/\/login.microsoftonline.com\/b5926af9-f3da-4b9a-af02-4e14e7961dd8\/saml2"
+    "ValueNumeric": null,
+    "ValueString": "https://login.microsoftonline.com/b5926af9-f3da-4b9a-af02-4e14e7961dd8/saml2"
   },
   {
     "ID": 58,
     "SystemPropertyID": 1080,
-    "ValueString": "MIIC8DCCAdigAwIBAgIQbogAb46foKBPamv32fXUoDANBgkqhkiG9w0BAQsFADA0MTIwMAYDVQQDEylNaWNyb3NvZnQgQXp1cmUgRmVkZXJhdGVkIFNTTyBDZXJ0aWZpY2F0ZTAeFw0yNjA0MzAwODI0MTBaFw0yOTA0MzAwODI0MDhaMDQxMjAwBgNVBAMTKU1pY3Jvc29mdCBBenVyZSBGZWRlcmF0ZWQgU1NPIENlcnRpZmljYXRlMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwsAp4q6DRMM2AM0uYwc9bFJ9\/7CtFR76xGj1VOq9lx6zYBmYErPJlK4wj9pdWQnqlQ1IJLEVmtAFSr0Aun6LyVfta5co9pNS5YdkAm9so7tDIQv349UHctzHlKvd4vVAxTo15Xj20kH+oGRkX0bzfEpXfOuDOIHOtm2VYOD3EwXQj9SU419zxk85NyFbFbQhwAsOhJ78skFdc8oM7zegbdUTfIkUTxnOUzJky6SWaICJhhjuh6Ugl\/r+It8GvqCQ8E3QaqB2wZDgzcIfTbZdKnWriAl7l+Nd1\/E0NFtKfiwxbjYzreK+SihkzaYJn9pCoM0PPqeObI1ati5Mnnme3QIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQAho4Rd9qPF7Jb3KJIFARXv+BVyrNLQZ33VjDG8h65ILs5MXvoRekwtirMbffjm1yAddWfZ6ru6xDngBjDSZD0BQsIzbJ8qiC6ztcaP2SwxtF6h98NUV7jeYaj0zJZj4OlBvB70O2UtBD9ARXFidN7qe8LRTu8K9Mer8mgD4joIe9IQPYXYUbYqyOTZOedzhsyrlZoi5tBkgihrmaOs7Qq58uHAy\/oX8BC\/onihImTt5T7It3GvLNWJjvQkMqDAr2f5DuwvmeFnTZE5raGOpc8F70wybV1PTyNTtOUqUyNBZ4xy\/ZmcFtMQJI9ta7GEPhCuOqBzIyuQd7bd1qgEi4Ym"
+    "ValueNumeric": null,
+    "ValueString": "MIIC8DCCAdigAwIBAgIQbogAb46foKBPamv32fXUoDANBgkqhkiG9w0BAQsFADA0MTIwMAYDVQQDEylNaWNyb3NvZnQgQXp1cmUgRmVkZXJhdGVkIFNTTyBDZXJ0aWZpY2F0ZTAeFw0yNjA0MzAwODI0MTBaFw0yOTA0MzAwODI0MDhaMDQxMjAwBgNVBAMTKU1pY3Jvc29mdCBBenVyZSBGZWRlcmF0ZWQgU1NPIENlcnRpZmljYXRlMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwsAp4q6DRMM2AM0uYwc9bFJ9/7CtFR76xGj1VOq9lx6zYBmYErPJlK4wj9pdWQnqlQ1IJLEVmtAFSr0Aun6LyVfta5co9pNS5YdkAm9so7tDIQv349UHctzHlKvd4vVAxTo15Xj20kH+oGRkX0bzfEpXfOuDOIHOtm2VYOD3EwXQj9SU419zxk85NyFbFbQhwAsOhJ78skFdc8oM7zegbdUTfIkUTxnOUzJky6SWaICJhhjuh6Ugl/r+It8GvqCQ8E3QaqB2wZDgzcIfTbZdKnWriAl7l+Nd1/E0NFtKfiwxbjYzreK+SihkzaYJn9pCoM0PPqeObI1ati5Mnnme3QIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQAho4Rd9qPF7Jb3KJIFARXv+BVyrNLQZ33VjDG8h65ILs5MXvoRekwtirMbffjm1yAddWfZ6ru6xDngBjDSZD0BQsIzbJ8qiC6ztcaP2SwxtF6h98NUV7jeYaj0zJZj4OlBvB70O2UtBD9ARXFidN7qe8LRTu8K9Mer8mgD4joIe9IQPYXYUbYqyOTZOedzhsyrlZoi5tBkgihrmaOs7Qq58uHAy/oX8BC/onihImTt5T7It3GvLNWJjvQkMqDAr2f5DuwvmeFnTZE5raGOpc8F70wybV1PTyNTtOUqUyNBZ4xy/ZmcFtMQJI9ta7GEPhCuOqBzIyuQd7bd1qgEi4Ym"
   },
   {
     "ID": 59,
     "SystemPropertyID": 1600,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 60,
     "SystemPropertyID": 1082,
-    "ValueString": "https:\/\/test.insikt.se\/METROLIT\/login"
+    "ValueNumeric": null,
+    "ValueString": "https://test.insikt.se/METROLIT/login"
   },
   {
     "ID": 61,
     "SystemPropertyID": 1603,
-    "ValueString": "https:\/\/login.microsoftonline.com\/b5926af9-f3da-4b9a-af02-4e14e7961dd8\/federationmetadata\/2007-06\/federationmetadata.xml?appid=ff7602ad-82f6-4f93-a4b8-87fdf1a1b2b0"
+    "ValueNumeric": null,
+    "ValueString": "https://login.microsoftonline.com/b5926af9-f3da-4b9a-af02-4e14e7961dd8/federationmetadata/2007-06/federationmetadata.xml?appid=ff7602ad-82f6-4f93-a4b8-87fdf1a1b2b0"
   },
   {
     "ID": 62,
     "SystemPropertyID": 1095,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 63,
     "SystemPropertyID": 1601,
+    "ValueNumeric": null,
     "ValueString": "Azure"
   },
   {
     "ID": 64,
     "SystemPropertyID": 9011,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 65,
     "SystemPropertyID": 1050,
-    "ValueString": "https:\/\/rs01.insikt.se\/ReportServer\/"
+    "ValueNumeric": null,
+    "ValueString": "https://rs01.insikt.se/ReportServer/"
   },
   {
     "ID": 66,
     "SystemPropertyID": 1053,
-    "ValueNumeric": 0.000000000000000e+000
+    "ValueNumeric": 0,
+    "ValueString": null
   },
   {
     "ID": 67,
     "SystemPropertyID": 1052,
-    "ValueString": "\/ReportService2005.asmx"
+    "ValueNumeric": null,
+    "ValueString": "/ReportService2005.asmx"
   },
   {
     "ID": 68,
     "SystemPropertyID": 3036,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 71,
     "SystemPropertyID": 3035,
-    "ValueNumeric": 1.000000000000000e+000
+    "ValueNumeric": 1,
+    "ValueString": null
   },
   {
     "ID": 72,
     "SystemPropertyID": 1114,
+    "ValueNumeric": null,
     "ValueString": "10.100.21.12"
   }
 ]

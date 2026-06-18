@@ -1,0 +1,6 @@
+CREATE NONCLUSTERED INDEX [IX_FCProjectProcessInstanceRelation_ProcessInstanceId] ON [dbo].[FCProjectProcessInstanceRelation]
+(
+	[ProcessInstanceID] ASC
+)
+INCLUDE ( 	[FCProjectID]) WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO

@@ -1,6 +1,8 @@
-[
+﻿[
   {
     "ID": 1,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Nybyggnation",
     "FCProjectPropertyID": 6,
     "SortOrder": 0,
@@ -10,6 +12,8 @@
   },
   {
     "ID": 2,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Ombyggnation",
     "FCProjectPropertyID": 6,
     "SortOrder": 1,
@@ -19,6 +23,8 @@
   },
   {
     "ID": 3,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Administration",
     "FCProjectPropertyID": 6,
     "SortOrder": 2,
@@ -28,6 +34,8 @@
   },
   {
     "ID": 4,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Förstudie",
     "FCProjectPropertyID": 5,
     "SortOrder": 0,
@@ -37,6 +45,8 @@
   },
   {
     "ID": 5,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Projektplanering",
     "FCProjectPropertyID": 5,
     "SortOrder": 1,
@@ -46,6 +56,8 @@
   },
   {
     "ID": 6,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Genomförande",
     "FCProjectPropertyID": 5,
     "SortOrder": 2,
@@ -55,6 +67,8 @@
   },
   {
     "ID": 7,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Effektuppföljning",
     "FCProjectPropertyID": 5,
     "SortOrder": 3,
@@ -64,6 +78,8 @@
   },
   {
     "ID": 8,
+    "ValueNumeric": null,
+    "ValueString": null,
     "VisibleName": "Avslutat",
     "FCProjectPropertyID": 5,
     "SortOrder": 4,
@@ -73,7 +89,8 @@
   },
   {
     "ID": 9,
-    "ValueNumeric": 1.000000000000000e+000,
+    "ValueNumeric": 1,
+    "ValueString": null,
     "VisibleName": "Bostäder",
     "FCProjectPropertyID": 17,
     "SortOrder": 0,
@@ -83,7 +100,8 @@
   },
   {
     "ID": 10,
-    "ValueNumeric": 2.000000000000000e+000,
+    "ValueNumeric": 2,
+    "ValueString": null,
     "VisibleName": "Samhällsfastigheter",
     "FCProjectPropertyID": 17,
     "SortOrder": 1,
@@ -93,7 +111,8 @@
   },
   {
     "ID": 11,
-    "ValueNumeric": 3.000000000000000e+000,
+    "ValueNumeric": 3,
+    "ValueString": null,
     "VisibleName": "Specialprojekt",
     "FCProjectPropertyID": 17,
     "SortOrder": 2,
@@ -103,7 +122,8 @@
   },
   {
     "ID": 12,
-    "ValueNumeric": 4.000000000000000e+000,
+    "ValueNumeric": 4,
+    "ValueString": null,
     "VisibleName": "City- och Kulturfastigheter",
     "FCProjectPropertyID": 17,
     "SortOrder": 3,
@@ -113,7 +133,8 @@
   },
   {
     "ID": 13,
-    "ValueNumeric": 5.000000000000000e+000,
+    "ValueNumeric": 5,
+    "ValueString": null,
     "VisibleName": "Bostäder och Samhällsfastigheter",
     "FCProjectPropertyID": 17,
     "SortOrder": 4,
@@ -123,7 +144,8 @@
   },
   {
     "ID": 14,
-    "ValueNumeric": 9.700000000000000e+001,
+    "ValueNumeric": 97,
+    "ValueString": null,
     "VisibleName": "Centrala kostnader",
     "FCProjectPropertyID": 17,
     "SortOrder": 5,
@@ -133,7 +155,8 @@
   },
   {
     "ID": 15,
-    "ValueNumeric": 9.800000000000000e+001,
+    "ValueNumeric": 98,
+    "ValueString": null,
     "VisibleName": "Affärsnära centrala funktioner",
     "FCProjectPropertyID": 17,
     "SortOrder": 6,
@@ -143,7 +166,8 @@
   },
   {
     "ID": 16,
-    "ValueNumeric": 9.900000000000000e+001,
+    "ValueNumeric": 99,
+    "ValueString": null,
     "VisibleName": "Centrala funktioner (COK)",
     "FCProjectPropertyID": 17,
     "SortOrder": 7,

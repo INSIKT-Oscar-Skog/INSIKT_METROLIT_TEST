@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -20,3 +24,4 @@ CREATE view [dw].[fact_Projekt_Kundfaktura_Analysis] as
 			fcp.ProjektID = f.ProjektID
 )
 
+GO

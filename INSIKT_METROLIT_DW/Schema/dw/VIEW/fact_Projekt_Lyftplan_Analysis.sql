@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 
@@ -22,3 +26,4 @@ CREATE view [dw].[fact_Projekt_Lyftplan_Analysis] as
 		isnull(fcp.[IsDeleted], 0) = 0
 )
 
+GO

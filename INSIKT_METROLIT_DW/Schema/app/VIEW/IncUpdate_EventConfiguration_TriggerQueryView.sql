@@ -1,4 +1,8 @@
-﻿CREATE view [app].[IncUpdate_EventConfiguration_TriggerQueryView] as
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE view [app].[IncUpdate_EventConfiguration_TriggerQueryView] as
 select
     EventID = e.EventID
     ,TriggerQuery =   
@@ -19,3 +23,4 @@ select
             end
 from
     [app].IncUpdate_EventConfiguration e
+GO

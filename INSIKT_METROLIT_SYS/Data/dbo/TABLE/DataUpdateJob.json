@@ -1,45 +1,74 @@
-[
+﻿[
   {
     "ID": 1,
     "DisplayName": "INSIKT_METROLIT - Processa planeringsversionsdimension",
+    "Description": null,
     "AgentJobName": "INSIKT_METROLIT - Processa planeringsversionsdimension",
+    "CategoryID": null,
     "IsStartableByAdmin": true,
     "IsLoopJob": false,
     "IsSpecial": false,
-    "ShowAsDefault": true
+    "CreatedDate": null,
+    "CreatedBy": null,
+    "ModifiedDate": null,
+    "ModifiedBy": null,
+    "ShowAsDefault": true,
+    "SystemDescription": null
   },
   {
     "ID": 2,
     "DisplayName": "INSIKT_METROLIT - Fullständig omladdning",
+    "Description": null,
     "AgentJobName": "INSIKT_METROLIT - Fullständig omladdning",
+    "CategoryID": null,
     "IsStartableByAdmin": true,
     "IsLoopJob": false,
     "IsSpecial": false,
-    "ShowAsDefault": true
+    "CreatedDate": null,
+    "CreatedBy": null,
+    "ModifiedDate": null,
+    "ModifiedBy": null,
+    "ShowAsDefault": true,
+    "SystemDescription": null
   },
   {
     "ID": 3,
     "DisplayName": "INSIKT_METROLIT - Töm rättighetscache",
+    "Description": null,
     "AgentJobName": "INSIKT_METROLIT - Töm rättighetscache",
+    "CategoryID": null,
     "IsStartableByAdmin": true,
     "IsLoopJob": false,
     "IsSpecial": false,
-    "ShowAsDefault": true
+    "CreatedDate": null,
+    "CreatedBy": null,
+    "ModifiedDate": null,
+    "ModifiedBy": null,
+    "ShowAsDefault": true,
+    "SystemDescription": null
   },
   {
     "ID": 5,
     "DisplayName": "INSIKT_METROLIT - Inkrementella bakgrundsjobb",
+    "Description": null,
     "AgentJobName": "INSIKT_METROLIT - Inkrementella bakgrundsjobb",
+    "CategoryID": null,
     "IsStartableByAdmin": true,
     "IsLoopJob": true,
     "IsSpecial": false,
-    "ShowAsDefault": true
+    "CreatedDate": null,
+    "CreatedBy": null,
+    "ModifiedDate": null,
+    "ModifiedBy": null,
+    "ShowAsDefault": true,
+    "SystemDescription": null
   },
   {
     "ID": 6,
     "DisplayName": "INSIKT_METROLIT - Skicka fakturaunderlag",
     "Description": "No description available.",
     "AgentJobName": "INSIKT_METROLIT - Skicka fakturaunderlag",
+    "CategoryID": null,
     "IsStartableByAdmin": true,
     "IsLoopJob": false,
     "IsSpecial": false,
@@ -55,6 +84,7 @@
     "DisplayName": "INSIKT_METROLIT - Skicka prognos",
     "Description": "Skickar prognos till Unit4.",
     "AgentJobName": "INSIKT_METROLIT - Skicka prognos",
+    "CategoryID": null,
     "IsStartableByAdmin": true,
     "IsLoopJob": false,
     "IsSpecial": false,

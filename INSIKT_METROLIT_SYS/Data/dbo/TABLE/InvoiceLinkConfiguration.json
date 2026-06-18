@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "InvoiceLinkTypeID": 3,
@@ -7,7 +7,11 @@
     "UseImpersonationWhenFetchingInvoice": true,
     "UserNameToFetchInvoiceWith": "service_metrolit",
     "DomainToFetchInvoiceWith": "bc",
-    "IsDefault": true
+    "PasswordToFetchInvoiceWith": null,
+    "UseAsRemoteCredentials": null,
+    "PathToXSLFile": null,
+    "IsDefault": true,
+    "DownloadAllLimit": null
   },
   {
     "ID": 2,
@@ -17,15 +21,25 @@
     "UseImpersonationWhenFetchingInvoice": true,
     "UserNameToFetchInvoiceWith": "service_metrolit",
     "DomainToFetchInvoiceWith": "bc",
-    "IsDefault": false
+    "PasswordToFetchInvoiceWith": null,
+    "UseAsRemoteCredentials": null,
+    "PathToXSLFile": null,
+    "IsDefault": false,
+    "DownloadAllLimit": null
   },
   {
     "ID": 3,
     "InvoiceLinkTypeID": 1,
+    "PathToInvoiceRoot": null,
+    "InvoiceFileType": null,
     "UseImpersonationWhenFetchingInvoice": true,
     "UserNameToFetchInvoiceWith": "service_metrolit",
     "DomainToFetchInvoiceWith": "bc",
-    "IsDefault": false
+    "PasswordToFetchInvoiceWith": null,
+    "UseAsRemoteCredentials": null,
+    "PathToXSLFile": null,
+    "IsDefault": false,
+    "DownloadAllLimit": null
   },
   {
     "ID": 4,
@@ -35,15 +49,23 @@
     "UseImpersonationWhenFetchingInvoice": true,
     "UserNameToFetchInvoiceWith": "service_metrolit",
     "DomainToFetchInvoiceWith": "bc",
+    "PasswordToFetchInvoiceWith": null,
+    "UseAsRemoteCredentials": null,
     "PathToXSLFile": "",
-    "IsDefault": false
+    "IsDefault": false,
+    "DownloadAllLimit": null
   },
   {
     "ID": 5,
     "InvoiceLinkTypeID": 5,
+    "PathToInvoiceRoot": null,
+    "InvoiceFileType": null,
     "UseImpersonationWhenFetchingInvoice": false,
     "UserNameToFetchInvoiceWith": "service_metrolit",
     "DomainToFetchInvoiceWith": "bc",
+    "PasswordToFetchInvoiceWith": null,
+    "UseAsRemoteCredentials": null,
+    "PathToXSLFile": null,
     "IsDefault": true,
     "DownloadAllLimit": 20000
   }

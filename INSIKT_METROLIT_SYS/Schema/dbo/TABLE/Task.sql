@@ -1,0 +1,22 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[Task](
+	[ID] [int] NOT NULL,
+	[Caption] [nvarchar](255) NOT NULL,
+	[SystemModuleID] [int] NULL,
+	[Name] [nvarchar](255) NULL,
+	[Comment] [nvarchar](1000) NULL,
+ CONSTRAINT [PK_Task] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [dbo].[Task]  WITH CHECK ADD  CONSTRAINT [FK_Task_SystemModules] FOREIGN KEY([SystemModuleID])
+REFERENCES [dbo].[SystemModules] ([ID])
+GO
+ALTER TABLE [dbo].[Task] CHECK CONSTRAINT [FK_Task_SystemModules]
+GO

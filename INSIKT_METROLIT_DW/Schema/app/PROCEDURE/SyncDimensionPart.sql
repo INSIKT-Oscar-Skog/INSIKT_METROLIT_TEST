@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[SyncDimensionPart]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[SyncDimensionPart]
 (
 	@DimensionPartTypeID int
 	,@InputTable sysname
@@ -120,3 +124,4 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+GO

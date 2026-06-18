@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "ID": 1,
     "Caption": "Wikells",
@@ -23,6 +23,8 @@
     "StagingTable": "migrering_bso",
     "FailOnError": true,
     "ImportData": true,
+    "FCTypeID": null,
+    "SortOrder": null,
     "IsDeleted": false
   }
 ]

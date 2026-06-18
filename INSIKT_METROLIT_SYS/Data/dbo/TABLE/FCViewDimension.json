@@ -1,15 +1,19 @@
-[
+﻿[
   {
     "ID": 1,
     "FCViewID": 1,
     "DimensionName": "Resultatkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": false,
     "SortAlphabetically": false,
+    "PreExpanded": null,
     "PreDrillStopLevel": 2,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -18,10 +22,15 @@
     "DimensionName": "Resultatkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": false,
     "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -30,7 +39,15 @@
     "DimensionName": "BetalplanRad",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 2,
+    "OnlyLeaves": null,
+    "IncludeCalculationMembers": null,
+    "SortAlphabetically": null,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -38,7 +55,16 @@
     "FCViewID": 6,
     "DimensionName": "Measures",
     "PlacementTypeID": 3,
+    "PlacementSortOrder": null,
     "DefaultMember": "[Measures].[Betalplan]",
+    "DefaultWriteMember": null,
+    "ModeTypeID": null,
+    "OnlyLeaves": null,
+    "IncludeCalculationMembers": null,
+    "SortAlphabetically": null,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -47,10 +73,15 @@
     "DimensionName": "Planeringsperiod",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": false,
     "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -58,7 +89,16 @@
     "FCViewID": 5,
     "DimensionName": "Projektkonto",
     "PlacementTypeID": 3,
+    "PlacementSortOrder": null,
     "DefaultMember": "0",
+    "DefaultWriteMember": null,
+    "ModeTypeID": null,
+    "OnlyLeaves": null,
+    "IncludeCalculationMembers": null,
+    "SortAlphabetically": null,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -67,10 +107,15 @@
     "DimensionName": "Projektkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": false,
     "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -79,7 +124,15 @@
     "DimensionName": "Projektkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
-    "ModeTypeID": 2,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
+    "ModeTypeID": 1,
+    "OnlyLeaves": false,
+    "IncludeCalculationMembers": false,
+    "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -88,10 +141,15 @@
     "DimensionName": "Projektkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": false,
     "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -100,7 +158,15 @@
     "DimensionName": "Projektkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 2,
+    "OnlyLeaves": null,
+    "IncludeCalculationMembers": null,
+    "SortAlphabetically": null,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -109,10 +175,15 @@
     "DimensionName": "Resultatsammanställning",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": false,
     "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   },
   {
@@ -121,10 +192,15 @@
     "DimensionName": "Projektkonto",
     "PlacementTypeID": 1,
     "PlacementSortOrder": 1,
+    "DefaultMember": null,
+    "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
     "IncludeCalculationMembers": true,
     "SortAlphabetically": false,
+    "PreExpanded": null,
+    "PreDrillStopLevel": null,
+    "NonEmptyFilterMember": null,
     "DoNotFilterOnQuery": false
   }
 ]

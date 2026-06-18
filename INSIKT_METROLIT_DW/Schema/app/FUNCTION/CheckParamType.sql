@@ -1,4 +1,8 @@
-﻿CREATE function [app].[CheckParamType]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[CheckParamType]
 (
 	@TypeParam nvarchar(4000)
 	,@Type nvarchar(4000)
@@ -23,3 +27,4 @@ begin
 					end
 		)
 end
+GO

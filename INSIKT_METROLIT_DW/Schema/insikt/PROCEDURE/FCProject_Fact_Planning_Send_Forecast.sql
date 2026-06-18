@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE procedure [insikt].[FCProject_Fact_Planning_Send_Forecast]
@@ -202,3 +206,4 @@ begin catch
 	exec app.ReThrowError
 end catch
 
+GO

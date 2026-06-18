@@ -1,1 +1,16 @@
-﻿CREATE TABLE [insikt].[FCObjectFakturaunderlagValidering](	 [FCObjectPropertyID] INT NULL	,[ValueNumeric] FLOAT NULL	,[ValueString] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[FCObjectPropertyPredefinedValueID] INT NULL	,[OldValueNumeric] FLOAT NULL	,[OldValueString] NVARCHAR(MAX) COLLATE Finnish_Swedish_CI_AS NULL	,[OldFCObjectPropertyPredefinedValueID] INT NULL	,[HasChanged] BIT NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [insikt].[FCObjectFakturaunderlagValidering](
+	[FCObjectPropertyID] [int] NULL,
+	[ValueNumeric] [float] NULL,
+	[ValueString] [nvarchar](max) NULL,
+	[FCObjectPropertyPredefinedValueID] [int] NULL,
+	[OldValueNumeric] [float] NULL,
+	[OldValueString] [nvarchar](max) NULL,
+	[OldFCObjectPropertyPredefinedValueID] [int] NULL,
+	[HasChanged] [bit] NULL
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO

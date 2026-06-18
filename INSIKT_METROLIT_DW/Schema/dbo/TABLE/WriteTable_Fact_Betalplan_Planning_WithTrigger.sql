@@ -1,4 +1,23 @@
-﻿CREATE TABLE [dbo].[WriteTable_Fact_Betalplan_Planning_WithTrigger](	 [PlanningAmount_0] FLOAT NULL	,[FCProjectID_1] INT NULL	,[FCVersionID_2] INT NULL	,[BetalplanRadID_3] INT NULL	,[FiscalPeriodID_4] INT NULL	,[MS_AUDIT_TIME_5] DATETIME NULL	,[MS_AUDIT_USER_6] NVARCHAR(255) COLLATE Finnish_Swedish_CI_AS NULL)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[WriteTable_Fact_Betalplan_Planning_WithTrigger](
+	[PlanningAmount_0] [float] NULL,
+	[FCProjectID_1] [int] NULL,
+	[FCVersionID_2] [int] NULL,
+	[BetalplanRadID_3] [int] NULL,
+	[FiscalPeriodID_4] [int] NULL,
+	[MS_AUDIT_TIME_5] [datetime] NULL,
+	[MS_AUDIT_USER_6] [nvarchar](255) NULL
+) ON [PRIMARY]
+
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE TRIGGER [dbo].[TriggerInsert_WriteTable_fact_Betalplan_Planning_WithTrigger]
     ON [dbo].[WriteTable_Fact_Betalplan_Planning_WithTrigger]
     AFTER INSERT
@@ -34,4 +53,7 @@ BEGIN
     INSERTED w
     --[dbo].[WriteTable_fact_Betalplan_Planning_WithTrigger] w
 END
-GO
+
+GO
+ALTER TABLE [dbo].[WriteTable_Fact_Betalplan_Planning_WithTrigger] ENABLE TRIGGER [TriggerInsert_WriteTable_fact_Betalplan_Planning_WithTrigger]
+GO

@@ -1,1 +1,46 @@
-﻿CREATE TABLE [dw].[base_ROT_Kund](	 [ROT_KundID] INT NOT NULL IDENTITY(1,1)	,[Code] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[Name] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[DisplayName] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[KundID] INT NOT NULL CONSTRAINT [DF__base_ROT___KundI__4D0C0E64] DEFAULT((-12))	,[Namn 1] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[Personnummer 1] NVARCHAR(20) COLLATE Finnish_Swedish_CI_AS NULL	,[Personnummer 2] NVARCHAR(20) COLLATE Finnish_Swedish_CI_AS NULL	,[Fastighetsbeteckning] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[Lägenhetsnummer] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[BRF Org nr] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NULL	,[Andel 1] DECIMAL(28,8) NULL	,[Andel 2] DECIMAL(28,8) NULL	,[CreatedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL CONSTRAINT [DF__base_ROT___Creat__4E00329D] DEFAULT(suser_name())	,[CreatedDate] DATETIME NOT NULL CONSTRAINT [DF__base_ROT___Creat__4EF456D6] DEFAULT(getdate())	,[ModifiedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[ModifiedDate] DATETIME NULL	,[IsDeleted] BIT NOT NULL CONSTRAINT [DF__base_ROT___IsDel__4FE87B0F] DEFAULT((0))	, CONSTRAINT [PK_dw_base_ROT_Kund] PRIMARY KEY CLUSTERED([ROT_KundID] ASC))CREATE UNIQUE NONCLUSTERED INDEX [IX_dw_base_ROT_Kund] ON [dw].[base_ROT_Kund] ([Code] ASC)GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[base_ROT_Kund](
+	[ROT_KundID] [int] IDENTITY(1,1) NOT NULL,
+	[Code] [nvarchar](50) NULL,
+	[Name] [nvarchar](100) NOT NULL,
+	[DisplayName] [nvarchar](150) NOT NULL,
+	[KundID] [int] NOT NULL,
+	[Namn 1] [nvarchar](100) NULL,
+	[Personnummer 1] [nvarchar](20) NULL,
+	[Personnummer 2] [nvarchar](20) NULL,
+	[Fastighetsbeteckning] [nvarchar](100) NULL,
+	[Lägenhetsnummer] [nvarchar](100) NULL,
+	[BRF Org nr] [nvarchar](100) NULL,
+	[Andel 1] [decimal](28, 8) NULL,
+	[Andel 2] [decimal](28, 8) NULL,
+	[CreatedBy] [nvarchar](50) NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedBy] [nvarchar](50) NULL,
+	[ModifiedDate] [datetime] NULL,
+	[IsDeleted] [bit] NOT NULL,
+ CONSTRAINT [PK_dw_base_ROT_Kund] PRIMARY KEY CLUSTERED 
+(
+	[ROT_KundID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING ON
+
+GO
+CREATE UNIQUE NONCLUSTERED INDEX [IX_dw_base_ROT_Kund] ON [dw].[base_ROT_Kund]
+(
+	[Code] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+ALTER TABLE [dw].[base_ROT_Kund] ADD  DEFAULT ((-12)) FOR [KundID]
+GO
+ALTER TABLE [dw].[base_ROT_Kund] ADD  DEFAULT (suser_name()) FOR [CreatedBy]
+GO
+ALTER TABLE [dw].[base_ROT_Kund] ADD  DEFAULT (getdate()) FOR [CreatedDate]
+GO
+ALTER TABLE [dw].[base_ROT_Kund] ADD  DEFAULT ((0)) FOR [IsDeleted]
+GO

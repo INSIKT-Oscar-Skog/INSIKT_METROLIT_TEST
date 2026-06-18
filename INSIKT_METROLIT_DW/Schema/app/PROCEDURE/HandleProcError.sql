@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[HandleProcError]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[HandleProcError]
 (
 	@EventIDStack varbinary(max) = null output
 	,@ParentEventID int = null
@@ -120,3 +124,4 @@ if @ErrorLogCount = 0
 		exec app.LogError					
 			@ETLID = @ETLID
 	end
+GO

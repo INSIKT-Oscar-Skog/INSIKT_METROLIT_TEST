@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[Support_Insikt_AddFCTypeConfiguration]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[Support_Insikt_AddFCTypeConfiguration]
 (
 	@INSIKT_SYS nvarchar(max)
 	,@FCTypeData xml
@@ -1382,3 +1386,4 @@ begin catch
 	if @TranCount = 0 and @@TRANCOUNT > 0 rollback tran;
 	throw;
 end catch
+GO

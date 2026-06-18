@@ -1,4 +1,8 @@
-﻿CREATE function [app].[GetDateID]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE function [app].[GetDateID]
 (
 	@date datetime
 ) returns int 
@@ -10,3 +14,4 @@ begin
 		year(@date) * 10000 + month(@date) * 100 + day(@date)
 	)
 end
+GO

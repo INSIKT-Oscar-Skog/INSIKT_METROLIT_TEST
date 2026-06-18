@@ -1,9 +1,10 @@
-[
+﻿[
   {
     "ID": 2,
     "FCViewID": 6,
     "UniqueName": "[Measures].[BetalplanRadFilter]",
-    "NonZeroLimit": 0.000000000000000e+000,
+    "NonEmptyHint": null,
+    "NonZeroLimit": 0,
     "Obligatory": false,
     "Level": 2
   },
@@ -11,6 +12,8 @@
     "ID": 4,
     "FCViewID": 5,
     "UniqueName": "[Measures].[PeriodiseringPlaneringsperiodFilter]",
+    "NonEmptyHint": null,
+    "NonZeroLimit": null,
     "Obligatory": false,
     "Level": 2
   },
@@ -18,6 +21,8 @@
     "ID": 5,
     "FCViewID": 11,
     "UniqueName": "[Measures].[FilterProjektKonto]",
+    "NonEmptyHint": null,
+    "NonZeroLimit": null,
     "Obligatory": false,
     "Level": 2
   }

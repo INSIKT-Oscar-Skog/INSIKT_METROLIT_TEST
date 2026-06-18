@@ -1,0 +1,7 @@
+CREATE NONCLUSTERED INDEX [IX_fact_JusteraProjektKalkyler_Kopia_UTV_FactCDC_IncUpdate] ON [dw].[fact_JusteraProjektKalkyler_Kopia_UTV_FactCDC]
+(
+	[IncUpdate] ASC
+)
+WHERE ([IncUpdate]=(1))
+WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO

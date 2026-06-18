@@ -1,0 +1,28 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [dbo].[FCViewNonEmptyMember](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[FCViewID] [int] NOT NULL,
+	[UniqueName] [nvarchar](500) NOT NULL,
+	[NonEmptyHint] [varchar](500) NULL,
+	[NonZeroLimit] [float] NULL,
+	[Obligatory] [bit] NOT NULL,
+	[Level] [int] NOT NULL,
+ CONSTRAINT [PK_FCViewNonEmptyMember] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO
+ALTER TABLE [dbo].[FCViewNonEmptyMember]  WITH CHECK ADD  CONSTRAINT [FK_FCViewNonEmptyMember_FCView] FOREIGN KEY([FCViewID])
+REFERENCES [dbo].[FCView] ([ID])
+GO
+ALTER TABLE [dbo].[FCViewNonEmptyMember] CHECK CONSTRAINT [FK_FCViewNonEmptyMember_FCView]
+GO

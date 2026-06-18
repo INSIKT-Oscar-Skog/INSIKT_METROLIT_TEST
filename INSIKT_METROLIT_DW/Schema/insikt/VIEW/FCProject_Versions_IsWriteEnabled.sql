@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 CREATE view [insikt].[FCProject_Versions_IsWriteEnabled]
 as
     select
@@ -14,3 +18,4 @@ as
             left join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepType fcst on 
                 fcs.FCProjectCalcStepTypeID = fcst.id
 
+GO

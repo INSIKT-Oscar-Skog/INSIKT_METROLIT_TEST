@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[SyncDimensionPartFromOldDW]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[SyncDimensionPartFromOldDW]
 (
 	@DimensionPartTypeID int
 	,@ChangesBy nvarchar(50) = null
@@ -392,3 +396,4 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+GO

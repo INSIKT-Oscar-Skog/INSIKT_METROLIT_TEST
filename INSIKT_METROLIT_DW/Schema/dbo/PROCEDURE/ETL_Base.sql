@@ -1,4 +1,8 @@
-﻿-- ==========================================================================================
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- ==========================================================================================
 -- Author:		TRIMMA Affärsutveckling AB
 -- Description:	Procedur för att ladda diverse basdata
 -- ==========================================================================================
@@ -79,3 +83,4 @@ begin catch
 	exec app.ReThrowError
 end CATCH
 
+GO

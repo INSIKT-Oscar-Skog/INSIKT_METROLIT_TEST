@@ -1,1 +1,27 @@
-﻿CREATE TABLE [dw].[base_Inköpsnummer](	 [InköpsnummerID] INT NOT NULL IDENTITY(1,1)	,[Code] INT NULL	,[Name] NVARCHAR(100) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[DisplayName] NVARCHAR(150) COLLATE Finnish_Swedish_CI_AS NOT NULL	,[CreatedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NOT NULL CONSTRAINT [DF__base_Inkö__Creat__6641052B] DEFAULT(suser_name())	,[CreatedDate] DATETIME NOT NULL CONSTRAINT [DF__base_Inkö__Creat__67352964] DEFAULT(getdate())	,[ModifiedBy] NVARCHAR(50) COLLATE Finnish_Swedish_CI_AS NULL	,[ModifiedDate] DATETIME NULL	,[IsDeleted] BIT NOT NULL CONSTRAINT [DF__base_Inkö__IsDel__68294D9D] DEFAULT((0))	, CONSTRAINT [PK_dw_base_Inköpsnummer] PRIMARY KEY CLUSTERED([InköpsnummerID] ASC))GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dw].[base_Inköpsnummer](
+	[InköpsnummerID] [int] IDENTITY(1,1) NOT NULL,
+	[Code] [int] NULL,
+	[Name] [nvarchar](100) NOT NULL,
+	[DisplayName] [nvarchar](150) NOT NULL,
+	[CreatedBy] [nvarchar](50) NOT NULL,
+	[CreatedDate] [datetime] NOT NULL,
+	[ModifiedBy] [nvarchar](50) NULL,
+	[ModifiedDate] [datetime] NULL,
+	[IsDeleted] [bit] NOT NULL,
+ CONSTRAINT [PK_dw_base_Inköpsnummer] PRIMARY KEY CLUSTERED 
+(
+	[InköpsnummerID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+ALTER TABLE [dw].[base_Inköpsnummer] ADD  DEFAULT (suser_name()) FOR [CreatedBy]
+GO
+ALTER TABLE [dw].[base_Inköpsnummer] ADD  DEFAULT (getdate()) FOR [CreatedDate]
+GO
+ALTER TABLE [dw].[base_Inköpsnummer] ADD  DEFAULT ((0)) FOR [IsDeleted]
+GO

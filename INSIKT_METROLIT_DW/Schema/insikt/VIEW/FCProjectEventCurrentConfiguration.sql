@@ -1,4 +1,8 @@
-﻿
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
 
 
 CREATE view [insikt].[FCProjectEventCurrentConfiguration] as
@@ -17,3 +21,4 @@ from
 		left join INSIKT_METROLIT_SYS.dbo.FCProjectProperty property on
 			property.ID = rel.FCProjectPropertyID
 
+GO

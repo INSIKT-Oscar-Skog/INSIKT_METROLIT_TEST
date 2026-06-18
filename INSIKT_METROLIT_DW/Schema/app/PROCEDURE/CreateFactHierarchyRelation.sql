@@ -1,4 +1,8 @@
-﻿CREATE procedure [app].[CreateFactHierarchyRelation]
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE procedure [app].[CreateFactHierarchyRelation]
 (
 	@FactTable nvarchar(256)
 	,@HierarchyID int
@@ -156,3 +160,4 @@ select
 
 exec (@SQL)
 print 'FK Relation from ' + @FactTable + ' to ' + @HierarchyTable + ' created.'
+GO
