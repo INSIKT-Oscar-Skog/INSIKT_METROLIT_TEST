@@ -10037,5 +10037,27 @@
     "FormatString": "#,#.00",
     "Description": "",
     "IsReverseSortOrder": false
+  },
+  {
+    "ID": 437,
+    "FCObjectTypeID": 29,
+    "FCObjectPropertyControlID": 4,
+    "FCObjectPropertyDatatypeID": 4,
+    "Name": "Andel1",
+    "isReadOnly": false,
+    "isExternal": false,
+    "isVisible": false,
+    "isTitle": true,
+    "isMandatory": false,
+    "QueryToFillPredefinedValues": "\n\n\nselect\n    ValueNumeric = [ROT_kund].[Andel 1],\n    ValueString = NULL,\n    VisibleName = [ROT_kund].[Andel 1],\n    isDefault = 0,\n    AllowSelection = 0\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n\n\n",
+    "isObjectID": false,
+    "isObjectCode": false,
+    "isObjectName": false,
+    "isDefaultSortingColumn": false,
+    "IsDeleted": true,
+    "IsObjectParentID": false,
+    "InlineEdit": false,
+    "Description": "",
+    "IsReverseSortOrder": false
   }
 ]

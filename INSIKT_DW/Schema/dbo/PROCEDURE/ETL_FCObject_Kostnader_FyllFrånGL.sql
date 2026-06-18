@@ -95,15 +95,15 @@ begin try
             ,[HasChanged] = 0
             ,[Prioritet] =
                             case
-                                when gl.VerifikationstypID = 40 then 1  -- Manuell ombokning leverantörsfakturor
-                                when gl.VerifikationstypID = 37 then 2  -- Definitiv
-                                when gl.VerifikationstypID = 36 then 3  -- Makulerad
-                                when gl.VerifikationstypID = 25 then 4  -- Preliminär
+                                when gl.VerifikationstypID = 40 then 1  -- Manuell
+                                when gl.VerifikationstypID = 37 then 1  -- Definitiv
+                                when gl.VerifikationstypID = 36 then 2  -- Makulerad
+                                when gl.VerifikationstypID = 25 then 3  -- Preliminär
                                 else 99
                             end
         -- select top(20) *
         from 
-            dw.fact_generalledger gl -- where gl.Löpnummer = '586879'
+            dw.fact_generalledger gl -- where gl.Löpnummer = '705100' 
             inner join [dw].[base_FCProject] fcp on 
                 fcp.[ProjektID] = gl.[ProjektID]
             inner join dw.base_konto konto on
@@ -118,7 +118,7 @@ begin try
             fcpv.[ProcessIsWriteEnabled] = 1
             and
             (
-                gl.VerifikationstypID in (25, 36, 37, 40) -- Preliminär, Makulerade, Definitiv, Manuell ombokning leverantörsfakturor
+                gl.VerifikationstypID in (25, 36, 37, 40) -- Preliminär, Makulerade, Definitiv, Manuell
             )
             and
             (
@@ -156,7 +156,8 @@ begin try
         -- befintlig rad ej manuellt ändrad -> ok att synca
         or isnull(k.HasChanged, 0) = 0
 
-    -- select * from #Kostnader where Property_Bokningsstatus = 'Makulerad'
+    -- select * from #Kostnader where Property_Bokningsstatus = 'Manuell'
+    -- select * from #Kostnader where Property_Löpnummer = '586879'
 
     -- Ta bort de makulerade raderna de ska inte in i kostnader utan bara plocka bort preliminära kostnader som har blivit makulerade i GL.
     drop table if exists #MakuleradeKostnader;
@@ -187,7 +188,9 @@ begin try
     where
         k.Property_Bokningsstatus = 'Preliminär' -- Endast preliminära kostnader ska tas bort, de definitiva makulerade kostnaderna ska inte tas bort.
 
-    -- select * from #Kostnader where Property_Löpnummer = '586879'
+    -- select * from #Kostnader where Property_Löpnummer = '705100'
+
+
 
     exec [app].[SyncTable]
         @SourceTable = '#Kostnader' -- Källtabell

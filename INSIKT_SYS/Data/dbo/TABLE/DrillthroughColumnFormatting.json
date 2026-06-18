@@ -494,5 +494,55 @@
     "VoucherLink": false,
     "IsInvoiceLinkConfiguration": true,
     "IsAmount": false
+  },
+  {
+    "ID": 70,
+    "ColumnName": "Belopp",
+    "FormatAsLink": false,
+    "Summation": true,
+    "VoucherLink": false,
+    "IsInvoiceLinkConfiguration": false,
+    "IsAmount": true,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 71,
+    "ColumnName": "Belopp att fakturera exkl arvode",
+    "FormatAsLink": false,
+    "Summation": true,
+    "VoucherLink": false,
+    "IsInvoiceLinkConfiguration": false,
+    "IsAmount": true,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 72,
+    "ColumnName": "Belopp att fakturera inkl arvode",
+    "FormatAsLink": false,
+    "Summation": true,
+    "VoucherLink": false,
+    "IsInvoiceLinkConfiguration": false,
+    "IsAmount": true,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 73,
+    "ColumnName": "Faktura",
+    "FormatAsLink": true,
+    "Summation": true,
+    "VoucherLink": false,
+    "IsInvoiceLinkConfiguration": false,
+    "IsAmount": false,
+    "FCObjectTypeID": 19
+  },
+  {
+    "ID": 74,
+    "ColumnName": "Fakturakonfiguration",
+    "FormatAsLink": false,
+    "Summation": true,
+    "VoucherLink": false,
+    "IsInvoiceLinkConfiguration": true,
+    "IsAmount": false,
+    "FCObjectTypeID": 19
   }
 ]

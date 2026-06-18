@@ -70,5 +70,14 @@
     "CanExecuteSQL": "exec INSIKT_METROLIT_DW.[insikt].[Action_FCObject_Fakturaunderlag_CanExecuteSQL_Öppna_fakturaunderlag] @ID = @ID, @FCObjectID = @FCObjectID, @Elementkey = @Elementkey, @FCVersionID = @FCVersionID, @UserID = @UserID",
     "SortOrder": 0,
     "FCObjectQueryTypeID": 2
+  },
+  {
+    "ID": 11,
+    "FCObjectTypeID": 19,
+    "Caption": "Kostnadsrad",
+    "Query": "exec [INSIKT_METROLIT_DW].[insikt].[DTD_FCObject_Fakturaunderlag_Underlag_Kostnadsrader] @ID = @ID, @FCObjectID = @FCObjectID, @ElementKey = @ElementKey, @FCVersionID = @FCVersionID, @UserID = @UserID",
+    "CanExecuteSQL": "",
+    "SortOrder": 0,
+    "FCObjectQueryTypeID": 1
   }
 ]

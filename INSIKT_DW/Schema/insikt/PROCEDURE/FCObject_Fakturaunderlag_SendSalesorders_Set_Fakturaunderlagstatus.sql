@@ -45,7 +45,7 @@ begin try
 drop table if exists #Property_Underlag
 drop table if exists #underlagsRader
 
-create table #Property_Underlag(FCProjectID int, Property_Underlag int,Property_Fakturaunderlag int,INSIKT_Fakturanummer int, SA_SendSourceStatus int) 
+create table #Property_Underlag(FCProjectID int, Property_Underlag int,Property_Fakturaunderlag int,INSIKT_Fakturanummer int, SA_SendSourceStatus int,customerTransaction_Invoice_Invoicenumber nvarchar(50)) 
 
 create table #underlagsRader(FCProjectID int, FCObjectID int,KoppladRad_FCObjectID int, SA_SendSourceStatus int)
 
@@ -56,13 +56,14 @@ begin
 
 	--declare @ObjectReferenceID int = 55
 
-	insert into #Property_Underlag(FCProjectID, Property_Underlag,Property_Fakturaunderlag,INSIKT_Fakturanummer, SA_SendSourceStatus)
+	insert into #Property_Underlag(FCProjectID, Property_Underlag,Property_Fakturaunderlag,INSIKT_Fakturanummer, SA_SendSourceStatus,customerTransaction_Invoice_Invoicenumber)
 	select
 		FCProjectID = fkRad.FCProjectID
 		,Property_Underlag = fkRad.Property_Underlag
 		,Property_Fakturaunderlag = fkRad.Property_Fakturaunderlag
 		,INSIKT_Fakturanummer = fkUnderlag.Property_Nr
 		,SA_SendSourceStatus = NULL
+		,customerTransaction_Invoice_Invoicenumber = NULL
 		-- select * 
 	from
 		insikt.FCObject_Fakturaunderlagsrader fkRad
@@ -211,18 +212,19 @@ begin
 
 	-- todo: Vi skulle kunna göra en check mot vilka har redan statusen fakturerad?
 
-	insert into #Property_Underlag(FCProjectID, Property_Underlag,Property_Fakturaunderlag,INSIKT_Fakturanummer,SA_SendSourceStatus)
+	insert into #Property_Underlag(FCProjectID, Property_Underlag,Property_Fakturaunderlag,INSIKT_Fakturanummer,SA_SendSourceStatus,customerTransaction_Invoice_Invoicenumber)
 	select 
 		FCProjectID = fakturaRader.FCProjectID
 		,Property_Underlag = fakturaRader.Property_Underlag
 		,Property_Fakturaunderlag = fakturaRader.Property_Fakturaunderlag
 		,INSIKT_Fakturanummer = null
 		,SA_SendSourceStatus = SASendSalesOrders.SA_SendStatusId
+		,customerTransaction_Invoice_Invoicenumber = NULL
 		-- select * 
 	from insikt.FCObject_Fakturaunderlagsrader fakturaRader
 		inner join insikt.FCObject_Fakturaunderlag fakturaUnderlag on
 				fakturaUnderlag.ID = fakturaRader.Property_Fakturaunderlag
-		inner join insikt_metrolit_sa.unit4.send_salesorders SASendSalesOrders on
+		inner join [INSIKT_METROLIT_SA].unit4.send_salesorders SASendSalesOrders on
 				SASendSalesOrders.SA_SendSourceID = fakturaUnderlag.Property_Internt_fakturanummer
 	where
 		SASendSalesOrders.companyId = N'34'
@@ -308,14 +310,16 @@ if(@CallFromDW = 1)
 begin
 	-- external order id (vårat interna fakturanummer kommer att finnas i invoice_description i customer transactions)
 
+
 	
-	insert into #Property_Underlag(FCProjectID, Property_Underlag,Property_Fakturaunderlag,INSIKT_Fakturanummer,SA_SendSourceStatus)
+	insert into #Property_Underlag(FCProjectID, Property_Underlag,Property_Fakturaunderlag,INSIKT_Fakturanummer,SA_SendSourceStatus, customerTransaction_Invoice_Invoicenumber)
 	select
 		frad.FCProjectID
 		,Property_Underlag
 		,Property_Fakturaunderlag
 		,INSIKT_Fakturanummer = null
 		,SA_SendSourceStatus = NULL
+		,customerTransaction_Invoice_Invoicenumber = saCustomerTransaction.invoice_invoiceNumber
 		-- select * 
 	from
 		insikt.FCObject_Fakturaunderlagsrader frad
@@ -323,6 +327,8 @@ begin
 			underlag.ID = frad.Property_Fakturaunderlag
 		inner join [INSIKT_METROLIT_SA].[unit4].[CustomerTransactions] saCustomerTransaction on
 			underlag.Property_Internt_fakturanummer = saCustomerTransaction.invoice_invoiceDescription
+
+	-- select * from #Property_Underlag
 
 	insert into #underlagsRader(FCProjectID, FCObjectID,KoppladRad_FCObjectID,SA_SendSourceStatus)
 	select
@@ -336,7 +342,9 @@ begin
 		inner join #Property_Underlag pUnderlag on
 			pUnderlag.Property_Underlag = f.FCObjectID
 			and pUnderlag.FCProjectID = f.FCProjectID
+
 	union all
+
 	select
 		FCProjectID = f.FCProjectID
 		,FCObjectID = f.FCObjectID
@@ -352,42 +360,71 @@ begin
 		Property_FakturaunderlagtypID = 100
 
 
+		
+	--
+	-- Sätta fakturaunderlag och dess underlag till fakturerad (5) samt sätta fakturanummer från unit4 på fakturaunderlaget och dess underlag.
+	--
 	update f
-          set [Property_FakturaunderlagstatusID] = 5 
-		  -- select * 
-          from [insikt].[FCObject_Fakturaunderlag] f
-	  inner join #Property_Underlag pUnderlag on
+    set
+		[Property_FakturaunderlagstatusID] = 5 -- Fakturerad
+		,[Property_fakturanummer] = punderlag.customerTransaction_Invoice_Invoicenumber
+	-- select * 
+    from 
+		[insikt].[FCObject_Fakturaunderlag] f
+	  	inner join #Property_Underlag pUnderlag on
 			pUnderlag.Property_Fakturaunderlag = f.ID
 			and pUnderlag.FCProjectID = f.FCProjectID
 
-		update tid
-		set tid.[Property_FakturaunderlagstatusID] = 5
+	--
+	-- Tid
+	--
+	update tid
+	set tid.[Property_FakturaunderlagstatusID] = 5 -- Fakturerad
 	-- select * 
 	from
 		insikt.FCObject_Fakturaunderlag_Underlag_Tid tid
 		inner join #underlagsRader u on
-				tid.FCObjectID = u.FCObjectID
+			tid.FCObjectID = u.FCObjectID
 			and tid.FCProjectID = u.FCProjectID
 
 		
-
+	--
+	-- Kostnader
+	--
 	update kostnader 
-		set kostnader.[Property_FakturaunderlagstatusID] = 5
-		-- select * 
+	set kostnader.[Property_FakturaunderlagstatusID] = 5 -- Fakturerad
+	-- select * 
 	from
 		insikt.FCObject_Fakturaunderlag_Underlag_Kostnader kostnader
 		inner join #underlagsRader u on
-				kostnader.FCObjectID = u.FCObjectID
+			kostnader.FCObjectID = u.FCObjectID
 			and kostnader.FCProjectID = u.FCProjectID
 
+	--
+	-- Betalplan
+	--
 	update bplan
-		set bplan.[FakturaunderlagstatusID] = 5
+	set bplan.[FakturaunderlagstatusID] = 5 -- Fakturerad
 	from
 		insikt.FCObject_Fakturaunderlag_Underlag_Betalplan bplan
 		inner join #underlagsRader u on
-				bplan.FCObjectID = u.FCObjectID
+			bplan.FCObjectID = u.FCObjectID
 			and bplan.FCProjectID = u.FCProjectID
 	
+	--
+	-- ÄTA
+	--
+	update äta
+	set äta.[Property_Kvar_att_fakturera] = isnull(äta.Property_Avtalat, 0) - isnull(fur.Property_Belopp_att_fakturera, 0)
+	-- select *
+	from
+		insikt.FCObject_ÄTA äta
+		inner join #underlagsRader u on
+			äta.FCObjectID = u.FCObjectID
+			and äta.FCProjectID = u.FCProjectID
+		left join insikt.FCObject_Fakturaunderlagsrader fur on
+			fur.Property_Underlag = äta.FCObjectID
+			and fur.FCProjectID = äta.FCProjectID
 
 end
 
