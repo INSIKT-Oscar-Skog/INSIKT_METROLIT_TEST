@@ -46,17 +46,17 @@ begin try
             ,[IsDeleted] = [ät].[IsDeleted]
             ,[Property_ÄTA] = [ät].[Property_ÄTAID]
             ,[Property_Namn] = CONCAT(a.DisplayName, ': ', dimtime.[DateName])
-            ,[Property_Beskrivning] = [t].[Property_Notering]
-            ,[Property_Konto] = [t].[Property_KontoID]
-            ,[Property_Enhet] = 7 --Tim
-            ,[Property_Antal] = t.Property_Antal
-            ,[Property_Enhetspris] = [t].[Property_Apris]
-            ,[Property_Arvode] = 0
-            ,[Property_Nettosumma] = [t].[Property_Belopp]
-            ,[Property_Debiterbart_belopp] = [t].[Property_Belopp]
+            ,[Property_Beskrivning] = isnull([är].[Property_Beskrivning], [t].[Property_Notering])
+            ,[Property_Konto] = isnull([är].[Property_Konto], [t].[Property_KontoID])
+            ,[Property_Enhet] = isnull([är].[Property_Enhet], 7) --Tim
+            ,[Property_Antal] = isnull([är].[Property_Antal], [t].[Property_Antal])
+            ,[Property_Enhetspris] = isnull([är].[Property_Enhetspris], [t].[Property_Apris])
+            ,[Property_Arvode] = isnull([är].[Property_Arvode], 0)
+            ,[Property_Nettosumma] = isnull([är].[Property_Nettosumma], [t].[Property_Belopp])
+            ,[Property_Debiterbart_belopp] = isnull([är].[Property_Debiterbart_belopp], [t].[Property_Belopp])
             ,[Property_LinkedObjectReferenceID] = [t].[ID]
             ,[Property_LinkedObjectTypeReferenceID] = 32
-            ,[Property_Kategori] = 1 --Arbete/Personal 
+            ,[Property_Kategori] = isnull([är].[Property_Kategori], 1) --Arbete/Personal 
             ,[Property_StilÄTA] = 2
         into #Tider
         from insikt.FCObject_Tider t
@@ -71,7 +71,10 @@ begin try
                 dimtime.DateID = t.Property_DatumID
             inner join insikt.FCObject_ÄTA äta on
                 ät.Property_ÄTAID = äta.ID
-        where äta.Property_Ekonomistatus not in ('6','7','8')
+            left join insikt.FCObject_ÄTA_Rader är on
+                är.Property_LinkedObjectReferenceID = t.ID
+                and är.Property_LinkedObjectTypeReferenceID = 32 -- Tider
+        where äta.Property_Ekonomistatus not in ('6','7')
                 and 
                 (
                     t.ID = @ObjectReferenceID -- Uppdatera endast rader kopplade till den specifika tiden
@@ -129,4 +132,5 @@ begin catch
    exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
    exec app.ReThrowError
 end catch
+
 GO

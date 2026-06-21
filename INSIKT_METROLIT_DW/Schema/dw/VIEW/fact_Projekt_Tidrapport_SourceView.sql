@@ -3,59 +3,56 @@ GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-
-CREATE view [dw].[fact_Projekt_Tidrapport_SourceView] as
-
-with sourceData as 
+CREATE VIEW [dw].[fact_Projekt_Tidrapport_SourceView] AS
+WITH sourceData AS
 (
-	select 
-		[AffärsområdeID] = f.[AffärsområdeID]
-		,[FCProjectID] = fcp.[FCProjectID]
-		,[ProjektID] = f.[ProjektID]
-		,[MonthID] = t.[MonthID]
-		,[AnställdID] = f.[AnställdID]
-		--,[KontoID] = f.[KontoID]
-		,[Timmar] = SUM(f.[Timmar])
-		--,[Löneart] = f.Löneart
-		--,[Kostnad] = SUM(f.[Kostnad])
-	--select * 
-	from [dw].[fact_Tidrapport] f
-		inner join [dw].[base_FCProject] fcp on 
-			fcp.[ProjektID] = f.[ProjektID]
-		inner join [dw].[dim_Time] t on 
-			t.[DateID] = f.[PostingDateID]
-		--inner join [dw].[base_Konto] k on
-			--k.[KontoID] = f.[KontoID]
-	group by 
-		f.[AffärsområdeID]
-		,fcp.[FCProjectID]
-		,f.[ProjektID]
-		,t.[MonthID]
-		,f.[AnställdID]
-		--,f.Löneart
-		--,f.[KontoID]
+    SELECT 
+        [AffärsområdeID]    = f.[AffärsområdeID]
+        ,[FCProjectID]      = fcp.[FCProjectID]
+        ,[HuvudFCProjectID] = fcp.[HuvudFCProjectID]
+        ,[ProjektID]        = f.[ProjektID]
+        ,[MonthID]          = t.[MonthID]
+        ,[AnställdID]        = f.[AnställdID]
+        ,[Timmar]           = SUM(f.[Timmar])
+    FROM [dw].[fact_Tidrapport] f
+        INNER JOIN [dw].[base_FCProject] fcp ON 
+            fcp.[ProjektID] = f.[ProjektID]
+        INNER JOIN [dw].[dim_Time] t ON 
+            t.[DateID] = f.[PostingDateID]
+    GROUP BY 
+        f.[AffärsområdeID]
+        ,fcp.[FCProjectID]
+        ,fcp.[HuvudFCProjectID]
+        ,f.[ProjektID]
+        ,t.[MonthID]
+        ,f.[AnställdID]
 )
-select 
-	[AffärsområdeID] = f.[AffärsområdeID]
-	,[FCProjectID] = f.[FCProjectID]
-	,[ProjektID] = f.[ProjektID]
-	,[MonthID] = f.[MonthID]
-	,[AnställdID] = f.[AnställdID]
-	--,[KontoID] = f.[KontoID]
-	,[Timmar] = SUM(f.[Timmar])
-	--,[Löneart] = f.Löneart
-	--,[Kostnad] = SUM(f.[Kostnad])
-from sourceData f
-group by 
-	f.[AffärsområdeID]
-	,f.[FCProjectID]
-	,f.[ProjektID]
-	,f.[MonthID]
-	,f.[AnställdID]
-	--,f.[KontoID]
-	--,f.Löneart
+-- Underprojektens egna rader (som tidigare)
+SELECT 
+    [AffärsområdeID]
+    ,[FCProjectID]
+    ,[ProjektID]
+    ,[MonthID]
+    ,[AnställdID]
+    ,[Timmar]
+FROM sourceData
 
+UNION ALL
 
-
+-- Huvudprojektens rader: summera upp underprojekten på HuvudFCProjectID
+SELECT 
+    [AffärsområdeID]
+    ,[FCProjectID] = [HuvudFCProjectID]
+    ,[ProjektID]   = -3          -- huvudprojektet saknar eget ProjektID
+    ,[MonthID]
+    ,[AnställdID]
+    ,[Timmar]      = SUM([Timmar])
+FROM sourceData
+WHERE [HuvudFCProjectID] IS NOT NULL
+GROUP BY 
+    [AffärsområdeID]
+    ,[HuvudFCProjectID]
+    ,[MonthID]
+    ,[AnställdID];
 
 GO
