@@ -1,0 +1,7 @@
+{
+  "id": "INSIKT_DW",
+  "name": "INSIKT_DW",
+  "description": "",
+  "impersonationMode": "ImpersonateAccount",
+  "connectionString": "Provider=MSOLEDBSQL.1;Data Source=INS-SQL01T;Initial Catalog=INSIKT_METROLIT_DW;Persist Security Info=True;Integrated Security=SSPI"
+}

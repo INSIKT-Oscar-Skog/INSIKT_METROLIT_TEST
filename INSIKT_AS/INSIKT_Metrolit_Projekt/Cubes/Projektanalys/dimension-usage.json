@@ -1,0 +1,248 @@
+[
+  {
+    "measureGroupId": "Fact Projekt Analysis",
+    "measureGroupName": "Fact Projekt Analysis",
+    "dimensions": [
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Betalplan Tidsbunden Analysis",
+    "measureGroupName": "Fact Projekt Betalplan Tidsbunden Analysis",
+    "dimensions": [
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Kundfaktura Analysis",
+    "measureGroupName": "Fact Projekt Kundfaktura Analysis",
+    "dimensions": [
+      {
+        "id": "Kundfaktura",
+        "name": "Kundfaktura",
+        "type": "Regular",
+        "granularity": "Kundfaktura ID"
+      },
+      {
+        "id": "Fakturastatus",
+        "name": "Fakturastatus",
+        "type": "Regular",
+        "granularity": "Fakturastatus ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Leverantörfaktura Analysis",
+    "measureGroupName": "Fact Projekt Leverantörfaktura Analysis",
+    "dimensions": [
+      {
+        "id": "Leverantörfaktura",
+        "name": "Leverantörfaktura",
+        "type": "Regular",
+        "granularity": "Leverantörfaktura ID"
+      },
+      {
+        "id": "Fakturastatus",
+        "name": "Fakturastatus",
+        "type": "Regular",
+        "granularity": "Fakturastatus ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Periodisering Planning Analysis",
+    "measureGroupName": "Fact Projekt Periodisering Planning Analysis",
+    "dimensions": [
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Planning Analysis",
+    "measureGroupName": "Fact Projekt Planning Analysis",
+    "dimensions": [
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Resultatsammanställning Huvudprojekt",
+    "measureGroupName": "Fact Projekt Resultatsammanställning Huvudprojekt",
+    "dimensions": [
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Resultatsammanställning",
+        "name": "Resultatsammanställning",
+        "type": "Regular",
+        "granularity": "ResultatsammanställningID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Tidrapport Analysis",
+    "measureGroupName": "Fact Projekt Tidrapport Analysis",
+    "dimensions": [
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      },
+      {
+        "id": "Anställd",
+        "name": "Anställd",
+        "type": "Regular",
+        "granularity": "Anställd ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Utfall Analysis",
+    "measureGroupName": "Fact Projekt Utfall Analysis",
+    "dimensions": [
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Utilities Analysis",
+    "measureGroupName": "Fact Projekt Utilities Analysis",
+    "dimensions": [
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Security Member Access Projektanalys INSIKT Projekt",
+    "measureGroupName": "Fact Security Member Access Projektanalys INSIKT Projekt",
+    "dimensions": [
+      {
+        "id": "Security Member Access Users",
+        "name": "Security Member Access Users",
+        "type": "Regular",
+        "granularity": "User Name"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  }
+]

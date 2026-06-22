@@ -1,0 +1,90 @@
+[
+  {
+    "id": "Anställd",
+    "name": "Anställd",
+    "sourceDimensionId": "Anställd",
+    "sourceDimensionName": "Anställd",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Datum",
+    "name": "Datum",
+    "sourceDimensionId": "Datum",
+    "sourceDimensionName": "Datum",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Datum Calc",
+    "name": "Datum Calc",
+    "sourceDimensionId": "Datum Calc",
+    "sourceDimensionName": "Datum Calc",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Fakturastatus",
+    "name": "Fakturastatus",
+    "sourceDimensionId": "Fakturastatus",
+    "sourceDimensionName": "Fakturastatus",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "INSIKTProjekt",
+    "name": "INSIKTProjekt",
+    "sourceDimensionId": "INSIKTProjekt",
+    "sourceDimensionName": "INSIKTProjekt",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Kundfaktura",
+    "name": "Kundfaktura",
+    "sourceDimensionId": "Kundfaktura",
+    "sourceDimensionName": "Kundfaktura",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Leverantörfaktura",
+    "name": "Leverantörfaktura",
+    "sourceDimensionId": "Leverantörfaktura",
+    "sourceDimensionName": "Leverantörfaktura",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Projektkonto",
+    "name": "Projektkonto",
+    "sourceDimensionId": "Projektkonto",
+    "sourceDimensionName": "Projektkonto",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Projektplaneringsversion",
+    "name": "Projektplaneringsversion",
+    "sourceDimensionId": "Projektplaneringsversion",
+    "sourceDimensionName": "Projektplaneringsversion",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Resultatsammanställning",
+    "name": "Resultatsammanställning",
+    "sourceDimensionId": "Resultatsammanställning",
+    "sourceDimensionName": "Resultatsammanställning",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Security Member Access Users",
+    "name": "Security Member Access Users",
+    "sourceDimensionId": "Security Member Access Users",
+    "sourceDimensionName": "Security Member Access Users",
+    "visible": true,
+    "description": ""
+  }
+]

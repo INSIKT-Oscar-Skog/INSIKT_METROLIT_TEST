@@ -1,0 +1,295 @@
+{
+  "id": "INSIKTProjekt",
+  "name": "INSIKTProjekt",
+  "description": "",
+  "type": "Regular",
+  "storageMode": "Molap",
+  "unknownMember": "None",
+  "unknownMemberName": "Unknown",
+  "attributes": [
+    {
+      "id": "FC Project ID",
+      "name": "_Projekt",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": false,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_INSIKTProjekt",
+            "columnId": "FCProjectID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_INSIKTProjekt",
+            "tableType": "View",
+            "friendlyName": "dim_INSIKTProjekt",
+            "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_INSIKTProjekt",
+          "columnId": "DisplayName",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_INSIKTProjekt",
+          "tableType": "View",
+          "friendlyName": "dim_INSIKTProjekt",
+          "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "Projektledare",
+      "name": "_Projektledare",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": false,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "WChar",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_INSIKTProjekt",
+            "columnId": "Projektledare",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_INSIKTProjekt",
+            "tableType": "View",
+            "friendlyName": "dim_INSIKTProjekt",
+            "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_INSIKTProjekt",
+          "columnId": "Projektledare",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_INSIKTProjekt",
+          "tableType": "View",
+          "friendlyName": "dim_INSIKTProjekt",
+          "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "Projektstatus",
+      "name": "_Projektstatus",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": false,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "WChar",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_INSIKTProjekt",
+            "columnId": "Projektstatus",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_INSIKTProjekt",
+            "tableType": "View",
+            "friendlyName": "dim_INSIKTProjekt",
+            "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_INSIKTProjekt",
+          "columnId": "Projektstatus",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_INSIKTProjekt",
+          "tableType": "View",
+          "friendlyName": "dim_INSIKTProjekt",
+          "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "FCProjectID",
+      "name": "FCProjectID",
+      "description": "",
+      "type": "Regular",
+      "usage": "Key",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Key",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_INSIKTProjekt",
+            "columnId": "FCProjectID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_INSIKTProjekt",
+            "tableType": "View",
+            "friendlyName": "dim_INSIKTProjekt",
+            "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_INSIKTProjekt",
+          "columnId": "FCProjectID",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_INSIKTProjekt",
+          "tableType": "View",
+          "friendlyName": "dim_INSIKTProjekt",
+          "qualifiedObjectName": "dw.dim_INSIKTProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        {
+          "relatedAttributeId": "FC Project ID",
+          "relatedAttributeName": "_Projekt",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "Projektledare",
+          "relatedAttributeName": "_Projektledare",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "Projektstatus",
+          "relatedAttributeName": "_Projektstatus",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "hierarchies": [
+    {
+      "id": "Hierarchy 2",
+      "name": "Lista",
+      "displayFolder": "",
+      "hasAll": false,
+      "allMemberName": "",
+      "visible": true,
+      "levels": [
+        {
+          "id": "Projekt",
+          "name": "Projekt",
+          "ordinal": 0,
+          "sourceAttributeId": "FC Project ID",
+          "levelType": null,
+          "hideMemberIf": "Never"
+        }
+      ]
+    },
+    {
+      "id": "Hierarchy",
+      "name": "Projektledare",
+      "displayFolder": "",
+      "hasAll": false,
+      "allMemberName": "",
+      "visible": true,
+      "levels": [
+        {
+          "id": "Projektledare",
+          "name": "Projektledare",
+          "ordinal": 0,
+          "sourceAttributeId": "Projektledare",
+          "levelType": null,
+          "hideMemberIf": "Never"
+        }
+      ]
+    },
+    {
+      "id": "Hierarchy 1",
+      "name": "Projektstatus",
+      "displayFolder": "",
+      "hasAll": false,
+      "allMemberName": "",
+      "visible": true,
+      "levels": [
+        {
+          "id": "Projektstatus",
+          "name": "Projektstatus",
+          "ordinal": 0,
+          "sourceAttributeId": "Projektstatus",
+          "levelType": null,
+          "hideMemberIf": "Never"
+        }
+      ]
+    }
+  ]
+}

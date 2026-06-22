@@ -1,0 +1,259 @@
+{
+  "id": "BetalplanRad",
+  "name": "BetalplanRad",
+  "description": "",
+  "type": "Regular",
+  "storageMode": "Molap",
+  "unknownMember": "None",
+  "unknownMemberName": "Unknown",
+  "attributes": [
+    {
+      "id": "Betalplan Rad ID",
+      "name": "Betalplan Rad ID",
+      "description": "",
+      "type": "Regular",
+      "usage": "Key",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": true,
+      "orderBy": "AttributeKey",
+      "orderByAttributeId": "Sort Order",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_base_BetalplanRad_view",
+            "columnId": "BetalplanRadID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "base_Betalplanrad_View",
+            "tableType": "View",
+            "friendlyName": "base_BetalplanRad",
+            "qualifiedObjectName": "dw.base_Betalplanrad_View"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_base_BetalplanRad_view",
+          "columnId": "DisplayName",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "base_Betalplanrad_View",
+          "tableType": "View",
+          "friendlyName": "base_BetalplanRad",
+          "qualifiedObjectName": "dw.base_Betalplanrad_View"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        {
+          "relatedAttributeId": "Writable",
+          "relatedAttributeName": "Writable",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "Sort Order",
+          "relatedAttributeName": "Sort Order",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "Display Name",
+          "relatedAttributeName": "Display Name",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "Display Name",
+      "name": "Display Name",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": false,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "WChar",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_base_BetalplanRad_view",
+            "columnId": "DisplayName",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "base_Betalplanrad_View",
+            "tableType": "View",
+            "friendlyName": "base_BetalplanRad",
+            "qualifiedObjectName": "dw.base_Betalplanrad_View"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_base_BetalplanRad_view",
+          "columnId": "DisplayName",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "base_Betalplanrad_View",
+          "tableType": "View",
+          "friendlyName": "base_BetalplanRad",
+          "qualifiedObjectName": "dw.base_Betalplanrad_View"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "Sort Order",
+      "name": "Sort Order",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_base_BetalplanRad_view",
+            "columnId": "SortOrder",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "base_Betalplanrad_View",
+            "tableType": "View",
+            "friendlyName": "base_BetalplanRad",
+            "qualifiedObjectName": "dw.base_Betalplanrad_View"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_base_BetalplanRad_view",
+          "columnId": "SortOrder",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "base_Betalplanrad_View",
+          "tableType": "View",
+          "friendlyName": "base_BetalplanRad",
+          "qualifiedObjectName": "dw.base_Betalplanrad_View"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "Writable",
+      "name": "Writable",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_base_BetalplanRad_view",
+            "columnId": "Writable",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "base_Betalplanrad_View",
+            "tableType": "View",
+            "friendlyName": "base_BetalplanRad",
+            "qualifiedObjectName": "dw.base_Betalplanrad_View"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_base_BetalplanRad_view",
+          "columnId": "Writable",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "base_Betalplanrad_View",
+          "tableType": "View",
+          "friendlyName": "base_BetalplanRad",
+          "qualifiedObjectName": "dw.base_Betalplanrad_View"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    }
+  ],
+  "hierarchies": [
+    {
+      "id": "Hierarchy",
+      "name": "Lista",
+      "displayFolder": "",
+      "hasAll": false,
+      "allMemberName": "Alla betalrader",
+      "visible": true,
+      "levels": [
+        {
+          "id": "Betalplan Rad ID",
+          "name": "BetalplanRad",
+          "ordinal": 0,
+          "sourceAttributeId": "Betalplan Rad ID",
+          "levelType": null,
+          "hideMemberIf": "NoName"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2495 @@
+/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;
+
+--#########################################################################################################
+-- Generella tidsberäkningar
+--#########################################################################################################
+--
+-- Hel månad trots val på lägre nivå (full Month)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[Month]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[Month DTDAction]
+ AS 
+   null;  
+
+--
+-- Hel månad föregående år trots val på lägre nivå (full Month Previous Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[Month PY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[Month PY DTDAction]
+ AS 
+   null;  
+
+
+--
+-- Motsvarande period föregående år (Previous Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PY DTDAction]
+ AS 
+   null;  
+
+
+--
+-- Motsvarande period för två år sedan (Previous Previous Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PPY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PPY DTDAction]
+ AS 
+   null;  
+
+
+--
+-- Motsvarande period nästa år (Next Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[NY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[NY DTDAction]
+ AS 
+   null;  
+
+
+
+
+
+--
+-- Hela året trots val på lägre nivå (Full Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[FY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[FY DTDAction]
+ AS 
+   null;  
+
+
+
+
+--
+-- Hela föregående året trots val på lägre nivå (Full Year Previous Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[FY PY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[FY PY DTDAction]
+ AS 
+   null;  
+
+
+--
+-- Hela året två år sedan trots val på lägre nivå (Full Year Previous Previous Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[FY PPY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[FY PPY DTDAction]
+ AS 
+   null;  
+
+
+--
+-- Rullande 12 - RR12
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[RR12]
+AS null;  
+
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[RR12 DTDAction]
+AS null;
+
+
+
+--
+-- Ack till och med vald period (Year To Date)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[YTD]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[YTD DTDAction]
+ AS 
+   null;  
+
+
+
+
+--
+-- Ack till och med motsvarande period föregående år (Year To Date Previous Year)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[YTD PY]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[YTD PY DTDAction]
+ AS 
+   null;  
+
+
+
+--
+-- Föregående period (Previous Period)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PP]
+ AS 
+   null;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PP DTDAction]
+ AS 
+   null;  
+
+
+--
+-- Ack från tidernas begynnelse (Null To Date)
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[NTD]
+ AS 
+   [Datum Calc].[Date Calc].[All];  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[NTD DTDAction]
+ AS 
+   "Datum:{}";  
+
+
+
+
+--
+-- Ack
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PV YTD]
+ AS 
+sum
+(
+    PeriodsToDate
+    (
+        [Datum].[Redovisningsår-Period].[Redovisningsår]
+        ,
+        StrToMember
+        (
+            "[Datum].[Redovisningsår-Period].[Period].&["
+            + [Planeringsversion].[Lista].properties("Period Month")
+            + ']'
+        )        
+    )  
+    ,
+    [Datum Calc].[Date Calc].[All]
+)       
+;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PV YTD DTDAction]
+ AS 
+   null;
+
+--
+-- R12
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PV R12]
+AS 
+sum
+(
+    PARALLELPERIOD(
+        [Datum].[Redovisningsår-Period].[Redovisningsår], 1, 
+        StrToMember
+        (
+            "[Datum].[Redovisningsår-Period].[Period].&["
+            + [Planeringsversion].[Lista].properties("Period Month")
+            + ']'
+        ).Lead(1)
+    )
+    :
+       StrToMember
+       (
+            "[Datum].[Redovisningsår-Period].[Period].&["
+            + [Planeringsversion].[Lista].properties("Period Month")
+            + ']'
+       )        
+    ,
+    [Datum Calc].[Date Calc].[All]
+)       
+; 
+
+--
+-- Omvänd Ack. Helår - Ack
+--
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PV Rev YTD]
+ AS 
+sum
+(
+    {
+        StrToMember
+        (
+            "[Datum].[Redovisningsår-Period].[Period].&["
+            + [Planeringsversion].[Lista].properties("Period Month")
+            + ']'
+        ).nextmember
+        :      
+        StrToMember
+        (
+            "[Datum].[Redovisningsår-Period].[Period].&["
+            + [Planeringsversion].[Lista].properties("Period Month")
+            + ']'
+        ).lastsibling
+    }
+    ,
+    [Datum Calc].[Date Calc].[All]
+)
+;  
+CREATE MEMBER CURRENTCUBE.[Datum Calc].[Date Calc].[PV Rev YTD DTDAction]
+ AS 
+   null;  
+
+
+
+--
+-- Scope som träffar om val gjorts på någon av nivåerna År, Halvår, Kvartal, Månad eller Dag.
+--
+scope(descendants([Datum].[År-Halvår-Kvartal-Månad].[Alla datum],[Datum].[År-Halvår-Kvartal-Månad].[År], SELF_AND_AFTER));  
+
+
+
+    --
+    -- Hel månad trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[Month]);  
+        this = 
+            (                    
+                ancestor([Datum].[År-Halvår-Kvartal-Månad].currentmember, [Datum].[År-Halvår-Kvartal-Månad].[Månad])                
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[Month DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[År-Halvår-Kvartal-Månad].currentmember, [Datum].[År-Halvår-Kvartal-Månad].[Månad])});  
+    end scope;  
+
+
+    --
+    -- Hel månad föregående år trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[Month PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1 ), [Datum].[År-Halvår-Kvartal-Månad].[Månad])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[Month PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1 ), [Datum].[År-Halvår-Kvartal-Månad].[Månad])});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[PY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period för två år sedan
+    --
+    scope ([Datum Calc].[Date Calc].[PPY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 2 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PPY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 2 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period nästa år
+    --
+    scope ([Datum Calc].[Date Calc].[NY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], -1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], -1 )});  
+    end scope;  
+
+
+
+
+    --
+    -- Hela året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY]);  
+        this = 
+            (                    
+                ancestor([Datum].[År-Halvår-Kvartal-Månad].currentmember, [Datum].[År-Halvår-Kvartal-Månad].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[År-Halvår-Kvartal-Månad].currentmember, [Datum].[År-Halvår-Kvartal-Månad].[År])});  
+    end scope;  
+
+
+    --
+    -- Hela föregående året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1 ), [Datum].[År-Halvår-Kvartal-Månad].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1 ), [Datum].[År-Halvår-Kvartal-Månad].[År])});  
+    end scope;  
+
+
+    --
+    -- Hela året två år sedan trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PPY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 2 ), [Datum].[År-Halvår-Kvartal-Månad].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PPY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 2 ), [Datum].[År-Halvår-Kvartal-Månad].[År])});  
+    end scope;  
+
+	--
+    -- Rullande 12 månader bakåt
+    --
+    scope ([Datum Calc].[Date Calc].[RR12]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod([Datum].[År-Halvår-Kvartal-Månad].[Månad], 11, [Datum].[År-Halvår-Kvartal-Månad].currentmember)
+                    :
+                    [Datum].[År-Halvår-Kvartal-Månad].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction]);  
+        this = "Datum:" +  settostr( {
+                    ParallelPeriod([Datum].[År-Halvår-Kvartal-Månad].[Månad], 11, [Datum].[År-Halvår-Kvartal-Månad].currentmember)
+                    :[Datum].[År-Halvår-Kvartal-Månad].currentmember
+                });  
+    end scope;  
+
+    scope ([Datum Calc].[Date Calc].[RR12], [Datum].[År-Halvår-Kvartal-Månad].[År]);  
+        this = 
+            
+            (
+                [Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[År-Halvår-Kvartal-Månad].[År]);  
+        this = "Datum:" +  settostr( { [Datum].[År-Halvår-Kvartal-Månad].currentmember });  
+    end scope;
+
+    scope ([Datum Calc].[Date Calc].[RR12],[Datum].[År-Halvår-Kvartal-Månad].[Halvår]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod([Datum].[År-Halvår-Kvartal-Månad].[Halvår], 1, [Datum].[År-Halvår-Kvartal-Månad].currentmember)
+                    --,
+                    :
+                    [Datum].[År-Halvår-Kvartal-Månad].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[År-Halvår-Kvartal-Månad].[Halvår]);  
+        this = "Datum:" +  settostr( {
+                    ParallelPeriod([Datum].[År-Halvår-Kvartal-Månad].[Halvår], 1, [Datum].[År-Halvår-Kvartal-Månad].currentmember)
+                    :[Datum].[År-Halvår-Kvartal-Månad].currentmember
+                });  
+    end scope; 
+
+    
+    scope ([Datum Calc].[Date Calc].[RR12], [Datum].[År-Halvår-Kvartal-Månad].[Kvartal]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod([Datum].[År-Halvår-Kvartal-Månad].[Kvartal], 3, [Datum].[År-Halvår-Kvartal-Månad].currentmember)
+                    --,
+                    :
+                    [Datum].[År-Halvår-Kvartal-Månad].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[År-Halvår-Kvartal-Månad].[Kvartal]);  
+        this = "Datum:" +  settostr( {
+                    ParallelPeriod([Datum].[År-Halvår-Kvartal-Månad].[Kvartal], 3, [Datum].[År-Halvår-Kvartal-Månad].currentmember)
+                    :[Datum].[År-Halvår-Kvartal-Månad].currentmember
+                });  
+    end scope; 
+
+
+    --
+    -- Ack till och med vald period
+    --
+    scope ([Datum Calc].[Date Calc].[YTD]);  
+        this = 
+            sum
+            (
+                YTD( [Datum].[År-Halvår-Kvartal-Månad].currentmember )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD DTDAction]);  
+        this = "Datum:" +  settostr({YTD( [Datum].[År-Halvår-Kvartal-Månad].currentmember )});  
+    end scope;  
+
+
+
+    --
+    -- Ack till och med motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[YTD PY]);  
+        this = 
+            sum
+            (
+                YTD( PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1) )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD PY DTDAction]);  
+        this = "Datum:" +  settostr({YTD( PARALLELPERIOD( [Datum].[År-Halvår-Kvartal-Månad].[År], 1))});  
+    end scope;  
+
+    
+    --
+    --Föregående period
+    --
+    scope ([Datum Calc].[Date Calc].[PP]);  
+        this = 
+            (
+                [Datum].[År-Halvår-Kvartal-Månad].currentmember.PrevMember
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PP DTDAction]);  
+        this = "Datum:" +  settostr({[Datum].[År-Halvår-Kvartal-Månad].currentmember.PrevMember});  
+    end scope;  
+
+
+    
+    --
+    -- Ack från tidernas begynnelse (Null To Date)
+    --
+    scope ([Datum Calc].[Date Calc].[NTD]);  
+        this =
+            sum
+            (
+                {null:[Datum].[År-Halvår-Kvartal-Månad].currentmember}
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NTD DTDAction]);  
+        this = "Datum:" +  settostr({null:[Datum].[År-Halvår-Kvartal-Månad].currentmember});  
+    end scope;  
+end scope;  
+
+
+
+--
+-- Scope som träffar om val gjorts på nivå tertial
+--
+scope([Datum].[År-Tertial-Månad].[Tertial]);  
+    --
+    -- Motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[PY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 1 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period för två år sedan
+    --
+    scope ([Datum Calc].[Date Calc].[PPY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 2 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PPY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 2 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period nästa år
+    --
+    scope ([Datum Calc].[Date Calc].[NY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], -1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], -1 )});  
+    end scope;  
+
+
+
+
+    --
+    -- Hela året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY]);  
+        this = 
+            (                    
+                ancestor([Datum].[År-Tertial-Månad].currentmember, [Datum].[År-Tertial-Månad].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[År-Tertial-Månad].currentmember, [Datum].[År-Tertial-Månad].[År])});  
+    end scope;  
+
+
+    --
+    -- Hela föregående året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 1 ), [Datum].[År-Tertial-Månad].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 1 ), [Datum].[År-Tertial-Månad].[År])});  
+    end scope;  
+
+
+	--
+    -- Hela året två år sedan trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PPY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 2 ), [Datum].[År-Tertial-Månad].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PPY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 2 ), [Datum].[År-Tertial-Månad].[År])});  
+    end scope;  
+
+
+	--
+    -- Rullande 12 månader bakåt
+    --
+    scope ([Datum Calc].[Date Calc].[RR12]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod([Datum].[År-Tertial-Månad].[Tertial], 2, [Datum].[År-Tertial-Månad].currentmember)
+                    :
+                    [Datum].[År-Tertial-Månad].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction]);  
+        this = "Datum:" +  settostr( {
+                    ParallelPeriod([Datum].[År-Tertial-Månad].[Tertial], 2, [Datum].[År-Tertial-Månad].currentmember)
+                    :
+                    [Datum].[År-Tertial-Månad].currentmember
+                });  
+    end scope;  
+
+    --
+    -- Ack till och med vald period
+    --
+    scope ([Datum Calc].[Date Calc].[YTD]);  
+        this = 
+            sum
+            (
+                YTD( [Datum].[År-Tertial-Månad].currentmember )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD DTDAction]);  
+        this = "Datum:" +  settostr({YTD( [Datum].[År-Tertial-Månad].currentmember )});  
+    end scope;  
+
+
+
+    --
+    -- Ack till och med motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[YTD PY]);  
+        this = 
+            sum
+            (
+                YTD( PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 1) )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD PY DTDAction]);  
+        this = "Datum:" +  settostr({YTD( PARALLELPERIOD( [Datum].[År-Tertial-Månad].[År], 1))});  
+    end scope;  
+
+    
+    --
+    --Föregående period
+    --
+    scope ([Datum Calc].[Date Calc].[PP]);  
+        this = 
+            (
+                [Datum].[År-Tertial-Månad].currentmember.PrevMember
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PP DTDAction]);  
+        this = "Datum:" +  settostr({[Datum].[År-Tertial-Månad].currentmember.PrevMember});  
+    end scope;  
+
+
+    
+    --
+    -- Ack från tidernas begynnelse (Null To Date)
+    --
+    scope ([Datum Calc].[Date Calc].[NTD]);  
+        this =
+            sum
+            (
+                {null:[Datum].[År-Tertial-Månad].currentmember}
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NTD DTDAction]);  
+        this = "Datum:" +  settostr({null:[Datum].[År-Tertial-Månad].currentmember});  
+    end scope;  
+end scope;  
+
+
+
+--
+-- Scope som träffar om val gjorts på någon av nivåerna År för vecka, vecka, Dag för vecka.
+--
+scope(descendants([Datum].[År-Vecka].[Alla datum],[Datum].[År-Vecka].[År], SELF_AND_AFTER));  
+
+    --
+    -- Motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[PY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Vecka].[År], 1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Vecka].[År], 1 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period för två år sedan
+    --
+    scope ([Datum Calc].[Date Calc].[PPY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Vecka].[År], 2 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PPY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Vecka].[År], 2 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period nästa år
+    --
+    scope ([Datum Calc].[Date Calc].[NY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[År-Vecka].[År], -1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[År-Vecka].[År], -1 )});  
+    end scope;  
+
+
+
+
+    --
+    -- Hela året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY]);  
+        this = 
+            (                    
+                ancestor([Datum].[År-Vecka].currentmember, [Datum].[År-Vecka].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[År-Vecka].currentmember, [Datum].[År-Vecka].[År])});  
+    end scope;  
+
+
+    --
+    -- Hela föregående året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Vecka].[År], 1 ), [Datum].[År-Vecka].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Vecka].[År], 1 ), [Datum].[År-Vecka].[År])});  
+    end scope;  
+
+
+	--
+    -- Hela året två år sedan trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PPY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[År-Vecka].[År], 2 ), [Datum].[År-Vecka].[År])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PPY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[År-Vecka].[År], 2 ), [Datum].[År-Vecka].[År])});  
+    end scope;  
+
+	  --
+    -- Rullande 12 månader bakåt
+    --
+    scope ([Datum Calc].[Date Calc].[RR12]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Period], 11, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction]);  
+        this = "Datum:" +  settostr({
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Period], 11, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                });  
+    end scope; 
+    scope ([Datum Calc].[Date Calc].[RR12], [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår]);  
+        this =             
+            (
+               [Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår]);  
+        this = "Datum:" +  settostr({
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                });  
+    end scope;
+
+    scope ([Datum Calc].[Date Calc].[RR12], [Datum].[Redovisningsår-Kvartal-Period].[Kvartal]);
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Kvartal], 3, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[Redovisningsår-Kvartal-Period].[Kvartal]);  
+        this = "Datum:" +  settostr({
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Kvartal], 3, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+               });  
+    end scope;
+
+
+    --
+    -- Ack till och med vald period
+    --
+    scope ([Datum Calc].[Date Calc].[YTD]);  
+        this = 
+            sum
+            (
+                YTD( [Datum].[År-Vecka].currentmember )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD DTDAction]);  
+        this = "Datum:" +  settostr({YTD( [Datum].[År-Vecka].currentmember )});  
+    end scope;  
+
+
+
+    --
+    -- Ack till och med motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[YTD PY]);  
+        this = 
+            sum
+            (
+                YTD( PARALLELPERIOD( [Datum].[År-Vecka].[År], 1) )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD PY DTDAction]);  
+        this = "Datum:" +  settostr({YTD( PARALLELPERIOD( [Datum].[År-Vecka].[År], 1))});  
+    end scope;  
+
+
+    --
+    --Föregående period
+    --
+    scope ([Datum Calc].[Date Calc].[PP]);  
+        this = 
+            (
+                [Datum].[År-Vecka].currentmember.PrevMember
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PP DTDAction]);  
+        this = "Datum:" +  settostr({[Datum].[År-Vecka].currentmember.PrevMember});  
+    end scope;  
+
+    --
+    -- Ack från tidernas begynnelse (Null To Date)
+    --
+    scope ([Datum Calc].[Date Calc].[NTD]);  
+        this =
+            sum
+            (
+                {null:[Datum].[År-Vecka].currentmember}
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NTD DTDAction]);  
+        this = "Datum:" +  settostr({null:[Datum].[År-Vecka].currentmember});  
+    end scope;  
+end scope;  
+
+
+
+--#########################################################################################################
+-- Datumberäkningar för val i bokföringshierarkier.
+--#########################################################################################################
+--
+-- Scope som träffar om val gjorts på någon av nivåerna Redovisningsår, Kvartal, Period eller Dag.
+--
+scope(descendants([Datum].[Redovisningsår-Kvartal-Period].[Alla datum],[Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], SELF_AND_AFTER)); 
+
+
+
+    --
+    -- Hel månad trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[Month]);  
+        this = 
+            (                    
+                ancestor([Datum].[Redovisningsår-Kvartal-Period].currentmember, [Datum].[Redovisningsår-Kvartal-Period].[Period])                
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[Month DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[Redovisningsår-Kvartal-Period].currentmember, [Datum].[Redovisningsår-Kvartal-Period].[Period])});  
+    end scope;  
+
+
+    --
+    -- Hel månad föregående år trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[Month PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1 ), [Datum].[Redovisningsår-Kvartal-Period].[Period])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[Month PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1 ), [Datum].[Redovisningsår-Kvartal-Period].[Period])});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[PY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period för två år sedan
+    --
+    scope ([Datum Calc].[Date Calc].[PPY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 2 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PPY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 2 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period nästa år
+    --
+    scope ([Datum Calc].[Date Calc].[NY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], -1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], -1 )});  
+    end scope;  
+
+
+
+
+    --
+    -- Hela året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY]);  
+        this = 
+            (                    
+                ancestor([Datum].[Redovisningsår-Kvartal-Period].currentmember, [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[Redovisningsår-Kvartal-Period].currentmember, [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår])});  
+    end scope;  
+
+
+    --
+    -- Hela föregående året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1 ), [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1 ), [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår])});  
+    end scope;  
+
+
+    --
+    -- Hela året två år sedan trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PPY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 2 ), [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PPY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 2 ), [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår])});  
+    end scope;  
+
+	--
+    -- Rullande 12 månader bakåt
+    --
+    scope ([Datum Calc].[Date Calc].[RR12]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Period], 11, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction]);  
+        this = "Datum:" +  settostr({
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Period], 11, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                });  
+    end scope; 
+
+    scope ([Datum Calc].[Date Calc].[RR12], [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår]);  
+        this =             
+            (
+               [Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår]);  
+        this = "Datum:" +  settostr({
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                });  
+    end scope;
+
+    scope ([Datum Calc].[Date Calc].[RR12], [Datum].[Redovisningsår-Kvartal-Period].[Kvartal]);
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Kvartal], 3, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction], [Datum].[Redovisningsår-Kvartal-Period].[Kvartal]);  
+        this = "Datum:" +  settostr({
+                    ParallelPeriod( [Datum].[Redovisningsår-Kvartal-Period].[Kvartal], 3, [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Kvartal-Period].currentmember
+               });  
+    end scope;
+
+    --
+    -- Ack till och med vald period
+    --
+    scope ([Datum Calc].[Date Calc].[YTD]);  
+        this = 
+            sum
+            (
+                PeriodsToDate( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], [Datum].[Redovisningsår-Kvartal-Period].currentmember )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD DTDAction]);  
+        this = "Datum:" +  settostr({PeriodsToDate( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], [Datum].[Redovisningsår-Kvartal-Period].currentmember )});  
+    end scope;  
+
+
+
+    --
+    -- Ack till och med motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[YTD PY]);  
+        this = 
+            sum
+            (
+                PeriodsToDate( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår],  PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1) )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD PY DTDAction]);  
+        this = "Datum:" +  settostr({PeriodsToDate( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår],  PARALLELPERIOD( [Datum].[Redovisningsår-Kvartal-Period].[Redovisningsår], 1))});  
+    end scope;  
+
+    
+    --
+    --Föregående period
+    --
+    scope ([Datum Calc].[Date Calc].[PP]);  
+        this = 
+            (
+                [Datum].[Redovisningsår-Kvartal-Period].currentmember.PrevMember
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PP DTDAction]);  
+        this = "Datum:" +  settostr({[Datum].[Redovisningsår-Kvartal-Period].currentmember.PrevMember});  
+    end scope;  
+
+
+    
+    --
+    -- Ack från tidernas begynnelse (Null To Date)
+    --
+    scope ([Datum Calc].[Date Calc].[NTD]);  
+        this =
+            sum
+            (
+                {null:[Datum].[Redovisningsår-Kvartal-Period].currentmember}
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NTD DTDAction]);  
+        this = "Datum:" +  settostr({null:[Datum].[Redovisningsår-Kvartal-Period].currentmember});  
+    end scope;  
+end scope;  
+
+
+
+--
+-- Scope som träffar om val gjorts på nivå tertial
+--
+scope([Datum].[Redovisningsår-Tertial-Period].[Tertial]);  
+    --
+    -- Motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[PY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 1 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period för två år sedan
+    --
+    scope ([Datum Calc].[Date Calc].[PPY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 2 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PPY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 2 )});  
+    end scope;  
+
+
+    --
+    -- Motsvarande period nästa år
+    --
+    scope ([Datum Calc].[Date Calc].[NY]);  
+        this = 
+            (
+                PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], -1 )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NY DTDAction]);  
+        this = "Datum:" +  settostr({PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], -1 )});  
+    end scope;  
+
+
+
+
+    --
+    -- Hela året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY]);  
+        this = 
+            (                    
+                ancestor([Datum].[Redovisningsår-Tertial-Period].currentmember, [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor([Datum].[Redovisningsår-Tertial-Period].currentmember, [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår])});  
+    end scope;  
+
+
+    --
+    -- Hela föregående året trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 1 ), [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 1 ), [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår])});  
+    end scope;  
+	
+
+    --
+    -- Hela två år sedan trots val på lägre nivå
+    --
+    scope ([Datum Calc].[Date Calc].[FY PPY]);  
+        this = 
+            (                                
+                ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 2 ), [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår])
+                ,[Datum Calc].[Date Calc].[All]
+            );   
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[FY PPY DTDAction]);  
+        this = "Datum:" +  settostr({ancestor(PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 2 ), [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår])});  
+    end scope;  
+
+	--
+    -- Rullande 12 månader bakåt
+    --
+    scope ([Datum Calc].[Date Calc].[RR12]);  
+        this = 
+            sum
+            (
+                {
+                    ParallelPeriod([Datum].[Redovisningsår-Tertial-Period].[Tertial], 2,  [Datum].[Redovisningsår-Tertial-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Tertial-Period].currentmember
+                }
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[RR12 DTDAction]);  
+        this = "Datum:" +  settostr({
+                    ParallelPeriod([Datum].[Redovisningsår-Tertial-Period].[Tertial], 2,  [Datum].[Redovisningsår-Tertial-Period].currentmember )
+                    :
+                    [Datum].[Redovisningsår-Tertial-Period].currentmember
+                });  
+    end scope; 
+
+    --
+    -- Ack till och med vald period
+    --
+    scope ([Datum Calc].[Date Calc].[YTD]);  
+        this = 
+            sum
+            (
+                PeriodsToDate([Datum].[Redovisningsår-Tertial-Period].[Redovisningsår],  [Datum].[Redovisningsår-Tertial-Period].currentmember )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD DTDAction]);  
+        this = "Datum:" +  settostr({PeriodsToDate([Datum].[Redovisningsår-Tertial-Period].[Redovisningsår],  [Datum].[Redovisningsår-Tertial-Period].currentmember )});  
+    end scope;  
+
+
+
+    --
+    -- Ack till och med motsvarande period föregående år
+    --
+    scope ([Datum Calc].[Date Calc].[YTD PY]);  
+        this = 
+            sum
+            (
+                PeriodsToDate([Datum].[Redovisningsår-Tertial-Period].[Redovisningsår],  PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 1) )
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[YTD PY DTDAction]);  
+        this = "Datum:" +  settostr({PeriodsToDate([Datum].[Redovisningsår-Tertial-Period].[Redovisningsår],  PARALLELPERIOD( [Datum].[Redovisningsår-Tertial-Period].[Redovisningsår], 1))});  
+    end scope;  
+
+    
+    --
+    --Föregående period
+    --
+    scope ([Datum Calc].[Date Calc].[PP]);  
+        this = 
+            (
+                [Datum].[Redovisningsår-Tertial-Period].currentmember.PrevMember
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[PP DTDAction]);  
+        this = "Datum:" +  settostr({[Datum].[Redovisningsår-Tertial-Period].currentmember.PrevMember});  
+    end scope;  
+
+
+    
+    --
+    -- Ack från tidernas begynnelse (Null To Date)
+    --
+    scope ([Datum Calc].[Date Calc].[NTD]);  
+        this =
+            sum
+            (
+                {null:[Datum].[Redovisningsår-Tertial-Period].currentmember}
+                ,[Datum Calc].[Date Calc].[All]
+            );  
+    end scope;  
+    scope ([Datum Calc].[Date Calc].[NTD DTDAction]);  
+        this = "Datum:" +  settostr({null:[Datum].[Redovisningsår-Tertial-Period].currentmember});  
+    end scope;  
+end scope; 
+
+
+--############################################################################################################
+--#########################################  Projektberäkningar   ############################################
+--############################################################################################################
+CREATE MEMBER CURRENTCUBE.[Measures].[Förstudie]
+ AS (
+        [Measures].[Kalkyl],[Projektplaneringsversion].[Lista].[Planeringsversion].&[1000]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Investeringsbudget]
+ AS (
+        [Measures].[Kalkyl],[Projektplaneringsversion].[Lista].[Planeringsversion].&[1001]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[DiffUtfallKalkyl]
+ AS (
+        [Measures].[Kalkyl]-[Measures].[Utfall]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[DiffKalkylInvesteringsbudget]
+ AS (
+        [Measures].[Kalkyl]-[Measures].[Investeringsbudget]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[DiffKalkylFörstudie]
+ AS (
+        [Measures].[Kalkyl]-[Measures].[Förstudie]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+CREATE MEMBER CURRENTCUBE.[Measures].[Timmar belopp]
+ AS (
+         [Measures].[TBelopp]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1,
+ASSOCIATED_MEASURE_GROUP = 'Fact Projekt Utfall';
+
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Bokfört totalt]
+ AS (
+        [Measures].[Utfall] + [Measures].[Timmar belopp]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1,
+ASSOCIATED_MEASURE_GROUP = 'Fact Projekt Utfall';
+
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+--XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+
+
+-- Nytt hur vi hämtar fg prognos bc\triandori
+CREATE MEMBER CURRENTCUBE.[Measures].[Kalkyl fg prognos] as
+(
+    ([Measures].[Kalkyl],
+    StrToMember
+		(
+			"[Projektplaneringsversion].[Lista].[Planeringsversion].&["
+			+ [Projektplaneringsversion].[Lista].properties("Previous Budget ID")
+			+ ']'
+		)
+    )
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 1;
+
+-- Nytt mätvärde kalkyl vs fg kalkyl bc\triandori
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Kalkyl vs kalkyl fg prognos] as
+(
+    [Measures].[Kalkyl]-[Measures].[Kalkyl fg prognos]
+    
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Kalkyl vs budgetÄTA] as
+(
+    [Measures].[SummaBudgetÄta]-[Measures].[Ny totalt slutkostnad]
+    
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 1;
+
+
+
+
+
+create member currentcube.[Measures].[Total Periodisering] as
+    [Measures].[Periodiserat Belopp]
+    + [Measures].[Beräknat Periodiserat Belopp]
+    + [Measures].[Utfall]
+, FORMAT_STRING = "#,#", visible = 1;
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[PeriodiseringPlaneringsperiodLeafConditionFilter] AS
+(
+    IIF(
+        (CDbl([Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY) >= [Measures].[FCProjectStartMonthID]
+        AND CDbl([Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY) <= [Measures].[FCProjectEndMonthID])
+        OR [Measures].[Utfall] 
+            ---nonempty([Planning Period].[År - Månad].CURRENTMEMBER,[Measures].[Utfall])
+        ,1
+        ,NULL
+    )
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 0;
+
+-- jag som funderar här bc\triandori
+CREATE MEMBER CURRENTCUBE.[Measures].[PeriodiseringPlaneringsperiodUtfallOrStart] AS
+(
+    head(
+       filter(
+           [Planeringsperiod].[År - Månad].children,
+           [Measures].[Utfall] > 0
+       )
+   ).item(0).properties("Key")
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 0;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[PeriodiseringPlaneringsperiodFilter] AS
+(
+    IIF(
+        [Planeringsperiod].[År - Månad].CURRENTMEMBER IS [Planeringsperiod].[År - Månad].[All]
+        ,IIF(
+            COUNT(
+                FILTER(
+                    [Planeringsperiod].[År - Månad].[År].MEMBERS,
+                    [Measures].[PeriodiseringPlaneringsperiodFilter] = 1
+                )
+            ) > 0
+            ,1
+            ,NULL
+        )
+        ,IIF(
+            [Planeringsperiod].[År - Månad].CURRENTMEMBER.LEVEL IS [Planeringsperiod].[År - Månad].[År]
+            ,IIF(
+                COUNT(
+                    FILTER(
+                        [Planeringsperiod].[År - Månad].CURRENTMEMBER.CHILDREN
+                        ,[Measures].[PeriodiseringPlaneringsperiodLeafConditionFilter] = 1
+                    )
+                ) > 0
+                ,1
+                ,NULL
+            ),
+            [Measures].[PeriodiseringPlaneringsperiodLeafConditionFilter]
+        )
+    )
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 0;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[PeriodiseringPlaneringsperiodIsWritable] AS
+(
+    -- lagt till att om periodiseringmetod = 2 (rak fördelning) så ska det inte vara skrivbar 
+    -- enligt gustaf. bc\triandori
+//   iif([Measures].[Periodiseringsmetod] = 2,
+    IIF(
+        CDbl([Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY) >= [Measures].[FCProjectStartWritabilityMonthID]
+        AND CDbl([Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY) <= [Measures].[FCProjectEndMonthID]
+        ,1
+        ,NULL)
+//    ),null)
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 0;
+
+//create member currentcube.[Measures].[PeriodiseringmetodIsWriteAble] as
+//(
+//    iif([Measures].[Periodiseringsmetod] = 2, 99, null)
+//),
+//FORMAT_STRING = "#,#",
+//VISIBLE = 0;
+
+--************************************************************************************************
+--************************************************************************************************
+--Betalplan
+--************************************************************************************************
+--************************************************************************************************
+-- expandere datum på kolumn (betalplan)
+CREATE MEMBER CURRENTCUBE.[Measures].[ProjektStartPeriod] AS
+(
+    [Projektplanering].[Lista].CURRENTMEMBER.PROPERTIES( "Start Fiscal Period ID",TYPED)
+)
+,
+VISIBLE = 0;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[ProjektEndPeriod] as
+(
+    [Projektplanering].[Lista].CURRENTMEMBER.PROPERTIES( "End Fiscal Period ID",TYPED)--*1.0
+)
+,
+VISIBLE = 0;
+
+
+
+
+
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Filter Projektmånader Betalplan]
+AS 
+( 
+    CASE WHEN [Planeringsperiod].[År - Månad].CURRENTMEMBER.LEVEL IS [Planeringsperiod].[År - Månad].[Månad]
+              AND [Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY*1.0 >= [Measures].[FCProjectStartMonthID]
+              AND [Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY*1.0 <= [Measures].[FCProjectEndMonthID]
+        THEN 
+             CASE
+                WHEN [Measures].[Filter Projektmånader Betalplan Skrivbarhet] = 1 THEN NULL
+                ELSE 1
+             END
+        ELSE 
+            NULL
+    END
+
+)
+,VISIBLE = 1;
+
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Filter Projektmånader Betalplan Skrivbarhet]
+AS 
+( 
+    CASE WHEN [Planeringsperiod].[År - Månad].CURRENTMEMBER.LEVEL IS [Planeringsperiod].[År - Månad].[Månad]
+              AND [Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY*1.0 >= [Measures].[FCProjectStartMonthID]
+              AND [Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY*1.0 <= [Measures].[FCProjectEndMonthID]
+        THEN 
+            case when ([Measures].[Betalplan],[BetalplanRad].[Betalplan Rad ID].&[-1]) = 1 then 1 else null end       
+        ELSE 
+            NULL
+    END
+
+), 
+VISIBLE = 1;
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Filter Stängda Månader Betalplan]
+AS 
+( 
+//    CASE WHEN [Planeringsperiod].[Redovisningsår-Period].CURRENTMEMBER.LEVEL IS [Planeringsperiod].[Redovisningsår-Period].[Period]
+//              AND CDbl([Planeringsperiod].[Redovisningsår-Period].CURRENTMEMBER.lag(-1).MEMBER_KEY) = [Measures].[FCProjectStartWritabilityFiscalPeriodID]
+//        THEN 1
+//        ELSE NULL
+//    END
+
+CASE WHEN [Planeringsperiod].[År - Månad].CURRENTMEMBER.LEVEL IS [Planeringsperiod].[År - Månad].[Månad]
+              AND CDbl([Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY) >= [Measures].[FCProjectStartFiscalPeriodID]
+              AND CDbl([Planeringsperiod].[År - Månad].CURRENTMEMBER.MEMBER_KEY) < [Measures].[FCProjectStartWritabilityFiscalPeriodID]
+        
+        THEN 1
+        ELSE NULL
+    end
+
+
+), 
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Planeringsperiod].[År - Månad].[Beskrivning] AS
+(
+    CASE WHEN [BetalplanRad].[Betalplan Rad ID].currentmember.PROPERTIES( "Writable", TYPED) = 1
+             THEN 
+                  CASE WHEN [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER IS [BetalplanRad].[Betalplan Rad ID].&[1] -- Faktura datum:
+                       THEN NULL
+                       WHEN [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER IS [BetalplanRad].[Betalplan Rad ID].&[2] -- Bet. Datum:
+                       THEN NULL
+                       ELSE [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.PROPERTIES( "Display Name",TYPED)
+                  END
+             ELSE ([Planeringsperiod].[År - Månad].[Månad].&[209910],[Measures].[Betalplan])
+        END
+)
+,
+VISIBLE = 0;
+
+CREATE MEMBER CURRENTCUBE.[Planeringsperiod].[År - Månad].[WriteAbilityBeskrivningBetalPlan] AS
+(             
+    CASE WHEN [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.PROPERTIES( "Writable", TYPED) = 1
+         THEN NULL
+         ELSE 1
+    END
+),
+VISIBLE = 0;
+//
+//CREATE MEMBER CURRENTCUBE.[Measures].[WriteAbilityBeskrivningBetalPlan] AS
+//(
+//    CASE WHEN [Betalplanrad].[Lista].CURRENTMEMBER.PROPERTIES( "Writeable", TYPED) = 1
+//         THEN 0
+//         ELSE 1
+//    END
+//),
+//VISIBLE = 0;
+//
+//CREATE MEMBER CURRENTCUBE.[Planeringsperiod].[Redovisningsår-Period].[WriteAbilityBeskrivningBetalPlan] AS
+//(
+//    CASE WHEN [Betalplanrad].[Lista].CURRENTMEMBER.PROPERTIES( "Writeable", TYPED) = 1
+//         THEN NULL
+//         ELSE 1
+//    END
+//),
+//VISIBLE = 0;
+
+
+-- Beskrivning
+
+SCOPE([Measures].[Betalplan],[Planeringsperiod].[År - Månad].[Månad].&[209910]);
+    THIS = 
+        CASE 
+            WHEN 
+                
+                [BetalplanRad].[Betalplan Rad ID].currentmember.PROPERTIES( "Writable", TYPED) = 1
+//                and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) <= 2
+//                cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 3 
+//                and cint([BetalplanRad].[Betalplan Rad ID].currentmember.member_key) <= 50
+            THEN 
+                CASE
+                    WHEN 
+                        [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER IS [BetalplanRad].[Betalplan Rad ID].&[1] -- Faktura datum:
+                    THEN 
+                        1
+                    WHEN 
+                        [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER IS [BetalplanRad].[Betalplan Rad ID].&[2] -- Bet. Datum:
+                    THEN 
+                        NULL
+                    ELSE 
+                        [BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.PROPERTIES( "Display Name",TYPED)
+                END
+            ELSE 
+                [Measures].[Betalplan]
+        END
+;
+END SCOPE;
+
+
+
+//
+//-- TOTALBELOPP
+//
+SCOPE([Measures].[Betalplan],[Planeringsperiod].[År - Månad].[Månad].&[209911]);
+    THIS = 
+        case 
+            when 
+                cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) > 52 
+                and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) <> 55
+                and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) <> 59
+                and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) <> 60
+                and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) < 63
+            then 
+                sum
+                    (
+                        NULL:[Planeringsperiod].[År - Månad].&[202712]
+                        ,[Measures].[Betalplan]
+                    ) 
+            when 
+                (cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 3 and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) <= 52 
+                or  cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 63 and cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) <= 112)
+            then 
+                [Measures].[Betalplan]
+            else 
+                null
+        end;
+end scope;
+
+//
+//-- TOTALT PERIODISERAT
+//
+
+SCOPE([Measures].[Betalplan],[Planeringsperiod].[År - Månad].[Månad].&[209912]);
+    THIS = 
+        CASE 
+            WHEN 
+                (
+                    cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 3 
+                    and cint([BetalplanRad].[Betalplan Rad ID].currentmember.member_key) <= 52
+//                    or cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 63 and cint([BetalplanRad].[Betalplan Rad ID].currentmember.member_key) <= 112
+                )
+             THEN 
+                AGGREGATE(NULL:[Planeringsperiod].[År - Månad].[Månad].&[202712],
+                            [Measures].[Betalplan]
+                            )
+            when cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) = 53
+            then
+                null -- summa periodiserade ovan rakt nerhit.. todo
+             ELSE NULL
+        END;
+END SCOPE;
+
+-- Beskrivning
+
+/*
+SCOPE([Measures].[Betalplan],[Planeringsperiod].[År - Månad].[Månad].&[209901]);
+    THIS = 
+        CASE 
+            WHEN 
+                (
+                    cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 3 
+                    and cint([BetalplanRad].[Betalplan Rad ID].currentmember.member_key) <= 52
+//                    or cint([BetalplanRad].[Betalplan Rad ID].CURRENTMEMBER.member_key) >= 63 and cint([BetalplanRad].[Betalplan Rad ID].currentmember.member_key) <= 112
+                )
+             THEN 
+//                [Planeringsperiod].[År - Månad].[Månad].&[209912] 
+//                - 
+                AGGREGATE(NULL:[Planeringsperiod].[År - Månad].[Månad].&[202712],
+                            [Measures].[Betalplan]
+                            )
+             ELSE 
+                NULL
+        END;
+END SCOPE;
+*/
+
+--************************************************************************************************************
+--*****************************************  Slut på betalplan   *********************************************
+--************************************************************************************************************
+
+
+--############################################################################################################
+--#########################################  Justerade kalkyler   ############################################
+--############################################################################################################
+CREATE MEMBER CURRENTCUBE.[Measures].[Jusetrad Projektkalkyl]
+ AS (
+        [Measures].[Summa]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1, DISPLAY_FOLDER = 'Planering\JuseradKalkyl' ;
+
+--************************************************************************************************************
+--*****************************************  Slut på Justerade kalkyler   ************************************
+--************************************************************************************************************
+
+CREATE MEMBER CURRENTCUBE.[Measures].[SummaBudgetÄta]
+as
+    (
+        [Measures].[Belopp] + [Measures].[ÄTABelopp]
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1, DISPLAY_FOLDER = 'Planering';
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------------------------- periodisering ------------------------------
+scope([Measures].[Periodiseringsmetod]);
+this = (
+    iif(isleaf([Projektkonto].[Hierarchy].currentmember), [Measures].[Periodiseringsmetod], null)
+);  
+end scope;
+
+scope([Measures].[Startdatum]);
+this = (
+    iif(isleaf([Projektkonto].[Hierarchy].currentmember), [Measures].[Startdatum], null)
+);  
+end scope;
+
+
+scope([Measures].[Slutdatum]);
+this = (
+    iif(isleaf([Projektkonto].[Hierarchy].currentmember), [Measures].[Slutdatum], null)
+);  
+end scope;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- Magiska konton
+
+CREATE MEMBER CURRENTCUBE.[Projektkonto].[Hierarchy].[Intäkter]
+as
+    (
+        null
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Projektkonto].[Hierarchy].[Kostnader]
+as
+    (
+        null
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Projektkonto].[Hierarchy].[TB1]
+as
+    (
+        null
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Projektkonto].[Hierarchy].[TG1]
+as
+    (
+        null
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+
+-- intäker scopes
+scope([Measures].[Belopp],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+   ([Measures].[Belopp],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+scope([Measures].[ÄTABelopp],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[ÄTABelopp],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+scope([Measures].[SummaBudgetÄta],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[SummaBudgetÄta],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+scope([Measures].[Utfall],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[Utfall],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+
+scope([Measures].[Kalkyl],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[Kalkyl],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+--
+scope([Measures].[Kalkyl fg prognos],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[Kalkyl fg prognos],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs kalkyl fg prognos] ,[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[Kalkyl vs kalkyl fg prognos] ,[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs budgetÄTA],[Projektkonto].[Hierarchy].[Intäkter]);
+this = (
+    ([Measures].[Kalkyl vs budgetÄTA],[Projektkonto].[Hierarchy].[Nivå 1].&[11418])
+);  
+end scope;
+
+
+
+-- Föregående prognos vs aktuell prognos + (budget + äta vs aktuell prognos) för intäkter kvar
+
+
+
+-- kostnader scopes
+scope([Measures].[Belopp],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+   ([Measures].[Belopp],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+scope([Measures].[ÄTABelopp],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[ÄTABelopp],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+scope([Measures].[SummaBudgetÄta],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[SummaBudgetÄta],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+scope([Measures].[Utfall],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[Utfall],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+scope([Measures].[DiffUtfallKalkyl],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[DiffUtfallKalkyl],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+
+scope([Measures].[Kalkyl],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[Kalkyl],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+
+scope([Measures].[Kalkyl fg prognos],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[Kalkyl fg prognos],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs kalkyl fg prognos] ,[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[Kalkyl vs kalkyl fg prognos] ,[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs budgetÄTA],[Projektkonto].[Hierarchy].[Kostnader]);
+this = (
+    ([Measures].[Kalkyl vs budgetÄTA],[Projektkonto].[Hierarchy].[Nivå 1].&[11419])
+);  
+end scope;
+
+
+
+
+
+
+
+-- Föregående prognos vs aktuell prognos + (budget + äta vs aktuell prognos) för kostnader kvar
+
+
+-- TB1 intäkter - kostnader
+
+scope([Measures].[Belopp],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+scope([Measures].[ÄTABelopp],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+        [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+scope([Measures].[SummaBudgetÄta],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+scope([Measures].[Utfall],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+scope([Measures].[DiffUtfallKalkyl],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+
+scope([Measures].[Kalkyl],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+
+
+scope([Measures].[Kalkyl fg prognos],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs kalkyl fg prognos] ,[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs budgetÄTA],[Projektkonto].[Hierarchy].[TB1]);
+this = (
+    [Projektkonto].[Hierarchy].[Intäkter] + [Projektkonto].[Hierarchy].[Kostnader]
+);  
+end scope;
+
+
+
+
+-- TG1 = 1-((kostnader/intäkter)*-1) 
+
+
+scope([Measures].[Belopp],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+scope([Measures].[ÄTABelopp],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+       1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+scope([Measures].[SummaBudgetÄta],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+scope([Measures].[Utfall],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+   1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+scope([Measures].[DiffUtfallKalkyl],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+
+scope([Measures].[Kalkyl],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+
+
+scope([Measures].[Kalkyl fg prognos],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs kalkyl fg prognos] ,[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+scope([Measures].[Kalkyl vs budgetÄTA],[Projektkonto].[Hierarchy].[TG1]);
+this = (
+    1  - (Divide([Projektkonto].[Hierarchy].[Kostnader],[Projektkonto].[Hierarchy].[Intäkter],0)) * -1
+);  
+end scope;
+
+
+
+
+--- dummy för lösningsförslaget
+
+
+//CREATE MEMBER CURRENTCUBE.[Measures].[Klar]
+//as
+//    (
+//        null
+//    )
+//,
+//FORMAT_STRING = "#,#", 
+//VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Inköp]
+as
+    (
+        null
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Inköpsvinst]
+as
+    (
+        null
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[BeloppAttPeriodisera]
+as
+    (
+        [Measures].[Kalkyl] - [Measures].[Utfall]
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Avvikelse]
+as
+    (
+        ([Measures].[Periodiserat Belopp] + [Measures].[Beräknat Periodiserat Belopp]) - [Measures].[BeloppAttPeriodisera]
+    )
+,
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+
+
+--Mätvärde för att skapa dynamisk koppling till projektet
+CREATE MEMBER CURRENTCUBE.[Measures].[Identiska projektdimensioner]
+AS
+(
+    Case when [Projektplanering].[FCProjectID].CurrentMember.member_key
+        = [INSIKTProjekt].[Lista].currentmember.member_key
+     then 1
+     else NULL
+     end
+), 
+VISIBLE = 1;
+
+
+
+
+create member currentcube.[Measures].[WriteabilityBetalplanPresationsbunden]
+as
+(
+    case when [Projektplanering].[FCProjectID].CurrentMember is [Projektplanering].[FCProjectID].&[8]
+         and  [Projektplaneringsversion].[Lista].CurrentMember is [Projektplaneringsversion].[Lista].[Planeringsversion].&[1006]
+         and  [].CurrentMember is [Planeringsperiod].[År - Månad].[Månad].&[202409]
+         and  [BetalplanRad].[Betalplan Rad ID].CurrentMember is [BetalplanRad].[Betalplan Rad ID].&[5]
+         then 1 
+         else null
+        end
+
+)
+,
+Visible = 1;
+
+
+
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Ny totalt slutkostnad]
+ AS (
+        [Measures].[Kalkyl]+ [Measures].[Bokfört totalt]  ---[Measures].[Utfall]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[DIFF]
+ AS (
+        [Measures].[SummaBudgetÄta]-[Measures].[Ny totalt slutkostnad]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1 ;
+
+
+
+
+
+
+--------------------------------------
+--Resultatsammanställning
+--
+
+
+-----Prognos slutintäkt
+SCOPE
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17554]
+);
+THIS =
+    Aggregate
+    ({
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17549],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17550],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17551],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17552],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17553]
+    });
+End SCOPE;
+
+
+--Prognos slutkostnad
+SCOPE
+(
+[Measures].[RSBelopp],
+[Resultatsammanställning].[Hierarki].[Nivå 1].&[17557]
+);
+THIS =
+    Aggregate
+    ({
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17555],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17556]
+    });
+End SCOPE;
+
+
+--Prognostiserat resultat (TB1)
+SCOPE
+(
+[Measures].[RSBelopp],
+[Resultatsammanställning].[Hierarki].[Nivå 1].&[17558]
+);
+THIS =
+(
+[Measures].[RSBelopp],
+[Resultatsammanställning].[Hierarki].[Nivå 1].&[17554]
+)
+-
+(
+[Measures].[RSBelopp],
+[Resultatsammanställning].[Hierarki].[Nivå 1].&[17557]
+);
+END SCOPE;
+
+
+
+
+--Prognostiserad marginal (TG1)
+SCOPE
+(
+[Measures].[RSBelopp],
+[Resultatsammanställning].[Hierarki].[Nivå 1].&[17559]
+);
+THIS =
+100 * DIVIDE
+(
+    (
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17558]
+    ),
+    (
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17554]
+    )
+);
+FORMAT_STRING(THIS) = "0.00";
+END SCOPE;
+
+
+--Föregående prognos (slutintäkt)
+
+SCOPE
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17560]
+);
+THIS =
+    AGGREGATE
+    (
+        {
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17549],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17550],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17551],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17552],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17553]
+        },
+        STRTOMEMBER
+        (
+            "[Projektplaneringsversion].[Lista].[Planeringsversion].&[" +
+            [Projektplaneringsversion].[Lista].CurrentMember.Properties("Previous Budget ID") +
+            "]"
+        )
+    );
+END SCOPE;
+
+
+
+--Förändring mot föregående prognos
+SCOPE
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17561]
+);
+THIS =
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17554]
+)
+-
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17560]
+);
+END SCOPE;
+
+
+
+
+--Förändring TB1 mot föregående prognos
+SCOPE
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17564]
+);
+THIS =
+(
+    [Measures].[RSBelopp],
+    [Resultatsammanställning].[Hierarki].[Nivå 1].&[17558]
+)
+-
+(
+    AGGREGATE
+    (
+        {
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17549],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17550],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17551],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17552],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17553]
+        },
+        STRTOMEMBER
+        (
+            "[Projektplaneringsversion].[Lista].[Planeringsversion].&[" +
+            [Projektplaneringsversion].[Lista].CurrentMember.Properties("Previous Budget ID") +
+            "]"
+        )
+    )
+    -
+    AGGREGATE
+    (
+        {
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17555],
+        [Resultatsammanställning].[Hierarki].[Nivå 1].&[17556]
+        },
+        STRTOMEMBER
+        (
+            "[Projektplaneringsversion].[Lista].[Planeringsversion].&[" +
+            [Projektplaneringsversion].[Lista].CurrentMember.Properties("Previous Budget ID") +
+            "]"
+        )
+    )
+);
+END SCOPE;
+
+
+--Resultatsammanställning writabilitymeasure
+CREATE MEMBER CURRENTCUBE.[Measures].[RSBeloppIsWritable] AS
+IIF(
+    [Resultatsammanställning].[Hierarki].CURRENTMEMBER IS [Resultatsammanställning].[Hierarki].[Nivå 1].&[17551]
+    OR
+    [Resultatsammanställning].[Hierarki].CURRENTMEMBER IS [Resultatsammanställning].[Hierarki].[Nivå 1].&[17552]
+    OR
+    [Resultatsammanställning].[Hierarki].CURRENTMEMBER IS [Resultatsammanställning].[Hierarki].[Nivå 1].&[17553]
+    OR
+    [Resultatsammanställning].[Hierarki].CURRENTMEMBER IS [Resultatsammanställning].[Hierarki].[Nivå 1].&[17556]
+    ,1
+    ,NULL
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 0;
+
+
+
+
+create member currentcube.[Measures].[FilterProjektKonto] as
+(
+    
+    case when [Projektkonto].[Hierarchy].currentmember.parent.parent is [Projektkonto].[Hierarchy].[Nivå 1].&[11419]
+         or [Projektkonto].[Hierarchy].currentmember.parent is [Projektkonto].[Hierarchy].[Nivå 1].&[11419]
+         or [Projektkonto].[Hierarchy].currentmember is [Projektkonto].[Hierarchy].[Nivå 1].&[11419]
+
+
+
+         or [Projektkonto].[Hierarchy].currentmember.parent is [Projektkonto].[Hierarchy].[Nivå 1].&[11420] -- övriga har bara en parent
+         or [Projektkonto].[Hierarchy].currentmember is [Projektkonto].[Hierarchy].[Nivå 1].&[11420]
+
+
+         or [Projektkonto].[Hierarchy].currentmember is [Projektkonto].[Hierarchy].[Kostnader]
+         or [Projektkonto].[Hierarchy].currentmember is [Projektkonto].[Hierarchy].[TB1]
+         or [Projektkonto].[Hierarchy].currentmember is [Projektkonto].[Hierarchy].[TG1]
+
+         OR [Projektkonto].[Hierarchy].currentmember is [Projektkonto].[Hierarchy].[Nivå 1].&[12211]
+         then 1
+         else null
+         end
+
+)
+,Visible = 0;

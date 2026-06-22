@@ -1,0 +1,106 @@
+[
+  {
+    "id": "Affärsområde",
+    "name": "Affärsområde",
+    "sourceDimensionId": "Affärsområde",
+    "sourceDimensionName": "Affärsområde",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Balanskonto",
+    "name": "Balanskonto",
+    "sourceDimensionId": "Balanskonto",
+    "sourceDimensionName": "Balanskonto",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Bolag",
+    "name": "Bolag",
+    "sourceDimensionId": "Bolag",
+    "sourceDimensionName": "Bolag",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Datum",
+    "name": "Datum",
+    "sourceDimensionId": "Datum",
+    "sourceDimensionName": "Datum",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Datum Calc",
+    "name": "Datum Calc",
+    "sourceDimensionId": "Datum Calc",
+    "sourceDimensionName": "Datum Calc",
+    "visible": false,
+    "description": ""
+  },
+  {
+    "id": "Motpart",
+    "name": "Motpart",
+    "sourceDimensionId": "Motpart",
+    "sourceDimensionName": "Motpart",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Organisation",
+    "name": "Organisation",
+    "sourceDimensionId": "Organisation",
+    "sourceDimensionName": "Organisation",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Planeringsversion",
+    "name": "Planeringsversion",
+    "sourceDimensionId": "Planeringsversion",
+    "sourceDimensionName": "Planeringsversion",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Planeringsversion Calc",
+    "name": "Planeringsversion Calc",
+    "sourceDimensionId": "Planeringsversion Calc",
+    "sourceDimensionName": "Planeringsversion Calc",
+    "visible": false,
+    "description": ""
+  },
+  {
+    "id": "Projekt",
+    "name": "Projekt",
+    "sourceDimensionId": "Projekt",
+    "sourceDimensionName": "Projekt",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Resultatkonto",
+    "name": "Resultatkonto",
+    "sourceDimensionId": "Resultatkonto",
+    "sourceDimensionName": "Resultatkonto",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Security Member Access Users",
+    "name": "Security Member Access Users",
+    "sourceDimensionId": "Security Member Access Users",
+    "sourceDimensionName": "Security Member Access Users",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Transaktionstyp",
+    "name": "Transaktionstyp",
+    "sourceDimensionId": "GLTransactionType",
+    "sourceDimensionName": "GLTransactionType",
+    "visible": true,
+    "description": ""
+  }
+]

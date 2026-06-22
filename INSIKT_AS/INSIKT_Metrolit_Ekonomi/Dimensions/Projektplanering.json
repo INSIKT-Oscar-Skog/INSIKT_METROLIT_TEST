@@ -1,0 +1,66 @@
+{
+  "id": "Projektplanering",
+  "name": "Projektplanering",
+  "description": "",
+  "type": "Regular",
+  "storageMode": "Molap",
+  "unknownMember": "None",
+  "unknownMemberName": "Unknown",
+  "attributes": [
+    {
+      "id": "FCProjectID",
+      "name": "FCProjectID",
+      "description": "",
+      "type": "Regular",
+      "usage": "Key",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dim_PlaneringsProjekt",
+            "columnId": "FCProjectID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_PlaneringsProjekt",
+            "tableType": "Table",
+            "friendlyName": "dim_PlaneringsProjekt",
+            "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dim_PlaneringsProjekt",
+          "columnId": "Name",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_PlaneringsProjekt",
+          "tableType": "Table",
+          "friendlyName": "dim_PlaneringsProjekt",
+          "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    }
+  ],
+  "hierarchies": [
+    
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "measureGroupId": "Balans",
+    "measureGroupName": "Balans",
+    "dimensions": [
+      {
+        "id": "Bolag",
+        "name": "Bolag",
+        "type": "Regular",
+        "granularity": "BolagID"
+      },
+      {
+        "id": "Organisation",
+        "name": "Organisation",
+        "type": "Regular",
+        "granularity": "Organisation - L0 ID"
+      },
+      {
+        "id": "Motpart",
+        "name": "Motpart",
+        "type": "Regular",
+        "granularity": "MotpartID"
+      },
+      {
+        "id": "Affärsområde",
+        "name": "Affärsområde",
+        "type": "Regular",
+        "granularity": "AffärsområdeID"
+      },
+      {
+        "id": "Projekt",
+        "name": "Projekt",
+        "type": "Regular",
+        "granularity": "Projekt - L0 ID"
+      },
+      {
+        "id": "Balanskonto",
+        "name": "Balanskonto",
+        "type": "Regular",
+        "granularity": "Balanskonto - L0 ID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      },
+      {
+        "id": "Transaktionstyp",
+        "name": "Transaktionstyp",
+        "type": "Regular",
+        "granularity": "GLTransactionType ID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Resultat",
+    "measureGroupName": "Resultat",
+    "dimensions": [
+      {
+        "id": "Bolag",
+        "name": "Bolag",
+        "type": "Regular",
+        "granularity": "BolagID"
+      },
+      {
+        "id": "Organisation",
+        "name": "Organisation",
+        "type": "Regular",
+        "granularity": "Organisation - L0 ID"
+      },
+      {
+        "id": "Motpart",
+        "name": "Motpart",
+        "type": "Regular",
+        "granularity": "MotpartID"
+      },
+      {
+        "id": "Affärsområde",
+        "name": "Affärsområde",
+        "type": "Regular",
+        "granularity": "AffärsområdeID"
+      },
+      {
+        "id": "Projekt",
+        "name": "Projekt",
+        "type": "Regular",
+        "granularity": "Projekt - L0 ID"
+      },
+      {
+        "id": "Resultatkonto",
+        "name": "Resultatkonto",
+        "type": "Regular",
+        "granularity": "Resultatkonto - L0 ID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      },
+      {
+        "id": "Transaktionstyp",
+        "name": "Transaktionstyp",
+        "type": "Regular",
+        "granularity": "GLTransactionType ID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Resultat - Planering",
+    "measureGroupName": "Resultat - Planering",
+    "dimensions": [
+      {
+        "id": "Organisation",
+        "name": "Organisation",
+        "type": "Regular",
+        "granularity": "Organisation - L0 ID"
+      },
+      {
+        "id": "Bolag",
+        "name": "Bolag",
+        "type": "Regular",
+        "granularity": "BolagID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      },
+      {
+        "id": "Resultatkonto",
+        "name": "Resultatkonto",
+        "type": "Regular",
+        "granularity": "Resultatkonto - L0 ID"
+      },
+      {
+        "id": "Planeringsversion",
+        "name": "Planeringsversion",
+        "type": "Regular",
+        "granularity": "PlanningVersionID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Resultat - Planering - INSIKT",
+    "measureGroupName": "Resultat - Planering - INSIKT",
+    "dimensions": [
+      {
+        "id": "Organisation",
+        "name": "Organisation",
+        "type": "Regular",
+        "granularity": "Organisation - L0 ID"
+      },
+      {
+        "id": "Bolag",
+        "name": "Bolag",
+        "type": "Regular",
+        "granularity": "BolagID"
+      },
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
+      },
+      {
+        "id": "Resultatkonto",
+        "name": "Resultatkonto",
+        "type": "Regular",
+        "granularity": "Resultatkonto - L0 ID"
+      },
+      {
+        "id": "Planeringsversion",
+        "name": "Planeringsversion",
+        "type": "Regular",
+        "granularity": "PlanningVersionID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "SecurityMemberAccess_Organisation",
+    "measureGroupName": "SecurityMemberAccess_Organisation",
+    "dimensions": [
+      {
+        "id": "Organisation",
+        "name": "Organisation",
+        "type": "Regular",
+        "granularity": "Organisation - L0 ID"
+      },
+      {
+        "id": "Security Member Access Users",
+        "name": "Security Member Access Users",
+        "type": "Regular",
+        "granularity": "User Name"
+      }
+    ]
+  }
+]

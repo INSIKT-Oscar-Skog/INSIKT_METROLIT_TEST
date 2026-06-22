@@ -1,0 +1,1264 @@
+{
+  "cubeId": "Projekt",
+  "cubeName": "Projekt",
+  "measureGroups": [
+    {
+      "id": "Fact Projekt Betalplan Planning",
+      "name": "Betalplan",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbTableName": "WriteTable_Fact_Betalplan_Planning_WithTrigger",
+          "qualifiedObjectName": "WriteTable_Fact_Betalplan_Planning_WithTrigger",
+          "sourceObjectType": "Table"
+        },
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Betalplan_Planning_Partition_Main",
+          "qualifiedObjectName": "dw.fact_Projekt_Betalplan_Planning_Partition_Main",
+          "sourceObjectType": "Table"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Betalplan Planning",
+          "name": "Fact Projekt Betalplan Planning",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Betalplan_Planning_Partition_Main",
+            "qualifiedObjectName": "dw.fact_Projekt_Betalplan_Planning_Partition_Main"
+          }
+        },
+        {
+          "id": "WriteTable_Fact_Betalplan_Planning_WithTrigger",
+          "name": "WriteTable_Fact_Betalplan_Planning_WithTrigger",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbTableName": "WriteTable_Fact_Betalplan_Planning_WithTrigger",
+            "qualifiedObjectName": "WriteTable_Fact_Betalplan_Planning_WithTrigger"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Planning Amount",
+          "name": "Betalplan",
+          "uniqueName": "[Measures].[Betalplan]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "Betalplan",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Betalplan_Planning",
+              "columnId": "PlanningAmount",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Betalplan_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Betalplan_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Betalplan_Planning"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Betalplan Rad Filter",
+      "name": "Betalplanrader filter",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_BetalplanRad_Filter",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_BetalplanRad_Filter",
+          "qualifiedObjectName": "dw.fact_Projekt_BetalplanRad_Filter",
+          "sourceObjectType": "View",
+          "friendlyName": "fact_Projekt_BetalplanRad_Filter"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Betalplan Rad Filter",
+          "name": "Fact Projekt Betalplan Rad Filter",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_BetalplanRad_Filter",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_BetalplanRad_Filter",
+            "tableType": "View",
+            "friendlyName": "fact_Projekt_BetalplanRad_Filter",
+            "qualifiedObjectName": "dw.fact_Projekt_BetalplanRad_Filter"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Betalplanrad Filter",
+          "name": "BetalplanRadFilter",
+          "uniqueName": "[Measures].[BetalplanRadFilter]",
+          "description": "",
+          "dataType": "Integer",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Integer",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_BetalplanRad_Filter",
+              "columnId": "BetalplanradFilter",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_BetalplanRad_Filter",
+              "tableType": "View",
+              "friendlyName": "fact_Projekt_BetalplanRad_Filter",
+              "qualifiedObjectName": "dw.fact_Projekt_BetalplanRad_Filter"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Inköp",
+      "name": "Fact Projekt Inköp",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_Inköp",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Inköp",
+          "qualifiedObjectName": "dw.fact_Projekt_Inköp",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_Inköp"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Inköp",
+          "name": "Fact Projekt Inköp",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_Inköp",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Inköp",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_Inköp",
+            "qualifiedObjectName": "dw.fact_Projekt_Inköp"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Inköpspris Belopp",
+          "name": "Inköpspris Belopp",
+          "uniqueName": "[Measures].[Inköpspris Belopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Inköp",
+              "columnId": "InköpsprisBelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Inköp",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Inköp",
+              "qualifiedObjectName": "dw.fact_Projekt_Inköp"
+            }
+          }
+        },
+        {
+          "id": "Inköpsvinst Belopp",
+          "name": "Inköpsvinst Belopp",
+          "uniqueName": "[Measures].[Inköpsvinst Belopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Inköp",
+              "columnId": "InköpsvinstBelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Inköp",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Inköp",
+              "qualifiedObjectName": "dw.fact_Projekt_Inköp"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Periodisering Planning",
+      "name": "Fact Projekt Periodisering Planning",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbTableName": "WriteTable_fact_Projekt_Periodisering_Planning_WithTrigger",
+          "qualifiedObjectName": "WriteTable_fact_Projekt_Periodisering_Planning_WithTrigger",
+          "sourceObjectType": "Table"
+        },
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Periodisering_Planning_Partition_Main",
+          "qualifiedObjectName": "dw.fact_Projekt_Periodisering_Planning_Partition_Main",
+          "sourceObjectType": "Table"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Periodisering Planning",
+          "name": "Fact Projekt Periodisering Planning",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Periodisering_Planning_Partition_Main",
+            "qualifiedObjectName": "dw.fact_Projekt_Periodisering_Planning_Partition_Main"
+          }
+        },
+        {
+          "id": "WriteTable_fact_Projekt_Periodisering_Planning_WithTrigger",
+          "name": "WriteTable_fact_Projekt_Periodisering_Planning_WithTrigger",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbTableName": "WriteTable_fact_Projekt_Periodisering_Planning_WithTrigger",
+            "qualifiedObjectName": "WriteTable_fact_Projekt_Periodisering_Planning_WithTrigger"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Periodiserat Belopp",
+          "name": "Periodiserat Belopp",
+          "uniqueName": "[Measures].[Periodiserat Belopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Preserve",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Periodisering_Planning",
+              "columnId": "PeriodiseratBelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Periodisering_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Periodisering_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Periodisering_Planning"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Periodisering Planning Calc",
+      "name": "Fact Projekt Periodisering Planning Calc",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_Periodisering_Planning_Calc",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Periodisering_Planning_Calc",
+          "qualifiedObjectName": "dw.fact_Projekt_Periodisering_Planning_Calc",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_Periodisering_Planning_Calc"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Periodisering Planning Calc",
+          "name": "Fact Projekt Periodisering Planning Calc",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_Periodisering_Planning_Calc",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Periodisering_Planning_Calc",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_Periodisering_Planning_Calc",
+            "qualifiedObjectName": "dw.fact_Projekt_Periodisering_Planning_Calc"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Beräknat Periodiserat Belopp",
+          "name": "Beräknat Periodiserat Belopp",
+          "uniqueName": "[Measures].[Beräknat Periodiserat Belopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Preserve",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Periodisering_Planning_Calc",
+              "columnId": "BeräknatPeriodiseratBelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Periodisering_Planning_Calc",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Periodisering_Planning_Calc",
+              "qualifiedObjectName": "dw.fact_Projekt_Periodisering_Planning_Calc"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Prognos Tider",
+      "name": "Fact Projekt Prognos Tider",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_Prognos_Tider",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Prognos_Tider",
+          "qualifiedObjectName": "dw.fact_Projekt_Prognos_Tider",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_Prognos_Tider"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Prognos Tider",
+          "name": "Fact Projekt Prognos Tider",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_Prognos_Tider",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Prognos_Tider",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_Prognos_Tider",
+            "qualifiedObjectName": "dw.fact_Projekt_Prognos_Tider"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "T Belopp",
+          "name": "TBelopp",
+          "uniqueName": "[Measures].[TBelopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Prognos_Tider",
+              "columnId": "TBelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Prognos_Tider",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Prognos_Tider",
+              "qualifiedObjectName": "dw.fact_Projekt_Prognos_Tider"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Projektkalkyl Periodisering Planning",
+      "name": "Fact Projekt Projektkalkyl Periodisering Planning",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbTableName": "WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger",
+          "qualifiedObjectName": "WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger",
+          "sourceObjectType": "Table"
+        },
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Projektkalkyl_Periodisering_Planning_Partition_Main",
+          "qualifiedObjectName": "dw.fact_Projekt_Projektkalkyl_Periodisering_Planning_Partition_Main",
+          "sourceObjectType": "Table"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Projektkalkyl Periodisering Planning",
+          "name": "Fact Projekt Projektkalkyl Periodisering Planning",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Projektkalkyl_Periodisering_Planning_Partition_Main",
+            "qualifiedObjectName": "dw.fact_Projekt_Projektkalkyl_Periodisering_Planning_Partition_Main"
+          }
+        },
+        {
+          "id": "WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger",
+          "name": "WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbTableName": "WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger",
+            "qualifiedObjectName": "WriteTable_Fact_Projekt_Projektkalkyl_Periodisering_Planning_WithTrigger"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Periodiseringsmetod",
+          "name": "Periodiseringsmetod",
+          "uniqueName": "[Measures].[Periodiseringsmetod]",
+          "description": "",
+          "dataType": "Integer",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Integer",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "columnId": "Periodiseringsmetod",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Projektkalkyl_Periodisering_Planning"
+            }
+          }
+        },
+        {
+          "id": "Slutdatum",
+          "name": "Slutdatum",
+          "uniqueName": "[Measures].[Slutdatum]",
+          "description": "",
+          "dataType": "Integer",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Integer",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "columnId": "Slutdatum",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Projektkalkyl_Periodisering_Planning"
+            }
+          }
+        },
+        {
+          "id": "Startdatum",
+          "name": "Startdatum",
+          "uniqueName": "[Measures].[Startdatum]",
+          "description": "",
+          "dataType": "Integer",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Integer",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "columnId": "Startdatum",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Projektkalkyl_Periodisering_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Projektkalkyl_Periodisering_Planning"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Resultatsammanställning",
+      "name": "Fact Projekt Resultatsammanställning",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbTableName": "WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger",
+          "qualifiedObjectName": "WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger",
+          "sourceObjectType": "Table"
+        },
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Resultatsammanställning_Partition_Main",
+          "qualifiedObjectName": "dw.fact_Projekt_Resultatsammanställning_Partition_Main",
+          "sourceObjectType": "Table"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Resultatsammanställning",
+          "name": "Fact Projekt Resultatsammanställning",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Resultatsammanställning_Partition_Main",
+            "qualifiedObjectName": "dw.fact_Projekt_Resultatsammanställning_Partition_Main"
+          }
+        },
+        {
+          "id": "WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger",
+          "name": "WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbTableName": "WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger",
+            "qualifiedObjectName": "WriteTable_fact_Projekt_Resultatsammanställning_WithTrigger"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "RS Belopp",
+          "name": "RSBelopp",
+          "uniqueName": "[Measures].[RSBelopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Resultatsammanställning",
+              "columnId": "RSBelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Resultatsammanställning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Resultatsammanställning",
+              "qualifiedObjectName": "dw.fact_Projekt_Resultatsammanställning"
+            }
+          }
+        },
+        {
+          "id": "RS Klar",
+          "name": "RSKlar",
+          "uniqueName": "[Measures].[RSKlar]",
+          "description": "",
+          "dataType": "Integer",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Integer",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Resultatsammanställning",
+              "columnId": "RSKlar",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Resultatsammanställning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Resultatsammanställning",
+              "qualifiedObjectName": "dw.fact_Projekt_Resultatsammanställning"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Utfall",
+      "name": "Fact Projekt Utfall",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_Utfall",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Utfall",
+          "qualifiedObjectName": "dw.fact_Projekt_Utfall",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_Utfall"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Utfall",
+          "name": "Fact Projekt Utfall",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_Utfall",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Utfall",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_Utfall",
+            "qualifiedObjectName": "dw.fact_Projekt_Utfall"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Amount",
+          "name": "Utfall",
+          "uniqueName": "[Measures].[Utfall]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "Projekt",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Utfall",
+              "columnId": "Amount",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Utfall",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Utfall",
+              "qualifiedObjectName": "dw.fact_Projekt_Utfall"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt ÄTA",
+      "name": "Fact Projekt ÄTA",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_ÄTA",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_ÄTA",
+          "qualifiedObjectName": "dw.fact_Projekt_ÄTA",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_ÄTA"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt ÄTA",
+          "name": "Fact Projekt ÄTA",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_ÄTA",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_ÄTA",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_ÄTA",
+            "qualifiedObjectName": "dw.fact_Projekt_ÄTA"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "ÄTA Belopp",
+          "name": "ÄTABelopp",
+          "uniqueName": "[Measures].[ÄTABelopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_ÄTA",
+              "columnId": "ÄTABelopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_ÄTA",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_ÄTA",
+              "qualifiedObjectName": "dw.fact_Projekt_ÄTA"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Budget",
+      "name": "Projekt Budget",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_Budget",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Budget",
+          "qualifiedObjectName": "dw.fact_Projekt_Budget",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_Budget"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Budget",
+          "name": "Fact Projekt Budget",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_Budget",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Budget",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_Budget",
+            "qualifiedObjectName": "dw.fact_Projekt_Budget"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Belopp",
+          "name": "Belopp",
+          "uniqueName": "[Measures].[Belopp]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Preserve",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Budget",
+              "columnId": "Belopp",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Budget",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Budget",
+              "qualifiedObjectName": "dw.fact_Projekt_Budget"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Projektplanering",
+      "name": "Projektplanering",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "LazyAggregations",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbTableName": "WriteTable_fact_Projekt_Planning_WithTrigger",
+          "qualifiedObjectName": "WriteTable_fact_Projekt_Planning_WithTrigger",
+          "sourceObjectType": "Table"
+        },
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "",
+          "sourceType": "TableBinding",
+          "tableId": "",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Planning_Partition_Main",
+          "qualifiedObjectName": "dw.fact_Projekt_Planning_Partition_Main",
+          "sourceObjectType": "Table"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "fact_Projekt_Planning",
+          "name": "fact_Projekt_Planning",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Planning_Partition_Main",
+            "qualifiedObjectName": "dw.fact_Projekt_Planning_Partition_Main"
+          }
+        },
+        {
+          "id": "WriteTable_fact_Projekt_Planning_WithTrigger",
+          "name": "WriteTable_fact_Projekt_Planning_WithTrigger",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "TableBinding",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbTableName": "WriteTable_fact_Projekt_Planning_WithTrigger",
+            "qualifiedObjectName": "WriteTable_fact_Projekt_Planning_WithTrigger"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "Kalkyl",
+          "name": "Kalkyl",
+          "uniqueName": "[Measures].[Kalkyl]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "#,#",
+          "visible": true,
+          "displayFolder": "Projekt\\Planering",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Preserve",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "fact_Projekt_Planning",
+              "columnId": "Kalkyl",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Planning"
+            }
+          }
+        },
+        {
+          "id": "Klar",
+          "name": "Klar",
+          "uniqueName": "[Measures].[Klar]",
+          "description": "",
+          "dataType": "Integer",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Integer",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "fact_Projekt_Planning",
+              "columnId": "Klar",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Planning",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Planning",
+              "qualifiedObjectName": "dw.fact_Projekt_Planning"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fact Projekt Utilities",
+      "name": "Utilities",
+      "description": "",
+      "storageMode": "Molap",
+      "processingMode": "Regular",
+      "ignoreUnrelatedDimensions": true,
+      "sourceReference": [
+        {
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dsvId": "INSIKT_DW",
+          "sourceType": "DsvTableBinding",
+          "tableId": "dw_fact_Projekt_Utilities",
+          "schemaName": "",
+          "queryHash": null,
+          "dbSchemaName": "dw",
+          "dbTableName": "fact_Projekt_Utilities",
+          "qualifiedObjectName": "dw.fact_Projekt_Utilities",
+          "sourceObjectType": "Table",
+          "friendlyName": "fact_Projekt_Utilities"
+        }
+      ],
+      "partitions": [
+        {
+          "id": "Fact Projekt Utilities",
+          "name": "Fact Projekt Utilities",
+          "storageMode": "Molap",
+          "processingMode": "Regular",
+          "source": {
+            "sourceType": "DsvTableBinding",
+            "dsvId": "INSIKT_DW",
+            "tableId": "dw_fact_Projekt_Utilities",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "fact_Projekt_Utilities",
+            "tableType": "Table",
+            "friendlyName": "fact_Projekt_Utilities",
+            "qualifiedObjectName": "dw.fact_Projekt_Utilities"
+          }
+        }
+      ],
+      "measures": [
+        {
+          "id": "FC Project End Month ID",
+          "name": "FCProjectEndMonthID",
+          "uniqueName": "[Measures].[FCProjectEndMonthID]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Utilities",
+              "columnId": "FCProjectEndMonthID",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Utilities",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Utilities",
+              "qualifiedObjectName": "dw.fact_Projekt_Utilities"
+            }
+          }
+        },
+        {
+          "id": "FC Project Start Month ID",
+          "name": "FCProjectStartMonthID",
+          "uniqueName": "[Measures].[FCProjectStartMonthID]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Utilities",
+              "columnId": "FCProjectStartMonthID",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Utilities",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Utilities",
+              "qualifiedObjectName": "dw.fact_Projekt_Utilities"
+            }
+          }
+        },
+        {
+          "id": "FC Project Start Writability Month ID",
+          "name": "FCProjectStartWritabilityMonthID",
+          "uniqueName": "[Measures].[FCProjectStartWritabilityMonthID]",
+          "description": "",
+          "dataType": "Double",
+          "aggregateFunction": "Sum",
+          "formatString": "",
+          "visible": true,
+          "displayFolder": "",
+          "measureExpression": "",
+          "dataItem": {
+            "dataType": "Double",
+            "nullProcessing": "Automatic",
+            "source": {
+              "sourceType": "ColumnBinding",
+              "tableId": "dw_fact_Projekt_Utilities",
+              "columnId": "FCProjectStartWritabilityMonthID",
+              "dataSourceId": "INSIKT_DW",
+              "dataSourceName": "INSIKT_DW",
+              "dbSchemaName": "dw",
+              "dbTableName": "fact_Projekt_Utilities",
+              "tableType": "Table",
+              "friendlyName": "fact_Projekt_Utilities",
+              "qualifiedObjectName": "dw.fact_Projekt_Utilities"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

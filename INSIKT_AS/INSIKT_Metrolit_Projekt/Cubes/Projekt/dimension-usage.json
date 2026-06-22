@@ -1,0 +1,314 @@
+[
+  {
+    "measureGroupId": "Fact Projekt Betalplan Planning",
+    "measureGroupName": "Betalplan",
+    "dimensions": [
+      {
+        "id": "BetalplanRad",
+        "name": "BetalplanRad",
+        "type": "Regular",
+        "granularity": "Betalplan Rad ID"
+      },
+      {
+        "id": "Planeringsperiod",
+        "name": "Planeringsperiod",
+        "type": "Regular",
+        "granularity": "FiscalPeriodID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Betalplan Rad Filter",
+    "measureGroupName": "Betalplanrader filter",
+    "dimensions": [
+      {
+        "id": "BetalplanRad",
+        "name": "BetalplanRad",
+        "type": "Regular",
+        "granularity": "Betalplan Rad ID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Inköp",
+    "measureGroupName": "Fact Projekt Inköp",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Periodisering Planning",
+    "measureGroupName": "Fact Projekt Periodisering Planning",
+    "dimensions": [
+      {
+        "id": "Planeringsperiod",
+        "name": "Planeringsperiod",
+        "type": "Regular",
+        "granularity": "FiscalPeriodID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Periodisering Planning Calc",
+    "measureGroupName": "Fact Projekt Periodisering Planning Calc",
+    "dimensions": [
+      {
+        "id": "Planeringsperiod",
+        "name": "Planeringsperiod",
+        "type": "Regular",
+        "granularity": "FiscalPeriodID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Prognos Tider",
+    "measureGroupName": "Fact Projekt Prognos Tider",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Projektkalkyl Periodisering Planning",
+    "measureGroupName": "Fact Projekt Projektkalkyl Periodisering Planning",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Resultatsammanställning",
+    "measureGroupName": "Fact Projekt Resultatsammanställning",
+    "dimensions": [
+      {
+        "id": "Resultatsammanställning",
+        "name": "Resultatsammanställning",
+        "type": "Regular",
+        "granularity": "ResultatsammanställningID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Utfall",
+    "measureGroupName": "Fact Projekt Utfall",
+    "dimensions": [
+      {
+        "id": "Planeringsperiod",
+        "name": "Planeringsperiod",
+        "type": "Regular",
+        "granularity": "FiscalPeriodID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt ÄTA",
+    "measureGroupName": "Fact Projekt ÄTA",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Budget",
+    "measureGroupName": "Projekt Budget",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Projektplanering",
+    "measureGroupName": "Projektplanering",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Utilities",
+    "measureGroupName": "Utilities",
+    "dimensions": [
+      {
+        "id": "Projektplaneringsversion",
+        "name": "Projektplaneringsversion",
+        "type": "Regular",
+        "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  }
+]

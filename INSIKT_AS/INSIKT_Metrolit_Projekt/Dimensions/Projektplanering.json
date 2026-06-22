@@ -1,0 +1,259 @@
+{
+  "id": "Projektplanering",
+  "name": "Projektplanering",
+  "description": "",
+  "type": "Regular",
+  "storageMode": "Molap",
+  "unknownMember": "None",
+  "unknownMemberName": "Unknown",
+  "attributes": [
+    {
+      "id": "End Fiscal Period ID",
+      "name": "End Fiscal Period ID",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dim_PlaneringsProjekt",
+            "columnId": "EndFiscalPeriodID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_PlaneringsProjekt",
+            "tableType": "Table",
+            "friendlyName": "dim_PlaneringsProjekt",
+            "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dim_PlaneringsProjekt",
+          "columnId": "EndFiscalPeriodID",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_PlaneringsProjekt",
+          "tableType": "Table",
+          "friendlyName": "dim_PlaneringsProjekt",
+          "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "FCProjectID",
+      "name": "FCProjectID",
+      "description": "",
+      "type": "Regular",
+      "usage": "Key",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dim_PlaneringsProjekt",
+            "columnId": "FCProjectID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_PlaneringsProjekt",
+            "tableType": "Table",
+            "friendlyName": "dim_PlaneringsProjekt",
+            "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dim_PlaneringsProjekt",
+          "columnId": "Name",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_PlaneringsProjekt",
+          "tableType": "Table",
+          "friendlyName": "dim_PlaneringsProjekt",
+          "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        {
+          "relatedAttributeId": "Projekt Typ",
+          "relatedAttributeName": "Projekt Typ",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "Start Fiscal Period ID",
+          "relatedAttributeName": "Start Fiscal Period ID",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "End Fiscal Period ID",
+          "relatedAttributeName": "End Fiscal Period ID",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "Projekt Typ",
+      "name": "Projekt Typ",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dim_PlaneringsProjekt",
+            "columnId": "ProjektTyp",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_PlaneringsProjekt",
+            "tableType": "Table",
+            "friendlyName": "dim_PlaneringsProjekt",
+            "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dim_PlaneringsProjekt",
+          "columnId": "ProjektTyp",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_PlaneringsProjekt",
+          "tableType": "Table",
+          "friendlyName": "dim_PlaneringsProjekt",
+          "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "Start Fiscal Period ID",
+      "name": "Start Fiscal Period ID",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dim_PlaneringsProjekt",
+            "columnId": "StartFiscalPeriodID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_PlaneringsProjekt",
+            "tableType": "Table",
+            "friendlyName": "dim_PlaneringsProjekt",
+            "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dim_PlaneringsProjekt",
+          "columnId": "StartFiscalPeriodID",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_PlaneringsProjekt",
+          "tableType": "Table",
+          "friendlyName": "dim_PlaneringsProjekt",
+          "qualifiedObjectName": "dw.dim_PlaneringsProjekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    }
+  ],
+  "hierarchies": [
+    {
+      "id": "Hierarchy",
+      "name": "Lista",
+      "displayFolder": "",
+      "hasAll": false,
+      "allMemberName": "",
+      "visible": true,
+      "levels": [
+        {
+          "id": "FCProjectID",
+          "name": "FCProjectID",
+          "ordinal": 0,
+          "sourceAttributeId": "FCProjectID",
+          "levelType": null,
+          "hideMemberIf": "Never"
+        }
+      ]
+    }
+  ]
+}

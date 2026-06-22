@@ -1,0 +1,90 @@
+[
+  {
+    "id": "BetalplanRad",
+    "name": "BetalplanRad",
+    "sourceDimensionId": "BetalplanRad",
+    "sourceDimensionName": "BetalplanRad",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Datum",
+    "name": "Datum",
+    "sourceDimensionId": "Datum",
+    "sourceDimensionName": "Datum",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Datum Calc",
+    "name": "Datum Calc",
+    "sourceDimensionId": "Datum Calc",
+    "sourceDimensionName": "Datum Calc",
+    "visible": false,
+    "description": ""
+  },
+  {
+    "id": "INSIKTProjekt",
+    "name": "INSIKTProjekt",
+    "sourceDimensionId": "INSIKTProjekt",
+    "sourceDimensionName": "INSIKTProjekt",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Planeringsperiod",
+    "name": "Planeringsperiod",
+    "sourceDimensionId": "Planeringsperiod",
+    "sourceDimensionName": "Planeringsperiod",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Planeringsversion Calc",
+    "name": "Planeringsversion Calc",
+    "sourceDimensionId": "Planeringsversion Calc",
+    "sourceDimensionName": "Planeringsversion Calc",
+    "visible": false,
+    "description": ""
+  },
+  {
+    "id": "Projekt",
+    "name": "Projekt",
+    "sourceDimensionId": "Projekt",
+    "sourceDimensionName": "Projekt",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Projektkonto",
+    "name": "Projektkonto",
+    "sourceDimensionId": "Projektkonto",
+    "sourceDimensionName": "Projektkonto",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Projektplanering",
+    "name": "Projektplanering",
+    "sourceDimensionId": "Projektplanering",
+    "sourceDimensionName": "Projektplanering",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Projektplaneringsversion",
+    "name": "Projektplaneringsversion",
+    "sourceDimensionId": "Projektplaneringsversion",
+    "sourceDimensionName": "Projektplaneringsversion",
+    "visible": true,
+    "description": ""
+  },
+  {
+    "id": "Resultatsammanställning",
+    "name": "Resultatsammanställning",
+    "sourceDimensionId": "Resultatsammanställning",
+    "sourceDimensionName": "Resultatsammanställning",
+    "visible": true,
+    "description": ""
+  }
+]

@@ -1,0 +1,208 @@
+{
+  "id": "Planeringsperiod",
+  "name": "Planeringsperiod",
+  "description": "",
+  "type": "Time",
+  "storageMode": "Molap",
+  "unknownMember": "None",
+  "unknownMemberName": "Unknown",
+  "attributes": [
+    {
+      "id": "Fiscal Period ID",
+      "name": "FiscalPeriodID",
+      "description": "",
+      "type": "Months",
+      "usage": "Key",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Key",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_Planeringsperiod_Projekt",
+            "columnId": "FiscalPeriodID",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_Planeringsperiod_Projekt",
+            "tableType": "View",
+            "friendlyName": "dim_Planeringsperiod_Projekt",
+            "qualifiedObjectName": "dw.dim_Planeringsperiod_Projekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_Planeringsperiod_Projekt",
+          "columnId": "MonthNameWithYear",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_Planeringsperiod_Projekt",
+          "tableType": "View",
+          "friendlyName": "dim_Planeringsperiod_Projekt",
+          "qualifiedObjectName": "dw.dim_Planeringsperiod_Projekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        {
+          "relatedAttributeId": "Passerad Månad",
+          "relatedAttributeName": "Passerad Månad",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        },
+        {
+          "relatedAttributeId": "Year",
+          "relatedAttributeName": "Year",
+          "relationshipType": "Flexible",
+          "cardinality": "Many",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "Passerad Månad",
+      "name": "Passerad Månad",
+      "description": "",
+      "type": "Regular",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": false,
+      "attributeHierarchyVisible": false,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_Planeringsperiod_Projekt",
+            "columnId": "PasseradMånad",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_Planeringsperiod_Projekt",
+            "tableType": "View",
+            "friendlyName": "dim_Planeringsperiod_Projekt",
+            "qualifiedObjectName": "dw.dim_Planeringsperiod_Projekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_Planeringsperiod_Projekt",
+          "columnId": "PasseradMånad",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_Planeringsperiod_Projekt",
+          "tableType": "View",
+          "friendlyName": "dim_Planeringsperiod_Projekt",
+          "qualifiedObjectName": "dw.dim_Planeringsperiod_Projekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    },
+    {
+      "id": "Year",
+      "name": "Year",
+      "description": "",
+      "type": "Years",
+      "usage": "Regular",
+      "isKey": false,
+      "isAggregatable": true,
+      "attributeHierarchyEnabled": true,
+      "attributeHierarchyVisible": true,
+      "orderBy": "Name",
+      "orderByAttributeId": "",
+      "nullProcessing": "Automatic",
+      "keyColumns": [
+        {
+          "dataType": "Integer",
+          "nullProcessing": "Automatic",
+          "source": {
+            "sourceType": "ColumnBinding",
+            "tableId": "dw_dim_Planeringsperiod_Projekt",
+            "columnId": "Year",
+            "dataSourceId": "INSIKT_DW",
+            "dataSourceName": "INSIKT_DW",
+            "dbSchemaName": "dw",
+            "dbTableName": "dim_Planeringsperiod_Projekt",
+            "tableType": "View",
+            "friendlyName": "dim_Planeringsperiod_Projekt",
+            "qualifiedObjectName": "dw.dim_Planeringsperiod_Projekt"
+          }
+        }
+      ],
+      "nameColumn": {
+        "dataType": "WChar",
+        "nullProcessing": "Automatic",
+        "source": {
+          "sourceType": "ColumnBinding",
+          "tableId": "dw_dim_Planeringsperiod_Projekt",
+          "columnId": "Year",
+          "dataSourceId": "INSIKT_DW",
+          "dataSourceName": "INSIKT_DW",
+          "dbSchemaName": "dw",
+          "dbTableName": "dim_Planeringsperiod_Projekt",
+          "tableType": "View",
+          "friendlyName": "dim_Planeringsperiod_Projekt",
+          "qualifiedObjectName": "dw.dim_Planeringsperiod_Projekt"
+        }
+      },
+      "valueColumn": null,
+      "attributeRelationships": [
+        
+      ]
+    }
+  ],
+  "hierarchies": [
+    {
+      "id": "Hierarchy",
+      "name": "År - Månad",
+      "displayFolder": "",
+      "hasAll": false,
+      "allMemberName": "Total",
+      "visible": true,
+      "levels": [
+        {
+          "id": "FiscalPeriodID",
+          "name": "Månad",
+          "ordinal": 0,
+          "sourceAttributeId": "Fiscal Period ID",
+          "levelType": null,
+          "hideMemberIf": "Never"
+        },
+        {
+          "id": "Year",
+          "name": "År",
+          "ordinal": 0,
+          "sourceAttributeId": "Year",
+          "levelType": null,
+          "hideMemberIf": "Never"
+        }
+      ]
+    }
+  ]
+}

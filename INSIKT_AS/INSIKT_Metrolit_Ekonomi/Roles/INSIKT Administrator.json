@@ -1,0 +1,20 @@
+{
+  "id": "INSIKT Administrator",
+  "name": "INSIKT Administrator",
+  "description": "",
+  "members": [
+    "BC\\INSIKT Konsult - Metrolit"
+  ],
+  "externalMembers": [
+    
+  ],
+  "permissions": {
+    "database": {
+      "read": "None",
+      "write": "None",
+      "process": false,
+      "readDefinition": "None",
+      "administer": true
+    }
+  }
+}
