@@ -54,7 +54,7 @@ begin try
 		--where FakturaunderlagtypID = 3
 		--group by fk.FCObjectID,fk.FCProjectID
 
-
+	drop table if exists #FCObject_ÄTA
 	create table #FCObject_ÄTA
 	(
 		[ID] int
@@ -121,7 +121,7 @@ begin try
 			,[FCVersionID] = ÄTA.[FCVersionID]
 			,[Property_Nettosumma] = 0
 			,[Property_Debiterbart_belopp] = 0
-			,[Property_Kvar_att_fakturera] = 0
+			,[Property_Kvar_att_fakturera] = ÄTA.Property_Avtalat - ISNULL(ÄTA.Property_Fakturerat,0)   --Tillagt MBAB-175
 		from
 			[insikt].[FCObject_ÄTA] ÄTA
 		where
@@ -167,7 +167,8 @@ begin try
 				inner join [insikt].[FCObject_ÄTA_rader] ÄTARader on
 					ÄTARader.[Property_ÄTA] = ÄTA.[ID]	   
 		where 
-			ISNULL(ÄTARader.[IsDeleted], 0) = 0
+			ISNULL(ÄTA.[IsDeleted], 0) = 0 -- MBAB-197
+			and ISNULL(ÄTARader.[IsDeleted], 0) = 0
 			and ÄTARader.[Property_ÄTA] is not null
 		group by
 			ÄTA.[ID]
@@ -186,7 +187,8 @@ begin try
 			,[FCVersionID] = ÄTA.[FCVersionID]
 			,[Property_Nettosumma] = 0
 			,[Property_Debiterbart_belopp] = 0
-			,[Property_Kvar_att_fakturera] = 0
+			,[Property_Kvar_att_fakturera] = ÄTA.Property_Avtalat - ISNULL(ÄTA.Property_Fakturerat,0)   --Tillagt MBAB-175
+		-- select *
 		from
 			[insikt].[FCObject_ÄTA] ÄTA
 		where
@@ -199,11 +201,14 @@ begin try
 					ÄTARader.[Property_ÄTA] = ÄTA.[ID]
 					and ISNULL(ÄTARader.[IsDeleted], 0) = 0
 			)
+			and ISNULL(ÄTA.[IsDeleted], 0) = 0 -- MBAB-197
 
 	end
 
+	-- select * from #FCObject_ÄTA where ID = 289
 
-	select 
+
+	select
 			[ID] = ÄTA.[ID]
 			,[FCObjectID] = ÄTA.[FCObjectID]
 			,[FCProjectID] = ÄTA.[FCProjectID]
@@ -237,6 +242,7 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+
 
 
 GO
