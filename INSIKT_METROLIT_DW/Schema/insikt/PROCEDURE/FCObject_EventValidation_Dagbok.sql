@@ -107,8 +107,29 @@ begin try
 
 		end
 
+     
+
 		if @EventName = 'FCObject_Updating'
 		begin
+
+            if exists 
+			(
+				select 1
+				from [insikt].[FCObject_Dagbok]
+				where 
+                    (
+                        [ID] <> @ID
+                        or @ID is null
+                    )
+                    and [FCProjectID] =  @ElementKey
+                    and [Property_Datum] = @Datum
+			)
+			begin
+				select
+					@Status = -1
+					,@Message = 'Datumet du försöker skapa finns redan upplagt (Den kan vara avaktiverad)'
+
+			end
 
 			if @Kopiera_från_fg_dag = 1 and ISNULL(@Old_Kopiera_från_fg_dag, 0) = 0
 			begin
@@ -201,25 +222,23 @@ begin try
 	
     end
 	
-		if @EventName = 'FCObject_Updated'
+        if @EventName = 'FCObject_Inserted'
 		begin
 
-			if ISNULL(@Kopiera_från_fg_dag, 0) = 1 and ISNULL(@Old_Kopiera_från_fg_dag, 0) = 0
-			begin
-				
-				exec [dbo].[ETL_FCObject_Dagbok_KopieraFrånFöregåendeDag]
-					@ObjectReferenceID = @ID
+            if exists (
+                select 
+                    1
+                from 
+                    #objectPropertyValues 
+                where 
+                    FCObjectPropertyID = 438 -- Kopiera Dag
+                    and HasChanged = 1
+            )
+            begin
+                exec [dbo].[ETL_FCObject_Dagbok_KopieraFrånFöregåendeDag]
+                    @ObjectReferenceID = @ID
+            end
 
-				update dagbok
-				set [Property_Kopiera_från_fg_dag] = 0
-				from [insikt].[FCObject_Dagbok] dagbok
-				where
-					[ID] = @ID
-			end
-		end
-
-		if @EventName = 'FCObject_Inserted'
-		begin
 
 			if ISNULL(@Kopiera_från_fg_dag, 0) = 1
 			begin
@@ -236,6 +255,40 @@ begin try
 			end
 
 		end
+
+
+		if @EventName = 'FCObject_Updated'
+		begin
+            
+            if exists (
+                select 
+                    1
+                from 
+                    #objectPropertyValues 
+                where 
+                    FCObjectPropertyID = 438 -- Kopiera Dag
+                    and HasChanged = 1
+            )
+            begin
+                exec [dbo].[ETL_FCObject_Dagbok_KopieraFrånFöregåendeDag]
+                    @ObjectReferenceID = @ID
+            end
+
+			if ISNULL(@Kopiera_från_fg_dag, 0) = 1 and ISNULL(@Old_Kopiera_från_fg_dag, 0) = 0
+			begin
+				
+				exec [dbo].[ETL_FCObject_Dagbok_KopieraFrånFöregåendeDag]
+					@ObjectReferenceID = @ID
+
+				update dagbok
+				set [Property_Kopiera_från_fg_dag] = 0
+				from [insikt].[FCObject_Dagbok] dagbok
+				where
+					[ID] = @ID
+			end
+		end
+
+		
 	
     end
       
