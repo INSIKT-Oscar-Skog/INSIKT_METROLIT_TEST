@@ -56,6 +56,7 @@ CREATE TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_ROT](
 	[Property_Arbetskostnad_Totalt_Arbetade_Timmar_Exkl_Moms] [decimal](28, 8) NULL,
 	[Property_Matrialkostnad_Totalt_Exkl_Moms] [decimal](28, 8) NULL,
 	[Property_Andel1] [decimal](28, 8) NULL,
+	[Property_Avstämningsbelopp] [decimal](28, 8) NULL,
  CONSTRAINT [PK_FCObject_Fakturaunderlag_Underlag_ROT] PRIMARY KEY NONCLUSTERED 
 (
 	[ID] ASC
@@ -109,4 +110,8 @@ GO
 ALTER TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_ROT] ADD  CONSTRAINT [DF_ROT_MK_VVS]  DEFAULT ((0)) FOR [Property_Matrialkostnad_VVS]
 GO
 ALTER TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_ROT] ADD  CONSTRAINT [DF_ROT_ÖK_VVS]  DEFAULT ((0)) FOR [Property_Övrig_Kostnad]
+GO
+ALTER TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_ROT] ADD  CONSTRAINT [DF_ROT_Kontroll]  DEFAULT ((0)) FOR [Property_Kontroll]
+GO
+ALTER TABLE [insikt].[FCObject_Fakturaunderlag_Underlag_ROT] ADD  CONSTRAINT [DF_ROT_Avstämningsbelopp]  DEFAULT ((0)) FOR [Property_Avstämningsbelopp]
 GO

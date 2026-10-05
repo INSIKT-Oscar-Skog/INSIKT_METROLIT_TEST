@@ -119,6 +119,34 @@ begin try
             -- Chaging
             --
             print 'FCObject is about to be changed (or created)'
+
+            if exists
+            (
+                select 1
+                from
+                (
+                    values
+                        (298, 347), -- Bygg platssättning
+                        (300, 348), -- El
+                        (302, 349), -- Glas/Plåt
+                        (304, 350), -- Mark/Dränering
+                        (306, 351), -- Murning
+                        (308, 352), -- Målning/Tapetsering
+                        (310, 353) -- VVS
+                ) as PropertyPair (TimprisPropertyID, MaterialkostnadPropertyID)
+                left join #objectPropertyValues as Timpris
+                    on Timpris.FCObjectPropertyID = PropertyPair.TimprisPropertyID
+                left join #objectPropertyValues as Arbetskostnad
+                    on Arbetskostnad.FCObjectPropertyID = PropertyPair.MaterialkostnadPropertyID
+                where
+                    (Timpris.ValueNumeric IS NULL AND Arbetskostnad.ValueNumeric IS NOT NULL)
+                    or
+                    (Timpris.ValueNumeric IS NOT NULL AND Arbetskostnad.ValueNumeric IS NULL)
+            )
+            begin
+                set @Status = -1
+                set @Message = 'Värde finns för antingen timmar eller arbetskostnad, men saknas för den andra.'
+            end
  
         end
     else if @EventName like '%ed'
@@ -127,24 +155,6 @@ begin try
             -- Changed
             --
             print 'FCObject is changed (or created)'
-
-			--update t
-			--	set		[Property_Arbetskostnad_Totalt_Arbetade_Timmar] =
-			--			isnull(Property_Timpris_Bygg,0) *	isnull(Property_Timmar_Bygg_Platssättning,0)
-			--		+	isnull(Property_Timpris_El,0)   *	isnull(Property_Timmar_El,0)
-			--		+	isnull(Property_Timpris_GlasPlåt,0) * isnull(Property_Timmar_Glas_Plåt,0)
-			--		+	isnull(Property_Timpris_MarkDränering,0) * isnull(Property_Timmar_Mark_Dränering,0)
-			--		+   isnull(Property_Timpris_Murning,0)  * isnull(Property_Timmar_Murning,0)
-			--		+   isnull(Property_Timpris_MålningTapetsering,0) * isnull(Property_Timmar_Målning_Tapetsering,0)
-			--		+   isnull(Property_Timpris_VVS,0) * isnull(Property_Timmar_VVS,0)
-			--from
-            --    insikt.FCObject_Fakturaunderlag_Underlag_ROT t
-            --where 
-            --    t.FCObjectID = @FCObjectID
-
-
-
-
 
 			update t
 				set		[Property_Arbetskostnad_Totalt_Arbetade_Timmar] =
@@ -234,6 +244,9 @@ begin try
                     +isnull(t.[Property_Matrialkostnad_VVS],(0))
                     +isnull(t.[Property_Övrig_Kostnad],(0))
                     +isnull(t.[Property_Arbetskostnad_Totalt_Arbetade_Timmar],(0)))))
+                ,[Property_Avstämningsbelopp] = 
+                    (isnull(t.[Property_Fakturans_bruttobelopp],(0))
+                    -(isnull(t.[Property_Arbetskostnad_Totalt_Arbetade_Timmar],(0))*isnull(t.[Property_Rotavdrag],(0))))
 				-- select * 
             from 
                 insikt.FCObject_Fakturaunderlag_Underlag_ROT t
