@@ -19,14 +19,14 @@ CREATE procedure [insikt].[DTD_FCObject_Kostnader] (
             ,[Arvode] = [kostnader].[Property_Arvode]
             ,[Belopp] = [kostnader].[Property_Belopp]
             ,[KontoID] = [konto].[DisplayName]
-            ,[Faktura] = iif(exists(select 1 from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+            ,[Faktura] = iif(exists(select 1 from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 									da.docGuid = dc.ID
 					  where
 							da.index2 =  + SUBSTRING(kostnader.Property_Referensnyckel, CHARINDEX(':',kostnader.Property_Referensnyckel)+1,len(kostnader.Property_Referensnyckel))
 							and da.status = 'N')
-							,('select dc.FileContent from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+							,('select dc.FileContent from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 									da.docGuid = dc.ID
 					  where
 							da.index2 = ''' + SUBSTRING(kostnader.Property_Referensnyckel, CHARINDEX(':',kostnader.Property_Referensnyckel)+1,len(kostnader.Property_Referensnyckel)) + ''''

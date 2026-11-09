@@ -2,7 +2,8 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-create procedure [insikt].[OnCubeUpdated_WaitFor_IncUpdate]
+
+CREATE procedure [insikt].[OnCubeUpdated_WaitFor_IncUpdate]
 ( 
     @EventID varchar(4000)
     ,@FCTypeID int
@@ -129,6 +130,7 @@ begin try
 						tq.EventID = e.EventID
 			where
 				e.EventID = @EventIDInt
+				and e.IsDisabled = 0
   
           
 			if @EventTriggerTypeID is null
@@ -186,4 +188,5 @@ begin catch
         ,Message = isnull(error_message(), 'Error in ' + @ProcName)
   
 end catch
+
 GO

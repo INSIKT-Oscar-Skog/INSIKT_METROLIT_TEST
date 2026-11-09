@@ -1,0 +1,12 @@
+[
+  {
+    "SA_SourceSystemID": 1,
+    "Description": "Hogia",
+    "LinkedServer": ".",
+    "Database": "INSIKT_METROLIT_Hogia",
+    "TablePrefix": null,
+    "TargetSchema": "Hogia",
+    "CompanyCode": "1",
+    "SourceSystemProviderID": 1
+  }
+]

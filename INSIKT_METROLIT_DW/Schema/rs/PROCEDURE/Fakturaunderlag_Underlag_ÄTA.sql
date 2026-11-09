@@ -64,7 +64,7 @@ begin try
       --      ätarader.[Property_ÄTA] = äta.[ID]
     --   left join [dw].[dim_Resultatkonto_Projekt] konto on 
     --       konto.[KontoID] = ätarader.[Property_Konto]
-	--	left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv on
+	--	left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv on
 	--		ppv.ValueString = ÄTArader.[Property_Kategori]
 	--		and ppv.FCObjectPropertyID = 277 --Kategori
     where

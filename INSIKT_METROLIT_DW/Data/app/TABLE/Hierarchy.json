@@ -1,0 +1,86 @@
+[
+  {
+    "HierarchyID": 1,
+    "Name": "Balanskonto",
+    "Caption": "Balanskonto",
+    "Description": "Konto - Lista och hierarki"
+  },
+  {
+    "HierarchyID": 2,
+    "Name": "Resultatkonto",
+    "Caption": "Resultatkonto",
+    "Description": "Konto - Lista och hierarki"
+  },
+  {
+    "HierarchyID": 3,
+    "Name": "Avdelning",
+    "Caption": "Avdelning",
+    "Description": "Avdelning - Lista och hierarki"
+  },
+  {
+    "HierarchyID": 4,
+    "Name": "Projekt",
+    "Caption": "Projekt",
+    "Description": "Projekt - Lista och hierarki"
+  },
+  {
+    "HierarchyID": 5,
+    "Name": "Organisation",
+    "Caption": "Organisation",
+    "Description": "Organisation"
+  },
+  {
+    "HierarchyID": 6,
+    "Name": "Kontoplan",
+    "Caption": "Kontoplan",
+    "Description": ""
+  },
+  {
+    "HierarchyID": 7,
+    "Name": "Resultatkonto -Projekt",
+    "Caption": "Resultatkonto -Projekt",
+    "Description": "Kontoplan för projekt"
+  },
+  {
+    "HierarchyID": 8,
+    "Name": "Resultatkonto_Projekt",
+    "Caption": "Resultatkonto_Projekt",
+    "Description": "Enligt kontoplan produktion"
+  },
+  {
+    "HierarchyID": 9,
+    "Name": "Bolag",
+    "Caption": "Bolag",
+    "Description": ""
+  },
+  {
+    "HierarchyID": 10,
+    "Name": "Kundfaktura",
+    "Caption": "Kundfaktura",
+    "Description": ""
+  },
+  {
+    "HierarchyID": 11,
+    "Name": "Leverantörfaktura",
+    "Caption": "Leverantörfaktura",
+    "Description": ""
+  },
+  {
+    "HierarchyID": 12,
+    "Name": "Fakturastatus",
+    "Caption": "Fakturastatus",
+    "Description": ""
+  },
+  {
+    "HierarchyID": 13,
+    "Name": "Anställd",
+    "Caption": "Anställd",
+    "Description": ""
+  },
+  {
+    "HierarchyID": 14,
+    "Name": "Resultatsammanställning",
+    "Caption": "Resultatsammanställning",
+    "Description": ""
+  }
+]

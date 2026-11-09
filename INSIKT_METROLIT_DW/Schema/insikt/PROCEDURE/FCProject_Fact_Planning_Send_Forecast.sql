@@ -33,6 +33,8 @@ begin try
 
 
 
+	
+	
 		
 
 		/*Vi sätter deleteflag = 1 här på projektet som vi laddar in en ny kalkyl på
@@ -59,16 +61,16 @@ begin try
 				fcpSource.ProjektID = fcp.ProjektID
 		where
 			fcp.FCProjectID = @FCProjectID
-		
+
 		update sf
 		set sf.deleteFlag = 1
 			,sf.SA_SendStatusID = 0
 		from
-		[INSIKT_METROLIT_SA].unit4.Send_Forecasts sf
+	 [INSIKT_METROLIT_SA].unit4.Send_Forecasts sf
 			inner join #combo c on
 				c.HuvudprojectCode = sf.dim2
 				and c.ProjektCode = sf.dim4
-		
+
 		
 
 
@@ -176,8 +178,6 @@ begin try
 
 		*/
 
-		--select * into insikt.FCProject_SendForecast_raiseDevTjohej from #send_forecast_sync
-
 
 			--select * from #send_forecast_sync
 			--select * from [INSIKT_METROLIT_SA].[unit4].[Send_Forecasts_Response]
@@ -188,6 +188,7 @@ begin try
 				,@TargetTable = '[INSIKT_METROLIT_SA].[unit4].[Send_Forecasts]'
 				,@JoinColumns = 'SA_SendSourceID,transactionId'
 				,@DeleteMode = 3
+		
 
 
 		

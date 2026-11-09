@@ -12,10 +12,10 @@ as
         ,CreatedDate = fcp.CreatedDate
         ,ModifiedDate = fcp.ModifiedDate
     from
-        INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess fcp
-            left join INSIKT_METROLIT_SYS.dbo.fcprojectcalcstep fcs on 
+        [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess fcp
+            left join [INSIKT_METROLIT_SYS].dbo.fcprojectcalcstep fcs on 
                 fcp.currentstepid = fcs.id
-            left join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepType fcst on 
+            left join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepType fcst on 
                 fcs.FCProjectCalcStepTypeID = fcst.id
 
 GO

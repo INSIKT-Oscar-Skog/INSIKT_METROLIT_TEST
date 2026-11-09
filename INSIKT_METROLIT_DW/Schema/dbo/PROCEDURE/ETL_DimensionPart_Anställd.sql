@@ -35,10 +35,11 @@ begin try
 		,[Name] = [src].[nameInformation_firstName] + ' ' + [src].[nameInformation_surname]
 		,[DisplayName] = [src].[nameInformation_firstName] + ' ' + [src].[nameInformation_surname]
 		,[AnställningsTyp] = [src].[personnelType]
+		,[Status] = [src].[status]
 	INTO #DimensionPart
 	-- select *
 	FROM
-		[INSIKT_METROLIT_SA].[unit4].[Employees] AS [src]
+	 [INSIKT_METROLIT_SA].[unit4].[Employees] AS [src]
 		where src.companyId = '34'
 		
 	exec [app].[SyncDimensionPart]

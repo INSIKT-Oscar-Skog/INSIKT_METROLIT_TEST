@@ -121,6 +121,16 @@
               "EventOrder": 10,
               "EventPrio": 1,
               "IsDisabled": false
+            },
+            {
+              "EventID": 64,
+              "JobID": 1,
+              "Name": "Triggar procedur för omladdning av prognos för Analys",
+              "EventTriggerTypeID": "TriggerOnEvent",
+              "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Prognos_Huvudprojekt]",
+              "EventOrder": 20,
+              "EventPrio": 1,
+              "IsDisabled": false
             }
           ]
         },
@@ -388,6 +398,16 @@
               "EventTriggerTypeID": "TriggerOnEvent",
               "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Analysis]",
               "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            },
+            {
+              "EventID": 64,
+              "JobID": 1,
+              "Name": "Triggar procedur för omladdning av prognos för Analys",
+              "EventTriggerTypeID": "TriggerOnEvent",
+              "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Prognos_Huvudprojekt]",
+              "EventOrder": 20,
               "EventPrio": 1,
               "IsDisabled": false
             }
@@ -678,6 +698,16 @@
               "EventOrder": 10,
               "EventPrio": 1,
               "IsDisabled": false
+            },
+            {
+              "EventID": 64,
+              "JobID": 1,
+              "Name": "Triggar procedur för omladdning av prognos för Analys",
+              "EventTriggerTypeID": "TriggerOnEvent",
+              "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Prognos_Huvudprojekt]",
+              "EventOrder": 20,
+              "EventPrio": 1,
+              "IsDisabled": false
             }
           ]
         },
@@ -729,6 +759,16 @@
               "EventTriggerTypeID": "TriggerOnEvent",
               "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Resultatsammanställning]",
               "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            },
+            {
+              "EventID": 64,
+              "JobID": 1,
+              "Name": "Triggar procedur för omladdning av prognos för Analys",
+              "EventTriggerTypeID": "TriggerOnEvent",
+              "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Prognos_Huvudprojekt]",
+              "EventOrder": 20,
               "EventPrio": 1,
               "IsDisabled": false
             }
@@ -784,7 +824,16 @@
             
           ],
           "TriggersEvent": [
-            
+            {
+              "EventID": 64,
+              "JobID": 1,
+              "Name": "Triggar procedur för omladdning av prognos för Analys",
+              "EventTriggerTypeID": "TriggerOnEvent",
+              "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Prognos_Huvudprojekt]",
+              "EventOrder": 20,
+              "EventPrio": 1,
+              "IsDisabled": false
+            }
           ]
         },
         {
@@ -933,17 +982,27 @@
         {
           "EventID": 65,
           "JobID": 1,
-          "Name": "Räkna om Betalplan",
-          "Description": "Relaterade projektegenskaper ändrade",
+          "Name": "Projektanalys: Processning av mätvärden för prognosfliken",
           "EventTriggerTypeID": "RowsExists",
-          "TriggerTable": "[dbo].[FCProject_TriggerIncUpdateEvent_ProcessAdd_Betalplan]",
-          "TriggerIdColumnName": "ID",
-          "CalculateProcedure": "[dbo].[ETL_Fakturaunderlag_Betalplan]",
+          "TriggerTable": "[dw].[fact_Projekt_Prognos_Huvudprojekt_FactCDC]",
+          "TriggerIdColumnName": "CDC_ID",
           "EventOrder": 10,
           "EventPrio": 1,
           "IsDisabled": false,
           "ProcessEvents": [
-            
+            {
+              "EventID": 65,
+              "Name": "Processa fact projekt prognos huvudprojekt",
+              "Description": "Processa fact projekt prognos huvudprojekt",
+              "LinkedServer": "INSIKT_METROLIT_AS",
+              "CubeDatabaseID": "INSIKT_METROLIT_Projekt",
+              "DataSourceID": "INSIKT_DW",
+              "CubeID": "Projektanalys",
+              "MeasureGroupID": "Fact Projekt Prognos Huvudprojekt",
+              "PartitionID": "Fact Projekt Prognos Huvudprojekt",
+              "ProcessOrder": 10,
+              "IsDisabled": false
+            }
           ],
           "TriggeredByEvent": [
             
@@ -953,12 +1012,12 @@
           ]
         },
         {
-          "EventID": 67,
+          "EventID": 66,
           "JobID": 1,
           "Name": "Räkna om JusteradProjektKalkyl \/ Budget",
           "Description": "Räkna om när projektegenskap timpris ändrats",
           "EventTriggerTypeID": "RowsExists",
-          "TriggerTable": "[dbo].[TriggerEvent_FCProject_JusteradProjektKalkyl]",
+          "TriggerTable": "[dbo].[FCProject_TriggerIncUpdateEvent_JusteradProjektKalkyl]",
           "TriggerIdColumnName": "ID",
           "CalculateProcedure": "[dbo].[ETL_FCObject_JusteradProjektKalkyl]",
           "EventOrder": 10,
@@ -975,7 +1034,7 @@
           ]
         },
         {
-          "EventID": 69,
+          "EventID": 67,
           "JobID": 1,
           "Name": "Förändringar i Prognos Tider (Projekt)",
           "Description": "Nya rader i FactCDC-tabellen [dw].[fact_Projekt_Prognos_Tider_FactCDC]",
@@ -987,7 +1046,7 @@
           "IsDisabled": false,
           "ProcessEvents": [
             {
-              "EventID": 69,
+              "EventID": 67,
               "Name": "Processa Prognos Tider",
               "Description": "Processa Prognos Tider i projektkuben",
               "LinkedServer": "INSIKT_METROLIT_AS",
@@ -1008,7 +1067,7 @@
           ]
         },
         {
-          "EventID": 70,
+          "EventID": 68,
           "JobID": 1,
           "Name": "Trigga procedur för räkna ut arvode i kostnader",
           "Description": "Nya rader i triggervyn [dbo].[FCProject_TriggerIncUpdateEvent_Kostnader]",
@@ -1030,12 +1089,12 @@
           ]
         },
         {
-          "EventID": 71,
+          "EventID": 69,
           "JobID": 1,
           "Name": "Trigga procedur för uträkning av kontraksumma till huvudprojekt",
           "Description": "Trigga procedur för uträkning av kontraksumma till huvudprojekt",
           "EventTriggerTypeID": "RowsExists",
-          "TriggerTable": "[dbo].[TriggerEvent_FCProject_Kontaktssumma]",
+          "TriggerTable": "[dbo].[TriggerEvent_FCProject_Kontraktssumma]",
           "TriggerIdColumnName": "ID",
           "CalculateProcedure": "[dbo].[ETL_ParentFCProject_Kontraktsumma]",
           "EventOrder": 10,
@@ -1057,7 +1116,7 @@
           "Name": "Kontomappning i budget",
           "Description": "Nya rader till fact_projekt_budget",
           "EventTriggerTypeID": "RowsExists",
-          "TriggerTable": "[dbo].[FCProject_TriggerIncUpdateEvent_JusteradProjektKalkyl]",
+          "TriggerTable": "[dbo].[FCProject_TriggerIncUpdateEvent_ProcessAdd_Budget]",
           "TriggerIdColumnName": "ID",
           "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Budget]",
           "EventOrder": 20,
@@ -1371,6 +1430,83 @@
               "EventTriggerTypeID": "IncUpdate",
               "TriggerTable": "[dw].[fact_Projekt_Betalplan_Planning]",
               "TriggerIdColumnName": "ID",
+              "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            }
+          ],
+          "TriggersEvent": [
+            
+          ]
+        },
+        {
+          "EventID": 64,
+          "JobID": 1,
+          "Name": "Triggar procedur för omladdning av prognos för Analys",
+          "EventTriggerTypeID": "TriggerOnEvent",
+          "CalculateProcedure": "[dbo].[ETL_Fact_Projekt_Prognos_Huvudprojekt]",
+          "EventOrder": 20,
+          "EventPrio": 1,
+          "IsDisabled": false,
+          "ProcessEvents": [
+            
+          ],
+          "TriggeredByEvent": [
+            {
+              "EventID": 4,
+              "JobID": 1,
+              "EventName": "Förändringar i utfall (Projekt)",
+              "EventDescription": "Nya rader i FactCDC-tabellen [dw].[fact_Projekt_Utfall_FactCDC]",
+              "EventTriggerTypeID": "RowsExists",
+              "TriggerTable": "[dw].[fact_Projekt_Utfall_FactCDC]",
+              "TriggerIdColumnName": "CDC_ID",
+              "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            },
+            {
+              "EventID": 8,
+              "JobID": 1,
+              "EventName": "Förändringar i kalkylen (Projekt)",
+              "EventDescription": "Nya rader i tabellen [dw].[fact_Projekt_Planning] med IncUpdate = 1",
+              "EventTriggerTypeID": "IncUpdate",
+              "TriggerTable": "[dw].[fact_Projekt_Planning]",
+              "TriggerIdColumnName": "ID",
+              "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            },
+            {
+              "EventID": 21,
+              "JobID": 1,
+              "EventName": "Förändring i Justera budget (projekt)",
+              "EventDescription": "Processa nya rader i fact_projekt_budget (fact cdc)",
+              "EventTriggerTypeID": "RowsExists",
+              "TriggerTable": "[dw].[fact_Projekt_Budget_FactCDC]",
+              "TriggerIdColumnName": "CDC_ID",
+              "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            },
+            {
+              "EventID": 22,
+              "JobID": 1,
+              "EventName": "Förändring i ÄTA Be",
+              "EventDescription": "Processa nya rader i fact projekt ÄTA",
+              "EventTriggerTypeID": "RowsExists",
+              "TriggerTable": "[dw].[fact_Projekt_ÄTA_FactCDC]",
+              "TriggerIdColumnName": "CDC_ID",
+              "EventOrder": 10,
+              "EventPrio": 1,
+              "IsDisabled": false
+            },
+            {
+              "EventID": 26,
+              "JobID": 1,
+              "EventName": "Förändringar i inköp",
+              "EventTriggerTypeID": "RowsExists",
+              "TriggerTable": "[dw].[fact_Projekt_Inköp_FactCDC]",
+              "TriggerIdColumnName": "CDC_ID",
               "EventOrder": 10,
               "EventPrio": 1,
               "IsDisabled": false

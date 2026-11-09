@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[HandleProcError]
 (
 	@EventIDStack varbinary(max) = null output
@@ -10,7 +11,7 @@ CREATE procedure [app].[HandleProcError]
 	
 	
 	,@ETLID int = null
-	
+	,@ErrorData nvarchar(max) = null
 )
 as
 
@@ -26,36 +27,22 @@ set @ErrorLogCount = 0
 
 
 
-if @EventIDStack is null and @ProcName is null
+if @EventIDStack is null and @ProcName is null and @ParentEventID is null
 	begin
 		exec app.LogError			
-		raiserror('Either @LogIDStack or @ProcName must have a value to be able to handle errors.', 16,10)
+		raiserror('Either @LogIDStack, @ParentEventID or @ProcName must have a value to be able to handle errors.', 16,10)
 		return
 	end
+
 	
 --
 -- A transaction might be active but in that case it was not started by this procedure.						
 --
 declare @EventLogID int
-
 if @EventIDStack is null
 	begin
-		select
-			@EventLogID = max(ID)
-		from
-			app.EventLog with(nolock)
-		where
-			EventObject = @ProcName	
-			and (@ETLID is null or @ETLID = ETLID)
-			and EventStop is null
-			
-		while @EventLogID is not null
+		if @ParentEventID is null
 			begin
-				exec LogEventError
-					@ETLID = @ETLID
-					,@EventLogID = @EventLogID					
-					,@ErrorProcedure = @ProcName
-					
 				select
 					@EventLogID = max(ID)
 				from
@@ -64,8 +51,39 @@ if @EventIDStack is null
 					EventObject = @ProcName	
 					and (@ETLID is null or @ETLID = ETLID)
 					and EventStop is null
-					and ID < @EventLogID
+			
+				while @EventLogID is not null
+					begin
+						exec LogEventError
+							@ETLID = @ETLID
+							,@EventLogID = @EventLogID					
+							,@ErrorProcedure = @ProcName
+							,@ErrorData = @ErrorData
+					
+						select
+							@EventLogID = max(ID)
+						from
+							app.EventLog with(nolock)
+						where
+							EventObject = @ProcName	
+							and (@ETLID is null or @ETLID = ETLID)
+							and EventStop is null
+							and ID < @EventLogID
 				
+						set @ErrorLogCount = @ErrorLogCount + 1
+					end
+			end
+		else
+			begin
+				-- ParentID without @EventIDStack
+				-- Log error to ParentID				
+				exec app.LogEventError
+					@ETLID = @ETLID
+					,@EventLogID = @ParentEventID
+					,@LogEventStop = 0
+					,@ErrorProcedure = @ProcName
+					,@ErrorData = @ErrorData
+
 				set @ErrorLogCount = @ErrorLogCount + 1
 			end
 	end
@@ -95,7 +113,7 @@ else
 					@ETLID = @ETLID
 					,@EventLogID = @EventLogID
 					,@ErrorProcedure = @ProcName
-					
+					,@ErrorData = @ErrorData
 				select
 					@EventLogID = max(s.Value)
 				from
@@ -124,4 +142,5 @@ if @ErrorLogCount = 0
 		exec app.LogError					
 			@ETLID = @ETLID
 	end
+
 GO

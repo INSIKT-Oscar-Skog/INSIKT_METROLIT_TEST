@@ -1,6 +1,8 @@
 [
   {
     "ID": 1,
-    "Caption": "Projekt"
+    "Caption": "Projekt",
+    "Description": null,
+    "EnableAIUse": false
   }
 ]

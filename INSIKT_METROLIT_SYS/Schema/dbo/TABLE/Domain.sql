@@ -21,6 +21,7 @@ CREATE TABLE [dbo].[Domain](
 	[SearchEnabled] [bit] NOT NULL,
 	[IsDeleted] [bit] NOT NULL,
 	[IsSecureLDAP] [bit] NOT NULL,
+	[LastSuccessfulSync] [datetime] NULL,
  CONSTRAINT [PK_Domain] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC

@@ -10,6 +10,7 @@ CREATE TABLE [dbo].[FCType](
 	[Caption] [varchar](50) NULL,
 	[FCTypeTypeID] [int] NOT NULL,
 	[IsActive] [bit] NOT NULL,
+	[EnableAIUse] [bit] NOT NULL,
  CONSTRAINT [PK_FCType] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -20,6 +21,8 @@ GO
 SET ANSI_PADDING OFF
 GO
 ALTER TABLE [dbo].[FCType] ADD  CONSTRAINT [DF_FCType_IsActive]  DEFAULT ((0)) FOR [IsActive]
+GO
+ALTER TABLE [dbo].[FCType] ADD  CONSTRAINT [DF_FCType_EnableAIUse]  DEFAULT ((0)) FOR [EnableAIUse]
 GO
 ALTER TABLE [dbo].[FCType]  WITH CHECK ADD  CONSTRAINT [FK_FCType_FCTypeType] FOREIGN KEY([FCTypeTypeID])
 REFERENCES [dbo].[FCTypeType] ([ID])

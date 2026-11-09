@@ -2,14 +2,16 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 -- =============================================
 -- Author:		EMAH
 -- Create date: 2016-11-21
 -- Description:	Procedure that selects necessary data used when initializing budgets during login.
 --				This was previously done with multiple calls to getFCProperty which reduced performance.
--- Modified date: 2017-02-02
+-- Modified date: 2026-06-22
 -- Log:			
 --				EMAH	Modifications after the new FCType configuration.
+--				OSLY	Added Description field to the result set.
 -- =============================================
 CREATE PROCEDURE [dbo].[selActiveFCTypesInitializationInformation]
 AS
@@ -20,6 +22,7 @@ BEGIN
 		fct.ID as FCTypeID,
 		fct.Caption as FCTypeCaption,
 		fct.FCTypeTypeID as FCTypeTypeID,
+		fct.Description as FCTypeDescription,
 		coalesce(ep_DisableMultiCompany.ValueNumeric, 0) as DisableMultiCompany
 	FROM
 		FCType fct
@@ -36,4 +39,5 @@ BEGIN
 	WHERE CompanyID IS NOT NULL
 		AND FCTypeID IN (SELECT ID FROM FCType WHERE IsActive = 1)
 END
+
 GO

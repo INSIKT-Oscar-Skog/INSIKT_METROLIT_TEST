@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE function [app].[DimEngine_HierarchyTableColumns]
 (
 	@HierarchyID int
@@ -244,9 +245,15 @@ begin
 			hdpGrpRel.DimensionPartTypeID
 		from
 			app.HierarchyDimensionPartType hdp
+				inner join app.DimensionPartType dp on
+					dp.DimensionPartTypeID = hdp.DimensionPartTypeID
 				inner join app.showDimensionPartTypeRelation grpRel on
 					grpRel.DimensionPartTypeID = hdp.DimensionPartTypeID
-					and grpRel.RelationTypeID = 'GRP'
+					and 
+					(
+						grpRel.RelationTypeID = 'GRP'
+						or (grpRel.RelationTypeID = 'KEY' and dp.DimensionPartKeyTypeID = 1)
+					)
 				inner join app.HierarchyDimensionPartType hdpGrpRel on
 					hdpGrpRel.DimensionPartTypeID = grpRel.ParentDimensionPartTypeID 
 					and hdpGrpRel.HierarchyID = hdp.HierarchyID
@@ -321,4 +328,5 @@ begin
 		(c.TargetType  & @Target) > 0
 	return;
 end
+
 GO

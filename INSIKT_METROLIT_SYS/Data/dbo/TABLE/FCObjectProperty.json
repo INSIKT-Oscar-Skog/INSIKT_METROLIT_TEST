@@ -29,7 +29,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 2,
@@ -48,7 +49,7 @@
     "isObjectID": false,
     "isObjectCode": true,
     "isObjectName": false,
-    "isDefaultSortingColumn": true,
+    "isDefaultSortingColumn": false,
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
@@ -61,7 +62,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 3,
@@ -93,7 +95,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 4,
@@ -125,7 +128,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 5,
@@ -157,7 +161,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 6,
@@ -189,7 +194,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 7,
@@ -221,7 +227,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 8,
@@ -253,7 +260,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 9,
@@ -285,7 +293,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 10,
@@ -317,7 +326,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 11,
@@ -349,7 +359,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 12,
@@ -381,7 +392,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 13,
@@ -413,7 +425,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 14,
@@ -445,7 +458,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 15,
@@ -477,7 +491,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 400
+    "StylePropertyID": 400,
+    "VisibleFilterID": null
   },
   {
     "ID": 16,
@@ -509,7 +524,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 17,
@@ -541,7 +557,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 18,
@@ -556,7 +573,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": true,
-    "QueryToFillPredefinedValues": "select\n\t\tValueNumeric = null,\n\t\tValueString = null,\n\t\tVisibleName = \u0027Välj konto\u0027,\n        AllowSelection = 0,\n        IsDefault = 1\n\tunion \n\tselect\n\t\tValueNumeric = k.KontoID,\n\t\tValueString = null,\n\t\tVisibleName = k.Konto_DisplayName,\n        AllowSelection = case when L0_ID in (11418,11419) then 1 else 0 end,\n\t\tIsDefault = 0\n\tfrom INSIKT_METROLIT_DW.dw.dim_resultatkonto_projekt k",
+    "QueryToFillPredefinedValues": "select\n\t\tValueNumeric = null,\n\t\tValueString = null,\n\t\tVisibleName = 'Välj konto',\n        AllowSelection = 0,\n        IsDefault = 1\n\tunion \n\tselect\n\t\tValueNumeric = k.KontoID,\n\t\tValueString = null,\n\t\tVisibleName = k.Konto_DisplayName,\n        AllowSelection = case when L0_ID in (11418,11419) then 1 else 0 end,\n\t\tIsDefault = 0\n\tfrom INSIKT_METROLIT_DW.dw.dim_resultatkonto_projekt k\n   order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -573,7 +590,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 19,
@@ -605,7 +623,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 20,
@@ -637,7 +656,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 21,
@@ -669,7 +689,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 22,
@@ -701,7 +722,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 23,
@@ -733,7 +755,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 24,
@@ -765,7 +788,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 25,
@@ -797,7 +821,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 26,
@@ -829,7 +854,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 27,
@@ -861,7 +887,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 28,
@@ -876,7 +903,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select \n\t\tValueNumeric = null, \n\t\tValueString = null, \n\t\tVisibleName = \u0027Ingen\u0027, \n\t\tIsDefault = 1 \n\tunion \r\n\tselect \n\t\tValueNumeric = o.[ID], \n\t\tValueString = null, \n\t\tVisibleName = isnull(cast(o.[Property_Nr] as nvarchar(10)) + \u0027 \u0027, \u0027\u0027) + o.[Property_Namn],\n\t\tIsDefault = 0 \n\tfrom INSIKT_METROLIT_DW.[insikt].[FCObject_ÄTA_Be] o \n\twhere \n\t\to.[FCProjectID] = cast(@ElementKey as int)\n\t\tand o.[FCVersionID] = @FCVersionID\n\t\tand ISNULL(o.[IsDeleted], 0) = 0",
+    "QueryToFillPredefinedValues": "select \n\t\tValueNumeric = null, \n\t\tValueString = null, \n\t\tVisibleName = 'Ingen', \n\t\tIsDefault = 1 \n\tunion \r\n\tselect \n\t\tValueNumeric = o.[ID], \n\t\tValueString = null, \n\t\tVisibleName = isnull(cast(o.[Property_Nr] as nvarchar(10)) + ' ', '') + o.[Property_Namn],\n\t\tIsDefault = 0 \n\tfrom INSIKT_METROLIT_DW.[insikt].[FCObject_ÄTA_Be] o \n\twhere \n\t\to.[FCProjectID] = cast(@ElementKey as int)\n\t\tand o.[FCVersionID] = @FCVersionID\n\t\tand ISNULL(o.[IsDeleted], 0) = 0",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -893,7 +920,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 29,
@@ -925,7 +953,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 30,
@@ -957,7 +986,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 31,
@@ -989,7 +1019,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 32,
@@ -1021,7 +1052,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 33,
@@ -1053,7 +1085,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 34,
@@ -1085,7 +1118,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 35,
@@ -1117,7 +1151,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 36,
@@ -1149,7 +1184,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 37,
@@ -1181,7 +1217,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 38,
@@ -1213,7 +1250,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 39,
@@ -1245,7 +1283,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 40,
@@ -1277,7 +1316,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 41,
@@ -1309,7 +1349,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 42,
@@ -1324,7 +1365,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": true,
-    "QueryToFillPredefinedValues": "select\n\t\tValueNumeric = null,\n\t\tValueString = null,\n\t\tVisibleName = \u0027Välj konto\u0027,\n        AllowSelection = 0,\n        IsDefault = 1\n\tunion \n\tselect\n\t\tValueNumeric = k.KontoID,\n\t\tValueString = null,\n\t\tVisibleName = k.Konto_DisplayName,\n        AllowSelection = case when L0_ID in (11418,11419) then 1 else 0 end,\n\t\tIsDefault = 0\n\tfrom INSIKT_METROLIT_DW.dw.dim_resultatkonto_projekt k",
+    "QueryToFillPredefinedValues": "select\n\t\tValueNumeric = null,\n\t\tValueString = null,\n\t\tVisibleName = 'Välj konto',\n        AllowSelection = 0,\n        IsDefault = 1\n\tunion \n\tselect\n\t\tValueNumeric = k.KontoID,\n\t\tValueString = null,\n\t\tVisibleName = k.Konto_DisplayName,\n        AllowSelection = case when L0_ID in (11418,11419) then 1 else 0 end,\n\t\tIsDefault = 0\n\tfrom INSIKT_METROLIT_DW.dw.dim_resultatkonto_projekt k\n    order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -1341,7 +1382,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 43,
@@ -1373,7 +1415,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 44,
@@ -1405,7 +1448,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 45,
@@ -1437,7 +1481,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 46,
@@ -1469,7 +1514,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 47,
@@ -1501,7 +1547,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 48,
@@ -1511,16 +1558,16 @@
     "Name": "Kapitel",
     "isReadOnly": true,
     "isExternal": false,
-    "isVisible": false,
+    "isVisible": true,
     "SortOrder": null,
-    "isTitle": true,
+    "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
     "QueryToFillPredefinedValues": null,
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
-    "isDefaultSortingColumn": true,
+    "isDefaultSortingColumn": false,
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
@@ -1533,7 +1580,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 49,
@@ -1565,7 +1613,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 50,
@@ -1575,9 +1624,9 @@
     "Name": "Identitet",
     "isReadOnly": false,
     "isExternal": false,
-    "isVisible": false,
+    "isVisible": true,
     "SortOrder": null,
-    "isTitle": true,
+    "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
     "QueryToFillPredefinedValues": null,
@@ -1597,19 +1646,20 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 51,
     "FCObjectTypeID": 6,
-    "FCObjectPropertyControlID": 3,
-    "FCObjectPropertyDatatypeID": 1,
+    "FCObjectPropertyControlID": 1,
+    "FCObjectPropertyDatatypeID": 3,
     "Name": "Sorteringssiffra",
     "isReadOnly": false,
     "isExternal": false,
     "isVisible": false,
     "SortOrder": null,
-    "isTitle": true,
+    "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
     "QueryToFillPredefinedValues": null,
@@ -1629,7 +1679,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 52,
@@ -1661,7 +1712,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 53,
@@ -1693,7 +1745,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 54,
@@ -1725,7 +1778,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 55,
@@ -1757,7 +1811,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 56,
@@ -1786,10 +1841,11 @@
     "Placeholder": null,
     "DWColumnName": null,
     "VisibleName": "Enhetspris (Material)",
-    "GroupCalculationTypeID": null,
+    "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 57,
@@ -1821,7 +1877,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 58,
@@ -1853,7 +1910,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 59,
@@ -1885,7 +1943,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 60,
@@ -1917,7 +1976,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 61,
@@ -1949,7 +2009,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 62,
@@ -1981,7 +2042,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 63,
@@ -2013,7 +2075,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 64,
@@ -2045,7 +2108,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 65,
@@ -2077,7 +2141,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 66,
@@ -2109,7 +2174,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 67,
@@ -2141,7 +2207,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 68,
@@ -2173,7 +2240,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 69,
@@ -2205,7 +2273,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 70,
@@ -2220,7 +2289,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\tValueNumeric = null,\n\tValueString = null,\n\tVisibleName = \u0027Välj konto\u0027,\n    AllowSelection = 0\nunion all\nselect\n\tValueNumeric = k.KontoID,\n\tValueString = null,\n\tVisibleName = k.Konto_DisplayName,\n    AllowSelection = case when L0_ID in (11418,11419) then 1 else 0 end\nfrom \n    INSIKT_METROLIT_DW.dw.dim_resultatkonto_projekt k\norder by VisibleName\n",
+    "QueryToFillPredefinedValues": "select\n\tValueNumeric = null,\n\tValueString = null,\n\tVisibleName = 'Välj konto',\n    AllowSelection = 0\nunion all\nselect\n\tValueNumeric = k.KontoID,\n\tValueString = null,\n\tVisibleName = k.Konto_DisplayName,\n    AllowSelection = case when L0_ID in (11418,11419) then 1 else 0 end\nfrom \n    INSIKT_METROLIT_DW.dw.dim_resultatkonto_projekt k\nwhere \n\tk.Konto_Code not between 3000 and 3999\norder by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -2237,7 +2306,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 71,
@@ -2269,7 +2339,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 72,
@@ -2301,7 +2372,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 73,
@@ -2333,7 +2405,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 74,
@@ -2365,7 +2438,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 75,
@@ -2397,7 +2471,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 76,
@@ -2422,14 +2497,15 @@
     "InlineEdit": false,
     "Width": null,
     "FormatString": "#,##",
-    "Description": "\"Arbetskostnad\" + \"materialkostnad\" + \"UE-kostnad\"",
+    "Description": "Summa = \nMängd * Enhetstid * Timpris \n+ Mängd * Spill * Enhetspris (Material) \n+ Mängd * Enhetspris (UE)",
     "Placeholder": null,
     "DWColumnName": null,
     "VisibleName": null,
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 77,
@@ -2461,7 +2537,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 78,
@@ -2493,7 +2570,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 79,
@@ -2525,7 +2603,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 80,
@@ -2557,7 +2636,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 81,
@@ -2589,7 +2669,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 82,
@@ -2621,7 +2702,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 83,
@@ -2636,7 +2718,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + \u0027 \u0027 + [DayOfWeekName]\n    ,[SortORder] = 1\n    ,[IsDefault] = IIF([Date] = CAST(GETDATE() as date), 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] \u003c\u003e 0\n    and \n    (\n      \t@FilterValuesForSelection = 0\n    \tor \n    \t(\n          \t[Date] \u003e= DATEADD(mm, -1, CAST(GETDATE() as date))\n\t\t\tand [Date] \u003c= CAST(GETDATE() as date)\n        )\n      \tor DateID = @Datum\n     )\norder by\n\t1",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + ' ' + [DayOfWeekName]\n    ,[SortORder] = 1\n    ,[IsDefault] = IIF([Date] = CAST(GETDATE() as date), 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] <> 0\n    and \n    (\n      \t@FilterValuesForSelection = 0\n    \tor \n    \t(\n          \t[Date] >= DATEADD(mm, -1, CAST(GETDATE() as date))\n\t\t\tand [Date] <= CAST(GETDATE() as date)\n        )\n      \tor DateID = @Datum\n     )\norder by\n\t1",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -2653,7 +2735,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 84,
@@ -2685,7 +2768,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 85,
@@ -2717,7 +2801,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 86,
@@ -2749,7 +2834,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 87,
@@ -2781,7 +2867,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 88,
@@ -2792,7 +2879,7 @@
     "isReadOnly": true,
     "isExternal": false,
     "isVisible": true,
-    "SortOrder": 95,
+    "SortOrder": 90,
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
@@ -2813,7 +2900,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 89,
@@ -2845,7 +2933,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 90,
@@ -2856,7 +2945,7 @@
     "isReadOnly": true,
     "isExternal": false,
     "isVisible": true,
-    "SortOrder": 97,
+    "SortOrder": null,
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
@@ -2877,7 +2966,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 91,
@@ -2909,7 +2999,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 92,
@@ -2941,7 +3032,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 93,
@@ -2973,7 +3065,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 94,
@@ -3005,7 +3098,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 95,
@@ -3037,7 +3131,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 96,
@@ -3069,7 +3164,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 97,
@@ -3101,7 +3197,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 98,
@@ -3133,7 +3230,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 99,
@@ -3148,7 +3246,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + \u0027 \u0027 + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] \u003c\u003e 0\norder by\n\t[SortOrder], [DateID]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + ' ' + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] <> 0\norder by\n\t[SortOrder], [DateID]",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -3165,7 +3263,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 100,
@@ -3180,7 +3279,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = l.LeverantörID,\n    ValueString = NULL,\n    VisibleName = l.DisplayName,\n    SortOrder = 1,\n    isDefault = case when [LeverantörID] = -11\n          then 1 \n          else 0 \n        end\n   ,AllowSelection = case when [LeverantörID] = -11\n          then 0 \n          else 1\n        end\n    --,StyleId = null\nFROM INSIKT_metrolit_DW.dw.base_leverantör l\n\nunion \n\nSELECT\n    ValueNumeric = 99999,\n    ValueString = NULL,\n    VisibleName = \u0027Metrolit Byggnads AB\u0027,\n    SortOrder = 1,\n    isDefault = null\n   ,AllowSelection = null\n    --,StyleId = null\n\n\nORDER BY\nVisibleName\n\n  \n",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = l.LeverantörID,\n    ValueString = NULL,\n    VisibleName = l.DisplayName,\n    SortOrder = 1,\n    isDefault = case when [LeverantörID] = -11\n          then 1 \n          else 0 \n        end\n   ,AllowSelection = case when [LeverantörID] = -11\n          then 0 \n          else 1\n        end\n    --,StyleId = null\nFROM INSIKT_METROLIT_DW.dw.base_leverantör l\n\nunion \n\nSELECT\n    ValueNumeric = 99999,\n    ValueString = NULL,\n    VisibleName = 'Metrolit Byggnads AB',\n    SortOrder = 1,\n    isDefault = null\n   ,AllowSelection = null\n    --,StyleId = null\n\n\nORDER BY\nVisibleName\n\n  \n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -3197,7 +3296,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 101,
@@ -3229,7 +3329,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 102,
@@ -3261,7 +3362,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 103,
@@ -3293,7 +3395,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 104,
@@ -3308,7 +3411,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027Ej angivet\u0027\n  \t,[SortOrder] = 1\n    ,[isDefault] = 1\n    \nunion all\n\nselect\n\t[ValueNumeric] = [ID]\n    ,[ValueString] = null\n    ,[VisibleName] = [Property_Namn]\n  \t,[SortOrder] = 2\n    ,[isDefault] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_ÄTA]\nwhere\n\t[FCProjectID] = @ElementKey\nunion all\n\nselect\n\t[ValueNumeric] = [ID]\n    ,[ValueString] = null\n    ,[VisibleName] = [Property_Namn]\n  \t,[SortOrder] = 2\n    ,[isDefault] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_ÄTA_Ue]\nwhere\n\t[FCProjectID] = @ElementKey\norder by\n\t1\n    ",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = 'Ej angivet'\n  \t,[SortOrder] = 1\n    ,[isDefault] = 1\n    \nunion all\n\nselect\n\t[ValueNumeric] = [ID]\n    ,[ValueString] = null\n    ,[VisibleName] = [Property_Namn]\n  \t,[SortOrder] = 2\n    ,[isDefault] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_ÄTA]\nwhere\n\t[FCProjectID] = @ElementKey\nunion all\n\nselect\n\t[ValueNumeric] = [ID]\n    ,[ValueString] = null\n    ,[VisibleName] = [Property_Namn]\n  \t,[SortOrder] = 2\n    ,[isDefault] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_ÄTA_Ue]\nwhere\n\t[FCProjectID] = @ElementKey\norder by\n\t1\n    ",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -3325,7 +3428,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 105,
@@ -3357,7 +3461,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 106,
@@ -3389,7 +3494,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 107,
@@ -3421,7 +3527,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 108,
@@ -3436,7 +3543,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + \u0027 \u0027 + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] \u003c\u003e 0\norder by\n\t[SortOrder], [DateID]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + ' ' + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] <> 0\norder by\n\t[SortOrder], [DateID]",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -3453,7 +3560,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 109,
@@ -3485,7 +3593,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 110,
@@ -3517,7 +3626,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 111,
@@ -3549,7 +3659,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 112,
@@ -3581,7 +3692,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 113,
@@ -3613,7 +3725,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 114,
@@ -3645,7 +3758,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 115,
@@ -3677,7 +3791,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 116,
@@ -3709,7 +3824,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 117,
@@ -3741,7 +3857,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 118,
@@ -3773,7 +3890,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 119,
@@ -3805,7 +3923,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 120,
@@ -3837,7 +3956,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 121,
@@ -3869,7 +3989,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 122,
@@ -3884,7 +4005,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + \u0027 \u0027 + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] \u003c\u003e 0\norder by\n\t[SortOrder], [DateID]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + ' ' + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] <> 0\norder by\n\t[SortOrder], [DateID]",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -3901,7 +4022,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 123,
@@ -3912,7 +4034,7 @@
     "isReadOnly": false,
     "isExternal": true,
     "isVisible": true,
-    "SortOrder": 100,
+    "SortOrder": null,
     "isTitle": false,
     "DefaultValue": "0",
     "isMandatory": false,
@@ -3933,7 +4055,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 124,
@@ -3965,7 +4088,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 125,
@@ -3980,7 +4104,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "\n\tselect\n\t\tValueNumeric = k.KontoID,\n\t\tValueString = null,\n\t\tVisibleName = k.DisplayName,\n        AllowSelection = 1,\n\t\tIsDefault = 1\n   from INSIKT_METROLIT_DW.dw.base_konto k\n   where KontoID \u003c\u003e -1\n\n\n",
+    "QueryToFillPredefinedValues": "\n\tselect\n\t\tValueNumeric = k.KontoID,\n\t\tValueString = null,\n\t\tVisibleName = k.DisplayName,\n        AllowSelection = 1,\n\t\tIsDefault = 1\n   from INSIKT_METROLIT_DW.dw.base_konto k\n   where KontoID <> -1\n  order by VisibleName\n\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -3997,7 +4121,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 126,
@@ -4029,7 +4154,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 127,
@@ -4061,7 +4187,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 128,
@@ -4093,7 +4220,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 129,
@@ -4125,7 +4253,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 434
+    "StylePropertyID": 434,
+    "VisibleFilterID": null
   },
   {
     "ID": 130,
@@ -4148,7 +4277,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
-    "Width": 100,
+    "Width": 120,
     "FormatString": "0,0.0",
     "Description": "",
     "Placeholder": null,
@@ -4157,7 +4286,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 131,
@@ -4189,7 +4319,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 132,
@@ -4221,7 +4352,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 133,
@@ -4236,7 +4368,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": ";with nästkommandeInköp as\n(\n    select\n        [InköpsnummerID] = ISNULL(MAX([Property_InköpsnummerID]) + 1, 1)\n    from [INSIKT_METROLIT_DW].[insikt].[FCObject_Inköp_rader]\n    where\n        [FCProjectID] = @ElementKey\n        and [FCVersionID] = @FCVersionID\n  \t\tand [Property_Inköp] = @Inköp\n)\n\nselect\n\t[ValueNumeric] = inköpsnummer.[InköpsnummerID]\n    ,[ValueString] = null\n    ,[VisibleName] = inköpsnummer.[DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = \n    \tIIF(inköpsnummer.[InköpsnummerID] = nästa.[InköpsnummerID]\n            and @FilterValuesForSelection = 1\n            ,1\n            ,0\n           )\n    ,[AllowSelection] = \n    \tIIF(inköpsnummer.[InköpsnummerID] = nästa.[InköpsnummerID]\n            and @FilterValuesForSelection = 1\n            ,1\n            ,0\n           )\nfrom [INSIKT_METROLIT_DW].[dw].[base_Inköpsnummer] inköpsnummer\n\tleft join nästkommandeInköp nästa on \n    \tnästa.[InköpsnummerID] = inköpsnummer.[InköpsnummerID]\n\twhere inköpsnummer.Isdeleted \u003c\u003e 1\n\t\tand inköpsnummer.displayname \u003c\u003e \u0027DisplayName\u0027",
+    "QueryToFillPredefinedValues": ";with nästkommandeInköp as\n(\n    select\n        [InköpsnummerID] = ISNULL(MAX([Property_InköpsnummerID]) + 1, 1)\n    from [INSIKT_METROLIT_DW].[insikt].[FCObject_Inköp_rader]\n    where\n        [FCProjectID] = @ElementKey\n        and [FCVersionID] = @FCVersionID\n  \t\tand [Property_Inköp] = @Inköp\n)\n\nselect\n\t[ValueNumeric] = inköpsnummer.[InköpsnummerID]\n    ,[ValueString] = null\n    ,[VisibleName] = inköpsnummer.[DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = \n    \tIIF(inköpsnummer.[InköpsnummerID] = nästa.[InköpsnummerID]\n            and @FilterValuesForSelection = 1\n            ,1\n            ,0\n           )\n    ,[AllowSelection] = \n    \tIIF(inköpsnummer.[InköpsnummerID] = nästa.[InköpsnummerID]\n            and @FilterValuesForSelection = 1\n            ,1\n            ,0\n           )\nfrom [INSIKT_METROLIT_DW].[dw].[base_Inköpsnummer] inköpsnummer\n\tleft join nästkommandeInköp nästa on \n    \tnästa.[InköpsnummerID] = inköpsnummer.[InköpsnummerID]\n\twhere inköpsnummer.Isdeleted <> 1\n\t\tand inköpsnummer.displayname <> 'DisplayName'",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -4253,7 +4385,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 134,
@@ -4268,7 +4401,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [LeverantörID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = IIF([LeverantörID] = -11, 1, 0)\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Leverantör]\n",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [LeverantörID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = IIF([LeverantörID] = -11, 1, 0)\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Leverantör]\norder by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -4285,7 +4418,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 135,
@@ -4317,7 +4451,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 136,
@@ -4349,7 +4484,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 137,
@@ -4381,7 +4517,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 138,
@@ -4413,7 +4550,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 264
+    "StylePropertyID": 264,
+    "VisibleFilterID": null
   },
   {
     "ID": 139,
@@ -4445,7 +4583,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 140,
@@ -4477,7 +4616,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 141,
@@ -4509,7 +4649,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 142,
@@ -4541,7 +4682,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 143,
@@ -4573,7 +4715,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 144,
@@ -4605,7 +4748,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 145,
@@ -4637,7 +4781,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 146,
@@ -4669,7 +4814,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 147,
@@ -4701,7 +4847,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 148,
@@ -4724,7 +4871,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": true,
-    "Width": null,
+    "Width": 150,
     "FormatString": null,
     "Description": "",
     "Placeholder": null,
@@ -4733,7 +4880,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 149,
@@ -4756,7 +4904,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
-    "Width": null,
+    "Width": 120,
     "FormatString": null,
     "Description": "",
     "Placeholder": null,
@@ -4765,7 +4913,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 150,
@@ -4788,7 +4937,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
-    "Width": null,
+    "Width": 100,
     "FormatString": "#,#.00",
     "Description": "",
     "Placeholder": null,
@@ -4797,7 +4946,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 151,
@@ -4829,7 +4979,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 152,
@@ -4861,7 +5012,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 153,
@@ -4893,7 +5045,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 154,
@@ -4916,7 +5069,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": true,
-    "Width": 100,
+    "Width": 120,
     "FormatString": null,
     "Description": "",
     "Placeholder": null,
@@ -4925,7 +5078,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 155,
@@ -4957,7 +5111,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 156,
@@ -4989,7 +5144,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 157,
@@ -5021,7 +5177,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 158,
@@ -5036,7 +5193,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [KontoID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] =  1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Konto]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [KontoID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] =  1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Konto]\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -5053,7 +5210,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 159,
@@ -5085,7 +5243,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 160,
@@ -5117,7 +5276,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 161,
@@ -5149,7 +5309,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 162,
@@ -5164,7 +5325,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [FakturaunderlagbokningsstatusID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Fakturaunderlagbokningsstatus]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [FakturaunderlagbokningsstatusID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\n-- select *\nfrom \n\t[INSIKT_METROLIT_DW].[dw].[base_Fakturaunderlagbokningsstatus]",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -5181,7 +5342,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 163,
@@ -5213,7 +5375,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 164,
@@ -5245,7 +5408,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 165,
@@ -5277,7 +5441,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 166,
@@ -5309,7 +5474,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 167,
@@ -5341,7 +5507,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 168,
@@ -5373,7 +5540,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 169,
@@ -5405,7 +5573,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 170,
@@ -5437,7 +5606,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 1,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 171,
@@ -5469,7 +5639,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 1,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 172,
@@ -5501,7 +5672,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 1,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 173,
@@ -5533,7 +5705,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 1,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 174,
@@ -5565,7 +5738,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 1,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 175,
@@ -5597,7 +5771,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 176,
@@ -5629,7 +5804,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 177,
@@ -5661,7 +5837,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 178,
@@ -5684,7 +5861,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
-    "Width": null,
+    "Width": 120,
     "FormatString": null,
     "Description": "",
     "Placeholder": null,
@@ -5693,7 +5870,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 179,
@@ -5725,7 +5903,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 180,
@@ -5757,7 +5936,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 181,
@@ -5789,7 +5969,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 182,
@@ -5821,7 +6002,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 183,
@@ -5853,7 +6035,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 184,
@@ -5885,7 +6068,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 185,
@@ -5917,7 +6101,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 186,
@@ -5949,7 +6134,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 187,
@@ -5964,7 +6150,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [KontoID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Konto]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [KontoID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_Konto]\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -5981,7 +6167,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 188,
@@ -6013,7 +6200,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 189,
@@ -6045,7 +6233,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 190,
@@ -6077,7 +6266,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 191,
@@ -6109,7 +6299,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 413
+    "StylePropertyID": 413,
+    "VisibleFilterID": null
   },
   {
     "ID": 192,
@@ -6141,7 +6332,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 193,
@@ -6173,7 +6365,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 194,
@@ -6205,7 +6398,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 195,
@@ -6237,7 +6431,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 196,
@@ -6269,7 +6464,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 197,
@@ -6284,7 +6480,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "--SELECT distinct\n  --  ValueNumeric = usg.UserID,\n  --  ValueString = null,\n  --  VisibleName = usg.FullName,\n  -- SortOrder = 1,\n   -- isDefault = 0\n--FROM INSIKT_METROLIT_SYS.dbo.UserSecurityGroup usg\n\n\n--declare @Elementkey int = 265\n\n;with projektanvändare as(\n\tselect \n  \t\tValueNumeric \n  \tfrom INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue\n\twhere \n  \t\t(\n  \t\t\tProjectID = @Elementkey \n  \t\t\tor @ElementKey is null\n        )\n  \t\tand ProjectPropertyID in (16,22,24,26,27,29)\n  \t\tand ValueNumeric \u003c\u003e -14\n  \t\t\n)\n--, usersecgroup as\n--(\n  \n  --\tselect \n--\t\tValueNumeric = CAST(äta.Property_Upprättad_av as int) \n--\tfrom INSIKT_METROLIT_DW.insikt.FCObject_ÄTA äta\n -- \twhere \n--  \t\täta.FCObjectID = @FCObjectID\n-- )\nselect distinct\n\tValueNumeric = ast.AnställdID,\n    ValueString = null,\n    VisibleName = ast.DisplayName,\n    SortOrder = 1,\n    isDefault = 0,\n\tAllowSelection = 1\nfrom\n\tprojektanvändare projanv\n\tinner join insikt_metrolit_dw.dw.base_Anställd ast on\n    \tast.AnställdID = projanv.ValueNumeric\n--union  all\n\n--select distinct\n--\tValueNumeric = usg.UserID,\n --   ValueString = null,\n --   VisibleName = usg.FullName,\n --   SortOrder = 1,\n --   isDefault = 0,\n--\tAllowSelection = 1\n--from\n--\tusersecgroup usganvändare\n --   inner join INSIKT_METROLIT_SYS.dbo.UserSecurityGroup usg on\n--\t\t\tusg.UserID = usganvändare.ValueNumeric\n\n\n\n\n",
+    "QueryToFillPredefinedValues": "--SELECT distinct\n  --  ValueNumeric = usg.UserID,\n  --  ValueString = null,\n  --  VisibleName = usg.FullName,\n  -- SortOrder = 1,\n   -- isDefault = 0\n--FROM INSIKT_METROLIT_SYS.dbo.UserSecurityGroup usg\n\n\n--declare @Elementkey int = 265\n\n;with projektanvändare as(\n\tselect \n  \t\tValueNumeric \n  \tfrom INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue\n\twhere \n  \t\t(\n  \t\t\tProjectID = @Elementkey \n  \t\t\tor @ElementKey is null\n        )\n  \t\tand ProjectPropertyID in (16,22,24,26,27,29,37)\n  \t\tand ValueNumeric <> -14\n  \t\t\n)\n--, usersecgroup as\n--(\n  \n  --\tselect \n--\t\tValueNumeric = CAST(äta.Property_Upprättad_av as int) \n--\tfrom INSIKT_METROLIT_DW.insikt.FCObject_ÄTA äta\n -- \twhere \n--  \t\täta.FCObjectID = @FCObjectID\n-- )\nselect distinct\n\tValueNumeric = ast.AnställdID,\n    ValueString = null,\n    VisibleName = ast.DisplayName,\n    SortOrder = 1,\n    isDefault = 0,\n\tAllowSelection = 1\nfrom\n\tprojektanvändare projanv\n\tinner join INSIKT_METROLIT_DW.dw.base_Anställd ast on\n    \tast.AnställdID = projanv.ValueNumeric\n--union  all\n\n--select distinct\n--\tValueNumeric = usg.UserID,\n --   ValueString = null,\n --   VisibleName = usg.FullName,\n --   SortOrder = 1,\n --   isDefault = 0,\n--\tAllowSelection = 1\n--from\n--\tusersecgroup usganvändare\n --   inner join INSIKT_METROLIT_SYS.dbo.UserSecurityGroup usg on\n--\t\t\tusg.UserID = usganvändare.ValueNumeric\n\n\n\n\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -6301,7 +6497,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 198,
@@ -6333,7 +6530,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 199,
@@ -6365,7 +6563,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 200,
@@ -6397,7 +6596,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 201,
@@ -6429,7 +6629,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 202,
@@ -6461,7 +6662,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 203,
@@ -6493,7 +6695,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 204,
@@ -6525,7 +6728,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 205,
@@ -6557,7 +6761,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 206,
@@ -6572,7 +6777,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = k.Code,\n    ValueString = NULL,\n    VisibleName = k.DisplayName,\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 1\nFROM INSIKT_METROLIT_DW.dw.base_Kund k\nwhere k.DisplayName = \u0027Ej Angivet\u0027\nunion\n\nSELECT\n    ValueNumeric = k.Code,\n    ValueString = NULL,\n    VisibleName = k.DisplayName,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\nFROM INSIKT_METROLIT_DW.dw.base_Kund k\nwhere k.code not in (9000,9999)\nORDER BY\n  SortOrder, VisibleName",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = k.Code,\n    ValueString = NULL,\n    VisibleName = k.DisplayName,\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 1\nFROM INSIKT_METROLIT_DW.dw.base_Kund k\nwhere k.DisplayName = 'Ej Angivet'\nunion\n\nSELECT\n    ValueNumeric = k.Code,\n    ValueString = NULL,\n    VisibleName = k.DisplayName,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\nFROM INSIKT_METROLIT_DW.dw.base_Kund k\nwhere k.code not in (9000,9999)\nORDER BY\n  SortOrder, VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -6589,7 +6794,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 207,
@@ -6604,7 +6810,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "\nselect\n    ValueNumeric = null\n    ,ValueString = null\n    ,VisibleName = N\u0027\u003cVälj Kund/Leverantör\u003e\u0027\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nSELECT\n    ValueNumeric = f.ID,\n    ValueString = NULL,\n    VisibleName = f.Namn,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCobject_kontaktuppgifter f\nWHERE \n\t@FilterValuesForSelection = 0 OR \n\tf.FCProjectID = @Elementkey\n\tand f.KategoriID = 2\nORDER BY\n  SortOrder, VisibleName",
+    "QueryToFillPredefinedValues": "\nselect\n    ValueNumeric = null\n    ,ValueString = null\n    ,VisibleName = N'<Välj Kund/Leverantör>'\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nSELECT\n    ValueNumeric = f.ID,\n    ValueString = NULL,\n    VisibleName = f.Namn,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCobject_kontaktuppgifter f\nWHERE \n\t@FilterValuesForSelection = 0 OR \n\tf.FCProjectID = @Elementkey\n\tand f.KategoriID = 2\nORDER BY\n  SortOrder, VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -6621,7 +6827,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 208,
@@ -6653,7 +6860,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 209,
@@ -6685,7 +6893,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 210,
@@ -6717,7 +6926,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 211,
@@ -6728,7 +6938,7 @@
     "isReadOnly": false,
     "isExternal": false,
     "isVisible": true,
-    "SortOrder": null,
+    "SortOrder": 260,
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
@@ -6749,7 +6959,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 212,
@@ -6781,7 +6992,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 213,
@@ -6813,7 +7025,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 214,
@@ -6828,7 +7041,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "\nselect\n    ValueNumeric = null\n    ,ValueString = null\n    ,VisibleName = N\u0027\u003cVälj Kund/Leverantör\u003e\u0027\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nSELECT\n    ValueNumeric = f.ID,\n    ValueString = NULL,\n    VisibleName = f.Namn,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCobject_kontaktuppgifter f\nWHERE \n\t@FilterValuesForSelection = 0 OR \n\tf.FCProjectID = @Elementkey\n\tand f.KategoriID = 2\nORDER BY\n  SortOrder, VisibleName",
+    "QueryToFillPredefinedValues": "\nselect\n    ValueNumeric = null\n    ,ValueString = null\n    ,VisibleName = N'<Välj Kund/Leverantör>'\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nSELECT\n    ValueNumeric = f.ID,\n    ValueString = NULL,\n    VisibleName = f.Namn,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCobject_kontaktuppgifter f\nWHERE \n\t@FilterValuesForSelection = 0 OR \n\tf.FCProjectID = @Elementkey\n\tand f.KategoriID = 2\nORDER BY\n  SortOrder, VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -6845,7 +7058,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 215,
@@ -6877,7 +7091,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 216,
@@ -6909,7 +7124,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 217,
@@ -6941,7 +7157,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 218,
@@ -6973,7 +7190,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 219,
@@ -7005,7 +7223,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 220,
@@ -7037,7 +7256,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 221,
@@ -7069,7 +7289,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 222,
@@ -7101,7 +7322,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 223,
@@ -7133,7 +7355,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 224,
@@ -7165,7 +7388,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 225,
@@ -7197,7 +7421,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 226,
@@ -7229,7 +7454,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 227,
@@ -7261,7 +7487,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 228,
@@ -7293,7 +7520,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 229,
@@ -7325,7 +7553,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 230,
@@ -7357,7 +7586,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 231,
@@ -7389,7 +7619,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 232,
@@ -7421,7 +7652,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 233,
@@ -7453,7 +7685,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 234,
@@ -7485,7 +7718,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 235,
@@ -7517,7 +7751,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 236,
@@ -7549,7 +7784,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 237,
@@ -7563,7 +7799,7 @@
     "SortOrder": 30,
     "isTitle": true,
     "DefaultValue": null,
-    "isMandatory": false,
+    "isMandatory": true,
     "QueryToFillPredefinedValues": null,
     "isObjectID": false,
     "isObjectCode": false,
@@ -7581,7 +7817,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 238,
@@ -7613,7 +7850,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 239,
@@ -7636,7 +7874,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
-    "Width": null,
+    "Width": 100,
     "FormatString": null,
     "Description": "",
     "Placeholder": null,
@@ -7645,7 +7883,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 240,
@@ -7660,7 +7899,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\tValueNumeric = null,\n    ValueString = null,\n    VisibleName = \u0027Ej vald\u0027,\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 0\nunion all\nSELECT\n    ValueNumeric = k.KundID,\n    ValueString = null,\n    VisibleName = k.DisplayName,\n    SortOrder = k.Code,\n    isDefault = 0,\n    AllowSelection = case when k.IsDeleted = 0 then 1 else 0 end\n\t-- select * \nFROM INSIKT_METROLIT_DW.dw.base_Kund k\nwhere(\n\t\t(\n\t\t\t@FilterValuesForSelection = 1 and \n\t\t\tk.Kundgrupp = @kundtyp )\n    \tor\n\t\t(\n\t\t\tnot exists(\n\t\t\t\t\tselect 1 from INSIKT_METROLIT_DW.dw.base_Kund ka\n\t\t\t\t\twhere ka.Kundgrupp = @kundtyp\n\t\t\t\t\t)\n\t\t\tand k.Code = (select Kundnummer_32 from [INSIKT_METROLIT_DW].[dw].[base_FCProject_FCProjectSource_PropertyValues] where FCProjectID = @ElementKey)\n\t\t)\n\t)\n\tor\n\t(\n\t\t@FilterValuesForSelection = 0 --and @kundtyp is null\n\t)\n",
+    "QueryToFillPredefinedValues": "select\n\tValueNumeric = null,\n    ValueString = null,\n    VisibleName = 'Ej vald',\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 0\nunion all\nSELECT\n    ValueNumeric = k.KundID,\n    ValueString = null,\n    VisibleName = k.DisplayName,\n    SortOrder = k.Code,\n    isDefault = 0,\n    AllowSelection = case when k.IsDeleted = 0 then 1 else 0 end\n\t-- select * \nFROM INSIKT_METROLIT_DW.dw.base_Kund k\nwhere(\n\t\t(\n\t\t\t@FilterValuesForSelection = 1 and \n\t\t\tk.Kundgrupp = @kundtyp )\n    \tor\n\t\t(\n\t\t\tnot exists(\n\t\t\t\t\tselect 1 from INSIKT_METROLIT_DW.dw.base_Kund ka\n\t\t\t\t\twhere ka.Kundgrupp = @kundtyp\n\t\t\t\t\t)\n\t\t\tand k.Code = (select Kundnummer_32 from [INSIKT_METROLIT_DW].[dw].[base_FCProject_FCProjectSource_PropertyValues] where FCProjectID = @ElementKey)\n\t\t)\n\t)\n\tor\n\t(\n\t\t@FilterValuesForSelection = 0 --and @kundtyp is null\n\t)\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -7677,7 +7916,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 6,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 241,
@@ -7709,7 +7949,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 7,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 242,
@@ -7724,7 +7965,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "--select\n\t--[ValueNumeric] = ast.AnställdID\n    --,[ValueString] = null\n    --,[VisibleName] = ast.[DisplayName]\n    --,[SortOrder] = 1\n   -- ,[isDefault] = 0\n    --,[AllowSelection] = case when ast.AnställdID \u003c\u003e -14 then 1 else 0 end\n\t-- select * \n--from \n    --[INSIKT_METROLIT_DW].dw.base_Anställd ast\n    \n   \nselect\n\t[ValueNumeric] = ast.AnställdID\n    ,[ValueString] = null\n    ,[VisibleName] = ast.[DisplayName]\n    ,[SortOrder] = 1\n    ,[isDefault] = 0\n    ,[AllowSelection] = case when ast.AnställdID \u003c\u003e -14 then 1 else 0 end \nfrom \n    [INSIKT_METROLIT_DW].dw.base_Anställd ast\n    left join [insikt_metrolit_sys].dbo.FCProjectPropertyValue fcp on\n        fcp.ProjectID = @elementkey\n        and fcp.ProjectPropertyID in (26, 27, 29, 37, 16)\n        and fcp.ValueNumeric = ast.AnställdID\nwhere (@FilterValuesForSelection = 1 and fcp.ID is not null) or @FilterValuesForSelection  = 0\n    \n   \n",
+    "QueryToFillPredefinedValues": "--select\n\t--[ValueNumeric] = ast.AnställdID\n    --,[ValueString] = null\n    --,[VisibleName] = ast.[DisplayName]\n    --,[SortOrder] = 1\n   -- ,[isDefault] = 0\n    --,[AllowSelection] = case when ast.AnställdID <> -14 then 1 else 0 end\n\t-- select * \n--from \n    --[INSIKT_METROLIT_DW].dw.base_Anställd ast\n    \n   \nselect\n\t[ValueNumeric] = ast.AnställdID\n    ,[ValueString] = null\n    ,[VisibleName] = ast.[DisplayName]\n    ,[SortOrder] = 1\n    ,[isDefault] = 0\n    ,[AllowSelection] = case when ast.AnställdID <> -14 then 1 else 0 end \nfrom \n    [INSIKT_METROLIT_DW].dw.base_Anställd ast\n    left join [insikt_metrolit_sys].dbo.FCProjectPropertyValue fcp on\n        fcp.ProjectID = @elementkey\n        and fcp.ProjectPropertyID in (26, 27, 29, 37, 16)\n        and fcp.ValueNumeric = ast.AnställdID\nwhere (@FilterValuesForSelection = 1 and fcp.ID is not null) or @FilterValuesForSelection  = 0\n    \n   \n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -7732,7 +7973,7 @@
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
-    "Width": null,
+    "Width": 120,
     "FormatString": null,
     "Description": "",
     "Placeholder": null,
@@ -7741,7 +7982,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 243,
@@ -7773,7 +8015,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 244,
@@ -7805,7 +8048,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 245,
@@ -7837,7 +8081,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 246,
@@ -7869,7 +8114,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 247,
@@ -7901,7 +8147,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 248,
@@ -7933,7 +8180,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 249,
@@ -7948,7 +8196,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027Välj typ\u0027\n    ,[SortOrder] = 1\n    ,[IsDefault] = 1\n    ,[AllowSelection] = 0\n    \nunion all\n\nselect\n\t[ValueNumeric] = [FakturaunderlagtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = IIF(@FCObjectID is null or [FakturaunderlagtypID] = @FakturaunderlagtypID, 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[base_Fakturaunderlagtyp]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = 'Välj typ'\n    ,[SortOrder] = 1\n    ,[IsDefault] = 1\n    ,[AllowSelection] = 0\n    \nunion all\n\nselect\n\t[ValueNumeric] = [FakturaunderlagtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = IIF(@FCObjectID is null or [FakturaunderlagtypID] = @FakturaunderlagtypID, 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[base_Fakturaunderlagtyp]",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -7965,7 +8213,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 250,
@@ -7980,7 +8229,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": ";with Underlag as\n(\n    select\n  \t\t[FCProjectID] = f.[FCProjectID]\n        ,[ValueNumeric] = f.[FCObjectID]\n        ,[ValueString] = null\n        ,[VisibleName] = f.[Underlag]\n        ,[SortOrder] = f.[Sortering]\n        ,[AllowSelection] = \n  \t\t\tcase when (@FCObjectID is null and f.[Kopplad] = 0) or [KoppladRad_FCObjectID] = @FCObjectID\n                 then 1\n                 else 0\n            end\n    from [INSIKT_METROLIT_DW].[insikt].[FCObject_Fakturaunderlagsrader_Underlag_FCObjectProperty_Underlag] f\n    where  \n        (\n            @FilterValuesForSelection = 1\n            and f.[FakturaunderlagtypID] = @FakturaunderlagtypID\n        )\n)\n\nselect\n    [ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027Välj typ\u0027\n    ,[SortOrder] = 1\n    ,[IsDefault] = \n        case when @FakturaunderlagtypID is null\n            then 1\n            else 0\n        end\n    ,[AllowSelection] = 0\nwhere\n    @FakturaunderlagtypID is null\n    and @FilterValuesForSelection = 1\n\nunion all\n\nselect\n    [ValueNumeric] = [ValueNumeric]\n    ,[ValueString] = [ValueString]\n    ,[VisibleName] = [VisibleName]\n    ,[SortOrder] = underlag.[SortOrder]\n    ,[IsDefault] = underlag.[AllowSelection]\n    ,[AllowSelection] = underlag.[AllowSelection]\nfrom Underlag underlag\nwhere\n\tunderlag.[FCProjectID] = @ElementKey\n    or underlag.[FCProjectID] is null\n\nunion all\n-- För ÄTA då den är versions hanterad\n\nselect\n\t [ValueNumeric] = coalesce(uKost.FCObjectID,uTid.FCObjectID,uBplan.FCObjectID,äta.FCObjectID,rot.FCObjectID,null)\n    ,[ValueString] = null\n    ,[VisibleName] = case when uKost.FCObjectID is not null then ukost.Property_Namn\n\t\t\t\t\t\t  when uTid.FCObjectID is not null then uTid.Property_Namn\n\t\t\t\t\t\t  when uBplan.FCObjectID is not null then uBplan.Namn\n\t\t\t\t\t\t  when äta.FCObjectID is not null then äta.Property_nr +\u0027: \u0027 + äta.Property_Namn\n\t\t\t\t\t\t  when rot.FCObjectID is not null then rot.Property_Namn_1\n\t\t\t\t\t\t  when frad.Property_Underlag is null then \u0027Ej angivet\u0027 end\n    ,[SortOrder] = null\n    ,[IsDefault] = case when frad.Property_Underlag is null then 1 else 0 end\n    ,[AllowSelection] = null\nfrom\n\t[INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlagsrader frad\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_Kostnader uKost on\n\t\t\tukost.FCObjectID = frad.Property_Underlag\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_Tid uTid on\n\t\t\tuTid.FCObjectID = frad.Property_Underlag\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_Betalplan uBplan on\n\t\t\tuBplan.FCObjectID = frad.Property_Underlag\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_ÄTA äta on\n\t\t\täta.FCObjectID = frad.Property_Underlag\n    \tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_ROT rot on\n\t\t\trot.FCObjectID = frad.Property_Underlag\n\twhere \n    frad.FCProjectID = @Elementkey \n    and @FilterValuesForSelection = 0\nunion all\n\nselect\n    [ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027Det finns inga underlag att välja\u0027\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 0\nwhere\n    not exists (select 1 from Underlag where [FCProjectID] = @ElementKey and [AllowSelection] = 1) \n    and @FakturaunderlagtypID is not null\n    and @FakturaunderlagTypID not in (100)\n    and @FilterValuesForSelection = 1\n    \nunion all\n\nselect distinct\n    [ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027Ej angivet\u0027\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_Fakturaunderlag] f\nwhere \n    f.[FCProjectID] = @ElementKey\n    and\n    (\n      \n          @FilterValuesForSelection = 1\n          and @FakturaunderlagtypID in (100)\n    )",
+    "QueryToFillPredefinedValues": ";with Underlag as\n(\n    select\n  \t\t[FCProjectID] = f.[FCProjectID]\n        ,[ValueNumeric] = f.[FCObjectID]\n        ,[ValueString] = null\n        ,[VisibleName] = f.[Underlag]\n        ,[SortOrder] = f.[Sortering]\n        ,[AllowSelection] = \n  \t\t\tcase when (@FCObjectID is null and f.[Kopplad] = 0) or [KoppladRad_FCObjectID] = @FCObjectID\n                 then 1\n                 else 0\n            end\n    from [INSIKT_METROLIT_DW].[insikt].[FCObject_Fakturaunderlagsrader_Underlag_FCObjectProperty_Underlag] f\n    where  \n        (\n            @FilterValuesForSelection = 1\n            and f.[FakturaunderlagtypID] = @FakturaunderlagtypID\n        )\n)\n\nselect\n    [ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = 'Välj typ'\n    ,[SortOrder] = 1\n    ,[IsDefault] = \n        case when @FakturaunderlagtypID is null\n            then 1\n            else 0\n        end\n    ,[AllowSelection] = 0\nwhere\n    @FakturaunderlagtypID is null\n    and @FilterValuesForSelection = 1\n\nunion all\n\nselect\n    [ValueNumeric] = [ValueNumeric]\n    ,[ValueString] = [ValueString]\n    ,[VisibleName] = [VisibleName]\n    ,[SortOrder] = underlag.[SortOrder]\n    ,[IsDefault] = underlag.[AllowSelection]\n    ,[AllowSelection] = underlag.[AllowSelection]\nfrom Underlag underlag\nwhere\n\tunderlag.[FCProjectID] = @ElementKey\n    or underlag.[FCProjectID] is null\n\nunion all\n-- För ÄTA då den är versions hanterad\n\nselect\n\t [ValueNumeric] = coalesce(uKost.FCObjectID,uTid.FCObjectID,uBplan.FCObjectID,äta.FCObjectID,rot.FCObjectID,null)\n    ,[ValueString] = null\n    ,[VisibleName] = case when uKost.FCObjectID is not null then ukost.Property_Namn\n\t\t\t\t\t\t  when uTid.FCObjectID is not null then uTid.Property_Namn\n\t\t\t\t\t\t  when uBplan.FCObjectID is not null then uBplan.Namn\n\t\t\t\t\t\t  when äta.FCObjectID is not null then äta.Property_nr +': ' + äta.Property_Namn\n\t\t\t\t\t\t  when rot.FCObjectID is not null then rot.Property_Namn_1\n\t\t\t\t\t\t  when frad.Property_Underlag is null then 'Ej angivet' end\n    ,[SortOrder] = null\n    ,[IsDefault] = case when frad.Property_Underlag is null then 1 else 0 end\n    ,[AllowSelection] = null\nfrom\n\t[INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlagsrader frad\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_Kostnader uKost on\n\t\t\tukost.FCObjectID = frad.Property_Underlag\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_Tid uTid on\n\t\t\tuTid.FCObjectID = frad.Property_Underlag\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_Betalplan uBplan on\n\t\t\tuBplan.FCObjectID = frad.Property_Underlag\n\tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_ÄTA äta on\n\t\t\täta.FCObjectID = frad.Property_Underlag\n    \tleft join [INSIKT_METROLIT_DW].[insikt].FCObject_Fakturaunderlag_Underlag_ROT rot on\n\t\t\trot.FCObjectID = frad.Property_Underlag\n\twhere \n    frad.FCProjectID = @Elementkey \n    and @FilterValuesForSelection = 0\nunion all\n\nselect\n    [ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = 'Det finns inga underlag att välja'\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 0\nwhere\n    not exists (select 1 from Underlag where [FCProjectID] = @ElementKey and [AllowSelection] = 1) \n    and @FakturaunderlagtypID is not null\n    and @FakturaunderlagTypID not in (100)\n    and @FilterValuesForSelection = 1\n    \nunion all\n\nselect distinct\n    [ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = 'Ej angivet'\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_Fakturaunderlag] f\nwhere \n    f.[FCProjectID] = @ElementKey\n    and\n    (\n      \n          @FilterValuesForSelection = 1\n          and @FakturaunderlagtypID in (100)\n    )",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -7997,7 +8246,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 251,
@@ -8029,7 +8279,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 252,
@@ -8061,7 +8312,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 10,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 253,
@@ -8093,7 +8345,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 254,
@@ -8125,7 +8378,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 255,
@@ -8157,7 +8411,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 256,
@@ -8189,7 +8444,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 257,
@@ -8221,7 +8477,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 258,
@@ -8253,7 +8510,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 259,
@@ -8285,7 +8543,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 260,
@@ -8317,7 +8576,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 261,
@@ -8349,7 +8609,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 262,
@@ -8381,7 +8642,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 263,
@@ -8413,7 +8675,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 264,
@@ -8445,7 +8708,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 265,
@@ -8477,7 +8741,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 266,
@@ -8509,7 +8774,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 267,
@@ -8524,7 +8790,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027Ej angivet\u0027\n  \t,[SortOrder] = 1\n    ,[isDefault] = 1\n    \nunion all\n\nselect\n\t[ValueNumeric] = [ID]\n    ,[ValueString] = Null\n    ,[VisibleName] = cast([Property_Nr] as varchar(20)) + \u0027 \u0027 + [Property_Namn]\n  \t,[SortOrder] = 2\n    ,[isDefault] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_ÄTA]\nwhere\n\t[FCProjectID] = @ElementKey\n\n",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = 'Ej angivet'\n  \t,[SortOrder] = 1\n    ,[isDefault] = 1\n    \nunion all\n\nselect\n\t[ValueNumeric] = [ID]\n    ,[ValueString] = Null\n    ,[VisibleName] = cast([Property_Nr] as varchar(20)) + ' ' + [Property_Namn]\n  \t,[SortOrder] = 2\n    ,[isDefault] = 1\nfrom [INSIKT_METROLIT_DW].[insikt].[FCObject_ÄTA]\nwhere\n\t[FCProjectID] = @ElementKey\n\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -8541,7 +8807,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 268,
@@ -8573,7 +8840,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 269,
@@ -8605,7 +8873,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 270,
@@ -8637,7 +8906,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 271,
@@ -8652,7 +8922,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [ÄTAtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = iif(ÄTATypID = 1, 1, 2)\n    ,[isDefault] = 0\n    ,[AllowSelection] = IIF(@FCObjectID is null, 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[base_ÄTAtyp] äta\nwhere äta.IsDeleted \u003c\u003e 1\n",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [ÄTAtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = iif(ÄTATypID = 1, 1, 2)\n    ,[isDefault] = 0\n    ,[AllowSelection] = IIF(@FCObjectID is null, 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[base_ÄTAtyp] äta\nwhere äta.IsDeleted <> 1\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -8669,7 +8939,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 3,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 272,
@@ -8701,7 +8972,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 273,
@@ -8733,7 +9005,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 274,
@@ -8741,7 +9014,7 @@
     "FCObjectPropertyControlID": 1,
     "FCObjectPropertyDatatypeID": 3,
     "Name": "Kvar att fakturera",
-    "isReadOnly": false,
+    "isReadOnly": true,
     "isExternal": false,
     "isVisible": true,
     "SortOrder": 249,
@@ -8757,7 +9030,7 @@
     "IsObjectParentID": false,
     "InlineEdit": false,
     "Width": null,
-    "FormatString": "#,#",
+    "FormatString": "#,0",
     "Description": "",
     "Placeholder": null,
     "DWColumnName": null,
@@ -8765,7 +9038,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 275,
@@ -8780,7 +9054,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + \u0027 \u0027 + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] \u003c\u003e 0\norder by\n\t[SortOrder], [DateID]",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [DateID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DateName] + ' ' + [DayOfWeekName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[dim_Time]\nwhere\n\t[DateID] <> 0\norder by\n\t[SortOrder], [DateID]",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -8797,7 +9071,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 276,
@@ -8829,7 +9104,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 277,
@@ -8861,7 +9137,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 278,
@@ -8893,7 +9170,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 279,
@@ -8925,7 +9203,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 280,
@@ -8957,7 +9236,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 281,
@@ -8989,7 +9269,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 282,
@@ -9004,7 +9285,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": true,
-    "QueryToFillPredefinedValues": "\nselect\n\t[ValueNumeric] = [AnställdID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = null\n    ,[isDefault] = null\nfrom [INSIKT_METROLIT_DW].[dw].[base_Anställd] a\nwhere a.AnställdID \u003e 0\norder by VisibleName",
+    "QueryToFillPredefinedValues": "\nselect\n\t[ValueNumeric] = [AnställdID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = null\n    ,[isDefault] = null\nfrom [INSIKT_METROLIT_DW].[dw].[base_Anställd] a\nwhere a.AnställdID > 0 and a.[status] <> 'C'\norder by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9021,7 +9302,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 283,
@@ -9036,7 +9318,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": true,
-    "QueryToFillPredefinedValues": "   \nselect\n\t[ValueNumeric] = r.[RollID]\n    ,[ValueString] = null\n    ,[VisibleName] = r.[DisplayName]\n    ,[SortOrder] = null\n    ,[isDefault] = null\nfrom [INSIKT_METROLIT_DW].[dw].[base_Roll] r\nwhere r.RollID \u003e 0\n",
+    "QueryToFillPredefinedValues": "   \nselect\n\t[ValueNumeric] = r.[RollID]\n    ,[ValueString] = null\n    ,[VisibleName] = r.[DisplayName]\n    ,[SortOrder] = null\n    ,[isDefault] = null\nfrom [INSIKT_METROLIT_DW].[dw].[base_Roll] r\nwhere r.RollID > 0\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9053,7 +9335,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 284,
@@ -9085,7 +9368,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 285,
@@ -9117,7 +9401,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 286,
@@ -9149,7 +9434,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 287,
@@ -9181,7 +9467,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 288,
@@ -9213,7 +9500,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 289,
@@ -9245,7 +9533,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 290,
@@ -9260,7 +9549,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "--select    \n--\t[ValueNumeric] = null\n--    ,[ValueString] = null\n--    ,[VisibleName] = \u0027\u003cVälj Namn\u003e\u0027\n--    ,[IsDefault] = 1\n--    ,[AllowSelection] = 0\n--    \n--union all\n--\n--select\n--    ValueNumeric = NULL,\n--    ValueString = [ROT_kund].[Namn 1],\n--    VisibleName = [ROT_kund].[Namn 1],\n--    isDefault = 0,\n--   AllowSelection = 1\n--from [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\n--where [ROT_kund].IsDeleted = 0 \n\n\n\nselect\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Namn 1],\n    VisibleName = [ROT_kund].[Namn 1],\n    isDefault = 0,\n    AllowSelection = 0\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n\n\n",
+    "QueryToFillPredefinedValues": "--select    \n--\t[ValueNumeric] = null\n--    ,[ValueString] = null\n--    ,[VisibleName] = '<Välj Namn>'\n--    ,[IsDefault] = 1\n--    ,[AllowSelection] = 0\n--    \n--union all\n--\n--select\n--    ValueNumeric = NULL,\n--    ValueString = [ROT_kund].[Namn 1],\n--    VisibleName = [ROT_kund].[Namn 1],\n--    isDefault = 0,\n--   AllowSelection = 1\n--from [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\n--where [ROT_kund].IsDeleted = 0 \nselect\n    ValueNumeric = NULL,\n    ValueString = null,\n    VisibleName = '<Ej Angivet>',\n    isDefault = 1,\n    AllowSelection = 0\n\nunion all\n\nselect\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Namn 1],\n    VisibleName = [ROT_kund].[Namn 1],\n    isDefault = 0,\n    AllowSelection = 0\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n  order by VisibleName\n\n\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9271,13 +9560,14 @@
     "Width": null,
     "FormatString": null,
     "Description": "",
-    "Placeholder": "Ej angivet",
+    "Placeholder": "<Ej Angivet>",
     "DWColumnName": null,
     "VisibleName": "",
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 291,
@@ -9303,13 +9593,14 @@
     "Width": null,
     "FormatString": null,
     "Description": "",
-    "Placeholder": "\u003cEj Angivet\u003e",
+    "Placeholder": "<Ej Angivet>",
     "DWColumnName": null,
     "VisibleName": null,
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 292,
@@ -9324,7 +9615,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": true,
-    "QueryToFillPredefinedValues": "select    \n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027\u003cVälj Personnummer\u003e\u0027\n    ,[IsDefault] = 1\n    ,[AllowSelection] = 0\n    \nunion all\n\nselect\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Personnummer 1],\n    VisibleName = [ROT_kund].[Personnummer 1],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].IsDeleted = 0\n",
+    "QueryToFillPredefinedValues": "select    \n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = '<Välj Personnummer>'\n    ,[IsDefault] = 1\n    ,[AllowSelection] = 0\n    \nunion all\n\nselect\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Personnummer 1],\n    VisibleName = [ROT_kund].[Personnummer 1],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].IsDeleted = 0\nand ROT_Kund.[Personnummer 1] <> ''\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9341,7 +9632,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 293,
@@ -9367,13 +9659,14 @@
     "Width": null,
     "FormatString": null,
     "Description": "",
-    "Placeholder": "\u003cEj Angivet\u003e",
+    "Placeholder": "<Ej Angivet>",
     "DWColumnName": null,
     "VisibleName": null,
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 294,
@@ -9388,7 +9681,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Fastighetsbeteckning],\n    VisibleName = [ROT_kund].[Fastighetsbeteckning],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n",
+    "QueryToFillPredefinedValues": "select distinct\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Fastighetsbeteckning],\n    VisibleName = [ROT_kund].[Fastighetsbeteckning],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9399,13 +9692,14 @@
     "Width": null,
     "FormatString": null,
     "Description": "",
-    "Placeholder": "\u003cEj Angivet\u003e",
+    "Placeholder": "<Ej Angivet>",
     "DWColumnName": null,
     "VisibleName": null,
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 295,
@@ -9420,7 +9714,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": true,
-    "QueryToFillPredefinedValues": "--select\n--    ValueNumeric = NULL,\n--    ValueString = [ROT_kund].[Lägenhetsnummer],\n--    VisibleName = [ROT_kund].[Lägenhetsnummer],\n--    isDefault = 0,\n--    AllowSelection = 1\n--from [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\n--where [ROT_kund].[Namn 1] = @Namn_1\n--and [ROT_kund].[Personnummer 1] = @Personnummer_1\n\n\n\nselect    \n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027\u003cVälj lägenhetsnummer\u003e\u0027\n    ,[IsDefault] = 1\n    ,[AllowSelection] = 0\n    \nunion all\n\nselect\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Lägenhetsnummer],\n    VisibleName = [ROT_kund].[Lägenhetsnummer],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].IsDeleted = 0 \n\n\n",
+    "QueryToFillPredefinedValues": "--select\n--    ValueNumeric = NULL,\n--    ValueString = [ROT_kund].[Lägenhetsnummer],\n--    VisibleName = [ROT_kund].[Lägenhetsnummer],\n--    isDefault = 0,\n--    AllowSelection = 1\n--from [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\n--where [ROT_kund].[Namn 1] = @Namn_1\n--and [ROT_kund].[Personnummer 1] = @Personnummer_1\n\n\n\nselect    \n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = '<Välj lägenhetsnummer>'\n    ,[IsDefault] = 1\n    ,[AllowSelection] = 0\n    \nunion all\n\nselect\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[Lägenhetsnummer],\n    VisibleName = [ROT_kund].[Lägenhetsnummer],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].IsDeleted = 0 and ROT_Kund.Lägenhetsnummer <> ''\norder by visibleName\n\n\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9431,13 +9725,14 @@
     "Width": null,
     "FormatString": null,
     "Description": "",
-    "Placeholder": "\u003cEj Angivet\u003e",
+    "Placeholder": "<Ej Angivet>",
     "DWColumnName": null,
     "VisibleName": null,
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 296,
@@ -9452,7 +9747,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[BRF Org nr],\n    VisibleName = [ROT_kund].[BRF Org nr],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1",
+    "QueryToFillPredefinedValues": "select distinct\n    ValueNumeric = NULL,\n    ValueString = [ROT_kund].[BRF Org nr],\n    VisibleName = [ROT_kund].[BRF Org nr],\n    isDefault = 0,\n    AllowSelection = 1\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -9463,13 +9758,14 @@
     "Width": 100,
     "FormatString": null,
     "Description": "",
-    "Placeholder": "\u003cEj Angivet\u003e",
+    "Placeholder": "<Ej Angivet>",
     "DWColumnName": null,
     "VisibleName": null,
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 297,
@@ -9501,7 +9797,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 298,
@@ -9533,7 +9830,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 299,
@@ -9565,7 +9863,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 300,
@@ -9597,7 +9896,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 301,
@@ -9629,7 +9929,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 302,
@@ -9661,7 +9962,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 303,
@@ -9693,7 +9995,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 304,
@@ -9725,7 +10028,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 305,
@@ -9757,7 +10061,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 306,
@@ -9789,7 +10094,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 307,
@@ -9821,7 +10127,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 308,
@@ -9853,7 +10160,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 309,
@@ -9885,7 +10193,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 310,
@@ -9917,7 +10226,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 311,
@@ -9949,7 +10259,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 312,
@@ -9981,7 +10292,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 313,
@@ -10013,7 +10325,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 314,
@@ -10045,7 +10358,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 315,
@@ -10077,7 +10391,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 316,
@@ -10109,7 +10424,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 317,
@@ -10141,7 +10457,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 318,
@@ -10173,7 +10490,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 319,
@@ -10205,7 +10523,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 320,
@@ -10237,7 +10556,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 321,
@@ -10269,7 +10589,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 322,
@@ -10301,7 +10622,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 323,
@@ -10333,7 +10655,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 324,
@@ -10365,7 +10688,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 325,
@@ -10380,7 +10704,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    VisibleName  = fur.Property_Kontroll,\n    ValueNumeric = fur.Property_Kontroll,\n    ValueString  = null,\n    isDefault    = 0,\n    SortOrder    = 1,\n    AllowSelection = 0,\n    StyleID = case\n                when ROUND(fur.Property_Kontroll, 0) = 0 then 28\n                else 14\n              end\n-- select *\nfrom \n\tINSIKT_METROLIT_DW.insikt.FCObject_Fakturaunderlag_Underlag_ROT fur\nwhere \n\tfur.FCProjectID = @FCProjectID\n    and isnull(fur.IsDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "select distinct\n    VisibleName  = fur.Property_Kontroll,\n    ValueNumeric = fur.Property_Kontroll,\n    ValueString  = null,\n    isDefault    = 0,\n    SortOrder    = 1,\n    AllowSelection = 0,\n    StyleID = case\n                when ROUND(fur.Property_Kontroll, 0) = 0 then 28\n                else 14\n              end\n-- select *\nfrom \n\tINSIKT_METROLIT_DW.insikt.FCObject_Fakturaunderlag_Underlag_ROT fur\nwhere \n\tfur.FCProjectID = @FCProjectID\n    and isnull(fur.IsDeleted, 0) = 0",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -10391,13 +10715,14 @@
     "Width": null,
     "FormatString": null,
     "Description": "",
-    "Placeholder": null,
+    "Placeholder": "0",
     "DWColumnName": null,
     "VisibleName": "Kontroll (0=korrekt)",
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 4,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 326,
@@ -10429,7 +10754,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 327,
@@ -10461,7 +10787,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 328,
@@ -10493,7 +10820,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 329,
@@ -10525,7 +10853,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 330,
@@ -10557,7 +10886,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 331,
@@ -10589,7 +10919,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 332,
@@ -10621,7 +10952,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 333,
@@ -10653,7 +10985,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 334,
@@ -10685,7 +11018,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 335,
@@ -10717,7 +11051,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 336,
@@ -10749,7 +11084,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 337,
@@ -10781,7 +11117,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 338,
@@ -10813,7 +11150,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 339,
@@ -10845,7 +11183,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 340,
@@ -10877,7 +11216,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 7,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 341,
@@ -10909,7 +11249,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 7,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 342,
@@ -10924,7 +11265,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [ArtikelID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = case when ArtikelID = -28 then 0 else 1 end\nfrom [INSIKT_METROLIT_DW].[dw].[base_Artikel]\nwhere IsDeleted = 0",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [ArtikelID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = 1\n    ,[IsDefault] = 0\n    ,[AllowSelection] = case when ArtikelID = -28 then 0 else 1 end\nfrom [INSIKT_METROLIT_DW].[dw].[base_Artikel]\nwhere \n\tIsDeleted = 0\n    and ArtikelID <> -28 -- Ej Angivet",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -10941,7 +11282,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 11,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 343,
@@ -10973,7 +11315,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 344,
@@ -11005,7 +11348,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 345,
@@ -11020,7 +11364,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = m.MotpartID,\n    ValueString = null,\n    VisibleName = m.DisplayName,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 0\nFROM INSIKT_METROLIT_DW.dw.base_Motpart m\nwhere \n\t(\n\t\texists(\n\t\t\t\tselect 1 \n          \t\tfrom  \n          \t\tINSIKT_METROLIT_DW.dw.base_Motpart a\n\t\t\t\twhere a.KundID = @KundID\n\t\t\t   )\n\t and m.KundID = @KundID\n\t)\n\t\n\tor\n\t(\n\n\t\tnot exists(\n\t\t\t\tselect 1 \n          \t\tfrom  \n          \t\tINSIKT_METROLIT_DW.dw.base_Motpart a\n\t\t\t\twhere a.KundID = @KundID\n\t\t\t\t  )\n\t\n\t\tand m.MotpartID = -25\n\t)",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = m.MotpartID,\n    ValueString = null,\n    VisibleName = m.DisplayName,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 0\nFROM INSIKT_METROLIT_DW.dw.base_Motpart m\nwhere \n\t(\n\t\texists(\n\t\t\t\tselect 1 \n          \t\tfrom  \n          \t\tINSIKT_METROLIT_DW.dw.base_Motpart a\n\t\t\t\twhere a.KundID = @KundID\n\t\t\t   )\n\t and m.KundID = @KundID\n\t)\n\t\n\tor\n\t(\n\n\t\tnot exists(\n\t\t\t\tselect 1 \n          \t\tfrom  \n          \t\tINSIKT_METROLIT_DW.dw.base_Motpart a\n\t\t\t\twhere a.KundID = @KundID\n\t\t\t\t  )\n\t\n\t\tand m.MotpartID = -25\n\t)\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -11037,7 +11381,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 8,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 346,
@@ -11069,7 +11414,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 347,
@@ -11101,7 +11447,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 348,
@@ -11133,7 +11480,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 349,
@@ -11165,7 +11513,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 350,
@@ -11197,7 +11546,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 351,
@@ -11229,7 +11579,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 352,
@@ -11261,7 +11612,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 353,
@@ -11293,7 +11645,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 354,
@@ -11312,7 +11665,7 @@
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
-    "isDefaultSortingColumn": false,
+    "isDefaultSortingColumn": true,
     "IsDeleted": false,
     "IsObjectParentID": false,
     "InlineEdit": false,
@@ -11323,9 +11676,10 @@
     "DWColumnName": null,
     "VisibleName": "Bokföringsdatum",
     "GroupCalculationTypeID": null,
-    "IsReverseSortOrder": false,
+    "IsReverseSortOrder": true,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 355,
@@ -11357,7 +11711,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 356,
@@ -11389,7 +11744,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 357,
@@ -11421,7 +11777,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 358,
@@ -11453,7 +11810,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 359,
@@ -11485,7 +11843,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 360,
@@ -11517,7 +11876,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 361,
@@ -11549,7 +11909,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 362,
@@ -11564,7 +11925,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    ValueNumeric = NULL\n    ,ValueString = NULL\n    ,VisibleName = \u0027\u003cVälj Resurstyp\u003e\u0027\n    ,isDefault = 1\n    ,AllowSelection = 0\nunion\n\nselect\n\n    ValueNumeric = r.ResurstypID\n    ,ValueString = null\n    ,VisibleName = r.DisplayName\n    ,isDefault = 0\n    ,AllowSelection = 1\n-- select *\nfrom INSIKT_METROLIT_DW.dw.base_Resurstyp r\nwhere\n    isnull(r.IsDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "select\n    ValueNumeric = NULL\n    ,ValueString = NULL\n    ,VisibleName = '<Välj Resurstyp>'\n    ,AllowSelection = 0\n\nunion all \n\nselect\n    ValueNumeric = 0\n    ,ValueString = NULL\n    ,VisibleName = 'Ej Angivet'\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    ValueNumeric = r.ResurstypID\n    ,ValueString = null\n    ,VisibleName = r.DisplayName\n    ,AllowSelection = iif(isnull(r.IsDeleted, 0) = 0, 1, 0)\n-- select *\nfrom \n    INSIKT_METROLIT_DW.dw.base_Resurstyp r\n    ",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -11581,7 +11942,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 397
+    "StylePropertyID": 397,
+    "VisibleFilterID": null
   },
   {
     "ID": 363,
@@ -11613,7 +11975,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 364,
@@ -11645,7 +12008,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 365,
@@ -11677,7 +12041,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 366,
@@ -11709,7 +12074,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 367,
@@ -11741,7 +12107,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 368,
@@ -11773,7 +12140,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 369,
@@ -11788,12 +12156,12 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = NULL,\n    ValueString = NULL,\n    VisibleName = \u0027\u003cVälj ÄTA\u003e\u0027,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n    -- StyleId = 1\n\t\nUNION ALL\n\nSELECT\n    ValueNumeric = ä.ID,\n    ValueString = NULL,\n    VisibleName = ä.Property_Namn,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n    -- StyleId = 1\nFROM INSIKT_METROLIT_DW.insikt.FCObject_ÄTA ä \nWHERE ISNULL(ä.isDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = NULL,\n    ValueString = NULL,\n    VisibleName = '<Välj ÄTA>',\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n    -- StyleId = 1\n\t\nUNION ALL\n\nSELECT\n    ValueNumeric = ä.ID,\n    ValueString = NULL,\n    VisibleName = ä.Property_Namn,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = 1\n    -- StyleId = 1\nFROM INSIKT_METROLIT_DW.insikt.FCObject_ÄTA ä \nWHERE ISNULL(ä.isDeleted, 0) = 0",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
     "isDefaultSortingColumn": false,
-    "IsDeleted": false,
+    "IsDeleted": true,
     "IsObjectParentID": false,
     "InlineEdit": true,
     "Width": null,
@@ -11805,7 +12173,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 370,
@@ -11837,7 +12206,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 371,
@@ -11852,7 +12222,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = k.KontoID\n    ,ValueString = NULL\n    ,VisibleName = k.DisplayName\n    -- ,SortOrder = 1\n    ,isDefault = 0\n    ,AllowSelection = 0\n    -- ,StyleId = 1\nFROM \n    [INSIKT_METROLIT_DW].[dw].[base_Konto] k\n",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = k.KontoID\n    ,ValueString = NULL\n    ,VisibleName = k.DisplayName\n    -- ,SortOrder = 1\n    ,isDefault = 0\n    ,AllowSelection = 0\n    -- ,StyleId = 1\nFROM \n    [INSIKT_METROLIT_DW].[dw].[base_Konto] k\n     order by VisibleName\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -11869,7 +12239,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 372,
@@ -11901,7 +12272,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 373,
@@ -11933,7 +12305,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": true,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 374,
@@ -11965,7 +12338,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 393
+    "StylePropertyID": 393,
+    "VisibleFilterID": null
   },
   {
     "ID": 375,
@@ -11997,7 +12371,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 376,
@@ -12029,7 +12404,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 377,
@@ -12061,7 +12437,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 378,
@@ -12093,7 +12470,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 379,
@@ -12117,15 +12495,16 @@
     "IsObjectParentID": false,
     "InlineEdit": false,
     "Width": null,
-    "FormatString": null,
+    "FormatString": "#,#",
     "Description": "",
     "Placeholder": null,
     "DWColumnName": null,
     "VisibleName": null,
-    "GroupCalculationTypeID": null,
+    "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 380,
@@ -12157,7 +12536,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 381,
@@ -12181,15 +12561,16 @@
     "IsObjectParentID": false,
     "InlineEdit": false,
     "Width": 100,
-    "FormatString": null,
+    "FormatString": "#,#",
     "Description": "",
     "Placeholder": null,
     "DWColumnName": null,
     "VisibleName": null,
-    "GroupCalculationTypeID": null,
+    "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 382,
@@ -12221,7 +12602,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 383,
@@ -12253,7 +12635,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 384,
@@ -12285,7 +12668,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": 393
+    "StylePropertyID": 393,
+    "VisibleFilterID": null
   },
   {
     "ID": 385,
@@ -12300,7 +12684,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = rkp.KontoID\n    ,ValueString = NULL\n    ,VisibleName = rkp.Konto_DisplayName\n    -- ,SortOrder = 1\n    ,isDefault = 0\n    ,AllowSelection = 0\n    -- ,StyleId = 1\nFROM \n    [INSIKT_METROLIT_DW].[dw].[dim_Resultatkonto_Projekt] rkp",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = rkp.KontoID\n    ,ValueString = NULL\n    ,VisibleName = rkp.Konto_DisplayName\n    -- ,SortOrder = 1\n    ,isDefault = 0\n    ,AllowSelection = 0\n    -- ,StyleId = 1\nFROM \n    [INSIKT_METROLIT_DW].[dw].[dim_Resultatkonto_Projekt] rkp\n     order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12317,7 +12701,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 386,
@@ -12349,7 +12734,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 387,
@@ -12381,7 +12767,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 388,
@@ -12413,7 +12800,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 389,
@@ -12445,7 +12833,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 390,
@@ -12460,7 +12849,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = NULL,\n    ValueString = NULL,\n    VisibleName = \u0027\u003cVälj ÄTA\u003e\u0027,\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 0\n    -- StyleId = 1\n\t\nUNION ALL\n\nSELECT\n    ValueNumeric = ä.ID,\n    ValueString = NULL,\n    VisibleName = ä.Property_Nr,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = iif(äk.Property_ÄTAID is null, 1, 0)\n    -- StyleId = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCObject_ÄTA ä\nleft join INSIKT_METROLIT_DW.insikt.FCObject_ÄTA_Kostnader äk on\n    ä.ID = äk.Property_ÄTAID\n    and äk.Property_KostnaderID = @KostnaderID\n    and isnull(äk.IsDeleted, 0) = 0\nWHERE\n\tä.FCProjectID = @FCProjectID\n    and ä.FCVersionID = @FCVersionID\n\tand ISNULL(ä.isDeleted, 0) = 0\n    -- and ISNULL(äk.isDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "select\n    ValueNumeric = null,\n    ValueString = null,\n    VisibleName = '<Välj ÄTA>',\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 0,\n    property_sortering = 0\n    \nunion\n\nselect\n    ValueNumeric = ä.ID,\n    ValueString = null,\n    VisibleName = ä.Property_Nr,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = iif(isnull(ä.isDeleted, 0) = 0 and isnull(äk.IsDeleted, 0) = 0 and äk.Property_ÄTAID is null, 1, 0),\n    property_sortering = ä.property_sortering\n-- select *\nfrom \n    INSIKT_METROLIT_DW.insikt.FCObject_ÄTA ä\n    left join INSIKT_METROLIT_DW.insikt.FCObject_ÄTA_Kostnader äk on\n        ä.ID = äk.Property_ÄTAID\n        and äk.Property_ÄTAID = @ÄTAID\n        and äk.FCProjectID = @ElementKey\nwhere\n    ä.FCProjectID = @ElementKey\n    and ä.FCVersionID = @FCVersionID\norder by\n    property_sortering",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12477,7 +12866,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 391,
@@ -12509,7 +12899,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 392,
@@ -12524,7 +12915,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = NULL,\n    ValueString = NULL,\n    VisibleName = \u0027\u003cVälj ÄTA\u003e\u0027,\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 0,\n    property_sortering = 0\n    -- StyleId = 1\n\t\nUNION ALL\n\nSELECT\n    ValueNumeric = ä.ID,\n    ValueString = NULL,\n    VisibleName = ä.Property_Nr,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = iif(äk.Property_ÄTAID is null, 1, 0),\n    property_sortering = ä.property_sortering\n    -- StyleId = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCObject_ÄTA ä\nleft join INSIKT_METROLIT_DW.insikt.FCObject_ÄTA_Tider äk on\n    ä.ID = äk.Property_ÄTAID\n    and äk.Property_TiderID = @TiderID\n    and isnull(äk.IsDeleted, 0) = 0\nWHERE\n\tä.FCProjectID = @FCProjectID\n    and ä.FCVersionID = @FCVersionID\n\tand ISNULL(ä.isDeleted, 0) = 0\n    -- and ISNULL(äk.isDeleted, 0) = 0\norder by property_sortering\n",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = NULL,\n    ValueString = NULL,\n    VisibleName = '<Välj ÄTA>',\n    SortOrder = 1,\n    isDefault = 1,\n    AllowSelection = 0,\n    property_sortering = 0\n    -- StyleId = 1\n\t\nUNION ALL\n\nSELECT\n    ValueNumeric = ä.ID,\n    ValueString = NULL,\n    VisibleName = ä.Property_Nr,\n    SortOrder = 1,\n    isDefault = 0,\n    AllowSelection = iif(äk.Property_ÄTAID is null, 1, 0),\n    property_sortering = ä.property_sortering\n    -- StyleId = 1\n-- select *\nFROM INSIKT_METROLIT_DW.insikt.FCObject_ÄTA ä\nleft join INSIKT_METROLIT_DW.insikt.FCObject_ÄTA_Tider äk on\n    ä.ID = äk.Property_ÄTAID\n    and äk.Property_TiderID = @TiderID\n    and isnull(äk.IsDeleted, 0) = 0\nWHERE\n\tä.FCProjectID = @FCProjectID\n    and ä.FCVersionID = @FCVersionID\n\tand ISNULL(ä.isDeleted, 0) = 0\n    -- and ISNULL(äk.isDeleted, 0) = 0\n    and ä.Property_Ekonomistatus not in ('6', '7', '8') -- Godkänd att fakturera, Fakturerad, Delfakturerad\norder by property_sortering",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12541,7 +12932,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 393,
@@ -12573,7 +12965,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 394,
@@ -12605,7 +12998,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 395,
@@ -12620,7 +13014,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [ÄTAtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = iif(ÄTATypID = 1, 1, 2)\n    ,[isDefault] = 0\n    --,[AllowSelection] = IIF(@FCObjectID is null, 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[base_ÄTAtyp] äta\nwhere äta.IsDeleted \u003c\u003e 1\n",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = [ÄTAtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[SortOrder] = iif(ÄTATypID = 1, 1, 2)\n    ,[isDefault] = 0\n    --,[AllowSelection] = IIF(@FCObjectID is null, 1, 0)\nfrom [INSIKT_METROLIT_DW].[dw].[base_ÄTAtyp] äta\nwhere äta.IsDeleted <> 1\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12637,7 +13031,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 396,
@@ -12669,7 +13064,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 397,
@@ -12701,7 +13097,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 398,
@@ -12716,7 +13113,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = \u0027\u0027\n    ,[IsDefault] = 1\n\nunion all\n\nselect\n\t[ValueNumeric] = [ÄTAtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[base_ÄTAtyp] äta\nwhere äta.IsDeleted \u003c\u003e 1",
+    "QueryToFillPredefinedValues": "select\n\t[ValueNumeric] = null\n    ,[ValueString] = null\n    ,[VisibleName] = ''\n    ,[IsDefault] = 1\n\nunion all\n\nselect\n\t[ValueNumeric] = [ÄTAtypID]\n    ,[ValueString] = null\n    ,[VisibleName] = [DisplayName]\n    ,[IsDefault] = 0\nfrom [INSIKT_METROLIT_DW].[dw].[base_ÄTAtyp] äta\nwhere äta.IsDeleted <> 1",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12733,7 +13130,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 399,
@@ -12765,7 +13163,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 400,
@@ -12797,7 +13196,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 401,
@@ -12829,7 +13229,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 402,
@@ -12844,7 +13245,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = 1,\n    ValueString = NULL,\n    VisibleName = \u0027Ja\u0027,\n    SortOrder = 0,\n    isDefault = 0,\n    AllowSelection = 0\nwhere\n\t@FilterValuesForSelection = 1\n    and(\n    \t(\n    \t\t@FakturaunderlagtypID = 100\n        )\n        or\n        (\n           @FakturaunderlagtypID = 3\n          and\n         exists(select 1 from [insikt_metrolit_dw].[insikt].[FCObject_fakturaunderlagsrader_Underlag_FCObjectProperty_ÄTA_Delfakturerad] where FCObjectID_Parent = @Underlag)\n        )\n     )\nunion all\nSELECT\n    ValueNumeric = 0,\n    ValueString = NULL,\n    VisibleName = \u0027Nej\u0027,\n    SortOrder = 0,\n    isDefault = 0,\n    AllowSelection = 0",
+    "QueryToFillPredefinedValues": "SELECT\n    ValueNumeric = 1,\n    ValueString = NULL,\n    VisibleName = 'Ja',\n    SortOrder = 0,\n    isDefault = 0,\n    AllowSelection = 0\nwhere\n\t@FilterValuesForSelection = 1\n    and(\n    \t(\n    \t\t@FakturaunderlagtypID = 100\n        )\n        or\n        (\n           @FakturaunderlagtypID = 3\n          and\n         exists(select 1 from [INSIKT_METROLIT_DW].[insikt].[FCObject_fakturaunderlagsrader_Underlag_FCObjectProperty_ÄTA_Delfakturerad] where FCObjectID_Parent = @Underlag)\n        )\n     )\nunion all\nSELECT\n    ValueNumeric = 0,\n    ValueString = NULL,\n    VisibleName = 'Nej',\n    SortOrder = 0,\n    isDefault = 0,\n    AllowSelection = 0",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12861,7 +13262,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 403,
@@ -12876,7 +13278,7 @@
     "isTitle": false,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "SELECT\n\t\t\tValueNumeric = case when @FakturaunderlagtypID = 100 then 1\n\t\t\t\t\t\t\t\twhen @FakturaunderlagtypID = 3 and \n\t\t\t\t\t\t\t\t\t exists (select 1 from insikt_metrolit_dw.[insikt].[FCObject_fakturaunderlagsrader_Underlag_FCObjectProperty_ÄTA_Delfakturerad] where FCObjectID_Parent = @Underlag)\n\t\t\t\t\t\t\t\tthen 1\n\t\t\t\t\t\t\t\telse 0\n\t\t\t\t\t\t\t\tend\n\t\t\t,ValueString = NULL\n\t\t\t,VisibleName = Null\n\t\t\t,SortOrder = 0\n\t\t\t,isDefault = 0\n\t\t\t,AllowSelection = 1",
+    "QueryToFillPredefinedValues": "SELECT\n\t\t\tValueNumeric = case when @FakturaunderlagtypID = 100 then 1\n\t\t\t\t\t\t\t\twhen @FakturaunderlagtypID = 3 and \n\t\t\t\t\t\t\t\t\t exists (select 1 from INSIKT_METROLIT_DW.[insikt].[FCObject_fakturaunderlagsrader_Underlag_FCObjectProperty_ÄTA_Delfakturerad] where FCObjectID_Parent = @Underlag)\n\t\t\t\t\t\t\t\tthen 1\n\t\t\t\t\t\t\t\telse 0\n\t\t\t\t\t\t\t\tend\n\t\t\t,ValueString = NULL\n\t\t\t,VisibleName = Null\n\t\t\t,SortOrder = 0\n\t\t\t,isDefault = 0\n\t\t\t,AllowSelection = 1",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -12893,7 +13295,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 404,
@@ -12925,7 +13328,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 405,
@@ -12957,7 +13361,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 406,
@@ -12989,7 +13394,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 407,
@@ -13021,7 +13427,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 408,
@@ -13053,7 +13460,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 409,
@@ -13085,7 +13493,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 410,
@@ -13100,7 +13509,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "declare @AllowCustomer bit =\n    case when exists (\n        select 1\n        from INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Disciplin d\n        inner join INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Kategori ka\n            on ka.ID = d.KategoriID\n        where d.ID = @DisciplinID\n          and ka.Leverantör_Kund = 0\n    ) then 1 else 0 end;\n\nselect\n    VisibleName = N\u0027\u003cVälj Leverantör\u003e\u0027,\n    ValueNumeric = null,\n    ValueString = null,\n    isDefault = 1,\n    SortOrder = null,\n    AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = l.DisplayName,\n    ValueNumeric = l.LeverantörID,\n    ValueString = null,\n    isDefault = 0,\n    SortOrder = 1,\n    AllowSelection = @AllowCustomer\nfrom INSIKT_METROLIT_DW.dw.base_Leverantör l\nwhere isnull(l.IsDeleted, 0) = 0;\n\n",
+    "QueryToFillPredefinedValues": "declare @AllowCustomer bit =\n    case when exists (\n        select 1\n        from INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Disciplin d\n        inner join INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Kategori ka\n            on ka.ID = d.KategoriID\n        where d.ID = @DisciplinID\n          and ka.Leverantör_Kund = 0\n    ) then 1 else 0 end;\n\nselect\n    VisibleName = N'<Välj Leverantör>',\n    ValueNumeric = null,\n    ValueString = null,\n    isDefault = 1,\n    SortOrder = null,\n    AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = l.DisplayName,\n    ValueNumeric = l.LeverantörID,\n    ValueString = null,\n    isDefault = 0,\n    SortOrder = 1,\n    AllowSelection = @AllowCustomer\nfrom INSIKT_METROLIT_DW.dw.base_Leverantör l\nwhere isnull(l.IsDeleted, 0) = 0;\n\n",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -13117,7 +13526,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 411,
@@ -13132,7 +13542,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "declare @AllowCustomer bit =\n    case when exists (\n        select 1\n        from INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Disciplin d\n        inner join INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Kategori ka\n            on ka.ID = d.KategoriID\n        where d.ID = @DisciplinID\n          and ka.Leverantör_Kund = 1\n    ) then 1 else 0 end;\n\nselect\n    VisibleName = N\u0027\u003cVälj Kund\u003e\u0027,\n    ValueNumeric = null,\n    ValueString = null,\n    isDefault = 1,\n    SortOrder = null,\n    AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = k.DisplayName,\n    ValueNumeric = k.KundID,\n    ValueString = null,\n    isDefault = 0,\n    SortOrder = 1,\n    AllowSelection = @AllowCustomer\nfrom INSIKT_METROLIT_DW.dw.base_Kund k\nwhere isnull(k.IsDeleted, 0) = 0;",
+    "QueryToFillPredefinedValues": "declare @AllowCustomer bit =\n    case when exists (\n        select 1\n        from INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Disciplin d\n        inner join INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Kategori ka\n            on ka.ID = d.KategoriID\n        where d.ID = @DisciplinID\n          and ka.Leverantör_Kund = 1\n    ) then 1 else 0 end;\n\nselect\n    VisibleName = N'<Välj Kund>',\n    ValueNumeric = null,\n    ValueString = null,\n    isDefault = 1,\n    SortOrder = null,\n    AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = k.DisplayName,\n    ValueNumeric = k.KundID,\n    ValueString = null,\n    isDefault = 0,\n    SortOrder = 1,\n    AllowSelection = @AllowCustomer\nfrom INSIKT_METROLIT_DW.dw.base_Kund k\nwhere isnull(k.IsDeleted, 0) = 0;",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -13149,7 +13559,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 412,
@@ -13181,7 +13592,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 413,
@@ -13213,7 +13625,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 414,
@@ -13245,7 +13658,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 415,
@@ -13277,7 +13691,8 @@
     "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 416,
@@ -13309,7 +13724,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 417,
@@ -13341,7 +13757,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 418,
@@ -13373,7 +13790,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 419,
@@ -13388,7 +13806,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    VisibleName = N\u0027\u003cVälj Kategori\u003e\u0027\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = k.Namn\n    ,ValueNumeric = k.ID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = 1\nfrom INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Kategori k\nwhere\n    isnull(k.IsDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "select\n    VisibleName = N'<Välj Kategori>'\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = k.Namn\n    ,ValueNumeric = k.ID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = 1\nfrom INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Kategori k\nwhere\n    isnull(k.IsDeleted, 0) = 0\n  order by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -13405,7 +13823,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 420,
@@ -13420,7 +13839,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    VisibleName = N\u0027\u003cVälj Disciplin\u003e\u0027\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = d.Namn\n    ,ValueNumeric = d.ID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(d.KategoriID = @KategoriID, 1, 0)\n-- select *\nfrom INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Disciplin d\nwhere\n    isnull(d.IsDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "select\n    VisibleName = N'<Välj Disciplin>'\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = d.Namn\n    ,ValueNumeric = d.ID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(d.KategoriID = @KategoriID, 1, 0)\n-- select *\nfrom INSIKT_METROLIT_DW.insikt.FCObject_Kontaktuppgifter_Disciplin d\nwhere\n    isnull(d.IsDeleted, 0) = 0\norder by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -13437,7 +13856,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 421,
@@ -13469,7 +13889,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 422,
@@ -13501,7 +13922,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 423,
@@ -13533,7 +13955,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 424,
@@ -13548,7 +13971,7 @@
     "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    VisibleName = N\u0027\u003cVälj Kund/Leverantör\u003e\u0027\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = l.DisplayName\n    ,ValueNumeric = l.LeverantörID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(@KategoriID in (1, 3, 4, 5), 1, 0)\n-- select *\nfrom INSIKT_METROLIT_DW.dw.base_Leverantör l\nwhere\n    isnull(l.IsDeleted, 0) = 0\n\nunion all\n\nselect\n    VisibleName = k.DisplayName\n    ,ValueNumeric = -k.KundID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(@KategoriID = 2, 1, 0)\n-- select *\nfrom INSIKT_METROLIT_DW.dw.base_Kund k\nwhere\n    isnull(k.IsDeleted, 0) = 0",
+    "QueryToFillPredefinedValues": "select\n    VisibleName = N'<Välj Kund/Leverantör>'\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = l.DisplayName\n    ,ValueNumeric = l.LeverantörID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(@KategoriID in (1, 3, 4, 5), 1, 0)\n-- select *\nfrom INSIKT_METROLIT_DW.dw.base_Leverantör l\nwhere\n    isnull(l.IsDeleted, 0) = 0\n\nunion all\n\nselect\n    VisibleName = k.DisplayName\n    ,ValueNumeric = -k.KundID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(@KategoriID = 2, 1, 0)\n-- select *\nfrom INSIKT_METROLIT_DW.dw.base_Kund k\nwhere\n    isnull(k.IsDeleted, 0) = 0\norder by VisibleName",
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -13565,7 +13988,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 425,
@@ -13597,7 +14021,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 426,
@@ -13629,7 +14054,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 427,
@@ -13661,7 +14087,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 428,
@@ -13693,7 +14120,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 429,
@@ -13725,7 +14153,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 430,
@@ -13757,7 +14186,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 431,
@@ -13789,7 +14219,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 432,
@@ -13821,7 +14252,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 433,
@@ -13853,7 +14285,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": 12,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 434,
@@ -13885,7 +14318,8 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 435,
@@ -13914,20 +14348,54 @@
     "Placeholder": null,
     "DWColumnName": null,
     "VisibleName": "Enhetspris (Övrigt)",
-    "GroupCalculationTypeID": null,
+    "GroupCalculationTypeID": 1,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 436,
+    "FCObjectTypeID": 2,
+    "FCObjectPropertyControlID": 3,
+    "FCObjectPropertyDatatypeID": 1,
+    "Name": "Besked",
+    "isReadOnly": false,
+    "isExternal": false,
+    "isVisible": true,
+    "SortOrder": 270,
+    "isTitle": false,
+    "DefaultValue": null,
+    "isMandatory": false,
+    "QueryToFillPredefinedValues": null,
+    "isObjectID": false,
+    "isObjectCode": false,
+    "isObjectName": false,
+    "isDefaultSortingColumn": false,
+    "IsDeleted": false,
+    "IsObjectParentID": false,
+    "InlineEdit": false,
+    "Width": null,
+    "FormatString": null,
+    "Description": "",
+    "Placeholder": null,
+    "DWColumnName": null,
+    "VisibleName": "Besked",
+    "GroupCalculationTypeID": null,
+    "IsReverseSortOrder": false,
+    "ReadOnlyFilterID": null,
+    "StylePropertyID": null,
+    "VisibleFilterID": null
+  },
+  {
+    "ID": 437,
     "FCObjectTypeID": 25,
     "FCObjectPropertyControlID": 3,
     "FCObjectPropertyDatatypeID": 4,
     "Name": "Belopp utan påslag",
     "isReadOnly": true,
     "isExternal": false,
-    "isVisible": true,
+    "isVisible": false,
     "SortOrder": null,
     "isTitle": true,
     "DefaultValue": null,
@@ -13949,54 +14417,23 @@
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
-  },
-  {
-    "ID": 437,
-    "FCObjectTypeID": 29,
-    "FCObjectPropertyControlID": 4,
-    "FCObjectPropertyDatatypeID": 4,
-    "Name": "Andel1",
-    "isReadOnly": false,
-    "isExternal": false,
-    "isVisible": false,
-    "SortOrder": null,
-    "isTitle": true,
-    "DefaultValue": null,
-    "isMandatory": false,
-    "QueryToFillPredefinedValues": "\n\n\nselect\n    ValueNumeric = [ROT_kund].[Andel 1],\n    ValueString = NULL,\n    VisibleName = [ROT_kund].[Andel 1],\n    isDefault = 0,\n    AllowSelection = 0\nfrom [INSIKT_METROLIT_DW].[dw].[base_ROT_kund] [ROT_kund]\nwhere [ROT_kund].[Lägenhetsnummer] = @Lägenhetsnummer\nand [ROT_kund].[Personnummer 1] = @Personnummer_1\n\n\n",
-    "isObjectID": false,
-    "isObjectCode": false,
-    "isObjectName": false,
-    "isDefaultSortingColumn": false,
-    "IsDeleted": true,
-    "IsObjectParentID": false,
-    "InlineEdit": false,
-    "Width": null,
-    "FormatString": null,
-    "Description": "",
-    "Placeholder": null,
-    "DWColumnName": null,
-    "VisibleName": null,
-    "GroupCalculationTypeID": null,
-    "IsReverseSortOrder": false,
-    "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   },
   {
     "ID": 438,
-    "FCObjectTypeID": 7,
-    "FCObjectPropertyControlID": 4,
-    "FCObjectPropertyDatatypeID": 3,
-    "Name": "Kopiera Dag",
+    "FCObjectTypeID": 29,
+    "FCObjectPropertyControlID": 1,
+    "FCObjectPropertyDatatypeID": 4,
+    "Name": "Avstämningsbelopp",
     "isReadOnly": false,
     "isExternal": false,
     "isVisible": true,
-    "SortOrder": 110,
-    "isTitle": false,
+    "SortOrder": 519,
+    "isTitle": true,
     "DefaultValue": null,
     "isMandatory": false,
-    "QueryToFillPredefinedValues": "select\n    VisibleName = N\u0027\u003cVälj datum\u003e\u0027\n    ,ValueNumeric = null\n    ,ValueString = null\n    ,isDefault = 1\n    ,SortOrder = null\n    ,AllowSelection = 0\n\nunion all\n\nselect\n    VisibleName = t.[DateName]\n    ,ValueNumeric = d.ID\n    ,ValueString = null\n    ,isDefault = 0\n    ,SortOrder = 1\n    ,AllowSelection = iif(isnull(d.IsDeleted, 0) = 0, 1, 0)\n-- select *\nfrom \n    INSIKT_METROLIT_DW.insikt.FCObject_Dagbok d\n    inner join INSIKT_METROLIT_DW.dw.dim_Time t on\n        t.DateID = d.Property_Datum\nwhere\n    (\n        d.FCProjectID = @FCProjectID\n        or @FCProjectID is null\n    )",
+    "QueryToFillPredefinedValues": null,
     "isObjectID": false,
     "isObjectCode": false,
     "isObjectName": false,
@@ -14005,14 +14442,15 @@
     "IsObjectParentID": false,
     "InlineEdit": false,
     "Width": null,
-    "FormatString": null,
+    "FormatString": "0.#",
     "Description": "",
     "Placeholder": null,
-    "DWColumnName": "Property_Kopiera_Dag",
-    "VisibleName": "Kopiera Dag",
+    "DWColumnName": null,
+    "VisibleName": "Avstämningsbelopp Bostadsblad",
     "GroupCalculationTypeID": null,
     "IsReverseSortOrder": false,
     "ReadOnlyFilterID": null,
-    "StylePropertyID": null
+    "StylePropertyID": null,
+    "VisibleFilterID": null
   }
 ]

@@ -26,8 +26,23 @@ begin try
 			,@EventTitle = 'ETL Dimension Part: Leverantörfaktura'
 			,@Description = null
 
+		
 
-SELECT distinct
+		--Filtrera bort dubletter i fakturanummer
+		drop table if exists #SupplierTransactions
+		select *
+		into #SupplierTransactions
+		from (
+			select *,
+				ROW_NUMBER() over (
+					partition by [CompanyId], [invoice_invoiceNumber], [invoice_supplierId]
+					order by [transactionDate] desc
+				) as rn
+			from [INSIKT_METROLIT_SA].[unit4].[SupplierTransactions]
+		) x
+		where rn = 1
+
+		SELECT 
 		BolagID = b.BolagID
 		,LeverantörID = isnull(l.LeverantörID,-11)
 		,Code = concat_ws(':',st.invoice_invoiceNumber,st.invoice_supplierid)
@@ -46,15 +61,13 @@ SELECT distinct
 							  end   
 	into #Leverantörsfaktura -- drop table #Leverantörsfaktura
 	--select * 
-	from
-		[INSIKT_METROLIT_SA].[unit4].[SupplierTransactions] st
+	from #SupplierTransactions st  -- Bytt från [INSIKT_METROLIT_SA].[unit4].[SupplierTransactions]
 		left join dw.base_Leverantör l on
 			l.Code = st.invoice_supplierId 
 		left join [dw].[base_Bolag] b on
 			b.Code = st.CompanyId
 	where st.companyId = '34'
-		  and app.GetDateID(TRY_CONVERT(datetime, LEFT(st.invoice_dueDate, 23))) > 19000101
-
+		and app.GetDateID(TRY_CONVERT(datetime, LEFT(st.invoice_dueDate, 23))) > 19000101
 
 	 
 	exec [app].[SyncDimensionPart]

@@ -59,6 +59,7 @@ CREATE TABLE [insikt].[FCObject_ÄTA](
 	[Property_Anteckning] [nvarchar](250) NULL,
 	[Property_Beställning_gjord_datum] [date] NULL,
 	[Property_Sortering] [int] NULL,
+	[Property_Besked] [nvarchar](1000) NULL,
  CONSTRAINT [PK_FCObject_ÄTA_Be] PRIMARY KEY NONCLUSTERED 
 (
 	[ID] ASC

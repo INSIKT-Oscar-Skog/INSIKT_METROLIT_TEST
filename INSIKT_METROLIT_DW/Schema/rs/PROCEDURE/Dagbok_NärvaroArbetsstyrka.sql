@@ -15,7 +15,7 @@ CREATE procedure [rs].[Dagbok_NärvaroArbetsstyrka]
 	,@INSIKT_UserID	int = null
 	,@INSIKT_UserName nvarchar(max) = null
 	,@INSIKT_LanguageID	int = null
-	--,@DateID int = null
+--	,@DateID int = null
 as
 --
 -- Standardvariabler
@@ -46,7 +46,7 @@ begin try
 			[FCObjectID] = fc.[FCObjectID]
 			,[Comment] = fc.[Comment]
 			,[RowNumber] = ROW_NUMBER() over (partition by fc.[FCObjectID] order by (select null))
-		from [INSIKT_metrolit_SYS].[dbo].[fcobjectcomment] fc
+		from [INSIKT_METROLIT_SYS].[dbo].[fcobjectcomment] fc
 			inner join [insikt].[fcobject_dagbok_närvaro_arbetsstyrka] närvaro on 
 				närvaro.[FCObjectID] = fc.[FCObjectID]
 			inner join [insikt].[fcobject_dagbok] dagbok on 

@@ -12,6 +12,7 @@ GO
 
 
 
+
 /*
 	Vy för att hantera behörighetsstyrning i projektanalysen.
 	Vyn tar ut behörigheter baserat på TaskID = 10 (Show all projects), 
@@ -65,8 +66,8 @@ select
 from [dw].[base_FCProject] fcp
     cross join UsersWithShowAllFCProjects showAllFCProjects
 where
-    fcp.HuvudFCProjectID is not null
-    and ISNULL(fcp.[IsDeleted], 0) = 0
+    --fcp.HuvudFCProjectID is not null
+     ISNULL(fcp.[IsDeleted], 0) = 0
 
 union
 
@@ -86,8 +87,8 @@ from [INSIKT_METROLIT_SYS].[dbo].[FCProjectPropertyValue] fcpv
     inner join [INSIKT_METROLIT_SYS].[dbo].[UserSecurityGroupRelation] usgRel on 
             usgRel.[UserID] = usg.[UserID] 
 where
-    fcp.HuvudFCProjectID is not null
-    and fcpp.[ID] in (115,116,117,118,119,120,61)
+    --fcp.HuvudFCProjectID is not null
+     fcpp.[ID] in (114,115,116,117,118,119,61)
     and fcpp.[isUser] = 1
     and usg.[SuperAdmin] is null
     and usgRel.[SecurityGroupID] not in (5) --App_Insikt_Admin
@@ -118,8 +119,8 @@ from [INSIKT_METROLIT_SYS].[dbo].[FCProjectUserRelation] fcProjectRel
 	inner join [dw].[base_FCProject] fcp on 
 		fcp.[FCProjectID] = ISNULL(fpv.[ProjectID], fcProjectRel.[FCProjectID])
 		or fcProjectRel.[AllProjects] = 1
- where
-    fcp.HuvudFCProjectID is not null
+ --where
+   -- fcp.HuvudFCProjectID is not null
     --and usgRel.[SecurityGroupID] not in (select [SecurityGroupID] from SecurityGroupAffärsområdeMap) --Exkludera ledningsgrupper
 
 

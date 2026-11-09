@@ -41,7 +41,7 @@ begin try
 	into #DimensionPart11	
 	-- select *
 	from 
-		[INSIKT_METROLIT_SA].[UNIT4].[Suppliers] src
+	 [INSIKT_METROLIT_SA].[UNIT4].[Suppliers] src
 	where status = 'n'
 		and src.companyId = '34'
 	

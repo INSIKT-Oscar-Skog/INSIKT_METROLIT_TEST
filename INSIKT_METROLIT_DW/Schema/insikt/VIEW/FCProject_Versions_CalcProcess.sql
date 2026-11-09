@@ -17,12 +17,12 @@ with CalcProcess as
         -- För att ta ut prev eller prevprev kan man då alltid använda + 1 eller + 2 på dessa fält
         ,[FCVersionOrder] = row_number() over (partition by fcp.FCProjectID order by fcp.CreatedDate desc)
         ,[FCVersionCategoryOrder] = row_number() over (partition by fcp.FCProjectID, fcv.FCVersionCategoryID order by fcp.CreatedDate desc)
-    from INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess fcp
-        inner join INSIKT_METROLIT_SYS.dbo.FCVersion fcv on
+    from [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess fcp
+        inner join [INSIKT_METROLIT_SYS].dbo.FCVersion fcv on
             fcv.ID = fcp.FCVersionID
-        left join INSIKT_METROLIT_SYS.dbo.fcprojectcalcstep fcs on 
+        left join [INSIKT_METROLIT_SYS].dbo.fcprojectcalcstep fcs on 
             fcp.currentstepid = fcs.id
-        left join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepType fcst on 
+        left join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepType fcst on 
             fcs.FCProjectCalcStepTypeID = fcst.id
 )
 select

@@ -170,7 +170,7 @@ begin try
 		,[Modified] = null
 		,[ModifiedBy] = null
 	from #InsertedFCObject prev
-		inner join [INSIKT_Metrolit_SYS].[dbo].[FCObjectComment] c on 
+		inner join [INSIKT_METROLIT_SYS].[dbo].[FCObjectComment] c on 
 			c.[FCObjectID] = prev.[PrevFCObjectID]
 
 

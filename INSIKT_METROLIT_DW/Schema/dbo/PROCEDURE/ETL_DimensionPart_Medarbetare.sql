@@ -41,10 +41,10 @@ begin try
 	into #Medarbetare
 	--select *
 	from
-		INSIKT_METROLIT_SA.Hogia.Medarbetare src
+	 [INSIKT_METROLIT_SA].Hogia.Medarbetare src
 				
 	--from
-	--	[INSIKT_METROLIT_SA].[Hogia].Account src
+	-- [INSIKT_METROLIT_SA].[Hogia].Account src
 		
 	exec [app].[SyncDimensionPart]
 		@DimensionPartTypeID = 5

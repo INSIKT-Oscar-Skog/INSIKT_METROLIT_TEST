@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[CustomInvoiceFetcher_CreateOrUpdate_Job]
 (  
      @FetcherID nvarchar(50)
@@ -35,10 +36,12 @@ begin try
     exec app.LogEventStart @ParentEventID = @ParentEventID, @EventIDStack = @EventIDStack output, @EventObject = @ProcName
             ,@EventTitle = 'Create SQL Server Agent Job for CustomInvoiceFetcher'
             ,@Description = @FetcherID
+
+        declare @CustomerName nvarchar(max) = iif(db_name() like 'INSIKT[_]%[_]DW', substring(db_name(), 8, len(db_name()) - 10), null)
         declare
             @DefaultAgentJobName varchar(512) =
                 'INSIKT' +
-                iif(db_name() like 'INSIKT[_]%_[_]DW', '_' + substring(db_name(), 8, len(db_name()) - 10), '') +
+                isnull('_' +@CustomerName, '') +
                 ' - CustomInvoiceFetcher - ' + @FetcherID
             ,@DefaultAgentJobNameDescription nvarchar(4000) =  'Agent job for custom invoice fetcher ' + @FetcherID + '.\r\n'              
             ,@DefaultAgentJobOwner varchar(512) = null
@@ -46,42 +49,30 @@ begin try
             ,@DefaultCheckForResultInterval varchar(12) = '00:00:00:100'
             ,@DefaultAgentProxy varchar(512)
   
+        declare @login sysname = suser_sname();
+        create table #tmp_sp_help_proxy_subsystem(proxy_id int null, name nvarchar(128) null, credential_identity nvarchar(128) null, enabled tinyint null, description nvarchar(1024) null, user_sid varbinary(40) null,  credential_id int null, credential_identity_exists int null)
+        insert into #tmp_sp_help_proxy_subsystem
+        exec msdb.dbo.sp_help_proxy @subsystem_name = 'CmdExec', @name = @login;
+        --select * from #tmp_sp_help_proxy_subsystem
+      
         select
             @DefaultAgentProxy = proxy.name
         from
-            msdb.dbo.syssubsystems cmd
-                inner join msdb.dbo.sysproxysubsystem cmd_proxy on
-                    cmd_proxy.subsystem_id = cmd.subsystem_id
-                inner join msdb.dbo.sysproxies proxy on
-                    proxy.proxy_id = cmd_proxy.proxy_id
+            #tmp_sp_help_proxy_subsystem proxy
         where
-            cmd.subsystem = 'CmdExec'
-            and proxy.enabled = 1
+            proxy.enabled = 1
             and
             (
-                proxy.name like '%INSIKT%'
-                and proxy.name like iif(db_name() like 'INSIKT[_]%_[_]DW', '%' + substring(db_name(), 8, len(db_name()) - 10) + '%', '%')
+                (
+                    @CustomerName is null
+                    and proxy.name like '%INSIKT%'                 
+                )
+                or
+                (
+                    proxy.name like @CustomerName + '[_ ]Service%'
+                )
             )
         if @@ROWCOUNT > 1 set @DefaultAgentProxy = null
-        if @DefaultAgentProxy is null
-            begin
-                select
-                    @DefaultAgentProxy = proxy.name
-                from
-                    msdb.dbo.syssubsystems cmd
-                        inner join msdb.dbo.sysproxysubsystem cmd_proxy on
-                            cmd_proxy.subsystem_id = cmd.subsystem_id
-                        inner join msdb.dbo.sysproxies proxy on
-                            proxy.proxy_id = cmd_proxy.proxy_id
-                where
-                    cmd.subsystem = 'CmdExec'
-                    and proxy.enabled = 1
-                    and
-                    (
-                        proxy.name like '%INSIKT%'
-                    )
-                if @@ROWCOUNT > 1 set @DefaultAgentProxy = null
-            end
   
         declare            
             @DynSQL nvarchar(max)      
@@ -152,6 +143,39 @@ begin try
                             ,@CheckForResultInterval
                     end
             end
+
+  -- Get job info
+  create table #tmp_sp_help_jobstep
+  (
+   step_id int null
+   ,step_name nvarchar(128) collate database_default null
+   ,subsystem nvarchar(128) collate database_default null
+   ,command nvarchar(max) collate database_default null
+   ,flags int null
+   ,cmdexec_success_code int null
+   ,on_success_action tinyint null
+   ,on_success_step_id int null
+   ,on_fail_action tinyint null
+   ,on_fail_step_id int null
+   ,server nvarchar(128) collate database_default null
+   ,database_name sysname null
+   ,database_user_name sysname null
+   ,retry_attempts int null
+   ,retry_interval int null
+   ,os_run_priority int null
+   ,output_file_name nvarchar(300) collate database_default null
+   ,last_run_outcome int null
+   ,last_run_duration int null
+   ,last_run_retries int null
+   ,last_run_date int null
+   ,last_run_time int null
+   ,proxy_id int null
+  )
+  if exists(select 1 from msdb.dbo.sysjobs_view where name = @AgentJobName)
+   insert into #tmp_sp_help_jobstep
+   exec msdb.dbo.sp_help_jobstep @job_name = @AgentJobName;
+
+
   
         select
             @AgentJobOwner =
@@ -163,7 +187,7 @@ begin try
                         select top 1
                             l.name
                         from
-                                msdb.dbo.sysjobs agentJobs
+                                msdb.dbo.sysjobs_view agentJobs
                                 inner join msdb.sys.syslogins l on
                                     l.sid = agentJobs.owner_sid
                         where
@@ -179,7 +203,7 @@ begin try
                         select top 1
                             description
                         from
-                                msdb.dbo.sysjobs agentJobs
+                                msdb.dbo.sysjobs_view  agentJobs
                         where
                             agentJobs.name = @AgentJobName
                     )
@@ -194,14 +218,11 @@ begin try
                         select top 1
                             p.name
                         from
-                                msdb.dbo.sysjobs agentJobs
-                                inner join msdb.dbo.sysjobsteps s on
-                                    s.job_id = agentJobs.job_id
-                                inner join msdb.dbo.sysproxies p on
+                            #tmp_sp_help_jobstep s
+                                inner join #tmp_sp_help_proxy_subsystem p on
                                     p.proxy_id = s.proxy_id
                         where
-                            agentJobs.name = @AgentJobName
-                            and s.step_id = 2
+                            s.step_id = 2
                     )                          
                     ,
                     @DefaultAgentProxy
@@ -209,22 +230,17 @@ begin try
             ,@CustomInvoiceFetcherCmd =
                 coalesce
                 (
-                    @CustomInvoiceFetcherCmd                           
+                    @CustomInvoiceFetcherCmd
                     ,
                     (
                         select top 1
                             s.command
                         from                       
-                            msdb.dbo.sysjobs agentJobs
-                                inner join msdb.dbo.sysjobsteps s on
-                                    s.job_id = agentJobs.job_id                            
+                            #tmp_sp_help_jobstep s                          
                         where
-                            agentJobs.name = @AgentJobName
-                            and s.step_id = 2
+                            s.step_id = 2
                             and s.subsystem = 'CmdExec'
-                    )                          
-                    ,
-                    @DefaultAgentProxy
+                    )
                 )
         if @AgentJobOwner is null and
             exists
@@ -364,7 +380,7 @@ EndSave:
         print '--'
         if @Debug = 0
             begin              
-                if exists(select * from msdb.dbo.sysjobs where name = @AgentJobName)
+                if exists(select * from msdb.dbo.sysjobs_view  where name = @AgentJobName)
                     begin
                         print '* Remove existing job...'
                         exec msdb.dbo.sp_delete_job @job_name = @AgentJobName
@@ -382,7 +398,7 @@ EndSave:
             end
         else
             begin
-                if exists(select * from msdb.dbo.sysjobs where name = @AgentJobName)
+                if exists(select * from msdb.dbo.sysjobs_view  where name = @AgentJobName)
                     begin
                         print 'exec msdb.dbo.sp_delete_job @job_name = ''' + @AgentJobName + ''''
                     end
@@ -392,7 +408,7 @@ EndSave:
                 --  end
                 exec app.PrintMax @DynSQL
             end
- 
+  drop table #tmp_sp_help_proxy_subsystem
   
         if @TranCount = 0 commit tran
     exec app.LogEventStop @EventIDStack = @EventIDStack out
@@ -408,4 +424,5 @@ begin catch
     exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
     exec app.ReThrowError
 end catch
+
 GO

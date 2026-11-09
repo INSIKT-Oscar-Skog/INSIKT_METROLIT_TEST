@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 -- =============================================
 -- Author:      Linus Nilsson
 -- Create date: 2015-02-10
@@ -9,10 +10,9 @@ GO
 --              ändringar i FCDimensionAncestorRelation.
 -- =============================================
 CREATE PROCEDURE [dbo].[updFCDimension]
-	@dimensionName varchar(50),
 	@companyID int,
 	@fcTypeID int,
-	@uniqueName varchar(255),
+	@elementKey varchar(255),
 	@newCaption nvarchar(255),
 	@newLevel int,
 	@newLevelUniqueName varchar(255),
@@ -22,15 +22,14 @@ BEGIN
 	SET NOCOUNT ON;
 
 	declare @rowID int
-	declare @oldParentKey int
+	declare @oldParentKey varchar(255)
 
 	select @rowID = ID,
 		   @oldParentKey = ParentKey
 	from FCDimension
-	where UniqueName = @uniqueName
-	  and DimensionName = @dimensionName
+	where FCTypeID = @fcTypeID
 	  and CompanyID = @companyID
-	  and FCTypeID = @fcTypeID
+	  and ElementKey = @elementKey
 
 	-- Uppdatera raden i FCDimension.
 	update FCDimension
@@ -38,10 +37,9 @@ BEGIN
 		[Level] = @newLevel,
 		LevelUniqueName = @newLevelUniqueName,
 		ParentKey = @newParentKey
-	where UniqueName = @uniqueName
-	  and DimensionName = @dimensionName
+	where FCTypeID = @fcTypeID
 	  and CompanyID = @companyID
-	  and FCTypeID = @fcTypeID
+	  and ElementKey = @elementKey
 
 	-- Fixa FCDimensionAncestorRelation om föräldern har ändrats.
 	if coalesce(@oldParentKey, '') <> coalesce(@newParentKey, '') begin
@@ -74,17 +72,15 @@ BEGIN
 			where DecendantID = @rowID
 
 			if not exists (select 1 from FCDimension
-			               where ParentKey = @oldParentKey
-			                 and DimensionName = @dimensionName
+			               where FCTypeID = @fcTypeID
 			                 and CompanyID = @companyID
-			                 and FCTypeID = @fcTypeID) begin
+			                 and ParentKey = @oldParentKey) begin
 				-- Gamla föräldern är nu ett löv.
 				update FCDimension
 				set isLeaf = 1
-				where ElementKey = @oldParentKey
-				  and DimensionName = @dimensionName
+				where FCTypeID = @fcTypeID
 				  and CompanyID = @companyID
-				  and FCTypeID = @fcTypeID
+				  and ElementKey = @oldParentKey
 			end
 		end
 
@@ -93,10 +89,9 @@ BEGIN
 			declare @newParentID int
 			select @newParentID = ID
 			from FCDimension
-			where ElementKey = @newParentKey
-			  and DimensionName = @dimensionName
+			where FCTypeID = @fcTypeID
 			  and CompanyID = @companyID
-			  and FCTypeID = @fcTypeID
+			  and ElementKey = @newParentKey
 
 			-- Nya föräldern.
 			insert into FCDimensionAncestorRelation(AncestorID, DecendantID)
@@ -122,5 +117,6 @@ BEGIN
 		end
 	end
 END
+
 
 GO

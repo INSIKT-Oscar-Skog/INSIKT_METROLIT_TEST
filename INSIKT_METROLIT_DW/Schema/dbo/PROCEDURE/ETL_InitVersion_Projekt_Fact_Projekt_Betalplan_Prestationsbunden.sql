@@ -121,7 +121,7 @@ begin try
 		CellCommentID
 	into #CellComment
 	from
-		INSIKT_METROLIT_SYS.dbo.CellCommentDimension
+	 [INSIKT_METROLIT_SYS].dbo.CellCommentDimension
 	where
 		FullMemberName = @writeAbleColumn
 
@@ -133,7 +133,7 @@ begin try
 		-- select *
 	into #pivotCellComment
 	from
-		INSIKT_METROLIT_SYS.dbo.CellCommentDimension d
+	 [INSIKT_METROLIT_SYS].dbo.CellCommentDimension d
 		inner join #CellComment c on c.CellCommentID = d.CellCommentID
 	group by d.CellCommentID
 
@@ -152,7 +152,7 @@ begin try
 		,CellCommentTypeID
 	into #CommentsToCopy
 	from
-		INSIKT_METROLIT_SYS.dbo.CellComment c
+	 [INSIKT_METROLIT_SYS].dbo.CellComment c
 		inner join #CellCommentIDToCopy cID  on
 				cID.CellCommentID = c.ID
 
@@ -164,7 +164,7 @@ begin try
 	)
 	
 	
-	merge into INSIKT_METROLIT_SYS.dbo.CellComment as target 
+	merge into [INSIKT_METROLIT_SYS].dbo.CellComment as target 
 	using #CommentsToCopy as source
 	on 1 = 0
 	when not matched then 
@@ -212,7 +212,7 @@ begin try
 		,DateValue = c.DateValue
 		,TextValue = c.TextValue
 	from
-		INSIKT_METROLIT_SYS.dbo.CellCommentValue c
+	 [INSIKT_METROLIT_SYS].dbo.CellCommentValue c
 		inner join #NewCellComment new on
 				new.PrevCellCommentID = c.CellCommentID
 	
@@ -236,7 +236,7 @@ begin try
 		,CellCommentTypeID = cd.CellCommentTypeID
 		-- select * 
 	from
-		INSIKT_METROLIT_SYS.dbo.CellCommentDimension cd
+	 [INSIKT_METROLIT_SYS].dbo.CellCommentDimension cd
 		inner join #NewCellComment new on
 			new.PrevCellCommentID = cd.CellCommentID
 

@@ -1,0 +1,21 @@
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_PADDING ON
+GO
+CREATE TABLE [app].[SyncTable_DynSqlCache](
+	[CacheKeyHash] [varbinary](32) NOT NULL,
+	[MergeSQL] [nvarchar](max) NULL,
+	[CreatedAt] [datetime2](7) NOT NULL,
+ CONSTRAINT [PK_SyncTable_DynSqlCache] PRIMARY KEY CLUSTERED 
+(
+	[CacheKeyHash] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+SET ANSI_PADDING OFF
+GO
+ALTER TABLE [app].[SyncTable_DynSqlCache] ADD  CONSTRAINT [DF_SyncTable_DynSqlCache_CreatedAt]  DEFAULT (sysutcdatetime()) FOR [CreatedAt]
+GO

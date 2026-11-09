@@ -107,6 +107,7 @@ begin try
 		,[Intäktjustering] = f.[Property_Intäktsjustering]
 		,[Fakturaunderlag] = f.[Property_Fakturaunderlag]
 		,[Beställning gjord datum] = f.[Property_Beställning_gjord_datum]
+		,[Besked] = f.Property_Besked
 	
 		--select *
 	from [insikt].[FCObject_ÄTA] f
@@ -118,44 +119,44 @@ begin try
 		--	kUnderrättelseGjordTill.Code = f.Property_Underrättelse_gjord_till
 		left join [dw].[base_kund] kVemBeställde on
 			kVemBeställde.Code = f.Property_Vem_beställde
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv on
 			ppv.ValueString = f.Property_Status
 			and ppv.FCObjectPropertyID = 8
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv1 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv1 on
 			ppv1.ValueString = f.Property_Typ_av_avvikelse
 			and ppv1.FCObjectPropertyID = 200	
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv2 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv2 on
 			ppv2.ValueString = f.Property_Tidsförlängning
 			and ppv2.FCObjectPropertyID = 201
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv3 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv3 on
 			ppv3.ValueString = f.Property_Beslutsstatus
 			and ppv3.FCObjectPropertyID = 203
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv4 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv4 on
 			ppv4.ValueString = f.Property_Utförandestatus
 			and ppv4.FCObjectPropertyID = 204
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv5 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv5 on
 			ppv5.ValueString = f.Property_Ekonomistatus
 			and ppv5.FCObjectPropertyID = 205
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv6 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv6 on
 			ppv6.ValueString = f.Property_Underrättelse_per
 			and ppv6.FCObjectPropertyID = 209
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv7 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv7 on
 			ppv7.ValueString = f.Property_Orsak
 			and ppv7.FCObjectPropertyID = 211
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv8 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv8 on
 			ppv8.ValueString = f.Property_Skriftlig_beställning_mottagen
 			and ppv8.FCObjectPropertyID = 216
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv9 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv9 on
 			ppv9.ValueString = f.Property_Debiteringsform
 			and ppv9.FCObjectPropertyID = 217
-		--inner join INSIKT_METROLIT_SYS.dbo.UserSecurityGroup usg on
+		--inner join [INSIKT_METROLIT_SYS].dbo.UserSecurityGroup usg on
 		--	usg.UserID = f.Property_Upprättad_av
 		left join dw.base_Anställd anst on
 			anst.AnställdID = f.Property_Upprättad_av
-		left join INSIKT_METROLIT_DW.insikt.FCobject_kontaktuppgifter UnderrättelseGjordTill on
+		left join [INSIKT_METROLIT_DW].insikt.FCobject_kontaktuppgifter UnderrättelseGjordTill on
 			UnderrättelseGjordTill.FCProjectID = f.FCProjectID
 			and UnderrättelseGjordTill.ID = f.Property_Underrättelse_gjord_till
-		left join INSIKT_METROLIT_DW.insikt.FCobject_kontaktuppgifter vemBeställde on
+		left join [INSIKT_METROLIT_DW].insikt.FCobject_kontaktuppgifter vemBeställde on
 			vemBeställde.FCProjectID = f.FCProjectID
 			and vemBeställde.ID = f.Property_Vem_beställde
 			

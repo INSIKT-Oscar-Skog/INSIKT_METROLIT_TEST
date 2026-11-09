@@ -115,7 +115,7 @@ begin try
 		into #Fact_Projekt_Budget
 		--select * 
 	from
-		INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl f
+	 [INSIKT_METROLIT_DW].insikt.FCObject_JusteraProjektKalkyl f
 		inner join #Combo c on
 				c.FCProjectID = f.FCProjectID
 				and c.FCVersionID = f.FCVersionID

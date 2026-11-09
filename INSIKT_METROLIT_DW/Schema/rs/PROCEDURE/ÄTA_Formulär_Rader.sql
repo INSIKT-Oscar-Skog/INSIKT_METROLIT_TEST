@@ -6,19 +6,6 @@ GO
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 -- exec [rs].[ÄTA_Formulär] @INSIKT_FCProjectID = 221,@INSIKT_FCObjectID = null ,@INSIKT_FCObjectDwID = 36,@INSIKT_UserID = null,@INSIKT_UserName = null,@INSIKT_LanguageID = null
 
 CREATE procedure [rs].[ÄTA_Formulär_Rader]
@@ -66,7 +53,7 @@ begin try
 	--)
 
 
-	select distinct
+	select --distinct
 		[Kategori] = ppv2.[VisibleName]
 		,[ÄTA] = ÄTArader.[Property_ÄTA]
 		,[BeskrivningRader] = ÄTArader.[Property_Beskrivning]
@@ -87,10 +74,10 @@ begin try
 			ÄTArader.[Property_ÄTA] = f.[ID]
 		left join dw.[dim_Resultatkonto_Projekt] konto on
 			konto.KontoID = ÄTArader.[Property_Konto]
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv1 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv1 on
 			ppv1.ValueString = ÄTArader.[Property_Enhet]
 			and ppv1.FCObjectPropertyID = 19 --Enhet
-		left join INSIKT_METROLIT_SYS.dbo.[FCObjectPropertyPredefinedValue] ppv2 on
+		left join [INSIKT_METROLIT_SYS].dbo.[FCObjectPropertyPredefinedValue] ppv2 on
 			ppv2.ValueString = ÄTArader.[Property_Kategori]
 			and ppv2.FCObjectPropertyID = 277 --Kategori
 		--where ÄTArader.FCProjectID = 8 and ÄTArader.Property_ÄTA = 19
@@ -100,7 +87,7 @@ begin try
 	where
 		f.[ID] = @INSIKT_FCObjectDwID
 		and ISNULL(ÄTArader.IsDeleted,0) = 0
-		and ppv1.IsDeleted = 0 --Lagt till då det skapades dubbletter av rader pga enheter som tagits bort men som har samma ID /OM
+		and ISNULL(ppv1.IsDeleted,0) = 0 --Lagt till då det skapades dubbletter av rader pga enheter som tagits bort men som har samma ID /OM
 		--or 
 		--(
 		--	f.[FCProjectID] = @INSIKT_FCProjectID

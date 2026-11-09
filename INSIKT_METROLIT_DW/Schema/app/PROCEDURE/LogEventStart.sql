@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[LogEventStart]
 (
 	
@@ -16,6 +17,7 @@ CREATE procedure [app].[LogEventStart]
 	
 	,@ParentEventID int = null
 	,@ETLID int = null output
+	,@EventData nvarchar(max) = null
 )
 as
 set nocount on;
@@ -77,6 +79,7 @@ insert into app.EventLog
 	,[EventStart]
 	,[EventTitle]
 	,[Description]
+	,[EventData]
 	,[ParentEventID]
 	,[ErrorCount])
 values
@@ -89,6 +92,7 @@ values
 	,@EventStart
 	,@EventTitle
 	,@Description
+	,@EventData
 	,@ParentEventID
 	,0	
 )
@@ -99,4 +103,5 @@ commit tran
 exec app.StackPushInt @LogID, @EventIDStack out
 
 return @LogID
+
 GO

@@ -4,62 +4,71 @@
     "Description": "Resultat",
     "Caption": "Resultat",
     "FCTypeTypeID": 1,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 2,
     "Description": "Projekt",
     "Caption": "Prognos",
     "FCTypeTypeID": 3,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 3,
     "Description": "",
     "Caption": "Periodisering",
     "FCTypeTypeID": 3,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 4,
     "Description": "Betalplan",
     "Caption": "Betalplan - Prestationsbunden",
     "FCTypeTypeID": 3,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 5,
     "Description": "",
     "Caption": "Projektkalkyl periodisering",
     "FCTypeTypeID": 3,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 6,
     "Description": "",
     "Caption": "Resultatsammanställning",
     "FCTypeTypeID": 3,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 7,
     "Description": "",
     "Caption": "Ny planeringstyp",
     "FCTypeTypeID": 1,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 8,
     "Description": "",
     "Caption": "Ny planeringstyp",
     "FCTypeTypeID": 1,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   },
   {
     "ID": 9,
     "Description": "",
     "Caption": "Ny planeringstyp",
     "FCTypeTypeID": 1,
-    "IsActive": true
+    "IsActive": true,
+    "EnableAIUse": false
   }
 ]

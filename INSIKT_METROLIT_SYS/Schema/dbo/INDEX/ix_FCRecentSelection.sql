@@ -4,6 +4,7 @@ GO
 CREATE NONCLUSTERED INDEX [ix_FCRecentSelection] ON [dbo].[FCRecentSelection]
 (
 	[UserID] ASC,
+	[RunningAsUserID] ASC,
 	[FCTypeID] ASC,
 	[CompanyID] ASC,
 	[ViewMode] ASC,

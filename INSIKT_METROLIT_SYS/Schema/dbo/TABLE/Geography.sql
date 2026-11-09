@@ -13,7 +13,6 @@ CREATE TABLE [dbo].[Geography](
 	[MinZoomLevel] [float] NULL,
 	[MaxZoomLevel] [float] NULL,
 	[SourceID] [varchar](100) NULL,
-	[NextGeographyID] [int] NULL,
  CONSTRAINT [PK_Geography] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -22,11 +21,6 @@ CREATE TABLE [dbo].[Geography](
 
 GO
 SET ANSI_PADDING OFF
-GO
-ALTER TABLE [dbo].[Geography]  WITH CHECK ADD  CONSTRAINT [FK_Geography_Geography_NextGeographyID] FOREIGN KEY([NextGeographyID])
-REFERENCES [dbo].[Geography] ([ID])
-GO
-ALTER TABLE [dbo].[Geography] CHECK CONSTRAINT [FK_Geography_Geography_NextGeographyID]
 GO
 ALTER TABLE [dbo].[Geography]  WITH CHECK ADD  CONSTRAINT [FK_Geography_GeographyType] FOREIGN KEY([GeographyTypeID])
 REFERENCES [dbo].[GeographyType] ([ID])

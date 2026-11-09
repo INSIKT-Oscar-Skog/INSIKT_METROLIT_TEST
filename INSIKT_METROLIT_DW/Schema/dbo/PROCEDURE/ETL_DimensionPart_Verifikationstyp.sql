@@ -30,25 +30,32 @@ begin try
 			,@EventTitle = 'ETL Dimension Part: Verifikationstyp'
 			,@Description = null
 
-	select
-		Code = src.AttributeValue
-		,Name = src.Description
-		,DisplayName =cast(src.AttributeValue as varchar(80)) + isnull('   ' + src.DESCRIPTION, '')
-	into #DimensionPart
-	-- select *
-	from 
-		[INSIKT_METROLIT_SA].[UNIT4].AttributeValues src
-	where 
-		CompanyId = '34'
-		and AttributeId = 'AX'
+	--Select   
+	--	Code = src.VOUCHER_TYPE
+	--	,Name = src.DESCRIPTION
+	--	,DisplayName = cast(src.VOUCHER_TYPE as varchar(80)) + isnull(' ' + src.DESCRIPTION, '')			
+	----into #DimensionPart  --drop table #DimensionPart
+				
+	--from
+	-- [INSIKT_BILBOLAGET_SA].ifs.VOUCHER_TYPE_Data src
+	--where 
+	--	src.CONCOLIDATE_PRIO = 1
+
+	Select
+	Code = src.AttributeValue
+	,Name = src.Description
+	,DisplayName =cast(src.AttributeValue as varchar(80)) + isnull('   ' + src.DESCRIPTION, '')
+	into #DimensionPart	
+	From [INSIKT_METROLIT_SA].[UNIT4].AttributeValues src
+	where CompanyId = '34' and  AttributeId = 'AX'
 
 
 		
 	exec [app].[SyncDimensionPart]
-		@DimensionPartTypeID = 26
-		,@InputTable = '#DimensionPart'
-		,@ChangesBy = @ProcName	
-		,@ParentEventID = @EventIDStack
+	@DimensionPartTypeID = 26
+	,@InputTable = '#DimensionPart'
+	,@ChangesBy = @ProcName	
+	,@ParentEventID = @EventIDStack
 
 	exec app.LogEventStop @EventIDStack = @EventIDStack out
 	--------------------------------------------------------------------------

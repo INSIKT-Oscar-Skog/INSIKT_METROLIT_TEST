@@ -2,7 +2,8 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-create procedure [app].[LogMaintenance]
+
+CREATE procedure [app].[LogMaintenance]
 (
 	@MonthsInLog int
 	,@Reseed bit = 0
@@ -45,7 +46,7 @@ begin try
 		end
 
 	if exists(select 1  from app.EventLog where ID >= @intCloseToMax)
-		raiserror('EventLog ID is close to max int value. Consider reseeding log tables (set parameter @Reseed to 1)', 9, 0);
+		raiserror('EventLog ID is close to max int value. Consider reseeding log tables (exec [app].[LogMaintenance] @MonthsInLog = -1, @Reseed = 1).', 9, 0);
 	
 	if @Reseed = 1
 		begin
@@ -93,7 +94,7 @@ begin try
 			set identity_insert app.EventLog on;
 			insert into app.EventLog
 			(
-				[ID], [ETLID], [SPID], [EventUser], [EventType], [EventObject], [EventStart], [EventStop], [EventTitle], [Description], [ParentEventID], [ErrorCount]
+				[ID], [ETLID], [SPID], [EventUser], [EventType], [EventObject], [EventStart], [EventStop], [EventTitle], [Description], [ParentEventID], [ErrorCount], [EventData]
 			)
 			select
 				[ID] = l.[NewEventLogId]
@@ -108,6 +109,7 @@ begin try
 				,[Description] = l.[Description]
 				,[ParentEventID] = p.[NewEventLogId]
 				,[ErrorCount] = l.[ErrorCount]
+				,[EventData] = l.[EventData]
 			from
 				#EventLog_Reseed_Temp l
 					left join #EventLog_Reseed_Temp p on
@@ -131,6 +133,7 @@ begin try
 				,[ErrorProcedure]
 				,[ErrorLine]
 				,[ErrorMessage]
+				,[ErrorData]
 			)
 			select
 				[ETLID] = etlid.[NewETLID]
@@ -144,6 +147,7 @@ begin try
 				,[ErrorProcedure] = e.[ErrorProcedure]
 				,[ErrorLine] = e.[ErrorLine]
 				,[ErrorMessage] = e.[ErrorMessage]
+				,[ErrorData] = e.[ErrorData]
 			from
 				#ErrorLog_Reseed_Temp e
 					left join #EventLog_Reseed_Temp l on 
@@ -158,4 +162,5 @@ begin catch
 	if @TranCount = 0 and @@TRANCOUNT > 0 rollback tran;
 	throw;
 end catch
+
 GO

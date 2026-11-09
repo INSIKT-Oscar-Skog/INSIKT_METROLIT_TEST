@@ -318,5 +318,13 @@
     "FiscalMonthOffset": null,
     "SortOrder": null,
     "IsDefault": false
+  },
+  {
+    "ID": 41,
+    "DataSourceDimensionID": 29,
+    "Name": "User Name",
+    "FiscalMonthOffset": null,
+    "SortOrder": null,
+    "IsDefault": false
   }
 ]

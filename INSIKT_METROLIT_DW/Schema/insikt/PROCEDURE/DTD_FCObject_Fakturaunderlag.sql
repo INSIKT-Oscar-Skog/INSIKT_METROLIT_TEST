@@ -113,14 +113,14 @@ GO
 		[Beskrivning] = ISNULL(fkRad.[Property_Beskrivning], '')
 		,[Namn] = (select 
 							dc.[fileName]
-						from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+						from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 								 da.docGuid = dc.ID
 						where 
 							da.index2 = SUBSTRING(fkRad.Property_Referensnyckel, CHARINDEX(':',fkRad.Property_Referensnyckel)+1,len(fkRad.Property_Referensnyckel))
 							and da.status = 'N')
-		,[Faktura] = 'select dc.FileContent from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+		,[Faktura] = 'select dc.FileContent from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 									da.docGuid = dc.ID
 					  where
 							da.index2 = ''' + SUBSTRING(fkRad.Property_Referensnyckel, CHARINDEX(':',fkRad.Property_Referensnyckel)+1,len(fkRad.Property_Referensnyckel)) + ''''
@@ -129,8 +129,8 @@ GO
 		,[Inkluderad] = 
 					iif( (select 
 							DATALENGTH(dc.FileContent) 
-						from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+						from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 								 da.docGuid = dc.ID
 						where 
 							da.index2 = SUBSTRING(fkRad.Property_Referensnyckel, CHARINDEX(':',fkRad.Property_Referensnyckel)+1,len(fkRad.Property_Referensnyckel))

@@ -10,7 +10,7 @@ GO
 CREATE procedure [dbo].[ETL_FCObject_Kostnader_FyllFrånGL]
 (
 	@Type nvarchar(4000) = null
-	,@ParamList nvarchar(4000) = null	
+	,@ParamList nvarchar(4000) = null
 	,@ParentEventID int = null
 	,@FCProjectID int = null
 )
@@ -40,13 +40,7 @@ begin try
             ,[CreatedByUserID] = -1
             ,[CreatedDate] = getdate()
             ,[Property_DatumID] = gl.[postingdateid]
-            ,[Property_Bokningsstatus] = 
-                                        case 
-                                            when gl.[verifikationstypid] in (40) then 'Manuell'
-                                            when gl.[verifikationstypid] in (37) then 'Definitiv'
-                                            when gl.[verifikationstypid] in (36) then 'Makulerad'
-                                            when gl.[verifikationstypid] in (25) then 'Preliminär'
-                                        end
+            ,[Property_VerifikationstypID] = gl.[verifikationstypid]
             ,[Property_LeverantörID] = gl.leverantörid
             ,[Property_Leverantörsnummer] = lev.Code
             ,[Property_Fakturanummer] = gl.referensnummer
@@ -94,20 +88,22 @@ begin try
                                 )
             ,[Property_Beskrivning] = isnull(gl.vertext, 'Saknar beskrivning') 
             ,[Property_Avv1] = gl.AVV1
+            ,[Property_Verifikationsnummer] = gl.VOUCHER_NO
             ,[Property_KontoID] = gl.kontoid
             ,[Property_Referensnyckel] = concat_ws(':', trim(cast(gl.[row_no] as nvarchar(255))), trim(cast(gl.[voucher_no] as nvarchar(255))))
             ,[HasChanged] = 0
             ,[Prioritet] =
                             case
-                                when gl.VerifikationstypID = 40 then 1  -- Manuell
-                                when gl.VerifikationstypID = 37 then 1  -- Definitiv
-                                when gl.VerifikationstypID = 36 then 2  -- Makulerad
-                                when gl.VerifikationstypID = 25 then 3  -- Preliminär
+                                when verifikationstyp.DisplayName in ('Manuell', 'Definitiv') then 1
+                                when verifikationstyp.DisplayName = 'Makulerad' then 2
+                                when verifikationstyp.DisplayName = 'Preliminär' then 3
                                 else 99
                             end
         -- select top(20) *
         from 
             dw.fact_generalledger gl -- where gl.Löpnummer = '705100' 
+            left join dw.base_Verifikationstyp verifikationstyp on
+                verifikationstyp.VerifikationstypID = gl.VerifikationstypID
             inner join [dw].[base_FCProject] fcp on 
                 fcp.[ProjektID] = gl.[ProjektID]
             inner join dw.base_konto konto on
@@ -122,27 +118,27 @@ begin try
             fcpv.[ProcessIsWriteEnabled] = 1
             and
             (
-                gl.VerifikationstypID in (25, 36, 37, 40) -- Preliminär, Makulerade, Definitiv, Manuell
-            )
-            and
-            (
-                konto.[Code] >= '4000'
-                and konto.[Code] <= '4999'
+                konto.[Code] between '4000' and '6999'
+                or konto.[Code] between '7600' and '7699'
+                or konto.[Code] between '8000' and '8999'
             )
     )
     ,KostnaderHögstPrioritet as -- Högsta prioritet per faktura och löpnummer är det som tas med
     (
         select kp.*
         from KostnaderPrioriterade kp
-        where kp.Prioritet =
-        (
-            select min(kp2.Prioritet)
-            from 
-                KostnaderPrioriterade kp2
-            where 
-                kp2.Property_Fakturanummer = kp.Property_Fakturanummer
-                and kp2.Property_Löpnummer = kp.Property_Löpnummer
-        )
+        where
+            kp.Prioritet = 99
+            or kp.Prioritet =
+            (
+                select min(kp2.Prioritet)
+                from 
+                    KostnaderPrioriterade kp2
+                where 
+                    kp2.Property_Fakturanummer = kp.Property_Fakturanummer
+                    and kp2.Property_Löpnummer = kp.Property_Löpnummer
+                    and kp2.Prioritet < 99
+            )
     )
     select
         khp.*
@@ -177,7 +173,12 @@ begin try
         deleted.Property_Fakturanummer
     into #MakuleradeKostnader (Löpnummer, Fakturanummer)
     where 
-        Property_Bokningsstatus = 'Makulerad';
+        Property_BokningsstatusID in
+        (
+            select verifikationstyp.VerifikationstypID
+            from dw.base_Verifikationstyp verifikationstyp
+            where verifikationstyp.DisplayName = 'Makulerad'
+        );
 
     -- select * from #MakuleradeKostnader
     -- select * from #Kostnader
@@ -190,7 +191,12 @@ begin try
             on mk.Löpnummer = k.Property_Löpnummer
             and mk.Fakturanummer = k.Property_Fakturanummer
     where
-        k.Property_Bokningsstatus = 'Preliminär' -- Endast preliminära kostnader ska tas bort, de definitiva makulerade kostnaderna ska inte tas bort.
+        k.Property_BokningsstatusID in
+        (
+            select verifikationstyp.VerifikationstypID
+            from dw.base_Verifikationstyp verifikationstyp
+            where verifikationstyp.DisplayName = 'Preliminär'
+        ) -- Endast preliminära kostnader ska tas bort, de definitiva makulerade kostnaderna ska inte tas bort.
 
     -- select * from #Kostnader where Property_Löpnummer = '705100'
 
@@ -257,5 +263,6 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+
 
 GO

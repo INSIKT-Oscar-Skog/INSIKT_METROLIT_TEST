@@ -30,10 +30,12 @@ CREATE TABLE [insikt].[FCObject_Kostnader](
 	[Property_ÄTAID] [int] NULL,
 	[Property_Delning] [bit] NULL,
 	[Property_KontoID] [int] NULL,
+	[Property_Verifikationsnummer] [nvarchar](1000) NULL,
 	[Property_Referensnyckel] [nvarchar](255) NULL,
 	[Property_ResurstypID] [int] NULL,
 	[Property_Resurstyp_StyleID] [int] NULL,
 	[HasChanged] [bit] NULL,
+	[Property_VerifikationstypID] [int] NULL,
  CONSTRAINT [PK_FCObject_Kostnader] PRIMARY KEY NONCLUSTERED 
 (
 	[ID] ASC
@@ -61,4 +63,6 @@ GO
 ALTER TABLE [insikt].[FCObject_Kostnader] ADD  DEFAULT ('') FOR [Property_Referensnyckel]
 GO
 ALTER TABLE [insikt].[FCObject_Kostnader] ADD  CONSTRAINT [DF_FCObject_Kostnader_HasChanged]  DEFAULT ((0)) FOR [HasChanged]
+GO
+ALTER TABLE [insikt].[FCObject_Kostnader] ADD  CONSTRAINT [DEFAULT_FCObject_Kostnader_Property_VerifikationstypID]  DEFAULT ((-26)) FOR [Property_VerifikationstypID]
 GO

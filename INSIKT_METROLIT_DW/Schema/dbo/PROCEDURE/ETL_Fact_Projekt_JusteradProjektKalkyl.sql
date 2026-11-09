@@ -54,7 +54,7 @@ begin try
 		,Summa				= cast(IIF(ISNULL(f.[IsDeleted], 0) = 0, f.[Property_Summa],0) as decimal (28,8))
 		into #Fact_JusteraProjektKalkyler
 	from
-		INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl f
+	 [INSIKT_METROLIT_DW].insikt.FCObject_JusteraProjektKalkyl f
 		where 
 				 (
 					(

@@ -41,7 +41,7 @@ begin try
 	into #underProj
 	-- select * 
 	from
-		INSIKT_METROLIT_SA.unit4.WorkOrders w
+	 [INSIKT_METROLIT_SA].unit4.WorkOrders w
 		inner join dw.base_Projekt projekt on
 			projekt.Code = w.projectId
 		inner join dw.base_Affärsområde affärsområde on
@@ -52,14 +52,14 @@ begin try
 		--and right(w.workOrderId,2) in ('00','01','02')--right(w.workOrderId,1) in ('0','1','2')
 		and w.costCentre in ('1','2','3','4','5','98')
 	--	
-	--select * from INSIKT_METROLIT_SA.unit4.WorkOrders w
+	--select * from [INSIKT_METROLIT_SA].unit4.WorkOrders w
 	--where right(w.workOrderId,2) in ('00','01','02')
-	--select * from INSIKT_METROLIT_DW.insikt.FCProject_SourcePropertiesValues
+	--select * from [INSIKT_METROLIT_DW].insikt.FCProject_SourcePropertiesValues
 	--where SourceProjectCode = '100031'
 	/* OLD 
 	--from
-	--	INSIKT_METROLIT_SA.unit4.AttributeValues underProj
-	----inner join INSIKT_METROLIT_SA.unit4.AttributeValues huvudProj on
+	-- [INSIKT_METROLIT_SA].unit4.AttributeValues underProj
+	----inner join [INSIKT_METROLIT_SA].unit4.AttributeValues huvudProj on
 	--		--huvudProj.attributeValue = underProj.[owner]
 	--inner join dw.base_Projekt projekt on
 	--		projekt.Code = underProj.[owner]
@@ -70,10 +70,10 @@ begin try
 
 	
 
-	select * from INSIKT_METROLIT_SA.unit4.WorkOrders w
+	select * from [INSIKT_METROLIT_SA].unit4.WorkOrders w
 	where right(w.workOrderId,2) in ('00','01,'02')
 
-	select * from INSIKT_METROLIT_SA.unit4.WorkOrders w
+	select * from [INSIKT_METROLIT_SA].unit4.WorkOrders w
 	where w.[status] = 'N' and right(w.workOrderId,1) in ('0','1','2')
 	*/
 		

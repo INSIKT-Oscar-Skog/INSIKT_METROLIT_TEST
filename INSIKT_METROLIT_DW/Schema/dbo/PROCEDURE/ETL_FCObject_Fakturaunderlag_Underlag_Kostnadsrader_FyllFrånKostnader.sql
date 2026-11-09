@@ -32,7 +32,7 @@ begin try
 			,@EventTitle = 'ETL FCObject Fakturaunderlag Underlag Kostnadsrader: Skapa nya kostnadsrader från kostnader'
 			,@Description = ''
 
-	  -- TEST declare @FCProjectID int = null
+	  -- TEST declare @FCProjectID int = 385
 
 	drop table if exists #Underlag
 	create table #Underlag
@@ -170,15 +170,22 @@ begin try
 	-- select *
   	from
         insikt.FCObject_Kostnader kostnader -- where Property_Referensnyckel = '2:90008479'
-        left join insikt.FCObject_Fakturaunderlag_Underlag_Kostnadsrader fRad on
-			kostnader.[Property_Referensnyckel] = fRad.[Property_Referensnyckel]
-			and isnull(fRad.IsDeleted, 0) = 0 -- Om raden är markerad som borttagen i underlaget så ska den inte få matcha och flytta över sitt IsReadOnly-värde
+		outer apply
+		(
+			select top (1) fRadMatch.*
+			from insikt.FCObject_Fakturaunderlag_Underlag_Kostnadsrader fRadMatch
+			where
+				kostnader.Property_Löpnummer = fRadMatch.Property_Löpnummer
+				and kostnader.Property_Fakturanummer = fRadMatch.Property_Fakturanummer
+				and isnull(fRadMatch.IsDeleted, 0) = 0 -- Om raden är markerad som borttagen i underlaget så ska den inte få matcha och flytta över sitt IsReadOnly-värde
+			order by fRadMatch.ID desc
+		) fRad
 		left join #Underlag underlag on
 			underlag.[FCProjectID] = kostnader.[FCProjectID]
     where
         kostnader.[Property_Bokningsstatus] <> 'Konverterad'
 
-    -- select * from #FCObject_Fakturaunderlag_Underlag_Kostnadsrader where Property_Referensnyckel = '2:90008479'
+    -- select * from #FCObject_Fakturaunderlag_Underlag_Kostnadsrader where [Property_Underlag_kostnader] = 3108
 
 	exec [app].[SyncTable]
 		@SourceTable = '#FCObject_Fakturaunderlag_Underlag_Kostnadsrader'

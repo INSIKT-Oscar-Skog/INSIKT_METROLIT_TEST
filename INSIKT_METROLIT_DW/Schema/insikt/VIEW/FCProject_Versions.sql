@@ -15,12 +15,12 @@ select
     ,[ProcessIsWriteEnabled] = isnull(stype.ProcessIsWriteEnabled, 0)
     ,[CalcStepUserID] = min(stepUser.UserID)
     ,[CalcStepUserID_CSV] = string_agg(stepUser.UserID, ',')
-from INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess f
-    left join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStep s on
+from [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess f
+    left join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStep s on
         f.CurrentStepID = s.ID
-    left join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepType stype on
+    left join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepType stype on
         s.FCProjectCalcStepTypeID = stype.ID
-    left join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepUserRelation stepUser on
+    left join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepUserRelation stepUser on
         s.ID = stepUser.FCProjectCalcStepID
 group by
     f.FCProjectID
@@ -96,7 +96,7 @@ select
     ,[CalcStepUserID] =  v.CalcStepUserID
     ,[CalcStepUserID_Csv] = v.CalcStepUserID_Csv
     ,[IsDeleted] = isnull(p.isDeleted, 0)
-from INSIKT_METROLIT_SYS.dbo.FCProject p
+from [INSIKT_METROLIT_SYS].dbo.FCProject p
     inner join VersionSelector v on
         p.ID = v.FCProjectID
     left join PreviousVersionSelector prevV on

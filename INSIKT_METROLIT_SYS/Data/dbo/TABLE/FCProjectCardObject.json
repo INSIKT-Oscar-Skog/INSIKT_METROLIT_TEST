@@ -358,7 +358,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "",
     "X": 2,
-    "Y": 14,
+    "Y": 16,
     "Width": 2,
     "Height": 1
   },
@@ -567,6 +567,17 @@
     "FCProjectPropertyGroupID": null,
     "Text": "",
     "X": 2,
+    "Y": 7,
+    "Width": 2,
+    "Height": 1
+  },
+  {
+    "ID": 260,
+    "FCProjectCardID": 4,
+    "FCProjectPropertyID": 42,
+    "FCProjectPropertyGroupID": null,
+    "Text": "",
+    "X": 2,
     "Y": 6,
     "Width": 2,
     "Height": 1
@@ -578,7 +589,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "",
     "X": 2,
-    "Y": 7,
+    "Y": 8,
     "Width": 2,
     "Height": 1
   },
@@ -589,7 +600,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "Myndighetsanmälningar",
     "X": 2,
-    "Y": 13,
+    "Y": 15,
     "Width": 2,
     "Height": 1
   },
@@ -600,7 +611,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "",
     "X": 2,
-    "Y": 15,
+    "Y": 17,
     "Width": 2,
     "Height": 1
   },
@@ -655,7 +666,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "Anbud",
     "X": 2,
-    "Y": 9,
+    "Y": 10,
     "Width": 2,
     "Height": 1
   },
@@ -666,7 +677,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "",
     "X": 2,
-    "Y": 10,
+    "Y": 11,
     "Width": 2,
     "Height": 1
   },
@@ -677,7 +688,7 @@
     "FCProjectPropertyGroupID": null,
     "Text": "",
     "X": 2,
-    "Y": 11,
+    "Y": 12,
     "Width": 2,
     "Height": 1
   },
@@ -799,28 +810,6 @@
     "Text": "",
     "X": 2,
     "Y": 26,
-    "Width": 2,
-    "Height": 1
-  },
-  {
-    "ID": 319,
-    "FCProjectCardID": 4,
-    "FCProjectPropertyID": 62,
-    "FCProjectPropertyGroupID": null,
-    "Text": "",
-    "X": 0,
-    "Y": 16,
-    "Width": 2,
-    "Height": 1
-  },
-  {
-    "ID": 320,
-    "FCProjectCardID": 4,
-    "FCProjectPropertyID": 115,
-    "FCProjectPropertyGroupID": null,
-    "Text": "",
-    "X": 0,
-    "Y": 17,
     "Width": 2,
     "Height": 1
   }

@@ -37,7 +37,7 @@ begin try
 		into #documentArchive
 		-- select distinct documentType
 		from
-			INSIKT_METROLIT_SA.unit4.DocumentArchive
+		 [INSIKT_METROLIT_SA].unit4.DocumentArchive
 		where
 			documentType in ('SO13_PDF','PR-ORINV')
 			and index1 = '34'
@@ -71,7 +71,7 @@ begin try
 			#extractDocGuid doc
 			where
 				not exists ( select 1
-							from INSIKT_METROLIT_SA.unit4_api.DocumentFetcherQueue dque
+							from [INSIKT_METROLIT_SA].unit4_api.DocumentFetcherQueue dque
 							where dque.docGuid = doc.docGuid
 							and dque.revision = doc.revision
 							)	

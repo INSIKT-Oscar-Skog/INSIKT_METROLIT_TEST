@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[IncUpdate_WaitForEvent]
 (
     @JobID int
@@ -58,6 +59,7 @@ select
         where
             tq.TriggerQuery <> ''
             and e.JobID = @JobID
+			and e.IsDisabled = 0
         order by tq.EventID
         for xml path, type
         ).value(N'.[1]', N'nvarchar(max)')
@@ -82,6 +84,7 @@ if @WorkToBeDone = 0 exec @WorkToBeDone = ' + tq.TriggerProcedure
         where
             tq.TriggerProcedure <> ''
             and e.JobID = @JobID
+			and e.IsDisabled = 0
         order by tq.EventID
         for xml path, type
         ).value(N'.[1]', N'nvarchar(max)')
@@ -137,4 +140,5 @@ begin catch
 end catch
 
 if @StopJob = 1 raiserror ('Stopping job', 11, 10)
+
 GO

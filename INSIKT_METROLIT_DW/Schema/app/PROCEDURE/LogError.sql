@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[LogError]
 (	 
 	 @ErrorMessage nvarchar(4000) = null
@@ -13,6 +14,7 @@ CREATE procedure [app].[LogError]
 	,@ErrorUser nvarchar(255) = null	
 	,@EventLogID int = null
 	,@ETLID int = null
+	,@ErrorData nvarchar(max) = null
 )
 as
 set nocount on
@@ -56,7 +58,8 @@ begin try
 						,[ErrorState]
 						,[ErrorProcedure]
 						,[ErrorLine]
-						,[ErrorMessage])
+						,[ErrorMessage]
+					)
 					values
 					(
 						@ETLID
@@ -67,15 +70,23 @@ begin try
 						,@ErrorState
 						,@ErrorProcedure
 						,@ErrorLine
-						,'Unable to update EventLog with ID: ' + CAST(@EventLogID as nvarchar(12)) + ' because it does not exist.'
+						,'Unable to update EventLog with ID: ' + CAST(@EventLogID as nvarchar(12)) + ' because it does not exist.'						
 					)
 					
 					set @EventLogID = null
 				end
+
+			if @ETLID is null
+				select 
+					@ETLID = ETLID 
+				from 
+					app.EventLog
+				where
+					ID = @EventLogID 
 		end
 
 
-
+		
 	insert into app.ErrorLog
 	(
 		 [ETLID]
@@ -87,7 +98,9 @@ begin try
 		,[ErrorState]
 		,[ErrorProcedure]
 		,[ErrorLine]
-		,[ErrorMessage])
+		,[ErrorMessage]
+		,[ErrorData]
+	)
 	values
 	(
 		 @ETLID
@@ -100,6 +113,7 @@ begin try
 		,@ErrorProcedure
 		,@ErrorLine
 		,@ErrorMessage
+		,@ErrorData
 	)
 	return scope_identity()
 end try
@@ -108,4 +122,5 @@ begin catch
     execute app.PrintError
     return -1;
 end catch
+
 GO

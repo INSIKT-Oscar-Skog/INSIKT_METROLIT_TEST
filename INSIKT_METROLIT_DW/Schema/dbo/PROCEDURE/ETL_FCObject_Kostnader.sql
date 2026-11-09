@@ -52,9 +52,9 @@ begin try
    -- select *
    from 
        insikt.FCObject_Kostnader k
-       inner join INSIKT_METROLIT_DW.dw.base_Konto konto on 
+       inner join [INSIKT_METROLIT_DW].dw.base_Konto konto on 
            k.Property_KontoID = konto.KontoID
-       inner join INSIKT_METROLIT_DW.dw.base_Resurstyp r on
+       inner join [INSIKT_METROLIT_DW].dw.base_Resurstyp r on
            k.Property_ResurstypID = r.ResurstypID
    where
        (

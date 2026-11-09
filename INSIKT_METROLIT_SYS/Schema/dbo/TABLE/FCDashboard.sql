@@ -8,11 +8,12 @@ CREATE TABLE [dbo].[FCDashboard](
 	[FCTypeGroupID] [int] NOT NULL,
 	[SortOrder] [int] NOT NULL,
 	[HideBorders] [bit] NOT NULL,
+	[Description] [nvarchar](max) NULL,
  CONSTRAINT [PK_FCDashboard] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
-) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
 
 GO
 ALTER TABLE [dbo].[FCDashboard] ADD  CONSTRAINT [DF_FCDashboard_HideBorders]  DEFAULT ((0)) FOR [HideBorders]

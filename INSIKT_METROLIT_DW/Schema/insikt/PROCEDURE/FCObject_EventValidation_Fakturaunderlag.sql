@@ -58,9 +58,6 @@ begin try
         --
         print 'FCObject is about to be changed (or created)'
 
-
-
-
         if exists (
         select 1
         from #objectPropertyValues
@@ -110,113 +107,8 @@ begin try
 			end
 		end
 
-		
 
-
-
-		--if exists (
-		--			select 1
-		--			from #objectPropertyValues
-		--			where
-		--			    [FCObjectPropertyID] = 241 -- er ref
-		--			    --and [HasChanged] = 1
-		--			    and LEN([ValueString]) > 25
-		--			)
-		--			begin
-		--
-		--			    select
-		--			        @EventStatus = -1
-		--			        ,@EventMessage = 'Er ref får inte vara längre än 25 tecken.'
-		--
-		--			end
-
-		
-
-
-		--if exists(
-		--select 1
-        --from #objectPropertyValues
-        --where
-        --    [FCObjectPropertyID] = 342 -- Intern kommentar
-		--	and [ValueNumeric] = -28
-        --)
-        --begin
-		--
-        --    select
-        --        @EventStatus = -1
-        --        ,@EventMessage = 'Fakturaunderlag saknar artikel.'
-		--
-        --end
-
-		--select * from INSIKT_METROLIT_SYS.dbo.FCObjectType
-		--
-		--select * from insikt_metrolit_sys.dbo.FCObjectProperty
-		--where FCObjectTypeID = 26
-
-		--drop table if exists insikt.FCObjectFakturaunderlagValidering
-		--select
-		--	*
-		--into insikt.FCObjectFakturaunderlagValidering
-		--from
-		--	#objectPropertyValues
-		--
-		
-		--select * from insikt_metrolit_sys.dbo.FCObjectProperty
-		--where FCObjectTypeID = 26
-		--
-		--select * from insikt.FCObjectFakturaunderlagValidering
-		-- 400040-23
-		--update f
-		--set f.ValueString = Null
-		--from insikt.FCObjectFakturaunderlagValidering f
-		--where f.FCObjectPropertyID = 341
-		--drop table if exists #fakturaunderlag_validering
-		--select 
-		--	FCObjectPropertyID = f.FCObjectPropertyID
-		--	,ValCol = iif(coalesce(cast(f.ValueNumeric as nvarchar(max)),f.ValueString,null) is not null,1,0)
-		--into #fakturaunderlag_validering
-		---- select * 
-		--from insikt.FCObjectFakturaunderlagValidering f
-		--where FCObjectPropertyID in (241,242,243,340,341,342,343,345)
-		--
-
-
-		--declare  @EventStatus int = 1
-        --    ,@EventMessage nvarchar(max) = ''
-		--
-		--if exists(
-		--select 
-		--	1
-		--from #fakturaunderlag_validering
-		--having sum(ValCol) = Count(*)
-		--)
-		--begin
-		--	select 1
-		--end
-		--else
-		--begin
-		--	declare @fakturaunderlag_Prop nvarchar(max) = (select string_agg (case when fc.VisibleName is null then fc.[Name] else fc.VisibleName end,',')
-		--	
-		--	from INSIKT_METROLIT_SYS.dbo.FCObjectProperty fc
-		--		 inner join #fakturaunderlag_validering val on
-		--				val.FCObjectPropertyID = fc.ID
-		--				and val.ValCol = 0
-		--	)
-		--	
-		--	select
-        --                @EventStatus = -1
-        --                ,@EventMessage = 'Fakturaunderlaget kan inte skickas då värden saknas på egenskaperna: '+ @fakturaunderlag_Prop
-		--
-		--
-		--	
-		--end
-		--
-		--
-		--
-		--select
-		--	@EventStatus
-		--	,@EventMessage
-		--
+	
 
 
 
@@ -231,18 +123,38 @@ begin try
         if @EventName = 'FCObject_Updating'
         begin
 
+	
 
+			drop table if exists #fakturaunderlag_validering
 			select 
 				FCObjectPropertyID = f.FCObjectPropertyID
-				,ValCol = iif(coalesce(cast(f.ValueNumeric as nvarchar(max)),nullif(f.ValueString,''),null) is not null,1,0)
+				,ValCol = iif(coalesce(cast(case when f.ValueNumeric < 0 then NULL else f.ValueNumeric end as nvarchar(max)),nullif(f.ValueString,''),null) is not null,1,0)
 				into #fakturaunderlag_validering
 			from 
 				#objectPropertyValues f
 			where 
-				f.FCObjectPropertyID in (241,242,243,340,342,343,345)
+				f.FCObjectPropertyID in (240,241,242,243,340,342,343,345)
+
+
+		
+
+			
+			-- om det fakturaunderlagets är UE/Andra kunder eller beställare., validera då inte mot motpart.
+
+			if exists(select 1 from	
+				insikt.FCObject_Fakturaunderlag fUnderlag
+			where
+				fUnderlag.ID = @ID
+				and Property_Kundtyp in (1,99)
+			)
+			begin
+				update fv
+				set ValCol = 1
+				from #fakturaunderlag_validering fv
+				where FCObjectPropertyID in (345)
+			end
 
 			-- om det fakturaunderlagets är ROT, validera då inte mot er ref, märkning, artikelnummer och motpart.
-
 			if exists(select 1 from	
 				insikt.FCObject_Fakturaunderlag fUnderlag
 			where
@@ -320,7 +232,7 @@ begin try
 						begin
 							declare @fakturaunderlag_Prop nvarchar(max) = (select string_agg (case when fc.VisibleName is null then fc.[Name] else fc.VisibleName end,',')
 							
-							from INSIKT_METROLIT_SYS.dbo.FCObjectProperty fc
+							from [INSIKT_METROLIT_SYS].dbo.FCObjectProperty fc
 								 inner join #fakturaunderlag_validering val on
 										val.FCObjectPropertyID = fc.ID
 										and val.ValCol = 0
@@ -334,7 +246,7 @@ begin try
 			
 						end
 
-                    -- Bekräftelse på att skicka fakturaunderlaget
+                -- Bekräftelse på att skicka fakturaunderlaget
                 
 
 
@@ -446,17 +358,71 @@ begin try
                 --from [insikt].[FCObject_Fakturaunderlagsrader] fRad
                 --where
                 --    fRad.[Property_Fakturaunderlag] = @ID
+                if exists (
+                    select 1
+                    from [insikt].[FCObject_Fakturaunderlagsrader] fRad
+                    where
+                        fRad.[Property_Fakturaunderlag] = @ID
+                        and fRad.[Property_FakturaunderlagtypID] = 3 -- ÄTA
+                )
+                begin
+                    exec [dbo].[ETL_ÄTA_Kvar_att_fakturera]
+                        @Type = null
+                        ,@ParamList = null
+                        ,@ParentEventID = @ParentEventID
+                        ,@ObjectRefrenceID = @ID
+                end
 				
 
 
 				--uppdaterar statusen på fakturaunderlaget.
-				--exec [insikt].[FCObject_Fakturaunderlag_SendSalesorders_Set_Fakturaunderlagstatus] @ObjectReferenceID = @ID, @CallFromEventValidation = 1
+				exec [insikt].[FCObject_Fakturaunderlag_SendSalesorders_Set_Fakturaunderlagstatus] @ObjectReferenceID = @ID, @CallFromEventValidation = 1
 				--
 				---- skicka fakturaunderlag data
 				--
-				--exec [insikt].[FCObject_Fakturaunderlag_Send_SalesOrders] @ObjectReferenceID = @ID
+				exec [insikt].[FCObject_Fakturaunderlag_Send_SalesOrders] @ObjectReferenceID = @ID
 				----
-				print 'OK'
+				------ skicka billaga. 10/3: Den här är helt onödig då den är beroende av response från send_salesorders. Den får ligga som ett steg istället i agent jobbet. bc\triandori
+				--exec [insikt].[FCObject_Fakturaunderlag_Send_Attachement] @ObjectReferenceID = @ID
+				
+				--exec [dbo].[ETL_FCObject_Fakturaunderlag_Skicka] @ObjectReferenceID = @ID
+
+                --update fk
+                --set [Property_FakturaunderlagstatusID] = 3 --Håller på att skickas
+                --    ,[IsReadOnly] = 1 --Lås skrivbarheten
+                --from [insikt].[FCObject_Fakturaunderlag_Underlag_Kostnader] fk
+                --    inner join [insikt].[FCObject_Fakturaunderlagsrader] fRad on 
+                --        fRad.[Property_Underlag] = fk.[FCObjectID]
+                --    inner join [insikt].[FCObject_Fakturaunderlag] f on
+                --        f.[ID] = fRad.[Property_Fakturaunderlag]
+                --where
+                --    f.[ID] = @ID
+				--
+                --update ft
+                --set [Property_FakturaunderlagstatusID] = 3 --Håller på att skickas
+                --    ,[IsReadOnly] = 1 --Lås skrivbarheten
+                --from [insikt].[FCObject_Fakturaunderlag_Underlag_Tid] ft
+                --    inner join [insikt].[FCObject_Fakturaunderlagsrader] fRad on 
+                --        fRad.[Property_Underlag] = ft.[FCObjectID]
+                --    inner join [insikt].[FCObject_Fakturaunderlag] f on
+                --        f.[ID] = fRad.[Property_Fakturaunderlag]
+                --where
+                --    f.[ID] = @ID
+
+                -- update äta
+                -- set [Property_Status] = 3 --Håller på att skickas --Lägg till en status som är håller på att skickas i ÄTA
+                --     ,[IsReadOnly] = 1 
+                -- from [insikt].[FCObject_ÄTA] äta
+                --     inner join [insikt].[FCObject_Fakturaunderlagsrader] fRad on 
+                --         fRad.[Property_Underlag] = äta.[FCObjectID]
+                --     inner join [insikt].[FCObject_Fakturaunderlag] f on
+                --         f.[ID] = fRad.[Property_Fakturaunderlag]
+                -- where
+                --     f.[ID] = @ID
+
+                --exec [dbo].[ETL_FCObject_Fakturaunderlag_Skicka]
+                --    @ParentEventID = @ParentEventID
+                --    ,@ObjectReferenceID = @ID
 
             end
 
@@ -472,32 +438,20 @@ begin try
                 and [ValueNumeric] = 99
             )
 			begin
-		
-				--declare @er_ref_beställare_validering nvarchar(max) = (select Referens_79 from
-				--	insikt.FCObject_Fakturaunderlag fk
-				--	inner join dw.base_FCProject_FCProjectSource_PropertyValues projProp on
-				--			projProp.FCProjectID = fk.FCProjectID
-				--	where fk.ID = @ID)
-				--
-				--if(len(@er_ref_beställare_validering) > 25)
-				--begin
-				--	 select
-				--	        @EventStatus = -1
-				--	        ,@EventMessage = 'Er ref får inte vara längre än 25 tecken.'
-				--end
-				--else
-				--begin
+				
 				update fk
 					set fk.Property_Märkning = projProp.Märkning_78
 					    ,fk.Property_Fakturaadress = projProp.Fakturaadress_81
 					    ,fk.Property_Artikelnummer = projProp.Artikelnummer_80
 						,fk.Property_Er_referens = projprop.Referens_79
+						,fk.Property_KundID = k.KundID
+						-- select * 
 				from
 					insikt.FCObject_Fakturaunderlag fk
 					inner join dw.base_FCProject_FCProjectSource_PropertyValues projProp on
 							projProp.FCProjectID = fk.FCProjectID
+					inner join dw.base_kund k on k.Code = projProp.Kundnummer_32
 					where fk.ID = @ID
-				--end
 			end
 	
 

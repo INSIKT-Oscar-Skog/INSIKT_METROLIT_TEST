@@ -1,0 +1,14 @@
+[
+  {
+    "id": "Action",
+    "name": "CustomDrillThrough-Bokförttotalt",
+    "type": "Proprietary",
+    "targetType": "Cells",
+    "target": "",
+    "caption": "",
+    "condition": "[Measures].Currentmember is [Measures].[Bokfört totalt - HP]",
+    "expression": "\"Measures:[Measures].[Bokfört]\"",
+    "invocation": "Interactive",
+    "visible": true
+  }
+]

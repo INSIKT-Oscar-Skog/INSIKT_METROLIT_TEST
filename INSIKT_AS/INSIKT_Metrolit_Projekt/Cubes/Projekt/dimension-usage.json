@@ -34,6 +34,12 @@
     "measureGroupName": "Betalplanrader filter",
     "dimensions": [
       {
+        "id": "Projektplanering",
+        "name": "Projektplanering",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      },
+      {
         "id": "BetalplanRad",
         "name": "BetalplanRad",
         "type": "Regular",
@@ -130,16 +136,16 @@
     "measureGroupName": "Fact Projekt Prognos Tider",
     "dimensions": [
       {
+        "id": "Planeringsperiod",
+        "name": "Planeringsperiod",
+        "type": "Regular",
+        "granularity": "FiscalPeriodID"
+      },
+      {
         "id": "Projektkonto",
         "name": "Projektkonto",
         "type": "Regular",
         "granularity": "Konto ID"
-      },
-      {
-        "id": "Projektplaneringsversion",
-        "name": "Projektplaneringsversion",
-        "type": "Regular",
-        "granularity": "FCVersionID"
       },
       {
         "id": "Projektplanering",

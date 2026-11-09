@@ -1,12 +1,22 @@
 [
   {
+    "ID": 1,
+    "RoleID": 1,
+    "TaskID": 1,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
+  },
+  {
     "ID": 2,
     "RoleID": 1,
     "TaskID": 7,
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -18,7 +28,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -30,7 +39,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -42,7 +50,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -54,7 +61,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -66,7 +72,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -78,7 +83,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -90,7 +94,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -102,7 +105,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -114,7 +116,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -126,7 +127,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -138,7 +138,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -150,7 +149,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -162,7 +160,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -174,7 +171,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -186,7 +182,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -198,7 +193,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -210,7 +204,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -222,7 +215,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -234,7 +226,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -246,7 +237,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -258,7 +248,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -270,7 +259,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -282,7 +270,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -294,7 +281,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -306,7 +292,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -318,7 +303,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -330,7 +314,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -342,7 +325,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -354,7 +336,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -366,7 +347,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -378,7 +358,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -390,7 +369,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -402,7 +380,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -414,7 +391,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -426,7 +402,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -438,7 +413,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -450,7 +424,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -462,7 +435,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -474,7 +446,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -486,7 +457,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -498,7 +468,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -510,7 +479,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -522,7 +490,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -534,7 +501,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -546,7 +512,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -558,7 +523,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -570,7 +534,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -582,7 +545,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -594,7 +556,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -606,7 +567,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -618,7 +578,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -630,7 +589,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -642,7 +600,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -654,7 +611,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -666,7 +622,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -678,7 +633,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -690,7 +644,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -702,7 +655,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -714,7 +666,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -726,7 +677,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -738,7 +688,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -750,7 +699,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -762,7 +710,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -774,7 +721,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -786,7 +732,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -798,7 +743,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -810,7 +754,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -822,7 +765,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -834,7 +776,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -846,7 +787,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -858,7 +798,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -870,7 +809,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -882,7 +820,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -894,7 +831,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -906,19 +842,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
-    "FCRoleID": null,
-    "InheritanceTypeID": null,
-    "FileUploadTypeID": null
-  },
-  {
-    "ID": 81,
-    "RoleID": 9,
-    "TaskID": 1001,
-    "FCTypeID": null,
-    "FCObjectTypeID": null,
-    "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -930,7 +853,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -942,7 +864,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -954,7 +875,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -966,7 +886,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -978,7 +897,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -990,7 +908,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1002,7 +919,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1014,7 +930,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1026,7 +941,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1038,7 +952,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1050,7 +963,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1062,7 +974,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1074,7 +985,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1086,7 +996,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1098,7 +1007,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1110,7 +1018,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1122,7 +1029,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1134,7 +1040,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1146,7 +1051,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1158,7 +1062,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1170,7 +1073,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1182,7 +1084,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1194,7 +1095,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1206,7 +1106,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1218,7 +1117,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1230,7 +1128,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1242,7 +1139,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1254,7 +1150,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1266,7 +1161,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1278,7 +1172,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1290,7 +1183,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1302,7 +1194,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1314,7 +1205,6 @@
     "FCTypeID": 2,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1326,7 +1216,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1338,7 +1227,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1350,19 +1238,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
-    "FCRoleID": null,
-    "InheritanceTypeID": null,
-    "FileUploadTypeID": null
-  },
-  {
-    "ID": 123,
-    "RoleID": 1,
-    "TaskID": 1001,
-    "FCTypeID": null,
-    "FCObjectTypeID": 18,
-    "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1374,7 +1249,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 18,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1386,7 +1260,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 18,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1398,7 +1271,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 18,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1410,19 +1282,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 18,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
-    "FCRoleID": null,
-    "InheritanceTypeID": null,
-    "FileUploadTypeID": null
-  },
-  {
-    "ID": 128,
-    "RoleID": 1,
-    "TaskID": 1001,
-    "FCTypeID": null,
-    "FCObjectTypeID": 19,
-    "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1434,7 +1293,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 19,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1446,19 +1304,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 19,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
-    "FCRoleID": null,
-    "InheritanceTypeID": null,
-    "FileUploadTypeID": null
-  },
-  {
-    "ID": 133,
-    "RoleID": 1,
-    "TaskID": 1001,
-    "FCTypeID": null,
-    "FCObjectTypeID": 21,
-    "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1470,7 +1315,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 21,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1482,7 +1326,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 21,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1494,7 +1337,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 21,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1506,19 +1348,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 21,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
-    "FCRoleID": null,
-    "InheritanceTypeID": null,
-    "FileUploadTypeID": null
-  },
-  {
-    "ID": 138,
-    "RoleID": 1,
-    "TaskID": 1001,
-    "FCTypeID": null,
-    "FCObjectTypeID": 22,
-    "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1530,7 +1359,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 22,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1542,7 +1370,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 22,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1554,7 +1381,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 22,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1566,7 +1392,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 22,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1578,7 +1403,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 18,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1590,7 +1414,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 19,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1602,7 +1425,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": 21,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1614,7 +1436,17 @@
     "FCTypeID": null,
     "FCObjectTypeID": 22,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
+  },
+  {
+    "ID": 157,
+    "RoleID": 1,
+    "TaskID": 37,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1626,7 +1458,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1638,7 +1469,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1650,7 +1480,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1662,7 +1491,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1674,7 +1502,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1686,7 +1513,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1698,7 +1524,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1710,7 +1535,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1722,7 +1546,6 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
@@ -1734,19 +1557,61 @@
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
     "FCRoleID": 5,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null
   },
   {
-    "ID": 168,
-    "RoleID": 1,
-    "TaskID": 4016,
+    "ID": 2170,
+    "RoleID": 7,
+    "TaskID": 1008,
     "FCTypeID": null,
     "FCObjectTypeID": null,
     "FCProjectCalcStepTypeID": null,
-    "PluginName": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
+  },
+  {
+    "ID": 2171,
+    "RoleID": 8,
+    "TaskID": 2063,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
+  },
+  {
+    "ID": 2175,
+    "RoleID": 1,
+    "TaskID": 5001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
+  },
+  {
+    "ID": 2176,
+    "RoleID": 12,
+    "TaskID": 5001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
+    "FCRoleID": null,
+    "InheritanceTypeID": null,
+    "FileUploadTypeID": null
+  },
+  {
+    "ID": 2177,
+    "RoleID": 20,
+    "TaskID": 5001,
+    "FCTypeID": null,
+    "FCObjectTypeID": null,
+    "FCProjectCalcStepTypeID": null,
     "FCRoleID": null,
     "InheritanceTypeID": null,
     "FileUploadTypeID": null

@@ -42,31 +42,58 @@ declare @BolagCode nvarchar(10) = N'34'
 
 
 drop table if exists #salesOrderResponse
-select 
-		SA_BatchID = salesOrderResponse.SA_BatchID
-		,SA_SendSourceId = salesOrdersLog.SA_SendSourceId
-		,orderNumber_response = salesOrderResponse.orderNumber
-		,FakturaunderlagID_DW = fkUnderlag.ID
-into #salesOrderResponse
-from insikt_metrolit_sa.unit4.Send_SalesOrders_Response salesOrderResponse
-inner join insikt_metrolit_sa.unit4.Send_SalesOrders_log salesOrdersLog on
-	salesOrderResponse.SA_BatchID = salesOrdersLog.SA_BatchID
-inner join insikt.FCObject_Fakturaunderlag fkUnderlag on
-	fkUnderlag.Property_Internt_fakturanummer = salesOrdersLog.SA_SendSourceId
-left join INSIKT_METROLIT_SA.unit4.Send_SalesOrders_Attatchment sendAttatchment on
-	sendAttatchment.orderNumber = salesOrdersLog.SA_SendSourceId
+-- select 
+-- 		SA_BatchID = salesOrderResponse.SA_BatchID
+-- 		,SA_SendSourceId = salesOrdersLog.SA_SendSourceId
+-- 		,orderNumber_response = salesOrderResponse.orderNumber
+-- 		,FakturaunderlagID_DW = fkUnderlag.ID
+-- into #salesOrderResponse
+-- -- select *
+-- from [INSIKT_METROLIT_SA].unit4.Send_SalesOrders_Response salesOrderResponse
+-- inner join [INSIKT_METROLIT_SA].unit4.Send_SalesOrders_log salesOrdersLog on
+-- 	salesOrderResponse.SA_BatchID = salesOrdersLog.SA_BatchID
+-- inner join insikt.FCObject_Fakturaunderlag fkUnderlag on
+-- 	fkUnderlag.Property_Internt_fakturanummer = salesOrdersLog.SA_SendSourceId
+-- left join [INSIKT_METROLIT_SA].unit4.Send_SalesOrders_Attatchment sendAttatchment on
+-- 	sendAttatchment.orderNumber = salesOrdersLog.SA_SendSourceId
 
-where
-	salesOrdersLog.SA_SendStatusID = 100
-	and sendAttatchment.orderNumber is null
+-- where
+-- 	salesOrdersLog.SA_SendStatusID = 100
+-- 	and sendAttatchment.orderNumber is null
+-- 	and isnull(fkUnderlag.IsDeleted, 0) = 0
 	--and fkUnderlag.ID = @ObjectReferenceID
+
+-- select * from #salesOrderResponse where SA_SendSourceId = 
+
+
+;with cte as (
+   select 
+       SA_BatchID = salesOrderResponse.SA_BatchID
+       ,SA_SendSourceId = salesOrdersLog.SA_SendSourceId
+       ,orderNumber_response = salesOrderResponse.orderNumber
+       ,FakturaunderlagID_DW = fkUnderlag.ID
+       ,rn = row_number() over (partition by fkUnderlag.ID order by salesOrderResponse.SA_BatchID desc)
+   from [INSIKT_METROLIT_SA].unit4.Send_SalesOrders_Response salesOrderResponse
+   inner join [INSIKT_METROLIT_SA].unit4.Send_SalesOrders_log salesOrdersLog on
+       salesOrderResponse.SA_BatchID = salesOrdersLog.SA_BatchID
+   inner join insikt.FCObject_Fakturaunderlag fkUnderlag on
+       fkUnderlag.Property_Internt_fakturanummer = salesOrdersLog.SA_SendSourceId
+   left join [INSIKT_METROLIT_SA].unit4.Send_SalesOrders_Attatchment sendAttatchment on
+       sendAttatchment.orderNumber = salesOrdersLog.SA_SendSourceId
+   where
+       salesOrdersLog.SA_SendStatusID = 100
+       and sendAttatchment.orderNumber is null
+	   and isnull(fkUnderlag.IsDeleted, 0) = 0
+)
+select SA_BatchID, SA_SendSourceId, orderNumber_response, FakturaunderlagID_DW
+into #salesOrderResponse
+from cte where rn = 1                    ---Vissa fakturaunderlag har skickats till Unit4 två gånger och har fått två olika orderNumber_response blir duplicerade rader i #salesOrderResponse, mest logiska är nog kanske att ta den senaste
 
 
 
 
 
 drop table if exists #Send_InvoiceBasis_Attatchment
-
 select
 		[SA_SendSourceId] = concat_ws(':',fakturaunderlag.[Property_Internt_fakturanummer],doc.ID) -- Se exempelvis Faktura ÄTA test.pdf för 3:290 underlaget.
 		,[SA_SendStatusId] = -1
@@ -76,7 +103,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	into #Send_InvoiceBasis_Attatchment
 	-- select * 
@@ -115,8 +142,9 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
+	-- select *
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
 			salesOrderResponse.FakturaunderlagID_DW = fakturaunderlag.ID
@@ -134,9 +162,11 @@ select
 	where 
         --fakturaunderlag.[ID] = @ObjectReferenceID and
         --Denna del kan justeras efter INSIKT kommer med uppdatering så vi kan identifiera vilka rader som kommer från anpassad export
-		 doc.[Name] not like CAST(fakturaunderlag.[Property_Nr] as nvarchar(50)) + ' - ' + fakturaunderlag.[Property_Namn] + ' - ' + 'Fakturaunderlag' + '%'
+		doc.[Name] not like CAST(fakturaunderlag.[Property_Nr] as nvarchar(50)) + ' - ' + fakturaunderlag.[Property_Namn] + ' - ' + 'Fakturaunderlag' + '%'
 		and doc.[FileType] = '.pdf'
 		and doc.[IsDeleted] = 0
+
+	-- select * from #Send_InvoiceBasis_Attatchment where SA_SendSourceId = '1:123:859'
 
     union
 
@@ -150,7 +180,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -189,7 +219,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -231,7 +261,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -275,7 +305,7 @@ select
 		,[fileContent] = doc.[fileContent]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -288,9 +318,9 @@ select
 			fk.[FCObjectID] = fakturaunderlagsrad.[Property_Underlag]
 		inner join [insikt].[FCObject_Fakturaunderlag_Underlag_Kostnadsrader] kostnadsrader on 
 			kostnadsrader.[Property_Underlag_kostnader] = fk.[ID]
-		inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+		inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 			da.index2 = SUBSTRING(kostnadsrader.Property_Referensnyckel, CHARINDEX(':',kostnadsrader.Property_Referensnyckel)+1,len(kostnadsrader.Property_Referensnyckel))
-		inner join insikt_metrolit_sa.unit4.Documents doc on
+		inner join [INSIKT_METROLIT_SA].unit4.Documents doc on
 			doc.id = da.docGuid
 	where
 		--fakturaunderlag.[ID] = @ObjectReferenceID
@@ -318,7 +348,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -360,7 +390,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -416,7 +446,7 @@ select
 	--		fakturaunderlagsrad.[Property_Fakturaunderlag] = fakturaunderlag.[ID]
 	--	inner join [insikt].[FCObject_ÄTA] äta on 
 	--		äta.[FCObjectID] = fakturaunderlagsrad.[Property_Underlag]
-	--	inner join INSIKT_METROLIT_DW.insikt.FCProject_Versions fcpVersion on -- lagt till detta då dokument kan ändras mellan versioner? bc\triandori
+	--	inner join [INSIKT_METROLIT_DW].insikt.FCProject_Versions fcpVersion on -- lagt till detta då dokument kan ändras mellan versioner? bc\triandori
 	--		fcpVersion.FCProjectID = äta.FCProjectID
 	--		and fcpVersion.FCVersionID = äta.FCVersionID
 	--	inner join [INSIKT_METROLIT_SYS].[dbo].[FCObjectDocument] fcDoc on 
@@ -495,7 +525,7 @@ select
 		,[fileContent] = docData.[Data]
 		,[docType] = 'OBD_IKATT'
 		,[mimeType] = 'application/pdf'
-		,[title] = fakturaunderlag.Property_Namn
+		,[title] = isnull(fakturaunderlag.Property_Namn, 'Ej angivet')
 		,[indexes_json] = JSON_ARRAY(JSON_OBJECT('sequenceNo':1, 'indexValue':@BolagCode),JSON_OBJECT('sequenceNo': 2, 'indexValue': salesOrderResponse.orderNumber_response))
 	from [insikt].[FCObject_Fakturaunderlag] fakturaunderlag
 		inner join #salesOrderResponse salesOrderResponse on
@@ -504,7 +534,7 @@ select
 			fcp.[FCProjectID] = fakturaunderlag.[FCProjectID]
 		inner join [insikt].[FCObject_Fakturaunderlagsrader] fakturaunderlagsrad on
 			fakturaunderlagsrad.[Property_Fakturaunderlag] = fakturaunderlag.[ID]
-		inner join [insikt].[FCObject_Fakturaunderlag_Underlag_Lyftplan] lyftplan on 
+		inner join [insikt].[FCObject_Betalplan_Tidsbunden] lyftplan on 
 			lyftplan.[FCObjectID] = fakturaunderlagsrad.[Property_Underlag]
 		inner join [INSIKT_METROLIT_SYS].[dbo].[FCObjectDocument] fcDoc on 
 			fcDoc.[FCObjectID] = lyftplan.[FCObjectID]
@@ -527,8 +557,10 @@ select
 
 
 
+	-- select * from #Send_InvoiceBasis_Attatchment where SA_SendSourceId = '1:123:859'
 
-		exec app.SyncTable
+
+	exec app.SyncTable
 					@SourceTable = '#Send_InvoiceBasis_Attatchment'
 					,@TargetTable = '[INSIKT_METROLIT_SA].[unit4].[Send_SalesOrders_Attatchment]'
 					,@JoinColumns = 'SA_SendSourceId,CompanyID, fileName' 
@@ -547,4 +579,5 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+
 GO

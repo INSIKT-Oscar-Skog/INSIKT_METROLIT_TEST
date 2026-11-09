@@ -31,23 +31,26 @@ begin try
 			,@EventTitle = 'ETL Dimension Part: Artikel'
 			,@Description = null
 
-  select 
-	Code = p.productId
-	,[Name] = p.productDescription
-	,DisplayName = p.productDescription
-	,Enhet = p.unit
-	,ArtikelgruppID = agrupp.ArtikelgruppID
-	-- select * 
-	into #artikel
+	drop table if exists #artikel
+	select 
+		Code = p.productId
+		,[Name] = p.productDescription
+		,DisplayName = p.productDescription
+		,Enhet = p.unit
+		,ArtikelgruppID = agrupp.ArtikelgruppID
+		into #artikel
+		-- select p.unit, p.productId, * 
 	from 
-		INSIKT_METROLIT_SA.unit4.Products p
-		inner join INSIKT_METROLIT_DW.dw.base_Artikelgrupp agrupp on
-				agrupp.Code = p.productGroup
+	 [INSIKT_METROLIT_SA].unit4.Products p
+			inner join [INSIKT_METROLIT_DW].dw.base_Artikelgrupp agrupp on
+					agrupp.Code = p.productGroup
 	where 
 		p.[status] = 'N' 
 		and p.companyId = '34'
 		and agrupp.IsDeleted = 0
-		and p.productId in ('BESMM','BESOM','UESMM','UESOM','PRJMF','KISMM','KISOM')
+		-- and p.productId in ('BESMM','BESOM','UESMM','UESOM','PRJMF','KISMM','KISOM')
+
+	-- select * from #artikel
 
 
 	exec [app].[SyncDimensionPart]

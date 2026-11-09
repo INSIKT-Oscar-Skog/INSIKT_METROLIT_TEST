@@ -8,6 +8,8 @@ CREATE TABLE [dbo].[UserRecentlyUsedReport](
 	[ReportID] [int] NOT NULL,
 	[OpenedDate] [datetime] NOT NULL,
 	[RunningAsUserID] [int] NULL,
+	[ReportSnapshotID] [int] NULL,
+	[ReportRevisionNr] [int] NULL,
  CONSTRAINT [PK_UserLastUsedReports] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -26,6 +28,11 @@ ALTER TABLE [dbo].[UserRecentlyUsedReport]  WITH CHECK ADD  CONSTRAINT [FK_UserR
 REFERENCES [dbo].[Report] ([ID])
 GO
 ALTER TABLE [dbo].[UserRecentlyUsedReport] CHECK CONSTRAINT [FK_UserRecentlyUsedReport_Report]
+GO
+ALTER TABLE [dbo].[UserRecentlyUsedReport]  WITH CHECK ADD  CONSTRAINT [FK_UserRecentlyUsedReport_ReportSnapshot] FOREIGN KEY([ReportSnapshotID])
+REFERENCES [dbo].[ReportSnapshot] ([ID])
+GO
+ALTER TABLE [dbo].[UserRecentlyUsedReport] CHECK CONSTRAINT [FK_UserRecentlyUsedReport_ReportSnapshot]
 GO
 ALTER TABLE [dbo].[UserRecentlyUsedReport]  WITH CHECK ADD  CONSTRAINT [FK_UserRecentlyUsedReport_RunningAsUser] FOREIGN KEY([RunningAsUserID])
 REFERENCES [dbo].[UserSecurityGroup] ([UserID])

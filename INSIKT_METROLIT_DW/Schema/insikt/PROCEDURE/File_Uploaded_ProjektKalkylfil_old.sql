@@ -11,7 +11,7 @@ GO
 
 
 --exec  [insikt].[File_Uploaded_Primulafil] @FileID = 3
- create procedure [insikt].[File_Uploaded_ProjektKalkylfil_Old]
+ CREATE procedure [insikt].[File_Uploaded_ProjektKalkylfil_old]
 (
 	@FileID int
 	,@Type nvarchar(4000) = null

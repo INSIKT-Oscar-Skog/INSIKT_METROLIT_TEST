@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[RemoveHierarchy]
 (
 	@HierarchyID int
@@ -38,10 +39,11 @@ begin try
 				delete from app.HierarchyNodeAttribute where HierarchyNodeID in (select HierarchyNodeID from app.HierarchyNode where HierarchyID = @HierarchyID)
 				delete from app.HierarchyNodeAttributeLog where HierarchyNodeID in (select HierarchyNodeID from app.HierarchyNodeLog where HierarchyID = @HierarchyID)
 
+				delete from app.HierarchyNodeLanguage where HierarchyNodeID in (select HierarchyNodeID from app.HierarchyNode where HierarchyID = @HierarchyID)
+				delete from app.HierarchyNodeLanguageLog where HierarchyNodeID in (select HierarchyNodeID from app.HierarchyNodeLog where HierarchyID = @HierarchyID)
 
 				delete from app.HierarchyNodeAttributeType where HierarchyID = @HierarchyID
 				delete from app.HierarchyNodeAttributeTypeLog where HierarchyID = @HierarchyID
-
 
 				delete from app.HierarchyOption where HierarchyID = @HierarchyID
 				delete from app.HierarchyOptionLog where HierarchyID = @HierarchyID
@@ -57,6 +59,9 @@ begin try
 				delete from app.HierarchyBinKeyLookup where HierarchyID = @HierarchyID
 				delete from app.HierarchyBinKeyLookupLog where HierarchyID = @HierarchyID
 
+				delete from app.HierarchyLanguage where HierarchyID = @HierarchyID
+				delete from app.HierarchyLanguageLog where HierarchyID = @HierarchyID
+
 				delete from app.Hierarchy where HierarchyID = @HierarchyID
 				delete from app.HierarchyLog where HierarchyID = @HierarchyID
 			if @TranCount = 0 commit tran
@@ -66,4 +71,5 @@ begin catch
 	if @TranCount = 0 and @@trancount > 0 rollback tran	
 	exec app.ReThrowError
 end catch
+
 GO

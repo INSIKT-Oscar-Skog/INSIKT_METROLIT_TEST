@@ -166,19 +166,47 @@ begin
 				bplan.FCObjectID = u.FCObjectID
 			and bplan.FCProjectID = u.FCProjectID
 
-	update äta
-	set äta.Property_Kvar_att_fakturera = 
-											iif(
-												isnull(äta.Property_Kvar_att_fakturera, 0) = 0
-												,äta.Property_Avtalat - isnull(fur.Property_Belopp_att_fakturera, 0)
-												,äta.Property_Kvar_att_fakturera - isnull(fur.Property_Belopp_att_fakturera, 0)
-											)
-	-- select *
-	from 
-		insikt.FCObject_ÄTA äta
-		inner join #underlagsRader u on
-			äta.FCObjectID = u.FCObjectID
-			and äta.FCProjectID = u.FCProjectID
+
+
+	-- sätta fakturanummer (insikt nr) på kostnader i fcobject_kostnare
+	--update kst
+	--	set kst.Property_FakturaunderlagID = underlag.INSIKT_Fakturanummer
+	--		--,kst.IsReadOnly = 1
+	--		-- select * 
+	--from
+	--	insikt.FCObject_Kostnader kst
+	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Kostnadsrader kstRad on
+	--		kstRad.Property_Referensnyckel = kst.Property_Referensnyckel
+	--		and kstRad.Property_Inkludera = 1
+	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Kostnader underlagKst on
+	--		underlagKst.ID = kstRad.Property_Underlag_kostnader
+	--	inner join #underlagsRader underlagsRader on
+	--			underlagKst.FCObjectID = underlagsRader.FCObjectID
+	--		and underlagKst.FCProjectID = underlagsRader.FCProjectID
+	--	inner join #Property_Underlag underlag on
+	--			underlagsRader.FCObjectID = underlagsRader.FCObjectID
+	--where
+	--	isnull(kst.IsDeleted,0) = 0 -- Den här kommer ju inte behövas sen? Vi ska väl inte ha IsDeleted = 1 rader. Dom tar vi väl bort?
+	--
+	--
+	--
+	--	-- sätta fakturanummer (insikt nr) på tider i fcobject_tider
+	--update tid
+	--	set --tid.IsReadOnly = 1
+	--		tid.Property_FakturaunderlagID = underlag.INSIKT_Fakturanummer
+	--from
+	--	insikt.FCObject_Tider tid
+	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Tidrader tidRad on
+	--		tidRad.Property_Referensnyckel = tid.Property_Referensnyckel
+	--		and tidRad.Property_Inkludera = 1
+	--	inner join insikt.FCObject_Fakturaunderlag_Underlag_Tid underlagTid on
+	--		underlagTid.ID = tidRad.Property_Underlag_tid
+	--	inner join #underlagsRader underlagsRader on
+	--			underlagTid.FCObjectID = underlagsRader.FCObjectID
+	--		and underlagTid.FCProjectID = underlagsRader.FCProjectID
+	--	inner join #Property_Underlag underlag on
+	--			underlagsRader.FCObjectID = underlagsRader.FCObjectID
+
 
 
 end
@@ -304,8 +332,6 @@ begin
 		inner join [INSIKT_METROLIT_SA].[unit4].[CustomerTransactions] saCustomerTransaction on
 			underlag.Property_Internt_fakturanummer = saCustomerTransaction.invoice_invoiceDescription
 
-	-- select * from #Property_Underlag
-
 	insert into #underlagsRader(FCProjectID, FCObjectID,KoppladRad_FCObjectID,SA_SendSourceStatus)
 	select
 		FCProjectID = f.FCProjectID
@@ -318,9 +344,7 @@ begin
 		inner join #Property_Underlag pUnderlag on
 			pUnderlag.Property_Underlag = f.FCObjectID
 			and pUnderlag.FCProjectID = f.FCProjectID
-
 	union all
-
 	select
 		FCProjectID = f.FCProjectID
 		,FCObjectID = f.FCObjectID
@@ -337,70 +361,45 @@ begin
 
 
 		
-	--
-	-- Sätta fakturaunderlag och dess underlag till fakturerad (5) samt sätta fakturanummer från unit4 på fakturaunderlaget och dess underlag.
-	--
+
 	update f
-    set
-		[Property_FakturaunderlagstatusID] = 5 -- Fakturerad
-		,[Property_fakturanummer] = punderlag.customerTransaction_Invoice_Invoicenumber
-	-- select * 
-    from 
-		[insikt].[FCObject_Fakturaunderlag] f
-	  	inner join #Property_Underlag pUnderlag on
+          set
+		  [Property_FakturaunderlagstatusID] = 5 
+			  ,[Property_fakturanummer] = punderlag.customerTransaction_Invoice_Invoicenumber
+		  -- select * 
+          from [insikt].[FCObject_Fakturaunderlag] f
+	  inner join #Property_Underlag pUnderlag on
 			pUnderlag.Property_Fakturaunderlag = f.ID
 			and pUnderlag.FCProjectID = f.FCProjectID
 
-	--
-	-- Tid
-	--
-	update tid
-	set tid.[Property_FakturaunderlagstatusID] = 5 -- Fakturerad
+		update tid
+		set tid.[Property_FakturaunderlagstatusID] = 5
 	-- select * 
 	from
 		insikt.FCObject_Fakturaunderlag_Underlag_Tid tid
 		inner join #underlagsRader u on
-			tid.FCObjectID = u.FCObjectID
+				tid.FCObjectID = u.FCObjectID
 			and tid.FCProjectID = u.FCProjectID
 
 		
-	--
-	-- Kostnader
-	--
+
 	update kostnader 
-	set kostnader.[Property_FakturaunderlagstatusID] = 5 -- Fakturerad
-	-- select * 
+		set kostnader.[Property_FakturaunderlagstatusID] = 5
+		-- select * 
 	from
 		insikt.FCObject_Fakturaunderlag_Underlag_Kostnader kostnader
 		inner join #underlagsRader u on
-			kostnader.FCObjectID = u.FCObjectID
+				kostnader.FCObjectID = u.FCObjectID
 			and kostnader.FCProjectID = u.FCProjectID
 
-	--
-	-- Betalplan
-	--
 	update bplan
-	set bplan.[FakturaunderlagstatusID] = 5 -- Fakturerad
+		set bplan.[FakturaunderlagstatusID] = 5
 	from
 		insikt.FCObject_Fakturaunderlag_Underlag_Betalplan bplan
 		inner join #underlagsRader u on
-			bplan.FCObjectID = u.FCObjectID
+				bplan.FCObjectID = u.FCObjectID
 			and bplan.FCProjectID = u.FCProjectID
 	
-	--
-	-- ÄTA
-	--
-	update äta
-	set äta.[Property_Kvar_att_fakturera] = isnull(äta.Property_Avtalat, 0) - isnull(fur.Property_Belopp_att_fakturera, 0)
-	-- select *
-	from
-		insikt.FCObject_ÄTA äta
-		inner join #underlagsRader u on
-			äta.FCObjectID = u.FCObjectID
-			and äta.FCProjectID = u.FCProjectID
-		left join insikt.FCObject_Fakturaunderlagsrader fur on
-			fur.Property_Underlag = äta.FCObjectID
-			and fur.FCProjectID = äta.FCProjectID
 
 end
 

@@ -19,7 +19,7 @@ select
 	,ValueString = nullif(address_streetAddress,'')
 	--select *
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
 where
 	companyId = '34'
 	and contactPointType = 1
@@ -30,7 +30,7 @@ select
 	,ValueNumeric = null
 	,ValueString = nullif(address_postcode,'')
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
 where
 	companyId = '34'
 	and contactPointType = 1
@@ -41,7 +41,7 @@ select
 	,ValueNumeric = null
 	,ValueString = nullif(address_place,'')
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
 where
 	companyId = '34'
 	and contactPointType = 1
@@ -53,7 +53,7 @@ select
 	,ValueString = nullif(address_streetAddress,'')
 	--select *
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
 where
 	companyId = '34'
 	and contactPointType = 9
@@ -64,7 +64,7 @@ select
 	,ValueNumeric = null
 	,ValueString = nullif(address_postcode,'')
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
 where
 	companyId = '34'
 	and contactPointType = 9
@@ -75,7 +75,7 @@ select
 	,ValueNumeric = null
 	,ValueString = nullif(address_place,'')
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails_contactPoints]
 where
 	companyId = '34'
 	and contactPointType = 9

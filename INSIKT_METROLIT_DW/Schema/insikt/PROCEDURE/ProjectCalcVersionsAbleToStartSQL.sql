@@ -72,7 +72,7 @@ begin try
 		--select * from [insikt].[ProjectCalcVersionAbleToStart]
 
 	--select @versionToOpen
-	--select * from INSIKT_METROLIT_SYS.dbo.FCVersion
+	--select * from [INSIKT_METROLIT_SYS].dbo.FCVersion
 
 	if (@allProcessesCompleted = 1 or @versionToOpen is not null) -- or @versionToOpen is not null
 	begin
@@ -109,4 +109,5 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+
 GO

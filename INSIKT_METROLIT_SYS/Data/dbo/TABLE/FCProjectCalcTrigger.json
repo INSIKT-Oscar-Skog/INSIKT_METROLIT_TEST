@@ -575,7 +575,7 @@
     "ProcessTemplateActivityRevisionID": null,
     "ProcessTemplateActivityStepRevisionID": null,
     "TriggerOnFinish": null,
-    "Enabled": true,
+    "Enabled": false,
     "IsGenerated": false,
     "FCVersionCategoryID": null
   },

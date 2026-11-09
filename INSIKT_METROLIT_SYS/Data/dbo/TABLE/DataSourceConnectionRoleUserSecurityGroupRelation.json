@@ -1,8 +1,18 @@
 [
   {
-    "ID": 13,
+    "ID": 4,
+    "DataSourceConnectionRoleID": 2,
+    "UserSecurityGroupID": 6
+  },
+  {
+    "ID": 5,
     "DataSourceConnectionRoleID": 3,
     "UserSecurityGroupID": 5
+  },
+  {
+    "ID": 6,
+    "DataSourceConnectionRoleID": 3,
+    "UserSecurityGroupID": 6
   },
   {
     "ID": 17,
@@ -12,16 +22,16 @@
   {
     "ID": 18,
     "DataSourceConnectionRoleID": 5,
-    "UserSecurityGroupID": 6
+    "UserSecurityGroupID": 8
   },
   {
     "ID": 19,
     "DataSourceConnectionRoleID": 5,
-    "UserSecurityGroupID": 27
+    "UserSecurityGroupID": 6
   },
   {
     "ID": 20,
     "DataSourceConnectionRoleID": 5,
-    "UserSecurityGroupID": 8
+    "UserSecurityGroupID": 27
   }
 ]

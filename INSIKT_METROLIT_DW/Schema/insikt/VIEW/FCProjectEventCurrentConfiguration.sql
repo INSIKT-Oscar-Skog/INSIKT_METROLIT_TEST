@@ -18,7 +18,7 @@ from
 	insikt.FCProjectPropertyEventRelation rel
 		inner join insikt.FCProjectEvent e on
 			e.FCProjectEventID = rel.FCProjectEventID
-		left join INSIKT_METROLIT_SYS.dbo.FCProjectProperty property on
+		left join [INSIKT_METROLIT_SYS].dbo.FCProjectProperty property on
 			property.ID = rel.FCProjectPropertyID
 
 GO

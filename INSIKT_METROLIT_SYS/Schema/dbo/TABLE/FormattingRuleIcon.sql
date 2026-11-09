@@ -4,11 +4,6 @@ SET QUOTED_IDENTIFIER ON
 GO
 CREATE TABLE [dbo].[FormattingRuleIcon](
 	[Name] [nvarchar](50) NOT NULL,
-	[Color] [nchar](7) NULL,
-	[Width] [int] NULL,
-	[Height] [int] NULL,
-	[AnchorX] [int] NULL,
-	[AnchorY] [int] NULL,
 	[SortOrder] [int] NOT NULL,
  CONSTRAINT [PK_FormattingRuleIcon_1] PRIMARY KEY CLUSTERED 
 (

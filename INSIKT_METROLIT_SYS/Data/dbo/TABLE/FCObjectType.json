@@ -301,7 +301,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": true,
-    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Skapas i prognos\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, 'Skapas i prognos' as DisabledReason"
   },
   {
     "ID": 17,
@@ -339,7 +339,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (kostnader) skapas automatiskt\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (kostnader) skapas automatiskt' as DisabledReason"
   },
   {
     "ID": 19,
@@ -358,7 +358,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (kostnadsrader) skapas automatiskt\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (kostnadsrader) skapas automatiskt' as DisabledReason"
   },
   {
     "ID": 20,
@@ -396,7 +396,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (Tid) skapas automatiskt\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (Tid) skapas automatiskt' as DisabledReason"
   },
   {
     "ID": 22,
@@ -415,7 +415,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Underlag (Tidrader) skapas automatiskt\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, 'Underlag (Tidrader) skapas automatiskt' as DisabledReason"
   },
   {
     "ID": 23,
@@ -453,7 +453,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select \n\t0 as Enabled\n    ,\u0027Skapas från Betalplan - Tidsbunden eller Betalplan - Prestationsbunden\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select \n\t0 as Enabled\n    ,'Skapas från Betalplan - Tidsbunden eller Betalplan - Prestationsbunden' as DisabledReason"
   },
   {
     "ID": 25,
@@ -504,7 +504,7 @@
     "ParentID": null,
     "EnableCommentsAndDocuments": true,
     "TabName": null,
-    "DWDatabase": "insikt_metrolit_dw",
+    "DWDatabase": "INSIKT_METROLIT_DW",
     "DWSchema": "insikt",
     "DWTable": "FCObject_Dagbok_övriga_noteringar",
     "Compact": true,
@@ -586,7 +586,7 @@
     "Compact": false,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select\n\tEnabled = 0\n    ,DisabledReason = \u0027Går ej att skapa då dessa rader hämtas från huvudboken\u0027"
+    "CanAddObjectsSQL": "select\n\tEnabled = 0\n    ,DisabledReason = 'Går ej att skapa då dessa rader hämtas från huvudboken'"
   },
   {
     "ID": 32,
@@ -605,7 +605,7 @@
     "Compact": true,
     "SmartColumnWidths": true,
     "UseCreateDialog": false,
-    "CanAddObjectsSQL": "select 0 as Enabled, \u0027Går ej att skapa dessa rader, fylls automatiskt\u0027 as DisabledReason"
+    "CanAddObjectsSQL": "select 0 as Enabled, 'Går ej att skapa dessa rader, fylls automatiskt' as DisabledReason"
   },
   {
     "ID": 33,

@@ -39,7 +39,7 @@ begin try
 		,[MotpartCode] = a.relationValue
     into #motpart
   	from 
-		INSIKT_METROLIT_SA.unit4.AttributeRelations a
+	 [INSIKT_METROLIT_SA].unit4.AttributeRelations a
   	where 
 		attributeId = 'A4' 
 		and relatedAttributeId = 'A28'
@@ -55,7 +55,7 @@ begin try
 	into #Kund
 	--select *
 	from 
-		[INSIKT_METROLIT_SA].[unit4].[AttributeValues] src
+	 [INSIKT_METROLIT_SA].[unit4].[AttributeValues] src
 		inner join [INSIKT_METROLIT_SA].[unit4].[Customers] kund on 
 			src.attributeValue = kund.customerId
 		left join #motpart m on

@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 -- ==========================================================================================
 -- Author:		TRIMMA Affärsutveckling AB
 -- Description:	Add dimension part and create dimension part type table
@@ -16,6 +17,7 @@ CREATE procedure [app].[AddDimensionPartType]
 	,@Attributes nvarchar(4000) = null /* sträng med formatet Attributnamn1:Datatyp:Nullable(1/0):Defaultvärde;Attributnamn2:Datatyp:Nullable(1/0):Defaultvärde;... */
 	,@IDColumnName varchar(100) = null
 	,@DimensionPartTypeID int = null
+	,@DimensionPartKeyTypeID int = 1
 	,@Debug bit = 0
 ) as
 set nocount on;
@@ -63,13 +65,19 @@ begin try
 			
 	if exists(select 1 from app.DimensionPartType where DimensionPartTypeID = @DimensionPartTypeID	)
 		raiserror('DimensionPartTypeID = %i already exists.', 16, 10, @DimensionPartTypeID)
+
+	if @DimensionPartKeyTypeID is null
+		set @DimensionPartKeyTypeID = 1
+
+	if not exists(select 1 from app.DimensionPartKeyType where DimensionPartKeyTypeID = @DimensionPartKeyTypeID)
+		raiserror('DimensionPartKeyTypeID = %i is not supported.', 16, 10, @DimensionPartKeyTypeID)
 				
 
 	create table #Columns
 	(
 		ID int not null identity(1,1)
 		,Name sysname
-		,IsPrimaryKey bit not null default(0)
+		,IsPrimaryKey int not null default(0)
 		,DataType varchar(1000) not null
 		,Nullable bit not null
 		,DefaultValue nvarchar(1000)
@@ -144,7 +152,23 @@ begin try
 			inner join #Relations r on
 				r.ParentDimensionPartTypeID = k.DimensionPartTypeID
 
-		
+	
+	--
+	-- Vid singelnyckling får inte parent vara kompositnycklad.
+	--
+	if @DimensionPartKeyTypeID = 1 and 
+		exists
+		(
+			select 1 
+			from
+				#Relations rel
+					inner join app.showDimensionPartTypeKeys parentKey on
+						parentKey.DimensionPartTypeID = rel.ParentDimensionPartTypeID
+			where
+				rel.RelationTypeID = 'KEY'
+				and parentKey.KeyNr > 1
+		)
+		raiserror('Key related DimensionPart has a composit key. That is not supported.', 16, 10)
 		
 	insert into #Columns
 	(
@@ -156,7 +180,13 @@ begin try
 	)
 	select	
 		Name = quotename(k.ColumnName)
-		,IsPrimaryKey = case when max(r.RelationTypeID) = 'KEY' then 1 else 0 end
+		,IsPrimaryKey = 
+			case 
+				when max(r.RelationTypeID) = 'KEY' then 
+					iif(@DimensionPartKeyTypeID = 2, 1, 2)
+				else 
+					0 
+			end
 		,DataType = 'int'
 		,Nullable = 0
 		,ColumnSource = 'Related ID Column'		
@@ -167,7 +197,8 @@ begin try
 	group by
 		k.ColumnName
 	
-
+	if @DimensionPartKeyTypeID = 2 and (select count(*) from #Columns where IsPrimaryKey = 1) = 1
+		set @DimensionPartKeyTypeID = 1
 
 	insert into #Columns(Name,DataType,Nullable,ColumnSource)
 	values (quotename('Code'), @CodeType, 1, 'Default attribute')
@@ -336,7 +367,7 @@ begin try
 	from
 		#Columns c
 	where
-		c.IsPrimaryKey = 1
+		c.IsPrimaryKey >= 1
 		and c.ID > 1 -- Ta inte med egna ID-kolumnen
 	
 	select 			
@@ -440,23 +471,43 @@ begin try
 
 		
 
-		if @Debug = 0	
-			insert into app.DimensionPartType
-			(
-				DimensionPartTypeID
-				,Name
-				,Description
-				,IDColumnName
-				,AddNullMembers
-			)
-			values
-			(
-				@DimensionPartTypeID
-				,@Name
-				,@Description
-				,@IDColumnName
-				,@AddNullMember
-			)
+		if @Debug = 0
+			begin
+				insert into app.DimensionPartType
+				(
+					DimensionPartTypeID
+					,Name
+					,Description
+					,IDColumnName
+					,AddNullMembers
+					,DimensionPartKeyTypeID
+				)
+				values
+				(
+					@DimensionPartTypeID
+					,@Name
+					,@Description
+					,@IDColumnName
+					,@AddNullMember
+					,@DimensionPartKeyTypeID
+				)
+
+			end
+
+		if @DimensionPartKeyTypeID = 1 and exists(select 1 from #Relations where RelationTypeID = 'KEY')
+			begin
+				declare @SQL_SingleKeyRelatedNullMember nvarchar(max) = N''
+				select @SQL_SingleKeyRelatedNullMember = @SQL_SingleKeyRelatedNullMember  +
+					N'exec [app].[AddNullDimensionPartMembers_UpdateSingleKeyRelatedNullMemberID] ' 
+						+ CAST(r.ParentDimensionPartTypeID as nvarchar(max)) 
+						+ ', ' + IIF(@Debug <> 0, N'1', N'0') + N';'
+				from
+					#Relations r
+				where
+					r.RelationTypeID = 'KEY'
+				exec (@SQL_SingleKeyRelatedNullMember)
+			end
+		
 	if @TranCount = 0 commit tran
 end try
 begin catch
@@ -467,4 +518,5 @@ begin catch
 	exec app.ReThrowError
 end catch
 return @DimensionPartTypeID
+
 GO

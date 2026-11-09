@@ -160,8 +160,8 @@ END
  
  
 ---------------------------------------------------------------------------------- 
--- Test:		Domains are valid 
--- Validation:	Check if FQDN is set for all LDAP domains 
+-- Test:		Domains have a valid FQDN
+-- Validation:	Check if FQDN is set for all LDAP domains
 -- Level:		Warning (2) 
 ---------------------------------------------------------------------------------- 
 BEGIN 
@@ -174,9 +174,34 @@ BEGIN
 		where d.ProtocolTypeID = 1 and (d.FullyQualifiedDomainName is null or ltrim(rtrim(d.FullyQualifiedDomainName)) = '') 
 END 
 ---------------------------------------------------------------------------------------- 
- 
- 
- 
+
+
+----------------------------------------------------------------------------------
+-- Test:		Domains are successfully synced
+-- Validation:	Check that all sync-enabled domains have been successfully synced recently
+-- Level:		Fatal (3)
+----------------------------------------------------------------------------------
+BEGIN
+	declare @syncEnabled int = (select top 1 ValueNumeric from SystemSetting where SystemPropertyID = 9104)
+	if @syncEnabled = 1
+	begin
+		insert into @ValidationError
+		select
+			'Domain fails to synchronize',
+			'The domain with ID ' + convert(varchar(10), d.ID) + ' has not been successfully synchronized in the last day. Ensure that the domain settings are accurate.',
+			3
+		from dbo.Domain d
+		where
+			-- LDAP, WinNT, Azure
+			d.ProtocolTypeID in (1, 2, 3) and d.IsDeleted = 0 and d.SyncEnabled = 1 and
+			(LastSuccessfulSync is null or LastSuccessfulSync < dateadd(day, -1, getutcdate())) and
+			-- At least one group to sync
+			exists (select * from UserSecurityGroup g where g.DomainID = d.ID and g.UserTypeID = 64 and g.IsDeleted = 0)
+	end
+END
+----------------------------------------------------------------------------------------
+
+
 ---------------------------------------------------------------------------------- 
 -- Test:		Check if any users share email 
 -- Validation:	Check if any users share email 
@@ -357,28 +382,6 @@ BEGIN
 	BEGIN 
 		INSERT INTO @ValidationError 
 		SELECT 'LicenseServerPassword not set', 'SystemProperty LicenseServerPassword (1089) should be configured for INSIKT to function', 3 
-	END 
-END 
- 
----------------------------------------------------------------------------------- 
--- Test:		Checks system settings for DimEditor 
--- Validation:	Check if DimEditor-URL is configured and any of the other related settings are missing 
--- Level:		Warning (2) 
----------------------------------------------------------------------------------- 
-BEGIN 
-	IF EXISTS ( 
-		SELECT 1 FROM CurrentConfiguration WHERE Name = 'DimensionEditorAddress' 
-	) 
-	BEGIN 
-		IF NOT EXISTS ( 
-			SELECT 1 FROM dbo.SystemSetting where SystemPropertyID IN (2020, 2021, 2022, 2023)  
-		) OR EXISTS ( 
-			select 1 from CurrentConfiguration WHERE SystemPropertyID IN (2020, 2021, 2022, 2023) and (ValueString IS NULL OR ValueString = '') 
-		) 
-		BEGIN 
-			INSERT INTO @ValidationError 
-			SELECT 'Missing DimEditor settings', 'One or several systemproperties related to DimEditor (DimensionEditor*) are not set', 2 
-		END 
 	END 
 END 
 

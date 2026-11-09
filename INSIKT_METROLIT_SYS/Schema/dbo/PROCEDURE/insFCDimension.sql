@@ -1,7 +1,8 @@
-SET ANSI_NULLS OFF
+SET ANSI_NULLS ON
 GO
-SET QUOTED_IDENTIFIER OFF
+SET QUOTED_IDENTIFIER ON
 GO
+
 /*******************************************************************
  #Desc: 		Inserts into FCDimension
  #Used By:		-
@@ -73,11 +74,10 @@ set @nRowID = @@identity
 if @vsParentKey is not null begin
 	declare @parentID int
 	select @parentID = ID 
-	from FCDimension 
-	where ElementKey = @vsParentKey
+	from FCDimension
+	where FCTypeID = @nFCTypeID
 		AND CompanyID = @nCompanyID
-		AND FCTypeID = @nFCTypeID
-		AND DimensionName = @vsDimensionName
+		AND ElementKey = @vsParentKey
 
 	if @parentID is not null begin
 		-- Koppla mot föräldern.
@@ -101,5 +101,6 @@ return
 err:
 	raiserror ('Misslyckades att lägga till rad i FCDimension.',16,1)
 	return (-100)
+
 
 GO

@@ -82,5 +82,26 @@
     "MeasureGroup": "Fact Projekt Leverantörfaktura Analysis",
     "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Projektanalys_Fact_Projekt_Leverantörfaktura_Analysis] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
     "DTDMethodID": 3
+  },
+  {
+    "ID": 13,
+    "DataSourceID": 3,
+    "MeasureGroup": "Fact Projekt Prognos Huvudprojekt",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Projektanalys_Fact Projekt Prognos Huvudprojekt] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 14,
+    "DataSourceID": 2,
+    "MeasureGroup": "Fact Projekt Resultatsammanställning",
+    "DTDQuery": null,
+    "DTDMethodID": 3
+  },
+  {
+    "ID": 15,
+    "DataSourceID": 3,
+    "MeasureGroup": "Fact Projekt Resultatsammanställning Huvudprojekt",
+    "DTDQuery": "EXEC [INSIKT_METROLIT_DW].insikt.[DTD_Projektanalys_Fact Projekt Resultatsammanställning Huvudprojekt] @measureUniqueName = @CurrentMeasureUniqueName, @userID = @UserID",
+    "DTDMethodID": 3
   }
 ]

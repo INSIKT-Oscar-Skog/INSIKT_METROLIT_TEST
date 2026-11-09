@@ -43,7 +43,7 @@ begin try
 	--		[FCObjectID] = fc.[FCObjectID]
 	--		,[Comment] = fc.[Comment]
 	--		,[RowNumber] = ROW_NUMBER() over (partition by fc.[FCObjectID] order by (select null))
-	--	from [INSIKT_metrolit_SYS].[dbo].[FCObjectComment] fc
+	--	from [INSIKT_METROLIT_SYS].[dbo].[FCObjectComment] fc
 	--		inner join [insikt].[FCObject_Dagbok_arbete] arbete on 
 	--			arbete.[FCObjectID] = fc.[FCObjectID]
 	--		inner join [insikt].[FCObject_Dagbok] dagbok on 
@@ -74,7 +74,7 @@ begin try
 		[ID] = f.[ID]
 		,[FCObjectID] = f.[FCObjectID]
 		,[FCProjectID] = f.[FCProjectID]
-		--,[DateID] = f.[Property_Datum]
+	--	,[DateID] = f.[Property_Datum]
 		,[Benämning] = f.[Property_Benämning]
 		--,[Status] = f.[Property_Status]
 		,[Status] = ppv.VisibleName
@@ -96,14 +96,14 @@ begin try
 		
 	where
 		dagbok.[ID] = @INSIKT_FCObjectDwID
-		--or
-		--(
-		--	f.[FCProjectID] = 290 --@INSIKT_FCProjectID
-		--	and f.[Property_Datum] = @DateID
-		--)
+	--	or
+	--	(
+	--		f.[FCProjectID] = @INSIKT_FCProjectID
+	--		and f.[Property_Datum] = @DateID
+	--	)
 
 		
-		select * from insikt.FCObject_Dagbok where FCProjectID = 290 and Property_Datum = '20260324'
+
 
     exec app.LogEventStop @EventIDStack = @EventIDStack out
     --------------------------------------------------------------------------

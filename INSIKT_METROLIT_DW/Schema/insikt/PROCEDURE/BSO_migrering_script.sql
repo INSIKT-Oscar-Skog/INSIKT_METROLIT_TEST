@@ -46,8 +46,9 @@ select
 	,Inköp = src.Inköp
 	,BÅK = src.BÅK
 into #DW_BSO
+-- select *
 from
-	INSIKT_METROLIT_SA.import.migrering_bso src
+ [INSIKT_METROLIT_SA].import.migrering_bso src
 	inner join dw.base_FCProject fcp on
 		fcp.Code = cast(src.Projektnummer as nvarchar(max))
 	left join dw.base_Konto k on 
@@ -150,45 +151,45 @@ from
 ---------------------------------------------##### KALKYL (BÅK) ###### ----------------------------------
 
 
-			select
-				FCProjectID
-				,FCVersionID
-				,KontoID
-				,BÅK = sum(BÅK)
-			into #Kalkyl_insert
-			from
-				#DW_BSO
-			group by 
-				FCProjectID
-				,FCVersionID
-				,KontoID
-			having sum(BÅK) <> 0
+		-- 	select
+		-- 		FCProjectID
+		-- 		,FCVersionID
+		-- 		,KontoID
+		-- 		,BÅK = sum(BÅK)
+		-- 	into #Kalkyl_insert
+		-- 	from
+		-- 		#DW_BSO
+		-- 	group by 
+		-- 		FCProjectID
+		-- 		,FCVersionID
+		-- 		,KontoID
+		-- 	having sum(BÅK) <> 0
 
 
-		INSERT INTO [dw].[fact_Projekt_Planning]
-					([FCProjectID]
-					,[FCVersionID]
-					,[KontoID]
-					,[Kalkyl]
-					,[Klar]
-					,[AuditUser]
-					,[AuditTime]
-					,[ExistsInWriteTable]
-					,[IncUpdate]
-					,[RowTypeID])
-		select
-			[FCProjectID] = f.FCProjectID
-           ,[FCVersionID] = f.FCVersionID
-           ,[KontoID] = f.KontoID
-           ,[Kalkyl] = f.BÅK
-           ,[Klar] = 0
-           ,[AuditUser] = 'Migrering BSO'
-           ,[AuditTime] = GETUTCDATE()
-           ,[ExistsInWriteTable] = 0
-           ,[IncUpdate] = 1
-           ,[RowTypeID] = 210 -- enligt hur triggern insertar
-		from
-			#Kalkyl_insert f
+		-- INSERT INTO [dw].[fact_Projekt_Planning]
+		-- 			([FCProjectID]
+		-- 			,[FCVersionID]
+		-- 			,[KontoID]
+		-- 			,[Kalkyl]
+		-- 			,[Klar]
+		-- 			,[AuditUser]
+		-- 			,[AuditTime]
+		-- 			,[ExistsInWriteTable]
+		-- 			,[IncUpdate]
+		-- 			,[RowTypeID])
+		-- select
+		-- 	[FCProjectID] = f.FCProjectID
+        --    ,[FCVersionID] = f.FCVersionID
+        --    ,[KontoID] = f.KontoID
+        --    ,[Kalkyl] = f.BÅK
+        --    ,[Klar] = 0
+        --    ,[AuditUser] = 'Migrering BSO'
+        --    ,[AuditTime] = GETUTCDATE()
+        --    ,[ExistsInWriteTable] = 0
+        --    ,[IncUpdate] = 1
+        --    ,[RowTypeID] = 210 -- enligt hur triggern insertar
+		-- from
+		-- 	#Kalkyl_insert f
 
 
 

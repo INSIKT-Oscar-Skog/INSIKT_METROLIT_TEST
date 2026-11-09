@@ -19,6 +19,7 @@ CREATE TABLE [app].[IncUpdate_EventConfiguration](
 	[PostEventBatchProcedure] [nvarchar](max) NULL,
 	[EventOrder] [int] NULL,
 	[EventPrio] [int] NOT NULL,
+	[ProcessControlID] [int] NOT NULL,
 	[IsDisabled] [bit] NOT NULL,
  CONSTRAINT [PK_IncUpdate_EventConfiguration] PRIMARY KEY CLUSTERED 
 (
@@ -33,6 +34,8 @@ ALTER TABLE [app].[IncUpdate_EventConfiguration] ADD  CONSTRAINT [DF_IncUpdate_E
 GO
 ALTER TABLE [app].[IncUpdate_EventConfiguration] ADD  CONSTRAINT [DF_IncUpdate_EventConfiguration_EventPrio]  DEFAULT ((1)) FOR [EventPrio]
 GO
+ALTER TABLE [app].[IncUpdate_EventConfiguration] ADD  CONSTRAINT [DF_IncUpdate_EventConfiguration_ProcessControlID]  DEFAULT ((1)) FOR [ProcessControlID]
+GO
 ALTER TABLE [app].[IncUpdate_EventConfiguration] ADD  CONSTRAINT [DF_IncUpdate_EventConfiguration_IsDisabled]  DEFAULT ((0)) FOR [IsDisabled]
 GO
 ALTER TABLE [app].[IncUpdate_EventConfiguration]  WITH CHECK ADD  CONSTRAINT [FK_IncUpdate_EventConfiguration_EventTriggerType] FOREIGN KEY([EventTriggerTypeID])
@@ -44,4 +47,9 @@ ALTER TABLE [app].[IncUpdate_EventConfiguration]  WITH CHECK ADD  CONSTRAINT [FK
 REFERENCES [app].[IncUpdate_Job] ([JobID])
 GO
 ALTER TABLE [app].[IncUpdate_EventConfiguration] CHECK CONSTRAINT [FK_IncUpdate_EventConfiguration_IncUpdate_Job]
+GO
+ALTER TABLE [app].[IncUpdate_EventConfiguration]  WITH CHECK ADD  CONSTRAINT [FK_IncUpdate_EventConfiguration_IncUpdate_ProcessControl] FOREIGN KEY([ProcessControlID])
+REFERENCES [app].[IncUpdate_ProcessControl] ([ProcessControlID])
+GO
+ALTER TABLE [app].[IncUpdate_EventConfiguration] CHECK CONSTRAINT [FK_IncUpdate_EventConfiguration_IncUpdate_ProcessControl]
 GO

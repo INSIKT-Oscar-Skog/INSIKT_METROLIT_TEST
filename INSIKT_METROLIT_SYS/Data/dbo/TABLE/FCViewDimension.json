@@ -128,7 +128,7 @@
     "DefaultWriteMember": null,
     "ModeTypeID": 1,
     "OnlyLeaves": false,
-    "IncludeCalculationMembers": false,
+    "IncludeCalculationMembers": true,
     "SortAlphabetically": false,
     "PreExpanded": null,
     "PreDrillStopLevel": null,

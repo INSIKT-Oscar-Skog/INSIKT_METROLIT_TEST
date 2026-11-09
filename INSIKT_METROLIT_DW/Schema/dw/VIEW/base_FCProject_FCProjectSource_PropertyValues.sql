@@ -6,7 +6,7 @@ GO
 
 
 
-create   view dw.base_FCProject_FCProjectSource_PropertyValues as
+CREATE   view dw.base_FCProject_FCProjectSource_PropertyValues as
 select
     FCProjectID = ppv.ProjectID
     ,[Startdatum_3] = max(case when ppv.ProjectPropertyID = 3 then cast(ppv.ValueString as Date) end) 
@@ -90,7 +90,7 @@ select
     ,[ProjektPropertyFilter_113] = max(case when ppv.ProjectPropertyID = 113 then ppv.ValueNumeric end) 
 
 from
-    [insikt_metrolit_sys].dbo.FCProjectPropertyValue ppv
+    [INSIKT_METROLIT_SYS].dbo.FCProjectPropertyValue ppv
 group by
     ppv.ProjectID
 GO

@@ -44,7 +44,7 @@ begin try
 			[FCObjectID] = fc.[FCObjectID]
 			,[Comment] = fc.[Comment]
 			,[RowNumber] = ROW_NUMBER() over (partition by fc.[FCObjectID] order by (select null))
-		from [INSIKT_metrolit_SYS].[dbo].[FCObjectComment] fc
+		from [INSIKT_METROLIT_SYS].[dbo].[FCObjectComment] fc
 			inner join [insikt].[FCObject_Dagbok_Händelser] händelser on 
 				händelser.[FCObjectID] = fc.[FCObjectID]
 			inner join [insikt].[FCObject_Dagbok] dagbok on 
@@ -75,7 +75,7 @@ begin try
 		[ID] = f.[ID]
 		,[FCObjectID] = f.[FCObjectID]
 		,[FCProjectID] = f.[FCProjectID]
-		--,[DateID] = f.[Property_Datum]
+	--	,[DateID] = f.[Property_Datum]
 		,[Vad] = vad.[DisplayName]
 		,[Vem] = vem.[DisplayName]
 		,[Vem_till] = vem_till.[DisplayName]

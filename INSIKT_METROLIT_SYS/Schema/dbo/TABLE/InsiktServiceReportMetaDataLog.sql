@@ -7,6 +7,7 @@ CREATE TABLE [dbo].[InsiktServiceReportMetaDataLog](
 	[ReportedPeriod] [int] NULL,
 	[ReportedDate] [datetime] NOT NULL,
 	[ReportFailed] [bit] NOT NULL,
+	[AIDataFullyReported] [bit] NOT NULL,
  CONSTRAINT [PK_InsiktServiceReportMetaDataLog] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -15,4 +16,6 @@ CREATE TABLE [dbo].[InsiktServiceReportMetaDataLog](
 
 GO
 ALTER TABLE [dbo].[InsiktServiceReportMetaDataLog] ADD  CONSTRAINT [DF_InsiktServiceReportMetaDataLog_ReportFailed]  DEFAULT ((0)) FOR [ReportFailed]
+GO
+ALTER TABLE [dbo].[InsiktServiceReportMetaDataLog] ADD  CONSTRAINT [DF_InsiktServiceReportMetaDataLog_AIDataFullyReported]  DEFAULT ((0)) FOR [AIDataFullyReported]
 GO

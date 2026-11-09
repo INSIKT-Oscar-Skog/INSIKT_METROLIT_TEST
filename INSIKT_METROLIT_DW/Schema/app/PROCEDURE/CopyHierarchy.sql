@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[CopyHierarchy]
 (
 	@SourceHierarchyID int
@@ -84,10 +85,12 @@ begin try
 	delete from app.HierarchyOption where HierarchyID = @TargetHierarchyID
 	delete from app.HierarchyExtraColumn where HierarchyID = @TargetHierarchyID
 	delete from app.HierarchyNodeAttribute where HierarchyNodeID in (select HierarchyNodeID  from app.HierarchyNode where HierarchyID = @TargetHierarchyID)
+	delete from app.HierarchyNodeAttributeType where HierarchyID = @TargetHierarchyID
 	delete from app.HierarchyNodeLanguage where HierarchyNodeID in (select HierarchyNodeID  from app.HierarchyNode where HierarchyID = @TargetHierarchyID)
 	delete from app.HierarchyNode where HierarchyID = @TargetHierarchyID
 	delete from app.HierarchyDimensionPartType where HierarchyID = @TargetHierarchyID
-
+	
+	
 
 
 	--
@@ -167,6 +170,25 @@ begin try
 	where
 		HierarchyID = @SourceHierarchyID
 
+
+	insert into app.HierarchyNodeAttributeType
+	(
+		HierarchyID
+		,Name
+		,Description
+		,DataTypeID
+	)
+	select
+		HierarchyID = @TargetHierarchyID
+		,Name
+		,Description
+		,DataTypeID
+	from
+		app.HierarchyNodeAttributeType
+	where
+		HierarchyID = @SourceHierarchyID
+
+
 	declare @ChildNodeID int
 	select @ChildNodeID = min(s.HierarchyNodeID) from app.HierarchyNode s where s.HierarchyID = @SourceHierarchyID and s.ParentHierarchyNodeID is null
 	while @ChildNodeID is not null
@@ -188,4 +210,5 @@ begin catch
 	exec app.PrintError
 	exec app.ReThrowError
 end catch
+
 GO

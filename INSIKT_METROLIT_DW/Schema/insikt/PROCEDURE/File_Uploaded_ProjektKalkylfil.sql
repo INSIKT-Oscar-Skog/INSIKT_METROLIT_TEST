@@ -8,8 +8,8 @@ CREATE procedure [insikt].[File_Uploaded_ProjektKalkylfil]
 (
 	@FileID int
 	,@Type nvarchar(4000) = null
-	,@ParamList nvarchar(4000) = null	
-	,@ParentEventID int = null	
+	,@ParamList nvarchar(4000) = null
+	,@ParentEventID int = null
 )
 as
 
@@ -29,16 +29,16 @@ begin try
 			,@EventTitle = 'Importera ProjektKalkyl till importtabell från worktable'
 			,@Description = ''
 
-	--select * from [INSIKT_METROLIT_SYS].dbo.FileUpload
-	-- declare @FileID int = 132
+	-- select * from [INSIKT_METROLIT_SYS].dbo.FileUpload
+	-- declare @FileID int = 225
 
-	declare 
+	declare
         @FCProjectID int = (select FCProjectID from [INSIKT_METROLIT_SYS].dbo.FileUpload where id = @FileID)
-    
-    declare 
-        @Timpris decimal(28,8) = (select timpris from dw.base_FCProject where FCProjectID = @FCProjectID) 
-	
-	declare 
+
+    declare
+        @Timpris decimal(28,8) = (select timpris from dw.base_FCProject where FCProjectID = @FCProjectID)
+
+	declare
         @FCVersionID int = (select FCVersionID from insikt.FCProject_Versions where FCProjectID = @FCProjectID)
 
 
@@ -48,19 +48,22 @@ begin try
 		return
 	end
 
-    delete from [insikt].[FCObject_JusteraProjektKalkyl] 
-    where -- Tar bort tidigare kalkyl för projekt och version innan vi lägger in den nya. Kan bytas ut mot merge i framtiden.
-        FCProjectID = @FCProjectID 
+    delete from [insikt].[FCObject_JusteraProjektKalkyl]
+    where
+        FCProjectID = @FCProjectID
         and FCVersionID = @FCVersionID
 
 
-    drop table if exists #FCObject_JusteradProjektKalkyl;
-    create table #FCObject_JusteradProjektKalkyl
+    drop table if exists #JusteradProjektKalkyl;
+    create table #JusteradProjektKalkyl
     (
         [FCProjectID] int,
         [FCVersionID] int,
         [CreatedByUserID] int,
         [CreatedDate] datetime,
+        [Property_Kapitel] nvarchar(1000),
+        [Property_Identitet] nvarchar(1000),
+        [Property_Sorteringssiffra] int,
         [Property_Benämning] nvarchar(1000),
         [Property_Mängd] decimal(28,8),
         [Property_Enhet] nvarchar(1000),
@@ -82,12 +85,15 @@ begin try
     )
 
 
-    insert into #FCObject_JusteradProjektKalkyl
+    insert into #JusteradProjektKalkyl
     select
         [FCProjectID] = @FCProjectID
         ,[FCVersionID] = @FCVersionID
         ,[CreatedByUserID] = 1
         ,[CreatedDate] = getdate()
+        ,[Property_Kapitel] = f.Kapitel
+        ,[Property_Identitet] = f.Identitet
+        ,[Property_Sorteringssiffra] = try_convert(int, ltrim(rtrim(left(f.Kapitel, charindex('-', f.Kapitel + '-') - 1))))
         ,[Property_Benämning] = f.Benämning
         ,[Property_Mängd] = cast(f.mängd as decimal(28,8))
         ,[Property_Enhet] = f.Enhet
@@ -99,7 +105,7 @@ begin try
         ,[Property_Arbetskostnad] = NULL -- Ska inte sättas på Matrial
         ,[Property_Materialkostnad] = (cast(f.Mängd as decimal(28,8)) * try_cast(f.Material as decimal(28,8)))
         ,[Property_UE_kostnad] = null -- Ska inte sättas på Matrial
-        ,[Property_Summa] = 
+        ,[Property_Summa] =
                             -- (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_Tid, 0) * isnull(fcp.Timpris, 0))
 							(isnull(f.Mängd, 0) * isnull(f.Material, 0)) -- Beräkning för Materialkostnad.
 							-- (isnull(justProjKalkyl.Property_Mängd, 0) * isnull(justProjKalkyl.Property_UE, 0))
@@ -111,7 +117,7 @@ begin try
         ,[Property_Konto_Delning] = null
 	--select *
 	from
-	    [INSIKT_METROLIT_SA].import.Wikells_Worktable f	
+	    [INSIKT_METROLIT_SA].import.Wikells_Worktable f
 	where
 	    f.Material != '0' -- Kategori Material
 
@@ -122,6 +128,9 @@ begin try
         ,[FCVersionID] = @FCVersionID
         ,[CreatedByUserID] = 1
         ,[CreatedDate] = getdate()
+        ,[Property_Kapitel] = f.Kapitel
+        ,[Property_Identitet] = f.Identitet
+        ,[Property_Sorteringssiffra] = try_convert(int, ltrim(rtrim(left(f.Kapitel, charindex('-', f.Kapitel + '-') - 1))))
         ,[Property_Benämning] = f.Benämning
         ,[Property_Mängd] = cast(f.mängd as decimal(28,8))
         ,[Property_Enhet] = f.Enhet
@@ -143,7 +152,7 @@ begin try
 	-- select *
 	from
 	    [INSIKT_METROLIT_SA].import.Wikells_Worktable f
-	where 
+	where
 		f.Tid != '0' -- Kategori Yrkesarbetare
 
     union all
@@ -153,6 +162,9 @@ begin try
         ,[FCVersionID] = @FCVersionID
         ,[CreatedByUserID] = 1
         ,[CreatedDate] = getdate()
+        ,[Property_Kapitel] = f.Kapitel
+        ,[Property_Identitet] = f.Identitet
+        ,[Property_Sorteringssiffra] = try_convert(int, ltrim(rtrim(left(f.Kapitel, charindex('-', f.Kapitel + '-') - 1))))
         ,[Property_Benämning] = f.Benämning
         ,[Property_Mängd] = cast(f.mängd as decimal(28,8))
         ,[Property_Enhet] = f.Enhet
@@ -174,48 +186,49 @@ begin try
 	-- select *
 	from
 	    [INSIKT_METROLIT_SA].import.Wikells_Worktable f
-	where 
+	where
 		f.UE != '0' -- Kategori UE
 
-    -- select * from #FCObject_JusteradProjektKalkyl
+    -- select * from #JusteradProjektKalkyl where Property_Kategori = 4
+
 
     exec [app].[SyncTable]
-        @SourceTable = '#FCObject_JusteradProjektKalkyl' -- Källtabell
+        @SourceTable = '#JusteradProjektKalkyl' -- Källtabell
         ,@TargetTable = '[insikt].[FCObject_JusteraProjektKalkyl]' -- Måltabell
         ,@JoinColumns = 'FCProjectID, FCVersionID' -- Kolumner i joinvillkor mellan käll- och måltabell.
         ,@DeleteMode = 3 -- Hur ska borttag hanteras. 1 = Borttagna rader raderas, 2 = Borttagna rader markeras som borttagna via flaggan IsDeleted, 3 = Borttagna lämnas kvar (endast insert/update)
         ,@TargetFilter = '
                         exists
                         (
-                            select 
-                                1 
-                            from 
-                                #FCObject_JusteradProjektKalkyl sync_src 
-                            where 
+                            select
+                                1
+                            from
+                                #JusteradProjektKalkyl sync_src
+                            where
                                 sync_src.FCProjectID = [insikt].[FCObject_JusteraProjektKalkyl].FCProjectID
                                 and sync_src.FCVersionID = [insikt].[FCObject_JusteraProjektKalkyl].FCVersionID
-                        )' 
+                        )'
         ,@SupressWarnings = 0 -- Ge ej varningar.
         ,@Debug = 0 -- Debugläge på eller av. Vid @Debug = 1 så skrivs synkroniserings-sqlen ut istället för att exekveras.
-		
-    -- select * from [insikt].[FCObject_JusteraProjektKalkyl]
+
+    -- select * from [insikt].[FCObject_JusteraProjektKalkyl] where FCProjectID = 121 and FCVersionID = 1011 order by property_Sorteringssiffra
 
 
 	-- Kör etl_fact_projekt_budget med fcprojectid och fcversionid
-	exec [dbo].[ETL_Fact_Projekt_Budget] 
+	exec [dbo].[ETL_Fact_Projekt_Budget]
         @FCProjectID = @FCProjectID
         ,@FCVersionID = @FCVersionID
 
 
-		
-	select 1 as Status, 'OK' as Message	
-					
+
+	select 1 as Status, 'OK' as Message
+
 	exec app.LogEventStop @EventIDStack = @EventIDStack out
 	-- Stop
 	--------------------------------------------------------------------------
-	
+
 end try
-begin catch	
+begin catch
 	--
 	-- Rulla tillbaka eventualla transaktioner startade i den här procedurn och logga fel.
 	--

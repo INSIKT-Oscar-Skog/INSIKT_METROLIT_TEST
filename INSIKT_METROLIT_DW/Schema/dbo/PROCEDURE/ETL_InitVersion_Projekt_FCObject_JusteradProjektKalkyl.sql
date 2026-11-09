@@ -57,7 +57,7 @@ begin try
 	end
 
 	
-	if exists (select 1 from INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl jpk where jpk.FCProjectID = @FCProjectID and jpk.FCVersionID = @FCVersionID and @reloadInit = 0)
+	if exists (select 1 from [INSIKT_METROLIT_DW].insikt.FCObject_JusteraProjektKalkyl jpk where jpk.FCProjectID = @FCProjectID and jpk.FCVersionID = @FCVersionID and @reloadInit = 0)
 	begin
 		raiserror('Det finns redan en skapad kalkyl på FCVersion %i, med FCProjectID %i',16,10,@FCVersionID, @FCProjectID)
 	end
@@ -94,8 +94,8 @@ begin try
 		,[FCProjectID] = fd.FCProjectID
 		,[FCVersionID] = fd.FCVersionID
 	from
-		INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl fd
-		inner join insikt_metrolit_sys.dbo.FCObject sfcobject on
+	 [INSIKT_METROLIT_DW].insikt.FCObject_JusteraProjektKalkyl fd
+		inner join [INSIKT_METROLIT_SYS].dbo.FCObject sfcobject on
 			sfcobject.ID = fd.FCObjectID
 	where
 		fd.FCProjectID = @FCProjectID
@@ -107,7 +107,7 @@ begin try
 		--- här har vi delete
 
 		delete
-		from INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl
+		from [INSIKT_METROLIT_DW].insikt.FCObject_JusteraProjektKalkyl
 		where 
 			FCProjectID = @FCProjectID
 			and FCVersionID = @FCVersionID
@@ -283,7 +283,7 @@ begin try
 			   ,[Property_Notering]			= f.Property_Notering
 		--into #FCObject_JusteradProjektKalkyl_fgv
 		from
-			INSIKT_METROLIT_DW.insikt.FCObject_JusteraProjektKalkyl f
+		 [INSIKT_METROLIT_DW].insikt.FCObject_JusteraProjektKalkyl f
 		inner join #NewFCObject new on
 			new.[PrevFCObjectID] = f.FCObjectID
 		where

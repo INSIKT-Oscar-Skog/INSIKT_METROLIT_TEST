@@ -2,7 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-create trigger [CDC_fact_Projekt_Prognos_Tider_to_fact_Projekt_Prognos_Tider_FactCDC] on [dw].[fact_Projekt_Prognos_Tider] for 
+CREATE trigger [dw].[CDC_fact_Projekt_Prognos_Tider_to_fact_Projekt_Prognos_Tider_FactCDC] on [dw].[fact_Projekt_Prognos_Tider] for 
 	insert, update, delete as
 begin
 	set nocount on
@@ -22,7 +22,6 @@ begin
 	insert into [dw].[fact_Projekt_Prognos_Tider_FactCDC]
 	(
 		[FCProjectID]
-		,[FCVersionID]
 		,[Referensnyckel]
 		,[KontoID]
 		,[TBelopp]
@@ -32,7 +31,6 @@ begin
 	--
 	select
 		[FCProjectID] = f.[FCProjectID]
-		,[FCVersionID] = f.[FCVersionID]
 		,[Referensnyckel] = f.[Referensnyckel]
 		,[KontoID] = f.[KontoID]
 		,[TBelopp] = -f.[TBelopp]
@@ -44,7 +42,6 @@ begin
 	--
 	select
 		[FCProjectID] = f.[FCProjectID]
-		,[FCVersionID] = f.[FCVersionID]
 		,[Referensnyckel] = f.[Referensnyckel]
 		,[KontoID] = f.[KontoID]
 		,[TBelopp] = f.[TBelopp]

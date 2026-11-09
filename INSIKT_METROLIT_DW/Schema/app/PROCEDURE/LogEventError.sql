@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[LogEventError]
 (
 	@EventIDStack varbinary(max) = null output
@@ -22,7 +23,7 @@ CREATE procedure [app].[LogEventError]
     ,@EventDescription nvarchar(max) = null	
     ,@EventStop datetime = null
 	,@EventUser nvarchar(255) = null		
-	
+	,@ErrorData nvarchar(max) = null
 	
 )
 as
@@ -74,6 +75,7 @@ begin try
 		,@ErrorUser = @EventUser
 		,@EventLogID = @EventLogID
 		,@ETLID = @ETLID
+		,@ErrorData = @ErrorData
 
 	if @EventLogID is not null and @LogEventStop = 1		
 		begin
@@ -93,4 +95,5 @@ begin catch
     execute app.PrintError
     return -1;
 end catch
+
 GO

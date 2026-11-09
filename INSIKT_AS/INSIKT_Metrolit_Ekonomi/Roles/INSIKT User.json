@@ -46,7 +46,7 @@
         "attributePermissions": [
           {
             "attributeId": "Organisation Leaf ID",
-            "allowedSet": "nonempty\n(\n   [Organisation].[Organisation Leaf ID].[Organisation Leaf ID].members\n   ,\n   (\n      [Measures].[OrgAccess]\n      ,StrToMember(\u0027[Security Member Access Users].[User Name].\u0026[\u0027 + CustomData() + \u0027]\u0027)\n   )\n)",
+            "allowedSet": "nonempty\n(\n   [Organisation].[Organisation Leaf ID].[Organisation Leaf ID].members\n   ,\n   (\n      [Measures].[OrgAccess]\n      ,StrToMember('[Security Member Access Users].[User Name].&[' + CustomData() + ']')\n   )\n)",
             "deniedSet": "",
             "defaultMember": "",
             "visualTotals": "1",

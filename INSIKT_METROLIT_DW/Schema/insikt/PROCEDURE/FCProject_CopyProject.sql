@@ -55,13 +55,13 @@ begin try
     -- 		,@ParamList = @ParamList
     -- 		,@ParentEventID	= @EventIDStack
 
-    select * from INSIKT_METROLIT_SYS.dbo.FCProject p where p.ID = @FCProjectID
+    select * from [INSIKT_METROLIT_SYS].dbo.FCProject p where p.ID = @FCProjectID
     
     -- Vi läser ut denna från inserted.id, men vi vill sätta in ID i namnet på kopian för att identifiera den.
-    set @FCProjectIDNew = (select max(ID) + 1 from INSIKT_METROLIT_SYS.dbo.FCProject)
+    set @FCProjectIDNew = (select max(ID) + 1 from [INSIKT_METROLIT_SYS].dbo.FCProject)
 
     declare @FCProjectNew table (ID int, Name nvarchar(max))
-    insert into INSIKT_METROLIT_SYS.dbo.FCProject
+    insert into [INSIKT_METROLIT_SYS].dbo.FCProject
     (
         [Code]
         ,[Name]
@@ -94,7 +94,7 @@ begin try
         ,[p].[CompanyID]
         ,[p].[ParentProjectID]
     from
-        INSIKT_METROLIT_SYS.dbo.FCProject p
+        [INSIKT_METROLIT_SYS].dbo.FCProject p
     where p.ID = @FCProjectID
     select
         @FCProjectIDNew = ID 
@@ -102,7 +102,7 @@ begin try
     from @FCProjectNew
 
     -- select pp.ID, pp.Name,ppv.* 
-    insert into INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue
+    insert into [INSIKT_METROLIT_SYS].dbo.FCProjectPropertyValue
     (
         [ProjectID]
         ,[ProjectPropertyID]
@@ -123,8 +123,8 @@ begin try
         [ppv].[ModifiedBy],
         [ppv].[ModifiedDate]
     -- into #FCProjectProperties
-    from INSIKT_METROLIT_SYS.dbo.FCProjectPropertyValue ppv 
-        inner join INSIKT_METROLIT_SYS.dbo.FCProjectProperty pp on pp.ID = ppv.ProjectPropertyID
+    from [INSIKT_METROLIT_SYS].dbo.FCProjectPropertyValue ppv 
+        inner join [INSIKT_METROLIT_SYS].dbo.FCProjectProperty pp on pp.ID = ppv.ProjectPropertyID
         cross join @FCProjectNew fpn
         left join @ExcludedProjectPropertyIDs epp on epp.ID = pp.ID
     where 
@@ -149,9 +149,9 @@ begin try
         ,VersionOrder = dense_rank() over (partition by fcp.FCProjectID order by fcp.CreatedDate)
     into #FCProjectCalcProcessSteps
     from
-        INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess fcp
-        inner join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStep fcs on fcs.FCProjectCalcProcessID = fcp.ID
-        inner join INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepUserRelation fcsur on fcsur.FCProjectCalcStepID = fcs.ID
+        [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess fcp
+        inner join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStep fcs on fcs.FCProjectCalcProcessID = fcp.ID
+        inner join [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepUserRelation fcsur on fcsur.FCProjectCalcStepID = fcs.ID
     where fcp.FCProjectID = @FCProjectID
     order by
             fcp.CreatedDate
@@ -166,11 +166,11 @@ begin try
     -- [ModifiedDate],
     -- [ModifiedBy],
     -- [LastGeneratedTransactionID] 
-    -- from INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess
+    -- from [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess
 
     declare @FCProjectCalcProcess table (ID int, FCProjectID int, FCVersionID int)
 
-    insert into INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess
+    insert into [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess
     (
         [FCProjectID]
         ,[FCVersionID]
@@ -208,7 +208,7 @@ begin try
     --     ,[FinishedBy]
     --     ,[IsFinished]
     -- from
-    --     INSIKT_METROLIT_SYS.dbo.FCProjectCalcStep 
+    --     [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStep 
 
     declare @FCProjectCalcStep table  (
         ID int
@@ -216,7 +216,7 @@ begin try
         ,FCProjectCalcProcessID int
         ,[Order] int
     )
-    insert into INSIKT_METROLIT_SYS.dbo.FCProjectCalcStep
+    insert into [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStep
     (
         [FCProjectCalcStepTypeID]
         ,[FCProjectCalcProcessID]
@@ -246,7 +246,7 @@ begin try
         fcp.VersionOrder = 1
 
     select * from @FCProjectCalcStep
-    insert into INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepUserRelation
+    insert into [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepUserRelation
     (
         [FCProjectCalcStepID]
         ,[UserID]
@@ -255,7 +255,7 @@ begin try
         [fcs].ID,
         [fcp].[UserID]
     from
-        -- INSIKT_METROLIT_SYS.dbo.FCProjectCalcStepUserRelation fcsur
+        -- [INSIKT_METROLIT_SYS].dbo.FCProjectCalcStepUserRelation fcsur
         @FCProjectCalcStep fcs
         inner join #FCProjectCalcProcessSteps fcp on
             fcs.FCProjectCalcStepTypeID = fcs.FCProjectCalcStepTypeID
@@ -264,7 +264,7 @@ begin try
     set 
         fcp.CurrentStepID = fcs.ID
     from
-        INSIKT_METROLIT_SYS.dbo.FCProjectCalcProcess fcp
+        [INSIKT_METROLIT_SYS].dbo.FCProjectCalcProcess fcp
         inner join @FCProjectCalcProcess fcp_inserted on
             fcp_inserted.ID = fcp.ID
         inner join @FCProjectCalcStep fcs on
@@ -293,7 +293,7 @@ begin try
 
 	exec [dbo].[ETL_DimensionPart_FCProject]
 
-    exec INSIKT_METROLIT_SYS.dbo.Support_RunDimensionSynchronizer @FCTypeID = 2
+    exec [INSIKT_METROLIT_SYS].dbo.Support_RunDimensionSynchronizer @FCTypeID = 2
 
     -- waitfor delay '00:00:15'
     -- exec app.LogEventStop @EventIDStack = @EventIDStack out

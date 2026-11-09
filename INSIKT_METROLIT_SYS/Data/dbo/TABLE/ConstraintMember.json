@@ -4,7 +4,7 @@
     "ConstraintID": 1,
     "DimensionName": "Planeringsperiod",
     "ElementKey": "209910",
-    "UniqueName": "[Planeringsperiod].[År - Månad].[Månad].\u0026[209910]",
+    "UniqueName": "[Planeringsperiod].[År - Månad].[Månad].&[209910]",
     "Comment": null
   },
   {
@@ -20,7 +20,7 @@
     "ConstraintID": 2,
     "DimensionName": "Betalplanrad",
     "ElementKey": "1",
-    "UniqueName": "[BetalplanRad].[Betalplan Rad ID].\u0026[1]",
+    "UniqueName": "[BetalplanRad].[Betalplan Rad ID].&[1]",
     "Comment": "Fakturadatum"
   },
   {
@@ -28,7 +28,7 @@
     "ConstraintID": 6,
     "DimensionName": "Betalplanrad",
     "ElementKey": "2",
-    "UniqueName": "[BetalplanRad].[Betalplan Rad ID].\u0026[2]",
+    "UniqueName": "[BetalplanRad].[Betalplan Rad ID].&[2]",
     "Comment": "Klar"
   },
   {

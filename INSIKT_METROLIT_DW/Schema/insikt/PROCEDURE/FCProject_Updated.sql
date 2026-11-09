@@ -183,11 +183,11 @@ begin try
 			and ppv.HasChanged = 1
 		)
 	begin 
-		insert into dbo.FCProject_TriggerIncUpdateEvent(FCProjectID, TriggerEvent_FCProject_Kontaktssumma)
+		insert into dbo.FCProject_TriggerIncUpdateEvent(FCProjectID, TriggerEvent_FCProject_Kontraktssumma)
 		values (@FCProjectID, 1)
 	end
 
-	-- exec dbo.Create_FCProject_UpdateFCRole_ProjectProperties --För att trigga procedur när Övriga medlemmar väljs på projektkort
+	exec dbo.Create_FCProject_UpdateFCRole_ProjectProperties --För att trigga procedur när Övriga medlemmar väljs på projektkort
 
 	exec app.LogEventStop @EventIDStack = @EventIDStack out
 --------------------------------------------------------------------------
@@ -202,5 +202,6 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+
 
 GO

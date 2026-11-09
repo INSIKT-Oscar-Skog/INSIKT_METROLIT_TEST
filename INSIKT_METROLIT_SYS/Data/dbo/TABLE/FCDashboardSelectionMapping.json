@@ -91,19 +91,6 @@
     "IsHierarchyTreeFilter": false
   },
   {
-    "ID": 22,
-    "SourceDashboardPresentationObjectID": null,
-    "SourceDataSourceHierarchyID": 4,
-    "SourceFCObjectPropertyID": null,
-    "TargetDashboardPresentationObjectID": 18,
-    "TargetDataSourceHierarchyID": 35,
-    "TargetFCObjectPropertyID": null,
-    "DataSourceDimensionHierarchySelectionGeneratorID": 2,
-    "IsEnabled": true,
-    "Description": "",
-    "IsHierarchyTreeFilter": false
-  },
-  {
     "ID": 24,
     "SourceDashboardPresentationObjectID": null,
     "SourceDataSourceHierarchyID": 4,
@@ -208,16 +195,81 @@
     "IsHierarchyTreeFilter": false
   },
   {
-    "ID": 40,
+    "ID": 42,
     "SourceDashboardPresentationObjectID": null,
     "SourceDataSourceHierarchyID": 4,
     "SourceFCObjectPropertyID": null,
-    "TargetDashboardPresentationObjectID": 38,
+    "TargetDashboardPresentationObjectID": 36,
     "TargetDataSourceHierarchyID": 24,
     "TargetFCObjectPropertyID": null,
     "DataSourceDimensionHierarchySelectionGeneratorID": null,
     "IsEnabled": true,
     "Description": "Default selection mapping for Resultatsammanställning",
-    "IsHierarchyTreeFilter": true
+    "IsHierarchyTreeFilter": false
+  },
+  {
+    "ID": 44,
+    "SourceDashboardPresentationObjectID": null,
+    "SourceDataSourceHierarchyID": 4,
+    "SourceFCObjectPropertyID": null,
+    "TargetDashboardPresentationObjectID": 36,
+    "TargetDataSourceHierarchyID": 24,
+    "TargetFCObjectPropertyID": null,
+    "DataSourceDimensionHierarchySelectionGeneratorID": null,
+    "IsEnabled": false,
+    "Description": "Default selection mapping for Resultatsammanställning",
+    "IsHierarchyTreeFilter": false
+  },
+  {
+    "ID": 46,
+    "SourceDashboardPresentationObjectID": null,
+    "SourceDataSourceHierarchyID": 4,
+    "SourceFCObjectPropertyID": null,
+    "TargetDashboardPresentationObjectID": 37,
+    "TargetDataSourceHierarchyID": 24,
+    "TargetFCObjectPropertyID": null,
+    "DataSourceDimensionHierarchySelectionGeneratorID": null,
+    "IsEnabled": true,
+    "Description": "Default selection mapping for Prognos (Huvudprojekt)",
+    "IsHierarchyTreeFilter": false
+  },
+  {
+    "ID": 47,
+    "SourceDashboardPresentationObjectID": null,
+    "SourceDataSourceHierarchyID": 4,
+    "SourceFCObjectPropertyID": null,
+    "TargetDashboardPresentationObjectID": 37,
+    "TargetDataSourceHierarchyID": 24,
+    "TargetFCObjectPropertyID": null,
+    "DataSourceDimensionHierarchySelectionGeneratorID": null,
+    "IsEnabled": false,
+    "Description": "Default selection mapping for Prognos (Huvudprojekt)",
+    "IsHierarchyTreeFilter": false
+  },
+  {
+    "ID": 48,
+    "SourceDashboardPresentationObjectID": null,
+    "SourceDataSourceHierarchyID": 4,
+    "SourceFCObjectPropertyID": null,
+    "TargetDashboardPresentationObjectID": 37,
+    "TargetDataSourceHierarchyID": 24,
+    "TargetFCObjectPropertyID": null,
+    "DataSourceDimensionHierarchySelectionGeneratorID": null,
+    "IsEnabled": false,
+    "Description": "Default selection mapping for Prognos (Huvudprojekt)",
+    "IsHierarchyTreeFilter": false
+  },
+  {
+    "ID": 49,
+    "SourceDashboardPresentationObjectID": null,
+    "SourceDataSourceHierarchyID": 4,
+    "SourceFCObjectPropertyID": null,
+    "TargetDashboardPresentationObjectID": 32,
+    "TargetDataSourceHierarchyID": 24,
+    "TargetFCObjectPropertyID": null,
+    "DataSourceDimensionHierarchySelectionGeneratorID": null,
+    "IsEnabled": false,
+    "Description": "Default selection mapping for Betalplan - Tidsbunden Summering",
+    "IsHierarchyTreeFilter": false
   }
 ]

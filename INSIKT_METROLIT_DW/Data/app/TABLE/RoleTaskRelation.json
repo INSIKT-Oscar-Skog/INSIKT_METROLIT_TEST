@@ -1,0 +1,44 @@
+[
+  {
+    "ID": 1,
+    "RoleID": 1,
+    "TaskID": 1,
+    "HierarchyID": null
+  },
+  {
+    "ID": 2,
+    "RoleID": 1,
+    "TaskID": 2,
+    "HierarchyID": null
+  },
+  {
+    "ID": 3,
+    "RoleID": 10,
+    "TaskID": 1,
+    "HierarchyID": 1
+  },
+  {
+    "ID": 4,
+    "RoleID": 10,
+    "TaskID": 1,
+    "HierarchyID": 2
+  },
+  {
+    "ID": 5,
+    "RoleID": 10,
+    "TaskID": 1,
+    "HierarchyID": 3
+  },
+  {
+    "ID": 6,
+    "RoleID": 10,
+    "TaskID": 1,
+    "HierarchyID": 4
+  },
+  {
+    "ID": 7,
+    "RoleID": 10,
+    "TaskID": 1,
+    "HierarchyID": 5
+  }
+]

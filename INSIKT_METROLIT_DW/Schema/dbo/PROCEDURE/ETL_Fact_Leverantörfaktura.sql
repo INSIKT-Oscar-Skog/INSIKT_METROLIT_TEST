@@ -38,7 +38,7 @@ begin try
 	from (
 		select *,
 			ROW_NUMBER() over (
-				partition by [CompanyId], [invoice_invoiceNumber]
+				partition by [CompanyId], [invoice_invoiceNumber], [invoice_supplierid]
 				order by [transactiondate] desc
 			) as rn
 		from [INSIKT_METROLIT_SA].[unit4].[SupplierTransactions]
@@ -62,6 +62,7 @@ begin try
 		,invoice_dueDate
 		,invoice_orderNumber
 		,invoice_invoiceNumber
+		,st.transactionNumber
 	into #SupplierInvoiceUniqueCombo
 	from [dw].[fact_GeneralLedger] gl
 		inner join [dw].[base_Bolag] b on 
@@ -128,6 +129,7 @@ begin try
 		,invoice_dueDate
 		,invoice_orderNumber
 		,invoice_invoiceNumber
+		,transactionNumber = c.transactionNumber
 	into #final
 	from
 		#SupplierInvoiceUniqueCombo c
@@ -147,10 +149,11 @@ begin try
     ,invoice_dueDate
     ,invoice_orderNumber
     ,invoice_invoiceNumber
+	,transactionNumber
 
 
 
-
+	drop table if exists #test
 
 	truncate table dw.fact_Leverantörfaktura
 
@@ -159,10 +162,12 @@ begin try
       ,[ProjektID]
 	  ,[LeverantörFakturaID]
 	  ,[FakturastatusID]
-      ,[DateID]
+      ,[Fakturadatum] --Tidigare DateID
+      ,[Förfallodatum]
       ,[Nettosumma]
 	  ,[Fakturanummer]
 	  ,[Löpnummer]
+	  ,[VOUCHER_NO]
       ,[AuditUser]
       ,[AuditTime]
       ,[RowTypeID]
@@ -182,10 +187,12 @@ begin try
 									    then 3  -- Förfallen
 									else -23
 							   end      
-		,[DateID] = t.DateID
+		,[Fakturadatum] = t.DateID
+		,[Förfallodatum] = app.GetDateID(TRY_CONVERT(datetime, LEFT(combo.invoice_dueDate, 23))) 
 		,[Nettosumma] = combo.GLAmount --st.amounts_amount. Bytt till GLAmount gamla var st.amount_amount från #SupplierInvoiceUniqueCombo 
-		,[Fakturanummer] = TRY_CAST(combo.invoice_invoiceNumber as int)
+		,[Fakturanummer] = TRY_CAST(combo.invoice_invoiceNumber as bigint)
 		,[Löpnummer] = combo.invoice_orderNumber
+		,[VOUCHER_NO] = combo.transactionNumber
 		,[AuditUser] = @ProcName
 		,[AuditTime] = GETDATE()
 		,[RowTypeID] = 229 --Leverantörfakturor

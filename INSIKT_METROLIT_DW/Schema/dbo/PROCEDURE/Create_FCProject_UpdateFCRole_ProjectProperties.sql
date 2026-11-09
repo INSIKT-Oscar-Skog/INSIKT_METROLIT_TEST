@@ -45,7 +45,7 @@ begin try
 						end
 			into #Mappning
 			-- select *
-			from INSIKT_METROLIT_SYS.dbo.fcprojectproperty f
+			from [INSIKT_METROLIT_SYS].dbo.fcprojectproperty f
 			where id in (16,22,26,27,29,37)
 
 			

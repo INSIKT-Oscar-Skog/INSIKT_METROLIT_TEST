@@ -73,8 +73,6 @@ begin try
         [ID] = @INSIKT_FCObjectDwID
 
 		--54 
-
-	
  
     exec app.LogEventStop @EventIDStack = @EventIDStack out
     --------------------------------------------------------------------------

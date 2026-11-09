@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[LogEventStop]
 (
 	@EventIDStack varbinary(max) = null output
@@ -12,7 +13,7 @@ CREATE procedure [app].[LogEventStop]
 	,@Description nvarchar(max) = null
 	,@EventStop datetime = null
 	,@EventUser nvarchar(255) = null		
-	
+	,@EventData nvarchar(max) = null
 )
 as
 
@@ -55,6 +56,7 @@ update app.EventLog set
 	 [Description] = coalesce(@Description, [Description])
 	,EventUser = @EventUser
 	,EventStop = @EventStop
+	,[EventData] = coalesce(@EventData, [EventData])
 where
 	ID = @EventLogID
 
@@ -65,4 +67,5 @@ if @@ROWCOUNT = 0
 		set @Description = coalesce(@Description, '')
 		raiserror('Unable to log event stop because ID: %d does not exist in table app.EventLog. Description for event stop: %s', 0, 10, @EventLogID, @Description)
 	end
+
 GO

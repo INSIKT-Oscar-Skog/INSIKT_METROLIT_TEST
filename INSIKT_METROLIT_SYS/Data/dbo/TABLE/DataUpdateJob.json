@@ -82,7 +82,7 @@
   {
     "ID": 7,
     "DisplayName": "INSIKT_METROLIT - Skicka prognos",
-    "Description": "Skickar prognos till Unit4.",
+    "Description": "",
     "AgentJobName": "INSIKT_METROLIT - Skicka prognos",
     "CategoryID": null,
     "IsStartableByAdmin": true,
@@ -90,8 +90,8 @@
     "IsSpecial": false,
     "CreatedDate": "2026-03-18T10:31:45.403",
     "CreatedBy": 25,
-    "ModifiedDate": "2026-04-29T11:47:10.847",
-    "ModifiedBy": 25,
+    "ModifiedDate": null,
+    "ModifiedBy": null,
     "ShowAsDefault": true,
     "SystemDescription": ""
   }

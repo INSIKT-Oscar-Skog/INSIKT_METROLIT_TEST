@@ -158,4 +158,6 @@ where
 	and sourceTable.rownum_multiselect = 1
 	and app.GetDateID(sourceTable.relationDateTo) = 20991231
 
+
+
 GO

@@ -5,11 +5,9 @@ GO
 CREATE TABLE [dbo].[AISettings](
 	[ID] [int] IDENTITY(1,1) NOT NULL,
 	[Deployment] [nvarchar](100) NOT NULL,
-	[Instructions] [nvarchar](max) NULL,
 	[IsActiveConfig] [bit] NOT NULL,
 	[Host] [nvarchar](255) NULL,
 	[CompanyContext] [nvarchar](max) NULL,
-	[InstructionsEnglish] [nvarchar](max) NULL,
  CONSTRAINT [PK_AISettings_ID] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC

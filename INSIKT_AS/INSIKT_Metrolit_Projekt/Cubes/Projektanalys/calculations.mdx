@@ -1410,3 +1410,200 @@ SCOPE(
 );
     THIS = NULL;
 END SCOPE;
+
+
+--##############################################################################################################
+--####################################### Prognosfliken - huvudprojekt #########################################
+--##############################################################################################################
+
+CREATE MEMBER CURRENTCUBE.[Measures].[SummaBudgetÄta] AS
+(
+    [Measures].[Prognosflik - Aktuell Budget]  + [Measures].[Prognosflik - Aktuell ÄTA]
+),
+FORMAT_STRING = "#,#",
+DISPLAY_FOLDER = 'Huvudprojekt',
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Bokfört Totalt] AS
+(
+    [Measures].[Utfall] + [Measures].[TBelopp]
+),
+FORMAT_STRING = "#,#",
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Bokfört Totalt - HP] AS
+(
+    [Measures].[Bokfört] + [Measures].[TBelopp - HP]
+),
+FORMAT_STRING = "#,#",
+DISPLAY_FOLDER = 'Huvudprojekt',
+ASSOCIATED_MEASURE_GROUP = 'Fact Projekt Prognos Huvudprojekt',
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Ny totalt slutkostnad] AS
+(
+    [Measures].[Bokfört Totalt - HP] + [Measures].[Aktuell Återstående Kostnader]
+),
+FORMAT_STRING = "#,#",
+DISPLAY_FOLDER = 'Huvudprojekt',
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Kalkyl vs budgetÄTA] as
+(
+    [Measures].[SummaBudgetÄta] - [Measures].[Ny totalt slutkostnad]
+),
+FORMAT_STRING = "#,#",
+DISPLAY_FOLDER = 'Huvudprojekt',
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Föregående prognos vs Aktuell prognos] as
+(
+    [Measures].[Aktuell Återstående Kostnader] - [Measures].[Prev Återstående Kostnader]
+),
+FORMAT_STRING = "#,#",
+DISPLAY_FOLDER = 'Huvudprojekt',
+VISIBLE = 1;
+
+
+
+---------------Projektreskontra---------------------------------------------
+
+-----------------------
+--Leverantörer
+-----------------------
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Förfallodatum (Leverantörfaktura)] AS
+(
+    [Measures].[Förfallodatum - Leverantör]
+),
+FORMAT_STRING = "#-##-#0;#-##-#-0;#",
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Fakturadatum (Leverantörfaktura)] AS
+(
+    [Measures].[Fakturadatum - Leverantör]
+),
+FORMAT_STRING = "#-##-#0;#-##-#-0;#",
+VISIBLE = 1;
+
+
+
+SCOPE([Measures].[Förfallodatum - Leverantör]);
+    THIS = IIF(
+        [Leverantörfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Leverantörfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Förfallodatum - Leverantör],
+        NULL
+    );
+END SCOPE;
+
+
+
+SCOPE([Measures].[Fakturadatum - Leverantör]);
+    THIS = IIF(
+        [Leverantörfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Leverantörfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Fakturadatum - Leverantör],
+        NULL
+    );
+END SCOPE;
+
+
+
+
+-----------------------
+--Kund
+-----------------------
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Förfallodatum (Kundfaktura)] AS
+(
+    [Measures].[Förfallodatum - Kund]
+),
+FORMAT_STRING = "#-##-#0;#-##-#-0;#",
+VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Fakturadatum (Kundfaktura)] AS
+(
+    [Measures].[Fakturadatum - Kund]
+),
+FORMAT_STRING = "#-##-#0;#-##-#-0;#",
+VISIBLE = 1;
+
+
+
+SCOPE([Measures].[Fakturanummer - Kund]);
+    THIS = IIF(
+        [Kundfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Kundfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Fakturanummer - Kund],
+        NULL
+    );
+END SCOPE;
+
+SCOPE([Measures].[Löpnummer - Kund]);
+    THIS = IIF(
+        [Kundfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Kundfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Löpnummer - Kund],
+        NULL
+    );
+END SCOPE;
+
+
+SCOPE([Measures].[Förfallodatum - Kund]);
+    THIS = IIF(
+        [Kundfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Kundfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Förfallodatum - Kund],
+        NULL
+    );
+END SCOPE;
+
+SCOPE([Measures].[Fakturadatum - Kund]);
+    THIS = IIF(
+        [Kundfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Kundfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Fakturadatum - Kund],
+        NULL
+    );
+END SCOPE;
+
+
+---------------------------
+SCOPE([Measures].[Fakturanummer - Leverantör]);
+    THIS = IIF(
+        [Leverantörfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Leverantörfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Fakturanummer - Leverantör],
+        NULL
+    );
+END SCOPE;
+
+SCOPE([Measures].[Löpnummer - Leverantör]);
+    THIS = IIF(
+        [Leverantörfaktura].[Hierarki].CURRENTMEMBER.LEVEL IS [Leverantörfaktura].[Hierarki].[Nivå 2],
+        [Measures].[Löpnummer - Leverantör],
+        NULL
+    );
+END SCOPE;
+
+
+
+
+
+
+
+
+------------------------------------------------------
+CREATE MEMBER CURRENTCUBE.[Measures].[Kostnad timmar]
+ AS (
+         [Measures].[TBelopp - HP]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;
+
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Kostnad fakturor]
+ AS (
+         [Measures].[Bokfört]
+    ), 
+FORMAT_STRING = "#,#", 
+VISIBLE = 1;

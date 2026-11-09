@@ -110,17 +110,6 @@ begin try
 
 		-- select * from #FCProject_PropertyValues_Sync
 
-		-- Kolla dubbletter på nyckeln (ProjectID, ProjectPropertyID)
-		-- select
-		-- 	ProjectID,
-		-- 	ProjectPropertyID,
-		-- 	Antal = count(*)
-		-- from #FCProject_PropertyValues_Sync
-		-- group by
-		-- 	ProjectID,
-		-- 	ProjectPropertyID
-		-- having count(*) > 1
-
 
 		exec [app].[SyncTable]
 			@SourceTable = '#FCProject_PropertyValues_Sync'

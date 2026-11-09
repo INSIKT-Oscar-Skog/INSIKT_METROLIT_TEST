@@ -5,6 +5,8 @@ GO
 
 
 
+
+
 CREATE procedure [dbo].[ETL_Fact_Projekt_Prognos_Tider]
 (
 	@Type nvarchar(4000) = null
@@ -37,11 +39,9 @@ begin try
 	    create table #Combo
 	    (
 		    [FCProjectID] int
-		    ,[FCVersionID] int
 		    ,primary key
 		    (
 			    [FCProjectID]
-			    ,[FCVersionID]
 		    )
 	    )
 
@@ -49,34 +49,41 @@ begin try
         (
             select distinct
                 [FCProjectID] = f.FCProjectID
-				,[FCVersionID]= fcpv.FCVersionID
-
             from insikt.fcobject_tider f
-                inner join insikt.FCProject_Versions fcpv on
-                    fcpv.FCProjectID = f.FCProjectID
             where
-                fcpv.[ProcessIsWriteEnabled] = 1
-                and (@FCProjectID is null or fcpv.FCProjectID = @FCProjectID)
+				@FCProjectID is null or FCProjectID = @FCProjectID
+				and isnull(f.IsDeleted,0) = 0
+
+			UNION
+			 -- Lägg till huvudprojekten för de underprojekt som finns i källan
+			select distinct
+				[FCProjectID]  = fcp.HuvudFCProjectID
+			from insikt.fcobject_tider f
+				inner join dw.base_FCProject fcp on
+					fcp.FCProjectID = f.FCProjectID
+			where
+				fcp.HuvudFCProjectID IS NOT NULL
+				and (@FCProjectID is null or fcp.HuvudFCProjectID = @FCProjectID)
+				and isnull(f.IsDeleted,0) = 0
+
+
 		),EventTrigger as
 
 		(
 		select distinct
 			[FCProjectID] = triggerEvent.FCProjectID
-			,[FCVersionID] = triggerEvent.FCVersionID
 		from dbo.FCProject_TriggerIncUpdateEvent_TriggerEvent_Prognos_Tider triggerEvent
 			inner join SourceCombos src on
 				src.FCProjectID = triggerEvent.FCProjectID
-				and src.FCVersionID = triggerEvent.FCVersionID
+
 		)
 
 		insert into #Combo
 		(
 			[FCProjectID]
-			,[FCVersionID]
 		)
 		select
 			[FCProjectID] = f.FCProjectID
-			,[FCVersionID] = f.FCVersionID
 		from
 			SourceCombos f
 		where
@@ -84,7 +91,6 @@ begin try
 		union
 		select
 			[FCProjectID] = et.FCProjectID
-			,[FCVersionID] = et.FCVersionID
 		from EventTrigger et
 		where
 			@Incupdate = 1
@@ -92,7 +98,6 @@ begin try
 	
 		select
 			FCProjectID = f.FCProjectID
-			,FCVersionID = c.FCVersionID
 			,Referensnyckel = f.Referensnyckel
 			,KontoID = f.KontoID
 			,TBelopp = f.TBelopp
@@ -126,7 +131,6 @@ begin try
 								from #Combo src 
 								where 
 									src.[FCProjectID] = [dw].[fact_Projekt_Prognos_Tider].[FCProjectID]
-									and src.[FCVersionID] = [dw].[fact_Projekt_Prognos_Tider].[FCVersionID]
 					
 								)'
 			,@DeleteMode = 1 --1 = Borttagna rader raderas, 2 = Borttagna rader markeras som borttagna via flaggan IsDeleted,  3 = Borttagna lämnas kvar (endast insert/update)

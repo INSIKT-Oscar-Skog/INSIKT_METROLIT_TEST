@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[LogEvent]
 (
 	 @ETLID int = null
@@ -14,6 +15,7 @@ CREATE procedure [app].[LogEvent]
 	,@EventStart datetime = null
 	,@EventStop datetime = null
 	,@LogIDStack varbinary(max) = null output
+	,@EventData nvarchar(max) = null
 )
 as
 set nocount on
@@ -62,6 +64,7 @@ insert into app.EventLog
 	,[EventStop]
 	,[EventTitle]
 	,[Description]
+	,[EventData]
 	,[ParentEventID]
 	,[ErrorCount])
 values
@@ -75,9 +78,11 @@ values
 	,@EventStop
 	,@EventTitle
 	,@Description
+	,@EventData
 	,@ParentEventID
 	,0	
 )
 
 return scope_identity()
+
 GO

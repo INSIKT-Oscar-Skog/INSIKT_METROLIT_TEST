@@ -15,6 +15,7 @@ CREATE TABLE [app].[EventLog](
 	[Description] [nvarchar](max) NULL,
 	[ParentEventID] [int] NULL,
 	[ErrorCount] [int] NOT NULL,
+	[EventData] [nvarchar](max) NULL,
  CONSTRAINT [PK_EventLog] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC

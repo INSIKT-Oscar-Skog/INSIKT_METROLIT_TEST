@@ -5,7 +5,8 @@
     "Description": "",
     "IDColumnName": "[KontoID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Konto]"
+    "TableName": "[dw].[base_Konto]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 2,
@@ -13,7 +14,8 @@
     "Description": "",
     "IDColumnName": "[AvdelningID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Avdelning]"
+    "TableName": "[dw].[base_Avdelning]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 3,
@@ -21,7 +23,8 @@
     "Description": "",
     "IDColumnName": "[ProjektID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Projekt]"
+    "TableName": "[dw].[base_Projekt]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 4,
@@ -29,7 +32,8 @@
     "Description": "",
     "IDColumnName": "[GLTransactionTypeID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_GLTransactionType]"
+    "TableName": "[dw].[base_GLTransactionType]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 5,
@@ -37,7 +41,8 @@
     "Description": "",
     "IDColumnName": "[MedarbetareID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Medarbetare]"
+    "TableName": "[dw].[base_Medarbetare]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 6,
@@ -45,7 +50,8 @@
     "Description": "",
     "IDColumnName": "[BetalplanRadID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_BetalplanRad]"
+    "TableName": "[dw].[base_BetalplanRad]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 7,
@@ -53,7 +59,8 @@
     "Description": "",
     "IDColumnName": "[DagbokYrkeskategoriID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_DagbokYrkeskategori]"
+    "TableName": "[dw].[base_DagbokYrkeskategori]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 8,
@@ -61,7 +68,8 @@
     "Description": "",
     "IDColumnName": "[DagbokHändelserVadID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_DagbokHändelserVad]"
+    "TableName": "[dw].[base_DagbokHändelserVad]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 9,
@@ -69,7 +77,8 @@
     "Description": "",
     "IDColumnName": "[DagbokHändelserVemID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_DagbokHändelserVem]"
+    "TableName": "[dw].[base_DagbokHändelserVem]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 10,
@@ -77,7 +86,8 @@
     "Description": "",
     "IDColumnName": "[DagbokVäderID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_DagbokVäder]"
+    "TableName": "[dw].[base_DagbokVäder]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 11,
@@ -85,7 +95,8 @@
     "Description": "",
     "IDColumnName": "[LeverantörID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Leverantör]"
+    "TableName": "[dw].[base_Leverantör]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 12,
@@ -93,7 +104,8 @@
     "Description": "",
     "IDColumnName": "[KundID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Kund]"
+    "TableName": "[dw].[base_Kund]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 13,
@@ -101,7 +113,8 @@
     "Description": "",
     "IDColumnName": "[UnderprojektID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Underprojekt]"
+    "TableName": "[dw].[base_Underprojekt]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 14,
@@ -109,7 +122,8 @@
     "Description": "",
     "IDColumnName": "[AnställdID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Anställd]"
+    "TableName": "[dw].[base_Anställd]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 15,
@@ -117,7 +131,8 @@
     "Description": "",
     "IDColumnName": "[BolagID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Bolag]"
+    "TableName": "[dw].[base_Bolag]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 16,
@@ -125,7 +140,8 @@
     "Description": "",
     "IDColumnName": "[HuvudProjektID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_HuvudProjekt]"
+    "TableName": "[dw].[base_HuvudProjekt]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 17,
@@ -133,7 +149,8 @@
     "Description": "",
     "IDColumnName": "[FakturastatusID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Fakturastatus]"
+    "TableName": "[dw].[base_Fakturastatus]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 18,
@@ -141,7 +158,8 @@
     "Description": "",
     "IDColumnName": "[LeverantörfakturaID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Leverantörfaktura]"
+    "TableName": "[dw].[base_Leverantörfaktura]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 19,
@@ -149,7 +167,8 @@
     "Description": "",
     "IDColumnName": "[FakturaunderlagstatusID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Fakturaunderlagstatus]"
+    "TableName": "[dw].[base_Fakturaunderlagstatus]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 20,
@@ -157,7 +176,8 @@
     "Description": "",
     "IDColumnName": "[FakturaunderlagtypID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Fakturaunderlagtyp]"
+    "TableName": "[dw].[base_Fakturaunderlagtyp]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 21,
@@ -165,7 +185,8 @@
     "Description": "",
     "IDColumnName": "[FakturaunderlagbokningsstatusID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Fakturaunderlagbokningsstatus]"
+    "TableName": "[dw].[base_Fakturaunderlagbokningsstatus]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 22,
@@ -173,7 +194,8 @@
     "Description": "",
     "IDColumnName": "[FakturaunderlagbetalningsvilkorID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Fakturaunderlagbetalningsvilkor]"
+    "TableName": "[dw].[base_Fakturaunderlagbetalningsvilkor]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 23,
@@ -181,7 +203,8 @@
     "Description": "",
     "IDColumnName": "[KundfakturaID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Kundfaktura]"
+    "TableName": "[dw].[base_Kundfaktura]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 24,
@@ -189,7 +212,8 @@
     "Description": "",
     "IDColumnName": "[AffärsområdeID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Affärsområde]"
+    "TableName": "[dw].[base_Affärsområde]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 25,
@@ -197,7 +221,8 @@
     "Description": "",
     "IDColumnName": "[MotpartID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Motpart]"
+    "TableName": "[dw].[base_Motpart]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 26,
@@ -205,7 +230,8 @@
     "Description": "",
     "IDColumnName": "[VerifikationstypID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Verifikationstyp]"
+    "TableName": "[dw].[base_Verifikationstyp]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 27,
@@ -213,7 +239,8 @@
     "Description": "",
     "IDColumnName": "[RollID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Roll]"
+    "TableName": "[dw].[base_Roll]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 28,
@@ -221,7 +248,8 @@
     "Description": "",
     "IDColumnName": "[ArtikelID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Artikel]"
+    "TableName": "[dw].[base_Artikel]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 29,
@@ -229,15 +257,17 @@
     "Description": "",
     "IDColumnName": "[KundgruppID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Kundgrupp]"
+    "TableName": "[dw].[base_Kundgrupp]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 30,
     "Name": "Artikelgrupp",
     "Description": "",
     "IDColumnName": "[ArtikelgruppID]",
-    "AddNullMembers": false,
-    "TableName": "[dw].[base_Artikelgrupp]"
+    "AddNullMembers": true,
+    "TableName": "[dw].[base_Artikelgrupp]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 31,
@@ -245,7 +275,8 @@
     "Description": "",
     "IDColumnName": "[ROT_KundID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_ROT_Kund]"
+    "TableName": "[dw].[base_ROT_Kund]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 32,
@@ -253,7 +284,8 @@
     "Description": "",
     "IDColumnName": "[ResurstypID]",
     "AddNullMembers": true,
-    "TableName": "[dw].[base_Resurstyp]"
+    "TableName": "[dw].[base_Resurstyp]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 33,
@@ -261,7 +293,8 @@
     "Description": "",
     "IDColumnName": "[ResultatstrukturID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Resultatstruktur]"
+    "TableName": "[dw].[base_Resultatstruktur]",
+    "DimensionPartKeyTypeID": 1
   },
   {
     "DimensionPartTypeID": 34,
@@ -269,6 +302,7 @@
     "Description": "",
     "IDColumnName": "[ResultatsammanställningID]",
     "AddNullMembers": false,
-    "TableName": "[dw].[base_Resultatsammanställning]"
+    "TableName": "[dw].[base_Resultatsammanställning]",
+    "DimensionPartKeyTypeID": 1
   }
 ]

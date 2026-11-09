@@ -2,324 +2,225 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[Support_Generate_FCObjectEvent]
 (
     @INSIKT_SYS nvarchar(max) -- SYS-databas där FCObject finns
     ,@FCObjectTypeID int -- FCObjectTypeID
-    ,@SyncToDimensionPartTypeID nvarchar(512) = null -- I de fall vi vill synca ett FCObject till en base-tabell kan denna parameter användas för att göra livet enklare.
     ,@EventFilter nvarchar(max)  = null -- Like-villkor som filtrerar vilka event som ska genereras, NULL = samtliga FCObjectEvent event.
 )
 as
-begin try
-  
-  
-declare @SyncToDimensionPartSnippet nvarchar(max)
-if @SyncToDimensionPartTypeID is not null
-    begin
-        declare
-            @DimensionPartType_Target nvarchar(512)
-            ,@DimensionPartType_Source nvarchar(512)
-            ,@DimensionPartType_IdColumn nvarchar(512)
-  
-        select
-            @DimensionPartType_Target = dp.TableName
-            ,@DimensionPartType_Source = isnull(quotename(parsename(dp.TableName, 2)) + N'.', N'') + quotename(parsename(dp.TableName, 1) + N'_FCObjectSource')
-            ,@DimensionPartType_IdColumn = dp.IDColumnName
-        from
-            app.DimensionPartType dp
-        where
-            dp.DimensionPartTypeID = @SyncToDimensionPartTypeID
-  
-        if @@ROWCOUNT = 0
-            raiserror('DimensionPartTypeID = %i not found in app.DimensionPartType.', 16, 10, @SyncToDimensionPartTypeID)
-  
-        if object_id(@DimensionPartType_Target, 'U') is null
-            raiserror('DimensionPartType table %s does not exists or is not a user table.', 16, 10, @DimensionPartType_Target)
-  
-        if object_id(@DimensionPartType_Source) is null
-            raiserror
-            (
-                'DimensionPartType source view %s does not exists. Create this view with the same columns as %s but read from FCObject. FCObjectID must equal %s . ', 16, 10
-                ,@DimensionPartType_Source
-                ,@DimensionPartType_Target
-                ,@DimensionPartType_IdColumn
-            )
-          
-  
-          
-        declare
-            @DeleteMode int = 1 -- Ta bort rader som inte finns
-            ,@DeleteColumn nvarchar(512) =  '_DoNotUseNormalIsDeletedBehaviourToForceSyncWithSourceIsDeletedColumn_'
-  
-        --
-        -- Saknas IsDeleted-kolumn i SourceView
-        --
-        if not exists(select * from  sys.columns where OBJECT_ID = OBJECT_ID(@DimensionPartType_Source) and name = 'IsDeleted')
-            begin
-                set @DeleteMode = 2 -- Uppdatera IsDeleted-flagga om en rad tas bort.
-                set @DeleteColumn = 'IsDeleted'
-            end
-  
-        select
-            @SyncToDimensionPartSnippet =
-            N'
-              
-            --
-            -- Sync Changed FCObject row to dimension part type base-table.
-            --
-            select
-                *
-            into
-                #FCObject_SourceData
-            from
-                ' + @DimensionPartType_Source + '
-            where
-                ' + @DimensionPartType_IdColumn + ' = @FCObjectID
-  
-            declare @TargetFilter nvarchar(max)
-            select @TargetFilter = N''''' + @DimensionPartType_IdColumn + ' = '''' + cast(@FCObjectID as nvarchar(max))
-              
-            exec app.SyncTable
-                @SourceTable = ''''#FCObject_SourceData''''
-                ,@TargetTable = ''''' + @DimensionPartType_Target + '''''
-                ,@DeleteMode = ' + CAST(@DeleteMode as nvarchar(max)) + '
-                ,@DeleteColumn = ''''' + @DeleteColumn + '''''
-                ,@TargetFilter = @TargetFilter
-                ,@SynchronizedBy = @EventName
-            '
-    end
-  
-  
-if LEN(@EventFilter) = 0 or @EventFilter is null
-    set @EventFilter = N'%'
-  
-declare
-    @EventValidationUpdate nvarchar(max)
-    ,@EventHandlerProc nvarchar(max)
-  
-  
-  
-declare @DynSQL nvarchar(max)
-select
-     @DynSQL = N'
-;With FCPropertyrData as
-(
-    select
-        ID, FCObjectTypeID, FCObjectPropertyControlID, FCObjectPropertyDatatypeID, Name
-        ,ParameterName = cast(p.Name as nvarchar(max))
-        ,InValidCharAt = cast(PATINDEX(''%[^a-z0-9 åäö]%'', p.Name) as int)
-    from
-        ' + @INSIKT_SYS + N'.dbo.FCObjectProperty p
-    where
-        p.isVisible = 1
-        and p.IsDeleted = 0
-    union all
-    select
-        prev.ID, prev.FCObjectTypeID, prev.FCObjectPropertyControlID, prev.FCObjectPropertyDatatypeID, prev.Name
-        ,ParameterName = cast(left(prev.ParameterName, prev.InValidCharAt - 1) + SUBSTRING(prev.ParameterName,  prev.InValidCharAt + 1, 1000) as nvarchar(max))
-        ,InValidCharAt = cast(PATINDEX(''%[^a-z0-9_åäö]%'', left(prev.ParameterName, prev.InValidCharAt - 1) + SUBSTRING(prev.ParameterName,  prev.InValidCharAt + 1, 1000)) as int)
-    from
-        FCPropertyrData prev
-    where
-        prev.InValidCharAt > 0
-)
-,
-FCPropertyParameter as
-(
-    select
-        p.ID, p.FCObjectTypeID, p.FCObjectPropertyControlID, p.FCObjectPropertyDatatypeID, p.Name
-        ,ParameterName = N''@'' + REPLACE(ParameterName, '' '', ''_'')
-        ,DataType = dt.Name
-        ,SqlDataType =
-            case dt.Name
-                when ''string'' then ''nvarchar(3000)''
-                when ''bit'' then ''bit''
-                when ''int'' then ''int''
-                when ''float'' then ''float''
-                when ''datetime'' then ''datetime''
-            end
-        ,ToEventMessageStr =
-            case dt.Name
-                when ''string'' then N'''''''''''''''''' + cast(@'' + REPLACE(ParameterName, '' '', ''_'') + N'' as nvarchar(max)) + ''''''''''''''''''
-                when ''datetime'' then N'''''''''''''''''' + convert(nvarchar(max), @'' + REPLACE(ParameterName, '' '', ''_'') + N'', 121) + ''''''''''''''''''
-                else N''cast(@'' + REPLACE(ParameterName, '' '', ''_'') + N'' as nvarchar(max))''
-            end
-    from
-        FCPropertyrData p
-            inner join ' + @INSIKT_SYS + N'.dbo.FCObjectPropertyDatatype dt on
-                dt.ID = p.FCObjectPropertyDatatypeID
-    where
-        p.InValidCharAt = 0
-  
-)
-,
-FCEvents as
-(
-    select
-        EventName = cast(e.EventName as nvarchar(max))
-        ,RowNr = ROW_NUMBER() over (order by EventName)
-    from
-    (
-        values
-            (N''FCObject_Deleted'')
-            ,(N''FCObject_Deleting'')
-            ,(N''FCObject_Inserted'')
-            ,(N''FCObject_Inserting'')
-            ,(N''FCObject_UnDeleted'')
-            ,(N''FCObject_UnDeleting'')
-            ,(N''FCObject_Updated'')
-            ,(N''FCObject_Updating'')
-          
-    ) e(EventName)
-    where
-        e.EventName like @EventFilter
-)
-select
-    @EventValidationUpdate =
-    CAST(
-N''delete from ' + @INSIKT_SYS + N'.dbo.EventValidation where FCObjectTypeID = '' + CAST(fcObjectType.ID as nvarchar(12))  + '' and EventName like '''''' + REPLACE(@EventFilter, N'''''''', N'''''''''''') + N'''''';
-insert into ' + @INSIKT_SYS + N'.dbo.EventValidation(EventName, SQLQuery, FCObjectTypeID)''  as nvarchar(max))
-+
-(
-select N''
-'' +    IIF(e.RowNr > 1, N''union all '', N'''') + N''select
-    EventName = '''''' + e.EventName + N''''''
-    ,SQLQuery = ''''exec '' + QUOTENAME(DB_NAME()) +  N''.[insikt].''+ quotename(N''FCObject_EventValidation_'' + fcObjectType.Name) + N''
-    @EventName = '''''''''' + e.EventName + ''''''''''
-    ,@ID = @ID
-    ,@FCObjectID = @FCObjectID
-    ,@FCProjectID = @FCProjectID
-    ,@FCVersionID = @FCVersionID
-    ,@ElementKey = @ElementKey
-    ,@UserID = @UserID''
-    +
-    (
-    select N''
-    ,'' + p.ParameterName + N'' = '' +  p.ParameterName
-    from
-        FCPropertyParameter p
-    where
-        p.FCObjectTypeID = fcObjectType.ID
-    FOR XML PATH, TYPE
-    ).value(N''.[1]'', N''nvarchar(max)'')
-    + N''''''
-    ,FCObjectTypeID = '' + CAST(fcObjectType.ID as nvarchar(12))
-from
-    FCEvents e
-FOR XML PATH, TYPE
-).value(N''.[1]'', N''nvarchar(max)'')
-  
-    ,@EventHandlerProc =
-N''
---
--- Eventhantering för FCObject: '' + fcObjectType.Name + N''
---
-  
--- Stubbkod för denna procedur är genererad via:
-/*
-exec app.Support_Generate_FCObjectEvent ''''' + @INSIKT_SYS + N''''', '' + cast(fcObjectType.ID as nvarchar(max)) + N''
-*/
-create procedure [insikt].'' + quotename(N''FCObject_EventValidation_'' + fcObjectType.Name) + N''
-(
-    @EventName nvarchar(50)
-    ,@FCObjectID int
-    ,@FCVersionID int = NULL
-    ,@ElementKey nvarchar(50) = NULL
-    ,@UserID int = NULL'' +
-      
-    (
-    select N''
-    ,'' + p.ParameterName + N'' '' +  p.SqlDataType + N'' = NULL''
-    from
-        FCPropertyParameter p
-    where
-        p.FCObjectTypeID = fcObjectType.ID
-    FOR XML PATH, TYPE
-    ).value(N''.[1]'', N''nvarchar(max)'')
-    +
-    N'',@ParentEventID int = null
-)
-as
-  
+set nocount on;
 --
 -- Standardvariabler
 --
 declare @ProcName sysname, @TranCount int, @EventIDStack varbinary(max)
 set @ProcName = app.GetObjectFullName(@@procid)
 set @TranCount = @@trancount
-  
-  
+ 
+begin try
+
+if len(@EventFilter) = 0 or @EventFilter is null
+    set @EventFilter = N'%'
+
+if ltrim(rtrim(@INSIKT_SYS)) like '[[]%]' set @INSIKT_SYS = parsename(ltrim(rtrim(@INSIKT_SYS)), 1);
+
+ 
+declare
+    @INSIKT_DW nvarchar(max)
+    ,@FCObjectTypeName nvarchar(max)
+    ,@FCObjectTypeSchemaName nvarchar(max)
+    ,@FCObjectTypeDWTableName nvarchar(max)
+    ,@FCObjectTypeScopeToFCVersion bit
+    ,@FCObjectTypeSQL nvarchar(max) =
+        N'select
+            @INSIKT_DW = [DWDatabase]
+            ,@FCObjectTypeName = [Name]
+            ,@FCObjectTypeSchemaName = [DWSchema]
+            ,@FCObjectTypeScopeToFCVersion = [ScopeToFCVersion]
+            ,@FCObjectTypeDWTableName = [DWTable]
+        from ' + quotename(@INSIKT_SYS) + '.[dbo].[FCObjectType]
+        where
+            [ID] = ' + CAST(@FCObjectTypeID as nvarchar(12))
+ 
+declare @FCObjectTypeParams nvarchar(MAX) = '@INSIKT_DW nvarchar(max) output, @FCObjectTypeName nvarchar(max) output, @FCObjectTypeDwTableName nvarchar(max) output, @FCObjectTypeSchemaName nvarchar(max) output, @FCObjectTypeScopeToFCVersion bit output'
+exec sys.sp_executesql
+    @stmt = @FCObjectTypeSQL
+    ,@params = @FCObjectTypeParams
+    ,@INSIKT_DW =  @INSIKT_DW output
+    ,@FCObjectTypeName = @FCObjectTypeName output
+    ,@FCObjectTypeDWTableName = @FCObjectTypeDWTableName output
+    ,@FCObjectTypeSchemaName = @FCObjectTypeSchemaName output
+    ,@FCObjectTypeScopeToFCVersion = @FCObjectTypeScopeToFCVersion output
+ 
+if @FCObjectTypeName is null
+begin
+    raiserror('Den FCObjectType du försöker köra för hittades inte. FCObjectTypeID: %d, FCObjectTypeName: %s', 16, 10, @FCObjectTypeID, @FCObjectTypeName)
+end
+
+if @INSIKT_DW is null
+    begin
+        select distinct @INSIKT_DW = DWDatabase from INSIKT_GDPR_SYS.dbo.DataSources d --where d.DWServer = @@SERVERNAME
+        if @@ROWCOUNT != 1 set @INSIKT_DW = DB_NAME()
+    end
+ 
+declare
+    @FCObjectTypeIdentifier nvarchar(max) = 
+        case
+            when @FCObjectTypeDWTableName is null then @FCObjectTypeName
+            else replace(@FCObjectTypeDWTableName, 'FCObject_', '')
+        end;
+
+
+ 
+declare 
+    @EventHandlerProcName nvarchar(max) = 'FCObject_EventValidation_' + @FCObjectTypeIdentifier
+    ,@EventValidationUpdate nvarchar(max)
+    ,@EventHandlerProc nvarchar(max)
+    ,@EventHandlerProcLogDescription nvarchar(max)
+    ,@NewLine nchar(2) = nchar(13) + nchar(10);
+ 
+ 
+declare @UnionSeparator nvarchar(20) = @NewLine + N'union all' + @NewLine;
+--
+-- Generate sql for updating eventvalidation
+--
+;with FCEvents as
+(
+    select
+        EventName = cast(e.EventName as nvarchar(max))
+    from
+    (
+        values
+            (N'FCObject_Deleted')
+            ,(N'FCObject_Deleting')
+            ,(N'FCObject_Inserted')
+            ,(N'FCObject_Inserting')
+            ,(N'FCObject_UnDeleted')
+            ,(N'FCObject_UnDeleting')
+            ,(N'FCObject_Updated')
+            ,(N'FCObject_Updating')
+    ) e(EventName)
+)
+select @EventValidationUpdate =
+    N'delete from ' + QUOTENAME(@INSIKT_SYS) + N'.[dbo].[EventValidation] where [FCObjectTypeID] = ' + cast(@FCObjectTypeID as nvarchar(12)) + @NewLine +
+    N'insert into ' + QUOTENAME(@INSIKT_SYS) + N'.[dbo].[EventValidation]([EventName], [SQLQuery], [FCObjectTypeID])' + @NewLine +
+    stuff((
+        select
+            @UnionSeparator +
+            N'select ' + @NewLine +
+            N'       [EventName] = ''' + e.EventName + N'''' + @NewLine +
+            N'      ,[SQLQuery] = ''exec ' + QUOTENAME(@INSIKT_DW) + N'.[insikt].' + quotename(@EventHandlerProcName) + N' ' + @NewLine +
+            N'            @EventName = ''''' + e.EventName + '''''' + @NewLine +
+            iif(@FCObjectTypeDWTableName is null, N'', '             ,@ID = @ID' + @NewLine) +
+            N'             ,@FCObjectID = @FCObjectID' + @NewLine +
+            N'             ,@FCVersionID = @FCVersionID' + @NewLine +
+            N'             ,@ElementKey = @ElementKey' + @NewLine +
+            N'             ,@UserID = @UserID''' + @NewLine +
+            N'      ,[FCObjectTypeID] = ' + cast(@FCObjectTypeID as nvarchar(12))
+        from FCEvents e
+        where e.EventName like @EventFilter
+        for xml path(''), type
+    ).value('.', 'nvarchar(max)'), 1, len(@UnionSeparator), '') -- remove first separator
+ 
+--
+-- Generate log description for the fcobject procedure
+--
+select @EventHandlerProcLogDescription = N'''@EventName = '' + @EventName' + iif(@FCObjectTypeDWTableName is null, N'', N'
+                            + iif(@ID is null, N'''', N'', @ID = '' + CAST(@ID as nvarchar(MAX)))') + N'
+                            + iif(@FCObjectID is null, N'''', N'', @FCObjectID = '' + CAST(@FCObjectID as nvarchar(MAX)))
+                            + iif(@FCVersionID is null, N'''', N'', @FCVersionID = '' + CAST(@FCVersionID as nvarchar(MAX)))
+                            + iif(@ElementKey is null, N'''', N'', @ElementKey = '' + @ElementKey)
+                            + iif(@UserID is null, N'''', N'', @UserID = '' + CAST(@UserID as nvarchar(MAX)))
+                            + iif(@FCObjectTypeID is null, N'''', N'', @FCObjectTypeID = '' + CAST(@FCObjectTypeID as nvarchar(MAX)))'
+ 
+--
+-- Generate object definition for the fcobject procedure
+--
+ 
+select @EventHandlerProc =
+N'
+--
+-- Eventhantering för FCObject: '' + ' + @EventHandlerProcName + N'''
+--
+ 
+-- Stubbkod för denna procedur är genererad via:
+/*
+exec ' + @ProcName  + '' + ' @INSIKT_SYS = ''' + @INSIKT_SYS + N''', ' + '@FCObjectTypeID = ' + cast(@FCObjectTypeID as nvarchar(max)) + N'
+*/
+create procedure [insikt].' + quotename(@EventHandlerProcName) + '
+(
+    @EventName nvarchar(50)' + iif(@FCObjectTypeDWTableName is null, N'', N'
+    ,@ID int') + N'
+    ,@FCObjectID int
+    ,@FCVersionID int = null
+    ,@ElementKey nvarchar(50) = null
+    ,@UserID int = null
+    ,@FCObjectTypeID int = ' + CAST(@FCObjectTypeID as nvarchar(12)) + '
+    ,@ParentEventID int = null
+)
+as
+ 
+--
+-- Standardvariabler
+--
+declare @ProcName sysname, @TranCount int, @EventIDStack varbinary(max)
+set @ProcName = app.GetObjectFullName(@@procid)
+set @TranCount = @@trancount
+ 
 begin try
     --------------------------------------------------------------------------
     -- Start
     --------------------------------------------------------------------------
-    declare @LogDescription nvarchar(max)
-    select @LogDescription =
-        ''''@EventName = '''''''''''' + @EventName + ''''''''''''''''
-        + iif(@FCObjectID is null, N'''''''', N'''', @FCObjectID = '''' + cast(@FCObjectID as nvarchar(max)))
-        + iif(@FCVersionID is null, N'''''''', N'''', @FCVersionID = '''' + cast(@FCVersionID as nvarchar(max)))
-        + iif(@ElementKey is null, N'''''''', N'''', @ElementKey = '''''''''''' + cast(@ElementKey as nvarchar(max))) + ''''''''''''''''
-        + iif(@UserID is null, N'''''''', N'''', @UserID = '''' + cast(@UserID as nvarchar(max)))'' +
-        (
-        select N''
-        + iif('' + p.ParameterName + N'' is null, N'''''''', N'''', '' + p.ParameterName + N'' = '''' + '' + p.ToEventMessageStr + N'')''
-        from
-            FCPropertyParameter p
-        where
-            p.FCObjectTypeID = fcObjectType.ID
-        FOR XML PATH, TYPE
-        ).value(N''.[1]'', N''nvarchar(max)'')
-    +
-    N''
-  
-    exec app.LogEventStart @ParentEventID = @ParentEventID, @EventIDStack = @EventIDStack output, @EventObject = @ProcName
-            ,@EventTitle = '''''' + replace(fcObjectType.Name, '''''''', '''''''''''') +  ''''''
-            ,@Description = @LogDescription
-  
-    declare
-        @Status int = 1
-        ,@Message nvarchar(max) = ''''OK''''
-  
-      
-    if @EventName like ''''%ing''''
-        begin
-            --
-            -- Chaging
-            --
-            print ''''FCObject is about to be changed (or created)''''
  
-            /*
-            --
-            -- Verifiera så att dubletter inte finns
-            --
-            if exists
-            (          
-                select 1
-                from
-                    dbo.FCObject_'' + replace(fcObjectType.Name, '' '', ''_'') + ''_'' + case when fcObjectType.IsStandAlone = 0 then ''Element'' else '''' end + ''View
-                where
-                    <Kolumn som anses vara primärnyckel> = @<Kolumn som anses vara primärnyckel>
-                    and FCObjectID <> @FCObjectID
-            )
-                select
-                     @Status = -1
-                    ,@Message = ''''Kombinationen finns redan (den kan vara avaktiverad).''''
-            */
-        end
-    else if @EventName like ''''%ed''''
-        begin
-            --
-            -- Changed
-            --
-            print ''''FCObject is changed (or created)''''' +
-            ISNULL(@SyncToDimensionPartSnippet, N'') + N'
-        end
-      
-  
-    SELECT
-        Status = @Status
-        ,Message = @Message
-  
+    declare @LogDescription nvarchar(max) = ' + @EventHandlerProcLogDescription + ';
+    declare @LogData nvarchar(max) = (select * from #objectPropertyValues for json auto);
+ 
+    exec app.LogEventStart @ParentEventID = @ParentEventID, @EventIDStack = @EventIDStack output, @EventObject = @ProcName
+            ,@EventTitle = ''' + @EventHandlerProcName + '''
+            ,@Description = @LogDescription
+            ,@EventData = @LogData;
+ 
+    declare 
+        @EventStatus int = 1
+        ,@EventMessage nvarchar(max) = ''''
+ 
+    /*
+        Temptabell som INSIKT skapar upp och fyller med alla värden för fcobjectegenskaperna
+        create table #objectPropertyValues
+        (
+            [FCObjectPropertyID] int       
+            ,[ValueNumeric] float
+            ,[ValueString] nvarchar(MAX)
+            ,[FCObjectPropertyPredefinedValueID] int
+            ,[OldValueNumeric] float
+            ,[OldValueString] nvarchar(MAX)
+            ,[OldFCObjectPropertyPredefinedValueID] int
+            ,[HasChanged] bit
+        )
+    */
+ 
+    if @EventName like ''%ing''
+    begin
+        --
+        -- Changing
+        --
+        print ''FCObject is about to be changed (or created)''
+ 
+    end
+    else if @EventName like ''%ed''
+    begin
+        --
+        -- Changed
+        --
+        print ''FCObject is changed (or created)''
+        
+    end
+ 
+    select
+        [Status] = @EventStatus
+        ,[Message] = @EventMessage
+ 
     exec app.LogEventStop @EventIDStack = @EventIDStack out
     --------------------------------------------------------------------------
     -- Stop
@@ -333,22 +234,7 @@ begin catch
     exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
     exec app.ReThrowError
 end catch
-  
-''
-from
-    ' + @INSIKT_SYS + N'.dbo.FCObjectType fcObjectType
-where
-    fcObjectType.ID = @FCObjectTypeID
 '
-  
- declare @DynSQLParams nvarchar(max) = '@FCObjectTypeID int, @EventFilter nvarchar(max), @EventValidationUpdate nvarchar(max) output, @EventHandlerProc nvarchar(max) output '
- exec sys.sp_executesql
-    @stmt = @DynSQL
-    ,@params = @DynSQLParams
-    ,@FCObjectTypeID = @FCObjectTypeID
-    ,@EventFilter = @EventFilter
-    ,@EventValidationUpdate = @EventValidationUpdate output
-    ,@EventHandlerProc =  @EventHandlerProc output
 print '--'
 print '-- Lägg till event i EventValidation'
 print '--'
@@ -359,9 +245,11 @@ print ''
 print '--'
 print '-- Stubbe med rätt parametrar, loggning och felhantering som är bra att utgå ifrån.'
 print '--'
+print ''
 print 'GO'
 exec app.PrintMax @EventHandlerProc
 print 'GO'
+ 
 end try
 begin catch
     throw;

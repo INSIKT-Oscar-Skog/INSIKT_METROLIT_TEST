@@ -34,7 +34,7 @@ begin try
 		@fileUploadTypeID = FileTypeID
 	--select *
 	from
-		[INSIKT_METROLIT_SYS].dbo.FileUpload
+	 [INSIKT_METROLIT_SYS].dbo.FileUpload
 	where
 		ID = @FileID	
 

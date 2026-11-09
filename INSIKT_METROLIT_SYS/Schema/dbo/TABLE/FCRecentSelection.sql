@@ -12,6 +12,7 @@ CREATE TABLE [dbo].[FCRecentSelection](
 	[UserID] [int] NOT NULL,
 	[SelectedDate] [datetime] NOT NULL,
 	[RunningAsUserID] [int] NULL,
+	[UsedAsAIContext] [bit] NOT NULL,
  CONSTRAINT [PK_FCRecentSelection] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -25,12 +26,15 @@ GO
 CREATE NONCLUSTERED INDEX [ix_FCRecentSelection] ON [dbo].[FCRecentSelection]
 (
 	[UserID] ASC,
+	[RunningAsUserID] ASC,
 	[FCTypeID] ASC,
 	[CompanyID] ASC,
 	[ViewMode] ASC,
 	[ElementKey] ASC,
 	[SelectedDate] DESC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[FCRecentSelection] ADD  CONSTRAINT [DF_FCRecentSelection_UsedAsAIContext]  DEFAULT ((0)) FOR [UsedAsAIContext]
 GO
 ALTER TABLE [dbo].[FCRecentSelection]  WITH CHECK ADD  CONSTRAINT [FK_FCRecentSelection_Company] FOREIGN KEY([CompanyID])
 REFERENCES [dbo].[Company] ([ID])

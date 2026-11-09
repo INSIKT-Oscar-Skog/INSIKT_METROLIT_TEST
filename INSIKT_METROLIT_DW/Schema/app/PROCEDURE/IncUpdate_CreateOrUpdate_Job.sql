@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[IncUpdate_CreateOrUpdate_Job] 
 (	
 	@AgentJobName nvarchar(1024) = null
@@ -60,7 +61,7 @@ begin try
 								select top 1
 									l.name
 								from
-									 msdb.dbo.sysjobs agentJobs
+									 msdb.dbo.sysjobs_view agentJobs
 										inner join msdb.sys.syslogins l on
 											l.sid = agentJobs.owner_sid
 								where
@@ -247,13 +248,13 @@ EndSave:
 		print '--'
 		if @Debug = 0
 			begin				
-				if exists(select * from msdb.dbo.sysjobs where name = @AgentJobName)
+				if exists(select * from msdb.dbo.sysjobs_view where name = @AgentJobName)
 					begin
 						print '* Remove existing job...'
 						exec msdb.dbo.sp_delete_job @job_name = @AgentJobName
 					end
 
-				--if exists(select * from msdb.dbo.sysjobs where name = @OldAgentJobName)
+				--if exists(select * from msdb.dbo.sysjobs_view where name = @OldAgentJobName)
 				--	begin
 				--		print '* Remove existing job...'
 				--		exec msdb.dbo.sp_delete_job @job_name = @OldAgentJobName
@@ -266,13 +267,13 @@ EndSave:
 			end
 		else
 			begin
-				if exists(select * from msdb.dbo.sysjobs where name = @AgentJobName)
+				if exists(select * from msdb.dbo.sysjobs_view where name = @AgentJobName)
 					begin
 						
 						print 'exec msdb.dbo.sp_delete_job @job_name = ''' + @AgentJobName + ''''
 					end
 
-				--if exists(select * from msdb.dbo.sysjobs where name = @OldAgentJobName)
+				--if exists(select * from msdb.dbo.sysjobs_view where name = @OldAgentJobName)
 				--	begin
 						
 				--		print 'exec msdb.dbo.sp_delete_job @job_name = ''' + @OldAgentJobName + ''''
@@ -297,4 +298,5 @@ begin catch
 end catch
 
 return @JobID
+
 GO

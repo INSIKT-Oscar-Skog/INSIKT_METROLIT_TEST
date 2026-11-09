@@ -40,7 +40,7 @@ begin try
 	into #DimensionPart27
 	
 	--select *
-	FROM INSIKT_METROLIT_SA.unit4.AttributeValues src
+	FROM [INSIKT_METROLIT_SA].unit4.AttributeValues src
 	where attributeId = 'TS03'
 	
 		

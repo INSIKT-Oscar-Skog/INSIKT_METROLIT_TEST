@@ -18,18 +18,6 @@
     "Level": 2
   },
   {
-    "ID": 17,
-    "FCObjectTypeViewID": 1,
-    "PropertyID": 50,
-    "Level": 2
-  },
-  {
-    "ID": 18,
-    "FCObjectTypeViewID": 1,
-    "PropertyID": 48,
-    "Level": 1
-  },
-  {
     "ID": 19,
     "FCObjectTypeViewID": 4,
     "PropertyID": 8,
@@ -70,5 +58,17 @@
     "FCObjectTypeViewID": 11,
     "PropertyID": 282,
     "Level": 1
+  },
+  {
+    "ID": 45,
+    "FCObjectTypeViewID": 1,
+    "PropertyID": 48,
+    "Level": 1
+  },
+  {
+    "ID": 46,
+    "FCObjectTypeViewID": 1,
+    "PropertyID": 50,
+    "Level": 2
   }
 ]

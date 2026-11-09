@@ -56,7 +56,7 @@ begin try
 		,[Projektnamn] = fcp.[DisplayName]
 		,[Vecka] = t.[Week]
 		,[Veckodag] = t.[DayOfWeekName]
-		--,[DateID] = f.[Property_Datum]
+	--	,[DateID] = f.[Property_Datum]
 		,[Datum] = t.[DateName]
 		,[Byggdag] = b.[Byggdag]
 		,[Tid] = FORMAT(DATEADD(MINUTE, ISNULL(f.[Property_Tid], 0), '00:00:00'), 'HH:mm') 
@@ -78,9 +78,9 @@ begin try
 			t.[DateID] = f.[Property_Datum]
 		left join [dw].[base_DagbokVäder] väder on 
 			väder.[DagbokVäderID] = f.[Property_Väder]
-		left join [INSIKT_metrolit_SYS].[dbo].[UserSecurityGroup] usg on 
+		left join [INSIKT_METROLIT_SYS].[dbo].[UserSecurityGroup] usg on 
 			usg.[UserID] = f.[Property_Godkänd_Av]
-		left join [INSIKT_metrolit_SYS].[dbo].[UserSecurityGroup] författare on
+		left join [INSIKT_METROLIT_SYS].[dbo].[UserSecurityGroup] författare on
 			författare.UserID = f.CreatedByUserID
 		inner join byggdag b on 
 			b.[FCProjectID] = f.[FCProjectID]

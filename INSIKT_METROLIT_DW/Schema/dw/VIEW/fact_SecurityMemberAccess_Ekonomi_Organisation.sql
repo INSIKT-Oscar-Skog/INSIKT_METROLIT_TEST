@@ -2,7 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-create view [dw].[fact_SecurityMemberAccess_Ekonomi_Organisation] as 
+CREATE view [dw].[fact_SecurityMemberAccess_Ekonomi_Organisation] as 
 with Map as 
 ( 
     select distinct 

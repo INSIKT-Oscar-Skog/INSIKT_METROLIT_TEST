@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[SyncDimensionPart]
 (
 	@DimensionPartTypeID int
@@ -63,20 +64,29 @@ begin try
 
 	set	@JoinColumns = '[Code]'
 
+
+
+	;with KeyRelIdColumnName as
+	(
+		select distinct
+			k.ColumnName
+		from
+			app.DimensionPartType t
+				inner join app.showDimensionPartTypeRelation rel on
+					rel.DimensionPartTypeID = t.DimensionPartTypeID
+					and rel.RelationTypeID = 'KEY'
+				inner join app.showDimensionPartTypeKeys k on
+					k.DimensionPartTypeID = rel.ParentDimensionPartTypeID						
+		where
+			t.DimensionPartTypeID = @DimensionPartTypeID
+	)
 	select
 		@JoinColumns = @JoinColumns + ',' + quotename(k.ColumnName)
 	from
-		app.DimensionPartType t
-			inner join app.showDimensionPartTypeKeys k on
-				k.DimensionPartTypeID = t.DimensionPartTypeID						
-	where
-		t.DimensionPartTypeID = @DimensionPartTypeID
-		and isnull(parsename(t.IDColumnName, 1), t.Name + 'ID') <> k.ColumnName
+		KeyRelIdColumnName k
+		--and isnull(parsename(t.IDColumnName, 1), t.Name + 'ID') <> k.ColumnName
 	order by
-		k.KeyNr	
-
-
-	
+		k.ColumnName
 
 
 	if @TranCount = 0 begin tran
@@ -105,7 +115,25 @@ begin try
 			if isnull(@Debug, 0) = 0		
 				exec app.LogEventStop @EventIDStack = @EventIDStack out
 		end
-	
+
+	if exists
+		(
+			select
+				1
+			from
+				app.showDimensionPartTypeRelation r
+					inner join app.DimensionPartType childDp on
+						childDp.DimensionPartTypeID = r.DimensionPartTypeID
+			where
+				r.ParentDimensionPartTypeID = @DimensionPartTypeID
+				and r.RelationTypeID = 'KEY'
+				and childDp.DimensionPartKeyTypeID =  1
+		) 
+		begin
+			exec app.AddNullDimensionPartMembers_UpdateSingleKeyRelatedNullMemberID
+				@ParentDimensionPartTypeID = @DimensionPartTypeID
+				,@Debug = @Debug
+		end
 	
 	if @TranCount = 0 commit tran	
 	
@@ -124,4 +152,5 @@ begin catch
 	exec app.HandleProcError @EventIDStack out, @ParentEventID, @ProcName
 	exec app.ReThrowError
 end catch
+
 GO

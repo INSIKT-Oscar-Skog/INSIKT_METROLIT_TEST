@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE view [app].[showDimensionPartTypeKeys] as
 with PrimaryKeyBuilder as
 (
@@ -10,7 +11,8 @@ with PrimaryKeyBuilder as
 		,ParentDimensionPartTypeID = t.DimensionPartTypeID
 		,DPDistance = 0
 		,object_id = object_id(t.TableName)
-		,pk_index_id = pk.index_id		
+		,pk_index_id = pk.index_id
+		,t.DimensionPartKeyTypeID	
 	from
 		app.DimensionPartType t			
 			left join sys.indexes pk on
@@ -24,12 +26,15 @@ with PrimaryKeyBuilder as
 		,ParentDimensionPartTypeID = r.ParentDimensionPartTypeID
 		,DPDistance = t.DPDistance + 1
 		,object_id = t.object_id		
-		,pk_index_id = t.pk_index_id		
+		,pk_index_id = t.pk_index_id
+		,t.DimensionPartKeyTypeID		
 	from
 		PrimaryKeyBuilder t
 			inner join app.showDimensionPartTypeRelation r on
 				r.DimensionPartTypeID = t.ParentDimensionPartTypeID
 				and r.RelationTypeID = 'KEY'
+	where
+		t.DimensionPartKeyTypeID = 2
 			
 
 )
@@ -57,4 +62,5 @@ group by
 	,t.Name
 	,k.DPDistance
 	,pkCol.key_ordinal
+
 GO

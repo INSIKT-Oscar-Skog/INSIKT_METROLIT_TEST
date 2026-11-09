@@ -106,7 +106,7 @@ CREATE view [insikt].[FCProject_SourcePropertiesValues] as
 		,SourceCode = m.sourcecode
 		,fcp.isMultiselect
 	from mappning m 
-	inner join INSIKT_METROLIT_SYS.dbo.FCProjectProperty fcp on
+	inner join [INSIKT_METROLIT_SYS].dbo.FCProjectProperty fcp on
 		fcp.[Name] = m.fcprojectpropertyname
 )
 
@@ -173,7 +173,7 @@ from
 			and ar.rownum = 1
 	--inner join [INSIKT_METROLIT_SA].[unit4].[AttributeRelations] ar on -- Innan jag la till attributeRelationsWithRowNum
 	--		mfcp.SourceCode = ar.relatedAttributeId
-	left join INSIKT_METROLIT_SA.unit4.AttributeValues arv on -- vi måste left join för alla finns inte.
+	left join [INSIKT_METROLIT_SA].unit4.AttributeValues arv on -- vi måste left join för alla finns inte.
 			arv.attributeId = ar.relatedAttributeId
 			and arv.attributeValue = ar.relationValue
 			and arv.companyId = 'TM'
@@ -197,7 +197,7 @@ from
 	ProjektEgenskap = ar.relatedAttributeName
 	,ProjektEgenskapeSourceCode = ar.relatedAttributeId
   from 
-	[INSIKT_METROLIT_SA].[unit4].[AttributeRelations] ar
+ [INSIKT_METROLIT_SA].[unit4].[AttributeRelations] ar
 	where 
 		(
 			ar.relatedAttributeId in (
@@ -221,7 +221,7 @@ from
 	,FCProjectPropertyDataType = fcp.Datatype
 	from
 		projectPropSourceCodes fc
-		inner join INSIKT_METROLIT_SYS.dbo.FCProjectProperty fcp on
+		inner join [INSIKT_METROLIT_SYS].dbo.FCProjectProperty fcp on
 			fcp.Description = fc.ProjektEgenskapeSourceCode
 
  )

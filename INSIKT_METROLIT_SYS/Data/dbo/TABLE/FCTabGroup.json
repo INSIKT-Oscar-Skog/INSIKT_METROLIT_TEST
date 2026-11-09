@@ -3,54 +3,63 @@
     "ID": 1,
     "Caption": "Planering",
     "FCTypeGroupID": 1,
-    "SortOrder": 2
+    "SortOrder": 2,
+    "Description": null
   },
   {
     "ID": 2,
     "Caption": "Betalplan",
     "FCTypeGroupID": 1,
-    "SortOrder": 5
+    "SortOrder": 5,
+    "Description": null
   },
   {
     "ID": 3,
     "Caption": "Produktion",
     "FCTypeGroupID": 1,
-    "SortOrder": 8
+    "SortOrder": 1000000,
+    "Description": null
   },
   {
     "ID": 4,
     "Caption": "Uppföljning",
     "FCTypeGroupID": 1,
-    "SortOrder": 9
+    "SortOrder": 9,
+    "Description": null
   },
   {
     "ID": 5,
     "Caption": "Fakturering",
     "FCTypeGroupID": 1,
-    "SortOrder": 14
+    "SortOrder": 14,
+    "Description": null
   },
   {
     "ID": 6,
     "Caption": "Inköp",
     "FCTypeGroupID": 1,
-    "SortOrder": 4
+    "SortOrder": 4,
+    "Description": null
   },
   {
     "ID": 7,
     "Caption": "Prognos",
     "FCTypeGroupID": 1,
-    "SortOrder": 19
+    "SortOrder": 19,
+    "Description": null
   },
   {
     "ID": 8,
     "Caption": "Projekt",
     "FCTypeGroupID": 1,
-    "SortOrder": 1000000
+    "SortOrder": 1000000,
+    "Description": null
   },
   {
     "ID": 9,
-    "Caption": "test",
+    "Caption": "Prognos (Huvudprojekt)",
     "FCTypeGroupID": 1,
-    "SortOrder": 1000000
+    "SortOrder": 1000000,
+    "Description": null
   }
 ]

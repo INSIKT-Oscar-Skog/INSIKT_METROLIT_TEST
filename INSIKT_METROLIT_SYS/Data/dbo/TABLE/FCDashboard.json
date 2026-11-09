@@ -4,69 +4,87 @@
     "Caption": "Dagbok",
     "FCTypeGroupID": 1,
     "SortOrder": 8,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 5,
     "Caption": "Underlag (Kostnader)",
     "FCTypeGroupID": 1,
-    "SortOrder": 15,
-    "HideBorders": false
+    "SortOrder": 14,
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 6,
     "Caption": "Underlag (Tid)",
     "FCTypeGroupID": 1,
-    "SortOrder": 16,
-    "HideBorders": false
+    "SortOrder": 15,
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 7,
     "Caption": "Projektreskontra",
     "FCTypeGroupID": 1,
     "SortOrder": 13,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 8,
     "Caption": "Projektöversikt",
     "FCTypeGroupID": 1,
     "SortOrder": 9,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 9,
     "Caption": "Uppföljning tid",
     "FCTypeGroupID": 1,
     "SortOrder": 12,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 10,
     "Caption": "Fakturaunderlag",
     "FCTypeGroupID": 1,
     "SortOrder": 18,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 11,
     "Caption": "Betalplan - Tidsbunden",
     "FCTypeGroupID": 1,
     "SortOrder": 5,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 12,
     "Caption": "Kostnader",
     "FCTypeGroupID": 1,
     "SortOrder": 11,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
+  },
+  {
+    "ID": 14,
+    "Caption": "Resultatsammanställning",
+    "FCTypeGroupID": 1,
+    "SortOrder": 22,
+    "HideBorders": false,
+    "Description": null
   },
   {
     "ID": 15,
-    "Caption": "Resultatsammanställning",
+    "Caption": "Prognos",
     "FCTypeGroupID": 1,
     "SortOrder": 21,
-    "HideBorders": false
+    "HideBorders": false,
+    "Description": null
   }
 ]

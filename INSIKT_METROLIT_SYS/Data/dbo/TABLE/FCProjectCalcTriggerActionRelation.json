@@ -192,12 +192,6 @@
     "SortOrder": 1
   },
   {
-    "ID": 33,
-    "FCProjectCalcTriggerID": 30,
-    "FCProjectCalcTriggerActionID": 8,
-    "SortOrder": 1
-  },
-  {
     "ID": 34,
     "FCProjectCalcTriggerID": 31,
     "FCProjectCalcTriggerActionID": 6,

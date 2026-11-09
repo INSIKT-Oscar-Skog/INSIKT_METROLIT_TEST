@@ -36,7 +36,7 @@ begin try
 		KundID = k.KundID
 		,MotpartCode = a.relationValue
 	into #motpart
-  from INSIKT_METROLIT_SA.unit4.AttributeRelations a
+  from [INSIKT_METROLIT_SA].unit4.AttributeRelations a
 	   inner join dw.base_Kund k on k.Code = a.attributeValue
   where attributeId = 'A4' and relatedAttributeId = 'A28'
   and a.companyId = '34'

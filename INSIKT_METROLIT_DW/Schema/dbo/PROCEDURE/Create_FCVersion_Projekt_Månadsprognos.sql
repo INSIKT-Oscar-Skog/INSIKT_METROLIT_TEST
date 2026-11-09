@@ -188,7 +188,7 @@ begin try
 		
 		-- eftersom vi skapar dessa automatiskt så måste vi koppla ihop det med fctypen.
 
-		insert into INSIKT_METROLIT_SYS.dbo.FCVersionFCTypeRelation
+		insert into [INSIKT_METROLIT_SYS].dbo.FCVersionFCTypeRelation
 		values(@FCVersionID,2)
 
 

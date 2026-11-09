@@ -16,6 +16,7 @@ GO
 	--231221  - Oskar Lyxell - Added delete for notifications older than 90 days
 	--240531  - Anders Gustafsson - Added removal of older rows in WebDavDocument and randomizing of new Guids for Document
     --260316  - William Vesterberg - Added delete for GeneralApiUsageLog older than 90 days
+	--260806  - Added cleanup for AIChatLogFCRecentSelection/AIToolCallLog
  #Log:
 
 ********************************************************************/
@@ -60,19 +61,68 @@ BEGIN
 	DELETE FROM UserRecentlyUsedReport
 	WHERE OpenedDate < @5YearsAgo
 
+	-- AIChatLogFCRecentSelection has an FK to FCRecentSelection, so it must be cleared first.
+	-- We clear the corresponding rows in AIChatLog at the same time.
+	SELECT ID INTO #FCRecentSelectionToDelete
+	FROM FCRecentSelection
+	WHERE SelectedDate < @5YearsAgo
+
+	SELECT ID, AIChatLogID INTO #AIChatLogFCRecentSelectionToDelete
+	FROM AIChatLogFCRecentSelection
+	WHERE FCRecentSelectionID IN (SELECT ID FROM #FCRecentSelectionToDelete)
+
+	DELETE AIChatLogFCRecentSelection
+	WHERE ID IN (SELECT ID FROM #AIChatLogFCRecentSelectionToDelete)
+
+	DELETE AIChatLog
+	WHERE ID IN (SELECT AIChatLogID FROM #AIChatLogFCRecentSelectionToDelete)
+		AND NOT EXISTS (SELECT 1 FROM AIChatLogFCRecentSelection WHERE AIChatLogID = AIChatLog.ID)
+		AND NOT EXISTS (SELECT 1 FROM AIChatLogReportViewLog WHERE AIChatLogID = AIChatLog.ID)
+
+	DROP TABLE #AIChatLogFCRecentSelectionToDelete
+
     DELETE FROM FCRecentSelection
-    WHERE SelectedDate < @5YearsAgo
+    WHERE ID IN (SELECT ID FROM #FCRecentSelectionToDelete)
+
+	DROP TABLE #FCRecentSelectionToDelete
 
     DELETE FROM scorecard.UserRecentSelection
     WHERE OpenedDate < @5YearsAgo
 
-	-- View logs can get lots of rows in little time when going through different selections in a dashboard report, for example.
-	-- These are meant for short-term lookups of viewed data, and are short-lived.
+	SELECT ID INTO #ReportViewLogToDelete
+	FROM ReportViewLog
+	WHERE EventDate < @1YearAgo
+
+	-- AIChatLogReportViewLog has an FK to ReportViewLog, so it must be cleared first.
+	-- We clear the corresponding rows in AIChatLog at the same time.
+	SELECT ID, AIChatLogID INTO #AIChatLogReportViewLogToDelete
+	FROM AIChatLogReportViewLog
+	WHERE ReportViewLogID IN (select ID FROM #ReportViewLogToDelete)
+
+	DELETE AIChatLogReportViewLog
+	WHERE ID IN (SELECT ID FROM #AIChatLogReportViewLogToDelete)
+
+	DELETE AIChatLog
+	WHERE ID IN (SELECT AIChatLogID FROM #AIChatLogReportViewLogToDelete)
+		AND NOT EXISTS (SELECT 1 FROM AIChatLogFCRecentSelection WHERE AIChatLogID = AIChatLog.ID)
+		AND NOT EXISTS (SELECT 1 FROM AIChatLogReportViewLog WHERE AIChatLogID = AIChatLog.ID)
+
+	DROP TABLE #AIChatLogReportViewLogToDelete
+
 	DELETE FROM ReportViewLog
-	WHERE EventDate < @3MonthsAgo
-	
+	WHERE ID IN (select ID FROM #ReportViewLogToDelete)
+
+	DROP TABLE #ReportViewLogToDelete
+
 	DELETE FROM FCObjectViewLog
-	WHERE EventDate < @3MonthsAgo
+	WHERE EventDate < @1YearAgo
+
+	-- AIToolCallLog is a short-lived audit log of AI tool invocations, same retention as other view logs.
+	DELETE FROM AIToolCallLog
+	WHERE CreatedDate < @3MonthsAgo
+
+	DELETE FROM AdminPageViewLog
+	WHERE EventDate < @1YearAgo
 
 	DELETE FROM ServiceJob
 	WHERE CreatedDate < @1YearAgo
@@ -86,6 +136,9 @@ BEGIN
 
 	DELETE FROM ServiceLog
 	WHERE EventDate < @1YearAgo
+
+	DELETE FROM InsiktServiceReportMetaDataLog
+	WHERE ReportedDate < @1YearAgo
 
 	SELECT ID
 	INTO #LoginDeviceToRemove
@@ -178,6 +231,12 @@ BEGIN
 	-- Delete notifications older than 90 days. 
 	DELETE FROM dbo.Notification WHERE CreatedDate < @3MonthsAgo
 
+	-- AITokenUsage has no simple EventDate column.
+	-- Delete data points older than the target month.
+	DECLARE @1YearAgoYear INT = DATEPART(YEAR, @1YearAgo)
+	DECLARE @1YearAgoMonth INT = DATEPART(MONTH, @1YearAgo)
+	DELETE FROM AITokenUsage WHERE Year < @1YearAgoYear OR (Year = @1YearAgoYear AND Month < @1YearAgoMonth)
+
 	-- Delete GeneralApi-logs older than 90 days. 
 	DELETE FROM api.GeneralApiUsageLog WHERE TimestampUtc < @3MonthsAgo
 
@@ -190,6 +249,5 @@ BEGIN
 	WHERE UploadedDate < @1WeekAgo
 
 END
-
 
 GO

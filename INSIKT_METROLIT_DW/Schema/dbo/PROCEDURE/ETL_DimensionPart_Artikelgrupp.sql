@@ -39,8 +39,8 @@ begin try
 		,Momskod = pg.defaultSalesTaxCode
 		,Moms = cast(tax.percentage_vatPercent as decimal(18,8))/100
 		into #artikelgrupp
-	 from INSIKT_METROLIT_SA.unit4.ProductGroupsInfo pg
-	  inner join INSIKT_METROLIT_SA.unit4.TaxCodes tax on
+	 from [INSIKT_METROLIT_SA].unit4.ProductGroupsInfo pg
+	  inner join [INSIKT_METROLIT_SA].unit4.TaxCodes tax on
 		pg.defaultSalesTaxCode = tax.taxCode
 	 where pg.[status] = 'N' and pg.companyId = '34'
 

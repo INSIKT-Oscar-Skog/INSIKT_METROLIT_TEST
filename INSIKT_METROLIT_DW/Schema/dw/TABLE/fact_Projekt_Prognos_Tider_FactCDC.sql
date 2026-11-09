@@ -5,7 +5,6 @@ GO
 CREATE TABLE [dw].[fact_Projekt_Prognos_Tider_FactCDC](
 	[CDC_ID] [int] IDENTITY(1,1) NOT NULL,
 	[FCProjectID] [int] NOT NULL,
-	[FCVersionID] [int] NOT NULL,
 	[Referensnyckel] [int] NOT NULL,
 	[KontoID] [int] NOT NULL,
 	[TBelopp] [numeric](38, 8) NULL,

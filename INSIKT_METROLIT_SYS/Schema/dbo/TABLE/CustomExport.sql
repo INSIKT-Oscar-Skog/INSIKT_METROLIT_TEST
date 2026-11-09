@@ -10,6 +10,7 @@ CREATE TABLE [dbo].[CustomExport](
 	[RowContextDependent] [bit] NOT NULL,
 	[IsDeleted] [bit] NOT NULL,
 	[IsDefault] [bit] NOT NULL,
+	[FileFormatID] [int] NOT NULL,
  CONSTRAINT [PK_CustomExport] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -22,4 +23,11 @@ GO
 ALTER TABLE [dbo].[CustomExport] ADD  CONSTRAINT [DF_CustomExport_IsDeleted]  DEFAULT ((0)) FOR [IsDeleted]
 GO
 ALTER TABLE [dbo].[CustomExport] ADD  CONSTRAINT [DF_CustomExport_IsDefault]  DEFAULT ((0)) FOR [IsDefault]
+GO
+ALTER TABLE [dbo].[CustomExport] ADD  CONSTRAINT [DF_CustomExport_FileFormatID]  DEFAULT ((1)) FOR [FileFormatID]
+GO
+ALTER TABLE [dbo].[CustomExport]  WITH CHECK ADD  CONSTRAINT [FK_CustomExport_FileFormatID] FOREIGN KEY([FileFormatID])
+REFERENCES [dbo].[CustomExportFileFormat] ([ID])
+GO
+ALTER TABLE [dbo].[CustomExport] CHECK CONSTRAINT [FK_CustomExport_FileFormatID]
 GO

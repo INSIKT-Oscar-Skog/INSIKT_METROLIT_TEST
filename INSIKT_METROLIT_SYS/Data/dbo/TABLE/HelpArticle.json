@@ -1,8 +1,44 @@
 [
   {
+    "ControlName": "06efc1cb-44f0-43b0-97e3-8b0823fae111",
+    "ParentControlName": "Project",
+    "SortOrder": 5,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "1b8de7e6-7860-4bcc-9e0d-9864cdc01814",
+    "ParentControlName": "Project",
+    "SortOrder": 9,
+    "IsSystemArticle": false
+  },
+  {
     "ControlName": "2e357ea0-f67c-42e2-bd21-3d1f4da8f9ca",
     "ParentControlName": "Project",
     "SortOrder": 1,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "4a8290d3-c39e-463b-8904-0bbab33fbf0a",
+    "ParentControlName": "Project",
+    "SortOrder": 6,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "4f045868-e2a8-43cd-b2ed-1ea0774bf975",
+    "ParentControlName": "Project",
+    "SortOrder": 2,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "6541b1b8-ff16-42c7-b896-e541e5515f88",
+    "ParentControlName": "Project",
+    "SortOrder": 7,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "a092a721-0842-47e3-ac6e-f8af20b067ef",
+    "ParentControlName": "Project",
+    "SortOrder": 11,
     "IsSystemArticle": false
   },
   {
@@ -14,13 +50,13 @@
   {
     "ControlName": "Admin.Analysis",
     "ParentControlName": "Admin",
-    "SortOrder": 2,
+    "SortOrder": 3,
     "IsSystemArticle": true
   },
   {
     "ControlName": "Admin.Analysis.Ai",
-    "ParentControlName": "Admin.Analysis",
-    "SortOrder": 4,
+    "ParentControlName": "Admin.General",
+    "SortOrder": 7,
     "IsSystemArticle": true
   },
   {
@@ -56,7 +92,7 @@
   {
     "ControlName": "Admin.General.Colors",
     "ParentControlName": "Admin.General",
-    "SortOrder": 7,
+    "SortOrder": 6,
     "IsSystemArticle": true
   },
   {
@@ -74,19 +110,19 @@
   {
     "ControlName": "Admin.General.Maintenance",
     "ParentControlName": "Admin.General",
-    "SortOrder": 6,
+    "SortOrder": 5,
     "IsSystemArticle": true
   },
   {
     "ControlName": "Admin.General.UserOrganisationRelation",
-    "ParentControlName": "Admin.General",
-    "SortOrder": 5,
+    "ParentControlName": "Admin",
+    "SortOrder": 2,
     "IsSystemArticle": true
   },
   {
     "ControlName": "Admin.Planning",
     "ParentControlName": "Admin",
-    "SortOrder": 3,
+    "SortOrder": 4,
     "IsSystemArticle": true
   },
   {
@@ -128,7 +164,7 @@
   {
     "ControlName": "Admin.Project",
     "ParentControlName": "Admin",
-    "SortOrder": 4,
+    "SortOrder": 5,
     "IsSystemArticle": true
   },
   {
@@ -170,7 +206,7 @@
   {
     "ControlName": "Admin.Scorecard",
     "ParentControlName": "Admin",
-    "SortOrder": 5,
+    "SortOrder": 6,
     "IsSystemArticle": true
   },
   {
@@ -243,6 +279,12 @@
     "ControlName": "Analysis.AdvancedSelection.SpecificSelections",
     "ParentControlName": "Analysis.AdvancedSelection",
     "SortOrder": 1,
+    "IsSystemArticle": true
+  },
+  {
+    "ControlName": "Analysis.AI",
+    "ParentControlName": "Analysis",
+    "SortOrder": 20,
     "IsSystemArticle": true
   },
   {
@@ -372,6 +414,12 @@
     "IsSystemArticle": true
   },
   {
+    "ControlName": "Analysis.Report.CreateReport.AI.Summary",
+    "ParentControlName": "Analysis.Report.CreateReport",
+    "SortOrder": 13,
+    "IsSystemArticle": true
+  },
+  {
     "ControlName": "Analysis.Report.CreateReport.CompactRows",
     "ParentControlName": "Analysis.Report.CreateReport",
     "SortOrder": 9,
@@ -498,6 +546,12 @@
     "IsSystemArticle": true
   },
   {
+    "ControlName": "Analysis.Report.CreateReport.ProjectIndicatorReport",
+    "ParentControlName": "Analysis.Report.CreateReport",
+    "SortOrder": 12,
+    "IsSystemArticle": true
+  },
+  {
     "ControlName": "Analysis.Report.CreateReport.ReportPackages",
     "ParentControlName": "Analysis.Report.CreateReport",
     "SortOrder": 11,
@@ -537,6 +591,12 @@
     "ControlName": "Analysis.ReportSettings",
     "ParentControlName": "Analysis",
     "SortOrder": 7,
+    "IsSystemArticle": true
+  },
+  {
+    "ControlName": "Analysis.ReportUsage",
+    "ParentControlName": "Analysis",
+    "SortOrder": 19,
     "IsSystemArticle": true
   },
   {
@@ -588,10 +648,34 @@
     "IsSystemArticle": true
   },
   {
+    "ControlName": "b1c72725-de85-4484-81b8-f9f9a11a94b4",
+    "ParentControlName": "Project",
+    "SortOrder": 3,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "c8630d07-3ad4-47dc-b387-3bd17f5b8382",
+    "ParentControlName": "Project",
+    "SortOrder": 10,
+    "IsSystemArticle": false
+  },
+  {
     "ControlName": "Contact",
     "ParentControlName": null,
     "SortOrder": 13,
     "IsSystemArticle": true
+  },
+  {
+    "ControlName": "e4cdbedc-9fca-4624-9810-a72bea962f54",
+    "ParentControlName": "Project",
+    "SortOrder": 4,
+    "IsSystemArticle": false
+  },
+  {
+    "ControlName": "ed9dc024-c6e6-4798-a3f4-59113107e660",
+    "ParentControlName": "Project",
+    "SortOrder": 8,
+    "IsSystemArticle": false
   },
   {
     "ControlName": "Feedback",
@@ -654,6 +738,12 @@
     "IsSystemArticle": true
   },
   {
+    "ControlName": "General.UserSurvey",
+    "ParentControlName": "General",
+    "SortOrder": 10,
+    "IsSystemArticle": true
+  },
+  {
     "ControlName": "General.Zoom",
     "ParentControlName": "General",
     "SortOrder": 5,
@@ -681,6 +771,12 @@
     "ControlName": "Planning",
     "ParentControlName": null,
     "SortOrder": 4,
+    "IsSystemArticle": true
+  },
+  {
+    "ControlName": "Planning.AI",
+    "ParentControlName": "Planning",
+    "SortOrder": 8,
     "IsSystemArticle": true
   },
   {
@@ -807,6 +903,12 @@
     "ControlName": "Project",
     "ParentControlName": null,
     "SortOrder": 5,
+    "IsSystemArticle": true
+  },
+  {
+    "ControlName": "Project.AI",
+    "ParentControlName": "Project",
+    "SortOrder": 10,
     "IsSystemArticle": true
   },
   {

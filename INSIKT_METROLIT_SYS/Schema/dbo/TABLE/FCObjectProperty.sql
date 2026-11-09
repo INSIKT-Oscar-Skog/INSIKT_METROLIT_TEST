@@ -35,6 +35,7 @@ CREATE TABLE [dbo].[FCObjectProperty](
 	[IsReverseSortOrder] [bit] NOT NULL,
 	[ReadOnlyFilterID] [int] NULL,
 	[StylePropertyID] [int] NULL,
+	[VisibleFilterID] [int] NULL,
  CONSTRAINT [PK_FCObjectProperty] PRIMARY KEY CLUSTERED 
 (
 	[ID] ASC
@@ -95,4 +96,9 @@ ALTER TABLE [dbo].[FCObjectProperty]  WITH CHECK ADD  CONSTRAINT [FK_FCObjectPro
 REFERENCES [dbo].[FCObjectProperty] ([ID])
 GO
 ALTER TABLE [dbo].[FCObjectProperty] CHECK CONSTRAINT [FK_FCObjectProperty_StyleProperty]
+GO
+ALTER TABLE [dbo].[FCObjectProperty]  WITH CHECK ADD  CONSTRAINT [FK_FCObjectProperty_VisibleFilter] FOREIGN KEY([VisibleFilterID])
+REFERENCES [dbo].[FCObjectPropertyFilter] ([ID])
+GO
+ALTER TABLE [dbo].[FCObjectProperty] CHECK CONSTRAINT [FK_FCObjectProperty_VisibleFilter]
 GO

@@ -11,7 +11,7 @@ CREATE procedure [rs].[Dagbok_Övriga_noteringar]
 	,@INSIKT_UserID	int = null
 	,@INSIKT_UserName nvarchar(max) = null
 	,@INSIKT_LanguageID	int = null
-	--,@DateID int = null
+--	,@DateID int = null
 as
 --
 -- Standardvariabler
@@ -42,7 +42,7 @@ begin try
 	--		[FCObjectID] = fc.[FCObjectID]
 	--		,[Comment] = fc.[Comment]
 	--		,[RowNumber] = ROW_NUMBER() over (partition by fc.[FCObjectID] order by (select null))
-	--	from [INSIKT_metrolit_SYS].[dbo].[FCObjectComment] fc
+	--	from [INSIKT_METROLIT_SYS].[dbo].[FCObjectComment] fc
 	--		inner join [insikt].[FCObject_Dagbok_arbete] arbete on 
 	--			arbete.[FCObjectID] = fc.[FCObjectID]
 	--		inner join [insikt].[FCObject_Dagbok] dagbok on 
@@ -73,7 +73,7 @@ begin try
 		[ID] = f.[ID]
 		,[FCObjectID] = f.[FCObjectID]
 		,[FCProjectID] = f.[FCProjectID]
-		--,[DateID] = f.[Property_Datum]
+	--	,[DateID] = f.[Property_Datum]
 		,[Notering] = f.[Property_Notering]
 	from [insikt].[FCObject_Dagbok_övriga_noteringar] f
 		inner join [insikt].[FCObject_Dagbok] dagbok on 

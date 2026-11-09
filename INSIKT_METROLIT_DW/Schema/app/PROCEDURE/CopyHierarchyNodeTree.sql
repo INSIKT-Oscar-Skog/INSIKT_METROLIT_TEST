@@ -2,6 +2,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
+
 CREATE procedure [app].[CopyHierarchyNodeTree]
 (
 	@SourceNodeID int
@@ -46,22 +47,6 @@ where
 set @NewNodeID = @@identity
 
 
-insert into app.HierarchyNodeAttribute
-(
-	HierarchyNodeID
-	,HierarchyNodeAttributeTypeID
-	,ValueInt
-	,ValueStr
-)
-select
-	HierarchyNodeID = @NewNodeID
-	,HierarchyNodeAttributeTypeID
-	,ValueInt
-	,ValueStr
-from
-	app.HierarchyNodeAttribute
-where
-	HierarchyNodeID = @SourceNodeID
 
 insert into app.HierarchyNodeLanguage
 (
@@ -77,6 +62,32 @@ from
 	app.HierarchyNodeLanguage
 where
 	HierarchyNodeID = @SourceNodeID
+
+
+insert into app.HierarchyNodeAttribute
+(
+	HierarchyNodeID
+	,HierarchyNodeAttributeTypeID
+	,ValueInt
+	,ValueStr
+)
+select
+	HierarchyNodeID = @NewNodeID
+	,HierarchyNodeAttributeTypeID = tgtT.HierarchyNodeAttributeTypeID
+	,ValueInt = a.ValueInt
+	,ValueStr = a.ValueStr
+from
+	app.HierarchyNodeAttribute a
+		inner join app.HierarchyNode n on
+			n.HierarchyNodeID = @NewNodeID
+		inner join app.HierarchyNodeAttributeType srcT on
+			srcT.HierarchyNodeAttributeTypeID = a.HierarchyNodeAttributeTypeID
+		inner join app.HierarchyNodeAttributeType tgtT on
+			tgtT.Name = srcT.Name
+			and tgtT.HierarchyID = n.HierarchyID
+where
+	a.HierarchyNodeID = @SourceNodeID
+
 
 declare @ChildNodeID int
 
@@ -95,4 +106,5 @@ while @ChildNodeID is not null
 
 
 return @NewNodeID
+
 GO

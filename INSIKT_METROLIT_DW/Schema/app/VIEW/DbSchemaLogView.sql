@@ -2,7 +2,8 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-create view [app].[DbSchemaLogView] as
+
+CREATE view [app].[DbSchemaLogView] as
 select 
 	ID = l.Id
 	,l.[DateTime]
@@ -19,9 +20,9 @@ select
 		row_number() over
 		(
 			partition by
-				l.SchemaName
+				l.TargetObjectName
+				,l.SchemaName
 				,l.TargetObjectType
-				,l.TargetObjectName
 			order by
 				l.Id
 		)	
@@ -32,9 +33,9 @@ select
 			Lag(l.TargetObjectDefinition, 1) over
 			(
 				partition by
-					l.SchemaName
+					l.TargetObjectName
+					,l.SchemaName
 					,l.TargetObjectType
-					,l.TargetObjectName
 				order by l.Id
 			)
 			=
@@ -44,7 +45,8 @@ select
 			,
 			1
 		)
-
+	,l.SessionId
 From 
 	app.DbSchemaLog l
+
 GO

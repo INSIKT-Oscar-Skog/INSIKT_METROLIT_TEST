@@ -25,14 +25,14 @@ as
         ,[Arvode] = kostnadsrader.[Property_Arvode]
         ,[Belopp att fakturera inkl arvode] = kostnadsrader.[Property_Belopp_att_fakturera_inkl_arvode]
         ,[Bokningsstatus] = bokningsstatus.[DisplayName]
-		,[Faktura] =iif(exists(select 1 from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+		,[Faktura] =iif(exists(select 1 from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 									da.docGuid = dc.ID
 					 where
 							da.index2 =  + SUBSTRING(kostnadsrader.Property_Referensnyckel, CHARINDEX(':',kostnadsrader.Property_Referensnyckel)+1,len(kostnadsrader.Property_Referensnyckel))
 							and da.status = 'N'),
-						'select dc.FileContent from insikt_metrolit_sa.unit4.Documents dc
-							inner join insikt_metrolit_sa.unit4.DocumentArchive da on
+						'select dc.FileContent from [INSIKT_METROLIT_SA].unit4.Documents dc
+							inner join [INSIKT_METROLIT_SA].unit4.DocumentArchive da on
 									da.docGuid = dc.ID
 					  where
 							da.index2 = ''' + SUBSTRING(kostnadsrader.Property_Referensnyckel, CHARINDEX(':',kostnadsrader.Property_Referensnyckel)+1,len(kostnadsrader.Property_Referensnyckel)) + ''''

@@ -15,7 +15,7 @@ select
 	,ValueNumeric = nullif(customFieldGroups_attestant_attestant_1_fx,'')
 	,ValueString = null
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
 union all
 select
 	FCProjectPropertyID = 47 -- 'Attestant 2 - Rillion'
@@ -23,7 +23,7 @@ select
 	,ValueNumeric = nullif(customFieldGroups_attestant_attestant_2_fx,'')
 	,ValueString = null
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
 union all
 select
 	FCProjectPropertyID = 48 -- 'Attestant 3 - Rillion'
@@ -31,7 +31,7 @@ select
 	,ValueNumeric = nullif(customFieldGroups_attestant_attestant_3_fx,'')
 	,ValueString = null
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
 union all
 select
 	FCProjectPropertyID = 49 -- 'Attestant Arbetschef - Rillion'
@@ -39,7 +39,7 @@ select
 	,ValueNumeric = nullif(customFieldGroups_attestant_attestant_ac_fx,'')
 	,ValueString = null
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails] 
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails] 
 union all
 select
 	FCProjectPropertyID = 50 -- 'Projektattestant för tid'
@@ -47,7 +47,7 @@ select
 	,ValueNumeric = nullif(customFieldGroups_attestant_attestant_tid_fx,'')
 	,ValueString = null
 from
-	[INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
+ [INSIKT_METROLIT_SA].[unit4].[ProjectDetails]
 )
 select
 	FCProjectPropertyID = a.FCProjectPropertyID

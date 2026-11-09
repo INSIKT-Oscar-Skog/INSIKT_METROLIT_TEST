@@ -46,7 +46,7 @@ SELECT
 	,InsiktTimeToAckPeriodOffset = isnull((pv.FiscalYear - (pv.[PeriodMonth] / 100)) * 12, 0)
 
 FROM 
-	[INSIKT_METROLIT_SYS].dbo.[FCVersion] pv
+ [INSIKT_METROLIT_SYS].dbo.[FCVersion] pv
 		inner join [INSIKT_METROLIT_SYS].dbo.FCVersionFCTypeRelation rel on 
 			rel.FCTypeID = 1 and rel.FCVersionID = pv.ID
 		left join [INSIKT_METROLIT_SYS].dbo.FCVersionType pvT on

@@ -22,7 +22,7 @@ select
 	,BÅK = src.BÅK
 into #DW_BSO
 from
-	INSIKT_METROLIT_SA.import.migrering_bso src
+ [INSIKT_METROLIT_SA].import.migrering_bso src
 	inner join dw.base_FCProject fcp on
 		fcp.Code = cast(src.Projektnummer as nvarchar(max))
 	left join dw.base_Konto k on 

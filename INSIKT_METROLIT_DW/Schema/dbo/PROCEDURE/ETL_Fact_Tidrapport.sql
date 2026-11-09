@@ -57,12 +57,12 @@ begin try
 		-- select *
 		--into #test -- drop table #test
 		from 
-			[INSIKT_METROLIT_SA].[unit4].[Timmar] t 
-			inner join INSIKT_METROLIT_DW.dw.base_Anställd a on 
+		 [INSIKT_METROLIT_SA].[unit4].[Timmar] t 
+			inner join [INSIKT_METROLIT_DW].dw.base_Anställd a on 
 					a.Code = t.employeeId
-			inner join INSIKT_METROLIT_DW.dw.base_Projekt p on 
+			inner join [INSIKT_METROLIT_DW].dw.base_Projekt p on 
 					p.Code = t.projectNumber
-			inner join INSIKT_METROLIT_DW.dw.base_Affärsområde af on 
+			inner join [INSIKT_METROLIT_DW].dw.base_Affärsområde af on 
 					af.Code = p.AffärsområdeCode
 
 

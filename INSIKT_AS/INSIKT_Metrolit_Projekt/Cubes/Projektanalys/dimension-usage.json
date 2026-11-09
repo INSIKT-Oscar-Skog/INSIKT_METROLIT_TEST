@@ -34,6 +34,30 @@
     "measureGroupName": "Fact Projekt Kundfaktura Analysis",
     "dimensions": [
       {
+        "id": "Fakturastatus",
+        "name": "Fakturastatus",
+        "type": "Regular",
+        "granularity": "Fakturastatus ID"
+      },
+      {
+        "id": "Kundfaktura",
+        "name": "Kundfaktura",
+        "type": "Regular",
+        "granularity": "Kundfaktura ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Kundfaktura Analysis Test",
+    "measureGroupName": "Fact Projekt Kundfaktura Analysis Test",
+    "dimensions": [
+      {
         "id": "Kundfaktura",
         "name": "Kundfaktura",
         "type": "Regular",
@@ -50,12 +74,6 @@
         "name": "INSIKTProjekt",
         "type": "Regular",
         "granularity": "FCProjectID"
-      },
-      {
-        "id": "Datum",
-        "name": "Datum",
-        "type": "Regular",
-        "granularity": "DateID"
       }
     ]
   },
@@ -64,28 +82,22 @@
     "measureGroupName": "Fact Projekt Leverantörfaktura Analysis",
     "dimensions": [
       {
-        "id": "Leverantörfaktura",
-        "name": "Leverantörfaktura",
-        "type": "Regular",
-        "granularity": "Leverantörfaktura ID"
-      },
-      {
         "id": "Fakturastatus",
         "name": "Fakturastatus",
         "type": "Regular",
         "granularity": "Fakturastatus ID"
       },
       {
+        "id": "Leverantörfaktura",
+        "name": "Leverantörfaktura",
+        "type": "Regular",
+        "granularity": "Leverantörfaktura ID"
+      },
+      {
         "id": "INSIKTProjekt",
         "name": "INSIKTProjekt",
         "type": "Regular",
         "granularity": "FCProjectID"
-      },
-      {
-        "id": "Datum",
-        "name": "Datum",
-        "type": "Regular",
-        "granularity": "DateID"
       }
     ]
   },
@@ -122,6 +134,48 @@
         "name": "Projektplaneringsversion",
         "type": "Regular",
         "granularity": "FCVersionID"
+      },
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Prognos Huvudprojekt",
+    "measureGroupName": "Fact Projekt Prognos Huvudprojekt",
+    "dimensions": [
+      {
+        "id": "Projektkonto",
+        "name": "Projektkonto",
+        "type": "Regular",
+        "granularity": "Konto ID"
+      },
+      {
+        "id": "INSIKTProjekt",
+        "name": "INSIKTProjekt",
+        "type": "Regular",
+        "granularity": "FCProjectID"
+      }
+    ]
+  },
+  {
+    "measureGroupId": "Fact Projekt Prognos Tider Analysis",
+    "measureGroupName": "Fact Projekt Prognos Tider Analysis",
+    "dimensions": [
+      {
+        "id": "Datum",
+        "name": "Datum",
+        "type": "Regular",
+        "granularity": "DateID"
       },
       {
         "id": "Projektkonto",
@@ -232,16 +286,16 @@
     "measureGroupName": "Fact Security Member Access Projektanalys INSIKT Projekt",
     "dimensions": [
       {
-        "id": "Security Member Access Users",
-        "name": "Security Member Access Users",
-        "type": "Regular",
-        "granularity": "User Name"
-      },
-      {
         "id": "INSIKTProjekt",
         "name": "INSIKTProjekt",
         "type": "Regular",
         "granularity": "FCProjectID"
+      },
+      {
+        "id": "Security Member Access Users",
+        "name": "Security Member Access Users",
+        "type": "Regular",
+        "granularity": "User Name"
       }
     ]
   }

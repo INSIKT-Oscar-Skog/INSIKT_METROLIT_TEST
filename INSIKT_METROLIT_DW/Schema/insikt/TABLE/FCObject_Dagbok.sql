@@ -24,6 +24,7 @@ CREATE TABLE [insikt].[FCObject_Dagbok](
 	[Property_Vind] [int] NULL,
 	[Property_Kopiera_från_fg_dag] [bit] NULL,
 	[Property_notering] [nvarchar](1000) NULL,
+	[Property_Kopiera_Dag] [int] NULL,
  CONSTRAINT [PK_FCObject_Dagbok] PRIMARY KEY NONCLUSTERED 
 (
 	[ID] ASC

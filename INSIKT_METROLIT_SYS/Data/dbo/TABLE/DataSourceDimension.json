@@ -362,5 +362,18 @@
     "FCTypeID": null,
     "IsProjectDimension": false,
     "RootNodeCaption": null
+  },
+  {
+    "ID": 29,
+    "DataSourceID": 3,
+    "DimensionName": "Security Member Access Users",
+    "DisableCache": false,
+    "GeographyEnabled": false,
+    "MetadataQuery": null,
+    "NrOfPastYearsToShow": null,
+    "NrOfFutureYearsToShow": null,
+    "FCTypeID": null,
+    "IsProjectDimension": false,
+    "RootNodeCaption": null
   }
 ]

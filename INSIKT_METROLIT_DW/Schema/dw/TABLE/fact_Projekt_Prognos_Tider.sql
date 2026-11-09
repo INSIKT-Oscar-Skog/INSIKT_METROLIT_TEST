@@ -4,14 +4,12 @@ SET QUOTED_IDENTIFIER ON
 GO
 CREATE TABLE [dw].[fact_Projekt_Prognos_Tider](
 	[FCProjectID] [int] NOT NULL,
-	[FCVersionID] [int] NOT NULL,
 	[Referensnyckel] [int] NOT NULL,
 	[KontoID] [int] NOT NULL,
 	[TBelopp] [numeric](38, 8) NULL,
- CONSTRAINT [PK_fact_Projekt_Tider] PRIMARY KEY CLUSTERED 
+ CONSTRAINT [PK_fact_Projekt_Prognos_Tider] PRIMARY KEY CLUSTERED 
 (
 	[FCProjectID] ASC,
-	[FCVersionID] ASC,
 	[Referensnyckel] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 ) ON [PRIMARY]
@@ -21,7 +19,7 @@ SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-create trigger [CDC_fact_Projekt_Prognos_Tider_to_fact_Projekt_Prognos_Tider_FactCDC] on [dw].[fact_Projekt_Prognos_Tider] for 
+CREATE trigger [dw].[CDC_fact_Projekt_Prognos_Tider_to_fact_Projekt_Prognos_Tider_FactCDC] on [dw].[fact_Projekt_Prognos_Tider] for 
 	insert, update, delete as
 begin
 	set nocount on
@@ -41,7 +39,6 @@ begin
 	insert into [dw].[fact_Projekt_Prognos_Tider_FactCDC]
 	(
 		[FCProjectID]
-		,[FCVersionID]
 		,[Referensnyckel]
 		,[KontoID]
 		,[TBelopp]
@@ -51,7 +48,6 @@ begin
 	--
 	select
 		[FCProjectID] = f.[FCProjectID]
-		,[FCVersionID] = f.[FCVersionID]
 		,[Referensnyckel] = f.[Referensnyckel]
 		,[KontoID] = f.[KontoID]
 		,[TBelopp] = -f.[TBelopp]
@@ -63,7 +59,6 @@ begin
 	--
 	select
 		[FCProjectID] = f.[FCProjectID]
-		,[FCVersionID] = f.[FCVersionID]
 		,[Referensnyckel] = f.[Referensnyckel]
 		,[KontoID] = f.[KontoID]
 		,[TBelopp] = f.[TBelopp]
